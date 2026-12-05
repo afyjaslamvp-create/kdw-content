@@ -1,6 +1,6 @@
 {
   "packId": "wow-world",
-  "packVersion": "1.2.1",
+  "packVersion": "1.2.2",
   "schemaVersion": 1,
   "title": "Wow Around the World",
   "description": "Amazing facts about countries, cultures and records.",
@@ -34568,7 +34568,7 @@
       "tags": [
         "gk-continents-seven"
       ],
-      "imageId": "gk-world-map",
+      "imageId": "gkq-continent",
       "id": "wow-ggk-continents-seven-3"
     },
     {
@@ -34586,7 +34586,7 @@
       "tags": [
         "gk-continents-seven"
       ],
-      "imageId": "gk-world-map",
+      "imageId": "gkq-population",
       "id": "wow-ggk-continents-seven-4"
     },
     {
@@ -34658,7 +34658,7 @@
       "tags": [
         "gk-nile-long"
       ],
-      "imageId": "world-c-river-length-debate",
+      "imageId": "gkq-floodplain",
       "id": "wow-ggk-nile-long-3"
     },
     {
@@ -34676,7 +34676,7 @@
       "tags": [
         "gk-nile-long"
       ],
-      "imageId": "gk-nile-river",
+      "imageId": "gkq-soil",
       "id": "wow-ggk-nile-long-4"
     },
     {
@@ -34748,7 +34748,7 @@
       "tags": [
         "gk-lake-big"
       ],
-      "imageId": "gk-caspian-sea",
+      "imageId": "gkq-sturgeon",
       "id": "wow-ggk-lake-big-3"
     },
     {
@@ -34766,7 +34766,7 @@
       "tags": [
         "gk-lake-big"
       ],
-      "imageId": "gk-caspian-sea",
+      "imageId": "gkq-caviar",
       "id": "wow-ggk-lake-big-4"
     },
     {
@@ -34838,7 +34838,7 @@
       "tags": [
         "gk-flags-colours"
       ],
-      "imageId": "gk-colourful-flags",
+      "imageId": "gkq-symbol",
       "id": "wow-ggk-flags-colours-3"
     },
     {
@@ -34856,7 +34856,7 @@
       "tags": [
         "gk-flags-colours"
       ],
-      "imageId": "world-antarctica-no-country",
+      "imageId": "gkq-embassy",
       "id": "wow-ggk-flags-colours-4"
     },
     {
@@ -34928,7 +34928,7 @@
       "tags": [
         "gk-capitals"
       ],
-      "imageId": "world-antarctica-no-country",
+      "imageId": "gkq-capital",
       "id": "wow-ggk-capitals-3"
     },
     {
@@ -34946,7 +34946,7 @@
       "tags": [
         "gk-capitals"
       ],
-      "imageId": "world-antarctica-no-country",
+      "imageId": "gkq-government",
       "id": "wow-ggk-capitals-4"
     },
     {
@@ -35018,7 +35018,7 @@
       "tags": [
         "gk-languages-most"
       ],
-      "imageId": "world-c-click-language",
+      "imageId": "gkq-native-speaker",
       "id": "wow-ggk-languages-most-3"
     },
     {
@@ -35036,7 +35036,7 @@
       "tags": [
         "gk-languages-most"
       ],
-      "imageId": "gk-books-of-many-languages",
+      "imageId": "gkq-endangered",
       "id": "wow-ggk-languages-most-4"
     },
     {
@@ -35108,7 +35108,7 @@
       "tags": [
         "gk-passport"
       ],
-      "imageId": "world-c-postcard-travel",
+      "imageId": "gkq-passport",
       "id": "wow-ggk-passport-3"
     },
     {
@@ -35126,7 +35126,7 @@
       "tags": [
         "gk-passport"
       ],
-      "imageId": "gk-passport",
+      "imageId": "gkq-identity",
       "id": "wow-ggk-passport-4"
     },
     {
@@ -35198,7 +35198,7 @@
       "tags": [
         "gk-news-paper"
       ],
-      "imageId": "gk-newspapers",
+      "imageId": "gkq-journalist",
       "id": "wow-ggk-news-paper-3"
     },
     {
@@ -35216,7 +35216,7 @@
       "tags": [
         "gk-news-paper"
       ],
-      "imageId": "gk-newspapers",
+      "imageId": "gkq-source",
       "id": "wow-ggk-news-paper-4"
     },
     {
@@ -35288,7 +35288,7 @@
       "tags": [
         "gk-postcards"
       ],
-      "imageId": "gk-postcards",
+      "imageId": "gkq-postage",
       "id": "wow-ggk-postcards-3"
     },
     {
@@ -35306,7 +35306,7 @@
       "tags": [
         "gk-postcards"
       ],
-      "imageId": "world-tuvalu-small",
+      "imageId": "gkq-stamp",
       "id": "wow-ggk-postcards-4"
     },
     {
@@ -35378,7 +35378,7 @@
       "tags": [
         "gk-time-zones"
       ],
-      "imageId": "gk-world-clock",
+      "imageId": "gkq-time-zone",
       "id": "wow-ggk-time-zones-3"
     },
     {
@@ -35396,7 +35396,7 @@
       "tags": [
         "gk-time-zones"
       ],
-      "imageId": "gk-world-clock",
+      "imageId": "gkq-standard",
       "id": "wow-ggk-time-zones-4"
     },
     {
@@ -35468,7 +35468,7 @@
       "tags": [
         "gk-antarctica"
       ],
-      "imageId": "gk-antarctica-penguins",
+      "imageId": "gkq-continent",
       "id": "wow-ggk-antarctica-3"
     },
     {
@@ -35486,7 +35486,7 @@
       "tags": [
         "gk-antarctica"
       ],
-      "imageId": "gk-antarctica-penguins",
+      "imageId": "gkq-research",
       "id": "wow-ggk-antarctica-4"
     },
     {
@@ -35558,7 +35558,7 @@
       "tags": [
         "gk-continents-africa"
       ],
-      "imageId": "gk-african-savanna",
+      "imageId": "gkq-savanna",
       "id": "wow-ggk-continents-africa-3"
     },
     {
@@ -35576,7 +35576,7 @@
       "tags": [
         "gk-continents-africa"
       ],
-      "imageId": "gk-african-savanna",
+      "imageId": "gkq-equator",
       "id": "wow-ggk-continents-africa-4"
     },
     {
@@ -35648,7 +35648,7 @@
       "tags": [
         "gk-asia-big"
       ],
-      "imageId": "world-b-mountain-post",
+      "imageId": "gkq-himalayas",
       "id": "wow-ggk-asia-big-3"
     },
     {
@@ -35666,7 +35666,7 @@
       "tags": [
         "gk-asia-big"
       ],
-      "imageId": "world-chile-driest-desert",
+      "imageId": "gkq-gobi",
       "id": "wow-ggk-asia-big-4"
     },
     {
@@ -35738,7 +35738,7 @@
       "tags": [
         "gk-europe"
       ],
-      "imageId": "world-antarctica-no-country",
+      "imageId": "gkq-currency",
       "id": "wow-ggk-europe-3"
     },
     {
@@ -35756,7 +35756,7 @@
       "tags": [
         "gk-europe"
       ],
-      "imageId": "world-b-mountain-post",
+      "imageId": "gkq-alps",
       "id": "wow-ggk-europe-4"
     },
     {
@@ -37351,6 +37351,195 @@
       "id": "gk-european-city",
       "full": "images/standardized/gk-european-city.webp",
       "thumb": "images/standardized/gk-european-city.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-continent",
+      "full": "images/standardized/gkq-continent.webp",
+      "thumb": "images/standardized/gkq-continent.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-floodplain",
+      "full": "images/standardized/gkq-floodplain.webp",
+      "thumb": "images/standardized/gkq-floodplain.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-soil",
+      "full": "images/standardized/gkq-soil.webp",
+      "thumb": "images/standardized/gkq-soil.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-sturgeon",
+      "full": "images/standardized/gkq-sturgeon.webp",
+      "thumb": "images/standardized/gkq-sturgeon.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-caviar",
+      "full": "images/standardized/gkq-caviar.webp",
+      "thumb": "images/standardized/gkq-caviar.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-symbol",
+      "full": "images/standardized/gkq-symbol.webp",
+      "thumb": "images/standardized/gkq-symbol.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-embassy",
+      "full": "images/standardized/gkq-embassy.webp",
+      "thumb": "images/standardized/gkq-embassy.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-capital",
+      "full": "images/standardized/gkq-capital.webp",
+      "thumb": "images/standardized/gkq-capital.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-government",
+      "full": "images/standardized/gkq-government.webp",
+      "thumb": "images/standardized/gkq-government.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-native-speaker",
+      "full": "images/standardized/gkq-native-speaker.webp",
+      "thumb": "images/standardized/gkq-native-speaker.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-endangered",
+      "full": "images/standardized/gkq-endangered.webp",
+      "thumb": "images/standardized/gkq-endangered.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-passport",
+      "full": "images/standardized/gkq-passport.webp",
+      "thumb": "images/standardized/gkq-passport.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-identity",
+      "full": "images/standardized/gkq-identity.webp",
+      "thumb": "images/standardized/gkq-identity.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-journalist",
+      "full": "images/standardized/gkq-journalist.webp",
+      "thumb": "images/standardized/gkq-journalist.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-postage",
+      "full": "images/standardized/gkq-postage.webp",
+      "thumb": "images/standardized/gkq-postage.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-stamp",
+      "full": "images/standardized/gkq-stamp.webp",
+      "thumb": "images/standardized/gkq-stamp.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-time-zone",
+      "full": "images/standardized/gkq-time-zone.webp",
+      "thumb": "images/standardized/gkq-time-zone.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-standard",
+      "full": "images/standardized/gkq-standard.webp",
+      "thumb": "images/standardized/gkq-standard.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-research",
+      "full": "images/standardized/gkq-research.webp",
+      "thumb": "images/standardized/gkq-research.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-savanna",
+      "full": "images/standardized/gkq-savanna.webp",
+      "thumb": "images/standardized/gkq-savanna.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-himalayas",
+      "full": "images/standardized/gkq-himalayas.webp",
+      "thumb": "images/standardized/gkq-himalayas.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-gobi",
+      "full": "images/standardized/gkq-gobi.webp",
+      "thumb": "images/standardized/gkq-gobi.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-alps",
+      "full": "images/standardized/gkq-alps.webp",
+      "thumb": "images/standardized/gkq-alps.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-currency",
+      "full": "images/standardized/gkq-currency.webp",
+      "thumb": "images/standardized/gkq-currency.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-equator",
+      "full": "images/standardized/gkq-equator.webp",
+      "thumb": "images/standardized/gkq-equator.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-population",
+      "full": "images/standardized/gkq-population.webp",
+      "thumb": "images/standardized/gkq-population.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-source",
+      "full": "images/standardized/gkq-source.webp",
+      "thumb": "images/standardized/gkq-source.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -39050,8 +39239,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1598_map_of_the_world_-_Orbis_Terrae_Compendiosa_Descriptio.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-nile-river": {
       "title": "Cairo skyline, Panoramic view, Egypt",
@@ -39059,8 +39247,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-caspian-sea": {
       "title": "Area reductions arising from sea level decline scenarios for ecologically important areas in the Caspian Sea",
@@ -39068,8 +39255,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Area_reductions_arising_from_sea_level_decline_scenarios_for_ecologically_important_areas_in_the_Caspian_Sea.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-colourful-flags": {
       "title": "Banderatoris ( francia )",
@@ -39077,8 +39263,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banderatoris_(_francia_).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-parliament-building": {
       "title": "20190503 Hungarian Parliament Building 1814 2263 DxO",
@@ -39086,8 +39271,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190503_Hungarian_Parliament_Building_1814_2263_DxO.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-books-of-many-languages": {
       "title": "A catalogue of books, in various languages; including many scarce articles; among which are, folio Fleuron T060460-1",
@@ -39095,8 +39279,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_catalogue_of_books,_in_various_languages%3B_including_many_scarce_articles%3B_among_which_are,_folio_Fleuron_T060460-1.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-passport": {
       "title": "2025 Passport of Japan",
@@ -39104,8 +39287,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Passport_of_Japan.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-newspapers": {
       "title": "01940s newspapers",
@@ -39113,8 +39295,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:01940s_newspapers.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-postcards": {
       "title": "Bird's-eye View of Brattleboro, VT",
@@ -39122,8 +39303,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird's-eye_View_of_Brattleboro,_VT.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-world-clock": {
       "title": "001 Weltzeituhr Alexanderplatz - World Time Clock at Alexanderplatz, Berlin, Germany",
@@ -39131,8 +39311,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Weltzeituhr_Alexanderplatz_-_World_Time_Clock_at_Alexanderplatz,_Berlin,_Germany.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-antarctica-penguins": {
       "title": "2019-03-03 Chinstrap penguin on Barrientos Island, Antarctica",
@@ -39140,8 +39319,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-african-savanna": {
       "title": "021 African savanna hare in the Serengeti National Park Photo by Giles Laurent",
@@ -39149,8 +39327,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:021_African_savanna_hare_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-asia-landscape": {
       "title": "Bhaga River Darcha Gemur Lahaul Jun24 A7CR 00231",
@@ -39158,8 +39335,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhaga_River_Darcha_Gemur_Lahaul_Jun24_A7CR_00231.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-european-city": {
       "title": "Earth's City Lights by DMSP, 1994-1995 (large)",
@@ -39167,8 +39343,223 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth's_City_Lights_by_DMSP,_1994-1995_(large).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-continent": {
+      "title": "Africa-continent-outline",
+      "creator": "Pbuddenberg",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Africa-continent-outline.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-floodplain": {
+      "title": "A view into the wooded floodplain of the Red Cedar River in Eastgate Park, Meridian Township, Michigan, 2020-11-07-7347",
+      "creator": "Tim Kiser",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_into_the_wooded_floodplain_of_the_Red_Cedar_River_in_Eastgate_Park,_Meridian_Township,_Michigan,_2020-11-07-7347.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-soil": {
+      "title": "Angular blocky soil structure",
+      "creator": "Glossic-hapludalf",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angular_blocky_soil_structure.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-sturgeon": {
+      "title": "Acipenser oxyrhynchus",
+      "creator": "Duane Raver/U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrhynchus.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-caviar": {
+      "title": "Beluga Caviar",
+      "creator": "Mai Le",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beluga_Caviar.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-symbol": {
+      "title": "Awen Symbol Vegetables",
+      "creator": "The Lives Around Us Book",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Awen_Symbol_Vegetables.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-embassy": {
+      "title": "Argentina Embassy Ecuador",
+      "creator": "MosheA",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentina_Embassy_Ecuador.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-capital": {
+      "title": "Capital Change",
+      "creator": "Maps.interlude",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capital_Change.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-government": {
+      "title": "Countries-trust-in-government-visualization",
+      "creator": "Nick Routley",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Countries-trust-in-government-visualization.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-native-speaker": {
+      "title": "2025年母語日擺攤活動展架（士林科教館）",
+      "creator": "Akamycoco",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025%E5%B9%B4%E6%AF%8D%E8%AA%9E%E6%97%A5%E6%93%BA%E6%94%A4%E6%B4%BB%E5%8B%95%E5%B1%95%E6%9E%B6%EF%BC%88%E5%A3%AB%E6%9E%97%E7%A7%91%E6%95%99%E9%A4%A8%EF%BC%89.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-endangered": {
+      "title": "2024 USFWS ESA grants",
+      "creator": "U.S. Fish &amp; Wildlife Service",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_USFWS_ESA_grants.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-passport": {
+      "title": "2025 Passport of Japan",
+      "creator": "The Nikkei",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Passport_of_Japan.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-identity": {
+      "title": "Artist presentation graphic –Messe Bidias – Territories Alive Vevey 2026",
+      "creator": "Htkunstprojekt",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artist_presentation_graphic_%E2%80%93Messe_Bidias_%E2%80%93_Territories_Alive_Vevey_2026.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-journalist": {
+      "title": "American war correspondents at the Berlin military headquarters of Germany",
+      "creator": "Unknown authorUnknown author",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_war_correspondents_at_the_Berlin_military_headquarters_of_Germany.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-postage": {
+      "title": "0.5 cent Presidential Series- Benjamin Franklin postage stamp (1938) - mint block of four",
+      "creator": "James St. John",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0.5_cent_Presidential_Series-_Benjamin_Franklin_postage_stamp_(1938)_-_mint_block_of_four.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-stamp": {
+      "title": "0.5 cent Presidential Series- Benjamin Franklin postage stamp (1938) - mint block of four",
+      "creator": "James St. John",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0.5_cent_Presidential_Series-_Benjamin_Franklin_postage_stamp_(1938)_-_mint_block_of_four.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-time-zone": {
+      "title": "Alaska Time Zone Map",
+      "creator": "NIST",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Time_Zone_Map.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-standard": {
+      "title": "1904 Standard - Official Handbook of Automobiles",
+      "creator": "Standard Motor Construction Company",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1904_Standard_-_Official_Handbook_of_Automobiles.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-research": {
+      "title": "Economic Research Working Paper No.77 - Cover Page",
+      "creator": "World Intellectual Property Organization",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Economic_Research_Working_Paper_No.77_-_Cover_Page.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-savanna": {
+      "title": "20040522 09 ICE Savanna, IL",
+      "creator": "David Wilson",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040522_09_ICE_Savanna,_IL.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-himalayas": {
+      "title": "160316-031 Bridge near Tatopani",
+      "creator": "Faj2323",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:160316-031_Bridge_near_Tatopani.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-gobi": {
+      "title": "Camel in Gobi Desert 01",
+      "creator": "Bernard Gagnon",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camel_in_Gobi_Desert_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-alps": {
+      "title": "002 Wild Alpine Ibex Swiss Alps and Creux du Van Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:002_Wild_Alpine_Ibex_Swiss_Alps_and_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-currency": {
+      "title": "10000 Rupees Currency Issued by Government of India",
+      "creator": "Government of India",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:10000_Rupees_Currency_Issued_by_Government_of_India.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-equator": {
+      "title": "Cayambe Equator monument 02",
+      "creator": "Cayambe",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cayambe_Equator_monument_02.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-population": {
+      "title": "Buddhist population pyramid in India (2011)",
+      "creator": "Centre for Policy Studies",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddhist_population_pyramid_in_India_(2011).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-source": {
+      "title": "Anse Source d'Argent 2-La Digue",
+      "creator": "Tobias Alt, Tobi 87",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anse_Source_d'Argent_2-La_Digue.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }

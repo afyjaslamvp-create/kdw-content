@@ -1,6 +1,6 @@
 {
   "packId": "wow-history",
-  "packVersion": "1.2.1",
+  "packVersion": "1.2.2",
   "schemaVersion": 1,
   "title": "Wow History",
   "description": "Wow facts from long ago and far away.",
@@ -22743,7 +22743,7 @@
       "tags": [
         "gk-fossils"
       ],
-      "imageId": "gk-dinosaur-fossil",
+      "imageId": "gkq-fossil",
       "id": "wow-ggk-fossils-3"
     },
     {
@@ -22761,7 +22761,7 @@
       "tags": [
         "gk-fossils"
       ],
-      "imageId": "gk-dinosaur-fossil",
+      "imageId": "gkq-buried",
       "id": "wow-ggk-fossils-4"
     },
     {
@@ -22833,7 +22833,7 @@
       "tags": [
         "gk-great-wall"
       ],
-      "imageId": "gk-great-wall-of-china",
+      "imageId": "gkq-empire",
       "id": "wow-ggk-great-wall-3"
     },
     {
@@ -22851,7 +22851,7 @@
       "tags": [
         "gk-great-wall"
       ],
-      "imageId": "hist-b-newton-apple-story",
+      "imageId": "gkq-myth",
       "id": "wow-ggk-great-wall-4"
     },
     {
@@ -22923,7 +22923,7 @@
       "tags": [
         "gk-pyramids"
       ],
-      "imageId": "gk-egyptian-pyramids",
+      "imageId": "gkq-pharaoh",
       "id": "wow-ggk-pyramids-3"
     },
     {
@@ -22941,7 +22941,7 @@
       "tags": [
         "gk-pyramids"
       ],
-      "imageId": "gk-egyptian-pyramids",
+      "imageId": "gkq-sledge",
       "id": "wow-ggk-pyramids-4"
     },
     {
@@ -23013,7 +23013,7 @@
       "tags": [
         "gk-colosseum"
       ],
-      "imageId": "gk-roman-colosseum",
+      "imageId": "gkq-arena",
       "id": "wow-ggk-colosseum-3"
     },
     {
@@ -23031,7 +23031,7 @@
       "tags": [
         "gk-colosseum"
       ],
-      "imageId": "gk-roman-colosseum",
+      "imageId": "gkq-awning",
       "id": "wow-ggk-colosseum-4"
     },
     {
@@ -23103,7 +23103,7 @@
       "tags": [
         "gk-eiffel"
       ],
-      "imageId": "gk-eiffel-tower",
+      "imageId": "gkq-iron",
       "id": "wow-ggk-eiffel-3"
     },
     {
@@ -23121,7 +23121,7 @@
       "tags": [
         "gk-eiffel"
       ],
-      "imageId": "gk-eiffel-tower",
+      "imageId": "gkq-fair",
       "id": "wow-ggk-eiffel-4"
     },
     {
@@ -23193,7 +23193,7 @@
       "tags": [
         "gk-titanic"
       ],
-      "imageId": "hist-aztec-floating-gardens",
+      "imageId": "gkq-iceberg",
       "id": "wow-ggk-titanic-3"
     },
     {
@@ -23211,7 +23211,7 @@
       "tags": [
         "gk-titanic"
       ],
-      "imageId": "gk-titanic-ship",
+      "imageId": "gkq-lifeboat",
       "id": "wow-ggk-titanic-4"
     },
     {
@@ -23283,7 +23283,7 @@
       "tags": [
         "gk-rosetta-stone"
       ],
-      "imageId": "hist-egypt-cats",
+      "imageId": "gkq-hieroglyph",
       "id": "wow-ggk-rosetta-stone-3"
     },
     {
@@ -23301,7 +23301,7 @@
       "tags": [
         "gk-rosetta-stone"
       ],
-      "imageId": "gk-rosetta-stone",
+      "imageId": "gkq-decode",
       "id": "wow-ggk-rosetta-stone-4"
     },
     {
@@ -23373,7 +23373,7 @@
       "tags": [
         "gk-silk-road"
       ],
-      "imageId": "gk-silk-road-desert",
+      "imageId": "gkq-trade",
       "id": "wow-ggk-silk-road-3"
     },
     {
@@ -23391,7 +23391,7 @@
       "tags": [
         "gk-silk-road"
       ],
-      "imageId": "gk-silk-road-desert",
+      "imageId": "gkq-route",
       "id": "wow-ggk-silk-road-4"
     },
     {
@@ -23463,7 +23463,7 @@
       "tags": [
         "gk-viking"
       ],
-      "imageId": "hist-b-potato-europe",
+      "imageId": "gkq-scandinavia",
       "id": "wow-ggk-viking-3"
     },
     {
@@ -23481,7 +23481,7 @@
       "tags": [
         "gk-viking"
       ],
-      "imageId": "hist-viking-comb",
+      "imageId": "gkq-longship",
       "id": "wow-ggk-viking-4"
     },
     {
@@ -23553,7 +23553,7 @@
       "tags": [
         "gk-olympics"
       ],
-      "imageId": "hist-jousting-sport",
+      "imageId": "gkq-athlete",
       "id": "wow-ggk-olympics-3"
     },
     {
@@ -23571,7 +23571,7 @@
       "tags": [
         "gk-olympics"
       ],
-      "imageId": "gk-olympic-rings",
+      "imageId": "gkq-festival",
       "id": "wow-ggk-olympics-4"
     },
     {
@@ -23643,7 +23643,7 @@
       "tags": [
         "gk-nelson-mandela"
       ],
-      "imageId": "gk-nelson-mandela",
+      "imageId": "gkq-prison",
       "id": "wow-ggk-nelson-mandela-3"
     },
     {
@@ -23661,7 +23661,7 @@
       "tags": [
         "gk-nelson-mandela"
       ],
-      "imageId": "gk-nelson-mandela",
+      "imageId": "gkq-equality",
       "id": "wow-ggk-nelson-mandela-4"
     },
     {
@@ -23733,7 +23733,7 @@
       "tags": [
         "gk-rosa-parks"
       ],
-      "imageId": "gk-historic-bus",
+      "imageId": "gkq-boycott",
       "id": "wow-ggk-rosa-parks-3"
     },
     {
@@ -23751,7 +23751,7 @@
       "tags": [
         "gk-rosa-parks"
       ],
-      "imageId": "gk-historic-bus",
+      "imageId": "gkq-protest",
       "id": "wow-ggk-rosa-parks-4"
     },
     {
@@ -24814,6 +24814,174 @@
       "id": "gk-historic-bus",
       "full": "images/standardized/gk-historic-bus.webp",
       "thumb": "images/standardized/gk-historic-bus.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-buried",
+      "full": "images/standardized/gkq-buried.webp",
+      "thumb": "images/standardized/gkq-buried.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-empire",
+      "full": "images/standardized/gkq-empire.webp",
+      "thumb": "images/standardized/gkq-empire.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-myth",
+      "full": "images/standardized/gkq-myth.webp",
+      "thumb": "images/standardized/gkq-myth.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pharaoh",
+      "full": "images/standardized/gkq-pharaoh.webp",
+      "thumb": "images/standardized/gkq-pharaoh.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-sledge",
+      "full": "images/standardized/gkq-sledge.webp",
+      "thumb": "images/standardized/gkq-sledge.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-arena",
+      "full": "images/standardized/gkq-arena.webp",
+      "thumb": "images/standardized/gkq-arena.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-awning",
+      "full": "images/standardized/gkq-awning.webp",
+      "thumb": "images/standardized/gkq-awning.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-iron",
+      "full": "images/standardized/gkq-iron.webp",
+      "thumb": "images/standardized/gkq-iron.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-fair",
+      "full": "images/standardized/gkq-fair.webp",
+      "thumb": "images/standardized/gkq-fair.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-iceberg",
+      "full": "images/standardized/gkq-iceberg.webp",
+      "thumb": "images/standardized/gkq-iceberg.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-lifeboat",
+      "full": "images/standardized/gkq-lifeboat.webp",
+      "thumb": "images/standardized/gkq-lifeboat.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-hieroglyph",
+      "full": "images/standardized/gkq-hieroglyph.webp",
+      "thumb": "images/standardized/gkq-hieroglyph.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-decode",
+      "full": "images/standardized/gkq-decode.webp",
+      "thumb": "images/standardized/gkq-decode.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-trade",
+      "full": "images/standardized/gkq-trade.webp",
+      "thumb": "images/standardized/gkq-trade.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-route",
+      "full": "images/standardized/gkq-route.webp",
+      "thumb": "images/standardized/gkq-route.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-scandinavia",
+      "full": "images/standardized/gkq-scandinavia.webp",
+      "thumb": "images/standardized/gkq-scandinavia.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-longship",
+      "full": "images/standardized/gkq-longship.webp",
+      "thumb": "images/standardized/gkq-longship.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-athlete",
+      "full": "images/standardized/gkq-athlete.webp",
+      "thumb": "images/standardized/gkq-athlete.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-festival",
+      "full": "images/standardized/gkq-festival.webp",
+      "thumb": "images/standardized/gkq-festival.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-prison",
+      "full": "images/standardized/gkq-prison.webp",
+      "thumb": "images/standardized/gkq-prison.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-equality",
+      "full": "images/standardized/gkq-equality.webp",
+      "thumb": "images/standardized/gkq-equality.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-boycott",
+      "full": "images/standardized/gkq-boycott.webp",
+      "thumb": "images/standardized/gkq-boycott.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-protest",
+      "full": "images/standardized/gkq-protest.webp",
+      "thumb": "images/standardized/gkq-protest.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-fossil",
+      "full": "images/standardized/gkq-fossil.webp",
+      "thumb": "images/standardized/gkq-fossil.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -25921,8 +26089,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_Fossil_Population_Graph_Mesozoic.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-great-wall-of-china": {
       "title": "20090529 Great Wall 8125",
@@ -25930,8 +26097,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8125.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-egyptian-pyramids": {
       "title": "A Sketch of the Great Pyramids by William Simpson",
@@ -25939,8 +26105,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Sketch_of_the_Great_Pyramids_by_William_Simpson.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-roman-colosseum": {
       "title": "Arnsberg, Neheim, Unfinished model of the Colosseum -- 2013 -- 4127",
@@ -25948,8 +26113,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsberg,_Neheim,_Unfinished_model_of_the_Colosseum_--_2013_--_4127.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-eiffel-tower": {
       "title": "Contorno da Torre Eiffel com o Dirigível Nº6 - 1-13651-0000-0000, Acervo do Museu Paulista da USP",
@@ -25957,8 +26121,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contorno_da_Torre_Eiffel_com_o_Dirig%C3%ADvel_N%C2%BA6_-_1-13651-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-titanic-ship": {
       "title": "First Class Titanic Menu, April 10, 1912",
@@ -25966,8 +26129,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Class_Titanic_Menu,_April_10,_1912.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-rosetta-stone": {
       "title": "3D Rendering of the Rosetta Stone",
@@ -25975,8 +26137,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:3D_Rendering_of_the_Rosetta_Stone.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-silk-road-desert": {
       "title": "20160507 China 6060 Jiayuguan sRGB (29881741122)",
@@ -25984,8 +26145,7 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160507_China_6060_Jiayuguan_sRGB_(29881741122).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-viking-longship": {
       "title": "Gamla stan Viking longship 2004 P1000150",
@@ -25993,8 +26153,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gamla_stan_Viking_longship_2004_P1000150.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-olympic-rings": {
       "title": "Europa-Rundwanderweg Dobel - Griechenland 02",
@@ -26002,8 +26161,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa-Rundwanderweg_Dobel_-_Griechenland_02.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-nelson-mandela": {
       "title": "Funchal (Madeira, Portugal), Memorial a Nelson Mandela -- 2025 -- 1146",
@@ -26011,8 +26169,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Memorial_a_Nelson_Mandela_--_2025_--_1146.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-historic-bus": {
       "title": "A historic bus shelter on the A367 - geograph.org.uk - 6071208",
@@ -26020,8 +26177,199 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_historic_bus_shelter_on_the_A367_-_geograph.org.uk_-_6071208.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-buried": {
+      "title": "Buried Alive! (2321699269)",
+      "creator": "John Talbot from Ottawa, Canada",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buried_Alive!_(2321699269).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-empire": {
+      "title": "Byzantine Empire animated",
+      "creator": "Original:  Various – Derivative work:  Roke~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byzantine_Empire_animated.gif",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-myth": {
+      "title": "20240504 xl 1539-Mythenweg Thale",
+      "creator": "Molgreen",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240504_xl_1539-Mythenweg_Thale.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pharaoh": {
+      "title": "An Egyptian pharaoh 3,290-3,330 years old Made from syenite (stone), RAMM Exeter",
+      "creator": "SpeakingArch",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Egyptian_pharaoh_3,290-3,330_years_old_Made_from_syenite_(stone),_RAMM_Exeter.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-sledge": {
+      "title": "Abandoned Chevron Station - Sledge Mississippi (45232176842)",
+      "creator": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abandoned_Chevron_Station_-_Sledge_Mississippi_(45232176842).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-arena": {
+      "title": "Anfiteatro de Pula, Croacia, 2017-04-16, DD 01-06 PAN",
+      "creator": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_Pula,_Croacia,_2017-04-16,_DD_01-06_PAN.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-awning": {
+      "title": "167 Clermont Av Child Study Center awning jeh",
+      "creator": "Jim.henderson",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:167_Clermont_Av_Child_Study_Center_awning_jeh.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-iron": {
+      "title": "Bergtocht van Val Sinestra via Vnà naar Zuort. 16-09-2019. (actm.) 34",
+      "creator": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Val_Sinestra_via_Vn%C3%A0_naar_Zuort._16-09-2019._(actm.)_34.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-fair": {
+      "title": "\"Aao Surajkund Chale\" Surajkund Fair 2019",
+      "creator": "Tarun4u",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Aao_Surajkund_Chale%22_Surajkund_Fair_2019.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-iceberg": {
+      "title": "033 Freshly rotated iceberg at Jökulsárlón (Iceland) Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:033_Freshly_rotated_iceberg_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-lifeboat": {
+      "title": "Bantry Lifeboat - geograph.org.uk - 504683",
+      "creator": "Mike Searle",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bantry_Lifeboat_-_geograph.org.uk_-_504683.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-hieroglyph": {
+      "title": "Ancient Egyptian Hieroglyphs Herizontal",
+      "creator": "Ibrahim.ID",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Egyptian_Hieroglyphs_Herizontal.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-decode": {
+      "title": "Architectures of neural decoding",
+      "creator": "YUANRUI DONG, SHIRONG WANG, QIANG HUANG, RUNE W. BERG, GUANGHUI LI, AND JIPING HE",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Architectures_of_neural_decoding.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-trade": {
+      "title": "01-01-2014 - Messeturm - trade fair tower - Frankfurt- Germany - 01",
+      "creator": "Norbert Nagel",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01-01-2014_-_Messeturm_-_trade_fair_tower_-_Frankfurt-_Germany_-_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-route": {
+      "title": "Amboy (California, USA), Hist. Route 66 -- 2012 -- 1",
+      "creator": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amboy_(California,_USA),_Hist._Route_66_--_2012_--_1.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-scandinavia": {
+      "title": "1730 Homann Map of Scandinavia, Norway, Sweden, Denmark, Finland and the Baltics - Geographicus - Scandinavia-homann-1730",
+      "creator": "Johann Homann",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1730_Homann_Map_of_Scandinavia,_Norway,_Sweden,_Denmark,_Finland_and_the_Baltics_-_Geographicus_-_Scandinavia-homann-1730.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-longship": {
+      "title": "Alesund Sunnmore museum Viking ship Borgundknarren 01",
+      "creator": "Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad Meskens / Wikimedia Commons\n  If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated.\n\n\tThis image is not in the public domain. A sta",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alesund_Sunnmore_museum_Viking_ship_Borgundknarren_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-athlete": {
+      "title": "1500finalM1",
+      "creator": "Albertus teolog",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1500finalM1.JPG",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-festival": {
+      "title": "All Souls' Day celebration 01",
+      "creator": "MuhammadAmdadHossain",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Souls'_Day_celebration_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-prison": {
+      "title": "A fingerprint scanner at a prison or jail in the United States",
+      "creator": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_fingerprint_scanner_at_a_prison_or_jail_in_the_United_States.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-equality": {
+      "title": "Gender Equality - Getting to Know Each Other",
+      "creator": "Envhaluk",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gender_Equality_-_Getting_to_Know_Each_Other.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-boycott": {
+      "title": "\"Boycott Japan\" sticker on shop in Mokpo",
+      "creator": "Syced\n\n This photo was taken with Nikon D5300",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Boycott_Japan%22_sticker_on_shop_in_Mokpo.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-protest": {
+      "title": "2010 Thai political protests cc03",
+      "creator": "Jeremy from Bangkok, Thailand",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Thai_political_protests_cc03.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-fossil": {
+      "title": "Amalda glandiformis 01",
+      "creator": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalda_glandiformis_01.JPG",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }

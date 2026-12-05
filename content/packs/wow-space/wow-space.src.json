@@ -1,6 +1,6 @@
 {
   "packId": "wow-space",
-  "packVersion": "1.2.1",
+  "packVersion": "1.2.2",
   "schemaVersion": 1,
   "title": "Wow Space",
   "description": "Amazing facts about space, planets and astronauts.",
@@ -14521,7 +14521,7 @@
       "tags": [
         "gk-earth-round"
       ],
-      "imageId": "gk-earth-from-space",
+      "imageId": "gkq-spheroid",
       "id": "wow-ggk-earth-round-3"
     },
     {
@@ -14539,7 +14539,7 @@
       "tags": [
         "gk-earth-round"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gkq-orbit",
       "id": "wow-ggk-earth-round-4"
     },
     {
@@ -14611,7 +14611,7 @@
       "tags": [
         "gk-seasons-tilt"
       ],
-      "imageId": "gk-four-seasons",
+      "imageId": "gkq-tilt",
       "id": "wow-ggk-seasons-tilt-3"
     },
     {
@@ -14629,7 +14629,7 @@
       "tags": [
         "gk-seasons-tilt"
       ],
-      "imageId": "sun-middle-aged",
+      "imageId": "gkq-equator",
       "id": "wow-ggk-seasons-tilt-4"
     },
     {
@@ -14701,7 +14701,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gkq-star",
       "id": "wow-ggk-sun-star-3"
     },
     {
@@ -14719,7 +14719,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "gk-the-sun",
+      "imageId": "gkq-solar-system",
       "id": "wow-ggk-sun-star-4"
     },
     {
@@ -14791,7 +14791,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "gk-crescent-moon",
+      "imageId": "gkq-crescent",
       "id": "wow-ggk-moon-phases-3"
     },
     {
@@ -14809,7 +14809,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "gk-crescent-moon",
+      "imageId": "gkq-phase",
       "id": "wow-ggk-moon-phases-4"
     },
     {
@@ -14881,7 +14881,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "gk-water-splash-cup",
+      "imageId": "gkq-particle",
       "id": "wow-ggk-air-takes-space-3"
     },
     {
@@ -14899,7 +14899,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "g-force-astronaut",
+      "imageId": "gkq-pressure",
       "id": "wow-ggk-air-takes-space-4"
     },
     {
@@ -14971,7 +14971,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "rocket-push",
+      "imageId": "gkq-thrust",
       "id": "wow-ggk-rocket-3"
     },
     {
@@ -14989,7 +14989,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gkq-launch",
       "id": "wow-ggk-rocket-4"
     },
     {
@@ -15061,7 +15061,7 @@
       "tags": [
         "gk-satellite"
       ],
-      "imageId": "voyager-farthest-object",
+      "imageId": "gkq-satellite",
       "id": "wow-ggk-satellite-3"
     },
     {
@@ -15079,7 +15079,7 @@
       "tags": [
         "gk-satellite"
       ],
-      "imageId": "gk-satellite-in-orbit",
+      "imageId": "gkq-forecast",
       "id": "wow-ggk-satellite-4"
     },
     {
@@ -15151,7 +15151,7 @@
       "tags": [
         "gk-telescope"
       ],
-      "imageId": "gk-telescope",
+      "imageId": "gkq-telescope",
       "id": "wow-ggk-telescope-3"
     },
     {
@@ -15169,7 +15169,7 @@
       "tags": [
         "gk-telescope"
       ],
-      "imageId": "stars-born-in-clouds",
+      "imageId": "gkq-galaxy",
       "id": "wow-ggk-telescope-4"
     },
     {
@@ -15241,7 +15241,7 @@
       "tags": [
         "gk-moon-landing"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gkq-astronaut",
       "id": "wow-ggk-moon-landing-3"
     },
     {
@@ -15259,7 +15259,7 @@
       "tags": [
         "gk-moon-landing"
       ],
-      "imageId": "venus-hottest-planet",
+      "imageId": "gkq-orbit",
       "id": "wow-ggk-moon-landing-4"
     },
     {
@@ -15331,7 +15331,7 @@
       "tags": [
         "gk-aurora"
       ],
-      "imageId": "gk-northern-lights",
+      "imageId": "gkq-aurora",
       "id": "wow-ggk-aurora-3"
     },
     {
@@ -15349,7 +15349,7 @@
       "tags": [
         "gk-aurora"
       ],
-      "imageId": "g-force-astronaut",
+      "imageId": "gkq-magnetic",
       "id": "wow-ggk-aurora-4"
     },
     {
@@ -16041,6 +16041,139 @@
       "id": "gk-northern-lights",
       "full": "images/standardized/gk-northern-lights.webp",
       "thumb": "images/standardized/gk-northern-lights.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-spheroid",
+      "full": "images/standardized/gkq-spheroid.webp",
+      "thumb": "images/standardized/gkq-spheroid.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-orbit",
+      "full": "images/standardized/gkq-orbit.webp",
+      "thumb": "images/standardized/gkq-orbit.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-tilt",
+      "full": "images/standardized/gkq-tilt.webp",
+      "thumb": "images/standardized/gkq-tilt.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-equator",
+      "full": "images/standardized/gkq-equator.webp",
+      "thumb": "images/standardized/gkq-equator.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-star",
+      "full": "images/standardized/gkq-star.webp",
+      "thumb": "images/standardized/gkq-star.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-solar-system",
+      "full": "images/standardized/gkq-solar-system.webp",
+      "thumb": "images/standardized/gkq-solar-system.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-crescent",
+      "full": "images/standardized/gkq-crescent.webp",
+      "thumb": "images/standardized/gkq-crescent.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-phase",
+      "full": "images/standardized/gkq-phase.webp",
+      "thumb": "images/standardized/gkq-phase.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-particle",
+      "full": "images/standardized/gkq-particle.webp",
+      "thumb": "images/standardized/gkq-particle.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-thrust",
+      "full": "images/standardized/gkq-thrust.webp",
+      "thumb": "images/standardized/gkq-thrust.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-launch",
+      "full": "images/standardized/gkq-launch.webp",
+      "thumb": "images/standardized/gkq-launch.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-satellite",
+      "full": "images/standardized/gkq-satellite.webp",
+      "thumb": "images/standardized/gkq-satellite.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-forecast",
+      "full": "images/standardized/gkq-forecast.webp",
+      "thumb": "images/standardized/gkq-forecast.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-telescope",
+      "full": "images/standardized/gkq-telescope.webp",
+      "thumb": "images/standardized/gkq-telescope.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-galaxy",
+      "full": "images/standardized/gkq-galaxy.webp",
+      "thumb": "images/standardized/gkq-galaxy.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-astronaut",
+      "full": "images/standardized/gkq-astronaut.webp",
+      "thumb": "images/standardized/gkq-astronaut.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-aurora",
+      "full": "images/standardized/gkq-aurora.webp",
+      "thumb": "images/standardized/gkq-aurora.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-magnetic",
+      "full": "images/standardized/gkq-magnetic.webp",
+      "thumb": "images/standardized/gkq-magnetic.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pressure",
+      "full": "images/standardized/gkq-pressure.webp",
+      "thumb": "images/standardized/gkq-pressure.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -16740,8 +16873,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-four-seasons": {
       "title": "Four Seasons Hinitsa",
@@ -16749,8 +16881,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hinitsa.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-the-sun": {
       "title": "'The Sun' bus (9661587335)",
@@ -16758,8 +16889,7 @@
       "license": "CC BY 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:'The_Sun'_bus_(9661587335).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-crescent-moon": {
       "title": "2023 Ramadan crescent moon1",
@@ -16767,8 +16897,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Ramadan_crescent_moon1.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-water-splash-cup": {
       "title": "47th Rustman (10061550)",
@@ -16776,8 +16905,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:47th_Rustman_(10061550).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-rocket-launch": {
       "title": "4th FW Strike Eagles assist shuttle launch",
@@ -16785,8 +16913,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_FW_Strike_Eagles_assist_shuttle_launch.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-satellite-in-orbit": {
       "title": "Africa and Europe from a Million Miles Away",
@@ -16794,8 +16921,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-telescope": {
       "title": "20\" Obsession",
@@ -16803,8 +16929,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20%22_Obsession.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-moon-landing": {
       "title": "Apollo 11 Landing Site & West Crater",
@@ -16812,8 +16937,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Landing_Site_%26_West_Crater.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-northern-lights": {
       "title": "039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent",
@@ -16821,8 +16945,159 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-spheroid": {
+      "title": "Bronze spheroid from France",
+      "creator": "Parkyn, Ernest Albert",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_spheroid_from_France.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-orbit": {
+      "title": "(589683) 2010 RF43 orbit diagram jpl",
+      "creator": "Public domainPublic domainfalsefalse\n\n\n\n\n\nThis file is in the public domain in the United States because it was solely created by NASA. NASA copyright policy states that \"NASA material is not protected by copyright unless noted\". (See Template:PD-USGov, NASA copyright policy page or JPL Image Use Po",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(589683)_2010_RF43_orbit_diagram_jpl.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-tilt": {
+      "title": "Glen Tilt - geograph.org.uk - 3386931",
+      "creator": "Euan Nelson",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glen_Tilt_-_geograph.org.uk_-_3386931.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-equator": {
+      "title": "Cayambe Equator monument 02",
+      "creator": "Cayambe",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cayambe_Equator_monument_02.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-star": {
+      "title": "Aurora Australis Over the Tasman Sea from SouthWest National Park",
+      "creator": "Jamen Percy",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_Over_the_Tasman_Sea_from_SouthWest_National_Park.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-solar-system": {
+      "title": "Dwarf planets in the solar system graphic by NASA",
+      "creator": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwarf_planets_in_the_solar_system_graphic_by_NASA.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-crescent": {
+      "title": "Amtrak's Crescent arrives at Peachtree station in Atlanta, Georgia",
+      "creator": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amtrak's_Crescent_arrives_at_Peachtree_station_in_Atlanta,_Georgia.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-phase": {
+      "title": "Ice water vapor",
+      "creator": "Blue_ice.jpg: Stephanie Costa\nWassertropfen.jpg: Sven Hoppe\nAbove_the_Clouds.jpg: Arun Kulshreshtha\nderivative work: StarLight (talk)",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_water_vapor.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-particle": {
+      "title": "ColloidalStability",
+      "creator": "SunKart at en.wikipedia",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ColloidalStability.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-thrust": {
+      "title": "1997 Thrust SSC",
+      "creator": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Thrust_SSC.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-launch": {
+      "title": "2010 08 17 Rickmers werft 2 DSCI0919 k (2)",
+      "creator": "Dr. Karl-Heinz Hochhaus",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_08_17_Rickmers_werft_2_DSCI0919_k_(2).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-satellite": {
+      "title": "CRS-20 Dragon–Enhanced",
+      "creator": "Original:  NASA Johnson Space Center\nDerivative work:  Nythar",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRS-20_Dragon%E2%80%93Enhanced.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-forecast": {
+      "title": "069.3 402 Le songe des vaches, le songe des épis (Genesis 41 2,5)• invenit James Tissot • pinxit James Tissot • excudit Maurice de Brunoff apud Philip de Vere • praesentat Phillip Medhurst",
+      "creator": "Phillip Medhurst",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:069.3_402_Le_songe_des_vaches,_le_songe_des_%C3%A9pis_(Genesis_41_2,5)%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-telescope": {
+      "title": "20\" Obsession",
+      "creator": "NathanScientific",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20%22_Obsession.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-galaxy": {
+      "title": "Andromeda Galaxy (with h-alpha)",
+      "creator": "Adam Evans",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-astronaut": {
+      "title": "Aldrin Apollo 11",
+      "creator": "Neil A. Armstrong",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-aurora": {
+      "title": "039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-magnetic": {
+      "title": "Aircraft Magnetic Compass",
+      "creator": "Yaronhad",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Magnetic_Compass.gif",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pressure": {
+      "title": "Ames Process pressure vessel lower",
+      "creator": "Unknown (see ticket)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ames_Process_pressure_vessel_lower.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }

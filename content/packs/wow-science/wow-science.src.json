@@ -1,6 +1,6 @@
 {
   "packId": "wow-science",
-  "packVersion": "1.2.1",
+  "packVersion": "1.2.2",
   "schemaVersion": 1,
   "title": "Wow Science",
   "description": "Everyday science facts that make you say wow.",
@@ -18851,7 +18851,7 @@
       "tags": [
         "gk-water-three-states"
       ],
-      "imageId": "gk-ice-water-steam",
+      "imageId": "gkq-solid",
       "id": "wow-ggk-water-three-states-3"
     },
     {
@@ -18869,7 +18869,7 @@
       "tags": [
         "gk-water-three-states"
       ],
-      "imageId": "gk-ice-water-steam",
+      "imageId": "gkq-vapour",
       "id": "wow-ggk-water-three-states-4"
     },
     {
@@ -18941,7 +18941,7 @@
       "tags": [
         "gk-magnets"
       ],
-      "imageId": "sci-magnet-strength",
+      "imageId": "gkq-pole",
       "id": "wow-ggk-magnets-3"
     },
     {
@@ -18959,7 +18959,7 @@
       "tags": [
         "gk-magnets"
       ],
-      "imageId": "gk-bar-magnet",
+      "imageId": "gkq-attract",
       "id": "wow-ggk-magnets-4"
     },
     {
@@ -19031,7 +19031,7 @@
       "tags": [
         "gk-electricity"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-circuit",
       "id": "wow-ggk-electricity-3"
     },
     {
@@ -19049,7 +19049,7 @@
       "tags": [
         "gk-electricity"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-current",
       "id": "wow-ggk-electricity-4"
     },
     {
@@ -19121,7 +19121,7 @@
       "tags": [
         "gk-sound-vibration"
       ],
-      "imageId": "gk-sound-waves",
+      "imageId": "gkq-vibration",
       "id": "wow-ggk-sound-vibration-3"
     },
     {
@@ -19139,7 +19139,7 @@
       "tags": [
         "gk-sound-vibration"
       ],
-      "imageId": "gk-sound-waves",
+      "imageId": "gkq-wave",
       "id": "wow-ggk-sound-vibration-4"
     },
     {
@@ -19211,7 +19211,7 @@
       "tags": [
         "gk-light-fast"
       ],
-      "imageId": "gk-light-rays",
+      "imageId": "gkq-second",
       "id": "wow-ggk-light-fast-3"
     },
     {
@@ -19229,7 +19229,7 @@
       "tags": [
         "gk-light-fast"
       ],
-      "imageId": "gk-light-rays",
+      "imageId": "gkq-speed",
       "id": "wow-ggk-light-fast-4"
     },
     {
@@ -19301,7 +19301,7 @@
       "tags": [
         "gk-color-mix"
       ],
-      "imageId": "sci-mixing-colours-light",
+      "imageId": "gkq-primary",
       "id": "wow-ggk-color-mix-3"
     },
     {
@@ -19319,7 +19319,7 @@
       "tags": [
         "gk-color-mix"
       ],
-      "imageId": "sci-mixing-colours-light",
+      "imageId": "gkq-secondary",
       "id": "wow-ggk-color-mix-4"
     },
     {
@@ -19391,7 +19391,7 @@
       "tags": [
         "gk-bubble-round"
       ],
-      "imageId": "gk-soap-bubbles",
+      "imageId": "gkq-tension",
       "id": "wow-ggk-bubble-round-3"
     },
     {
@@ -19409,7 +19409,7 @@
       "tags": [
         "gk-bubble-round"
       ],
-      "imageId": "gk-soap-bubbles",
+      "imageId": "gkq-film",
       "id": "wow-ggk-bubble-round-4"
     },
     {
@@ -19481,7 +19481,7 @@
       "tags": [
         "gk-oil-water"
       ],
-      "imageId": "gk-oil-and-water",
+      "imageId": "gkq-dissolve",
       "id": "wow-ggk-oil-water-3"
     },
     {
@@ -19499,7 +19499,7 @@
       "tags": [
         "gk-oil-water"
       ],
-      "imageId": "gk-oil-and-water",
+      "imageId": "gkq-droplet",
       "id": "wow-ggk-oil-water-4"
     },
     {
@@ -19571,7 +19571,7 @@
       "tags": [
         "gk-thermometer"
       ],
-      "imageId": "gk-thermometer",
+      "imageId": "gkq-temperature",
       "id": "wow-ggk-thermometer-3"
     },
     {
@@ -19589,7 +19589,7 @@
       "tags": [
         "gk-thermometer"
       ],
-      "imageId": "gk-thermometer",
+      "imageId": "gkq-celsius",
       "id": "wow-ggk-thermometer-4"
     },
     {
@@ -19661,7 +19661,7 @@
       "tags": [
         "gk-sun-shadows"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-shadow",
       "id": "wow-ggk-sun-shadows-3"
     },
     {
@@ -19679,7 +19679,7 @@
       "tags": [
         "gk-sun-shadows"
       ],
-      "imageId": "gk-shadow-on-ground",
+      "imageId": "gkq-source",
       "id": "wow-ggk-sun-shadows-4"
     },
     {
@@ -19751,7 +19751,7 @@
       "tags": [
         "gk-mirror"
       ],
-      "imageId": "sci-mirror-reflection",
+      "imageId": "gkq-reflection",
       "id": "wow-ggk-mirror-3"
     },
     {
@@ -19769,7 +19769,7 @@
       "tags": [
         "gk-mirror"
       ],
-      "imageId": "gk-mirror-reflection",
+      "imageId": "gkq-periscope",
       "id": "wow-ggk-mirror-4"
     },
     {
@@ -19841,7 +19841,7 @@
       "tags": [
         "gk-lens"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-lens",
       "id": "wow-ggk-lens-3"
     },
     {
@@ -19859,7 +19859,7 @@
       "tags": [
         "gk-lens"
       ],
-      "imageId": "gk-magnifying-glass",
+      "imageId": "gkq-magnify",
       "id": "wow-ggk-lens-4"
     },
     {
@@ -19931,7 +19931,7 @@
       "tags": [
         "gk-static-electricity"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-static",
       "id": "wow-ggk-static-electricity-3"
     },
     {
@@ -19949,7 +19949,7 @@
       "tags": [
         "gk-static-electricity"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-charge",
       "id": "wow-ggk-static-electricity-4"
     },
     {
@@ -20021,7 +20021,7 @@
       "tags": [
         "gk-telephone"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-signal",
       "id": "wow-ggk-telephone-3"
     },
     {
@@ -20039,7 +20039,7 @@
       "tags": [
         "gk-telephone"
       ],
-      "imageId": "gk-old-telephone",
+      "imageId": "gkq-inventor",
       "id": "wow-ggk-telephone-4"
     },
     {
@@ -20111,7 +20111,7 @@
       "tags": [
         "gk-lightbulb"
       ],
-      "imageId": "gk-light-bulb-glowing",
+      "imageId": "gkq-filament",
       "id": "wow-ggk-lightbulb-3"
     },
     {
@@ -20129,7 +20129,7 @@
       "tags": [
         "gk-lightbulb"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-led",
       "id": "wow-ggk-lightbulb-4"
     },
     {
@@ -20201,7 +20201,7 @@
       "tags": [
         "gk-aeroplane"
       ],
-      "imageId": "gk-airplane-flying",
+      "imageId": "gkq-lift",
       "id": "wow-ggk-aeroplane-3"
     },
     {
@@ -20219,7 +20219,7 @@
       "tags": [
         "gk-aeroplane"
       ],
-      "imageId": "gk-airplane-flying",
+      "imageId": "gkq-thrust",
       "id": "wow-ggk-aeroplane-4"
     },
     {
@@ -20291,7 +20291,7 @@
       "tags": [
         "gk-camera"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-sensor",
       "id": "wow-ggk-camera-3"
     },
     {
@@ -20309,7 +20309,7 @@
       "tags": [
         "gk-camera"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-shutter",
       "id": "wow-ggk-camera-4"
     },
     {
@@ -20381,7 +20381,7 @@
       "tags": [
         "gk-compass"
       ],
-      "imageId": "sci-magnet-strength",
+      "imageId": "gkq-magnetic-field",
       "id": "wow-ggk-compass-3"
     },
     {
@@ -20399,7 +20399,7 @@
       "tags": [
         "gk-compass"
       ],
-      "imageId": "gk-compass",
+      "imageId": "gkq-navigation",
       "id": "wow-ggk-compass-4"
     },
     {
@@ -20471,7 +20471,7 @@
       "tags": [
         "gk-microscope"
       ],
-      "imageId": "gk-microscope",
+      "imageId": "gkq-microscope",
       "id": "wow-ggk-microscope-3"
     },
     {
@@ -20489,7 +20489,7 @@
       "tags": [
         "gk-microscope"
       ],
-      "imageId": "sci-cells-building-blocks",
+      "imageId": "gkq-cell",
       "id": "wow-ggk-microscope-4"
     },
     {
@@ -20561,7 +20561,7 @@
       "tags": [
         "gk-robot"
       ],
-      "imageId": "gk-robot",
+      "imageId": "gkq-robot",
       "id": "wow-ggk-robot-3"
     },
     {
@@ -20579,7 +20579,7 @@
       "tags": [
         "gk-robot"
       ],
-      "imageId": "gk-robot",
+      "imageId": "gkq-sensor",
       "id": "wow-ggk-robot-4"
     },
     {
@@ -20651,7 +20651,7 @@
       "tags": [
         "gk-computer"
       ],
-      "imageId": "sci-dna-instructions",
+      "imageId": "gkq-program",
       "id": "wow-ggk-computer-3"
     },
     {
@@ -20669,7 +20669,7 @@
       "tags": [
         "gk-computer"
       ],
-      "imageId": "gk-computer",
+      "imageId": "gkq-data",
       "id": "wow-ggk-computer-4"
     },
     {
@@ -20741,7 +20741,7 @@
       "tags": [
         "gk-lighthouse"
       ],
-      "imageId": "gk-lighthouse",
+      "imageId": "gkq-keeper",
       "id": "wow-ggk-lighthouse-3"
     },
     {
@@ -20759,7 +20759,7 @@
       "tags": [
         "gk-lighthouse"
       ],
-      "imageId": "gk-lighthouse",
+      "imageId": "gkq-visibility",
       "id": "wow-ggk-lighthouse-4"
     },
     {
@@ -20831,7 +20831,7 @@
       "tags": [
         "gk-fridge"
       ],
-      "imageId": "gk-refrigerator",
+      "imageId": "gkq-refrigerator",
       "id": "wow-ggk-fridge-3"
     },
     {
@@ -20849,7 +20849,7 @@
       "tags": [
         "gk-fridge"
       ],
-      "imageId": "gk-refrigerator",
+      "imageId": "gkq-bacteria",
       "id": "wow-ggk-fridge-4"
     },
     {
@@ -20921,7 +20921,7 @@
       "tags": [
         "gk-lemon-sour"
       ],
-      "imageId": "gk-lemons",
+      "imageId": "gkq-acid",
       "id": "wow-ggk-lemon-sour-3"
     },
     {
@@ -20939,7 +20939,7 @@
       "tags": [
         "gk-lemon-sour"
       ],
-      "imageId": "gk-lemons",
+      "imageId": "gkq-vitamin",
       "id": "wow-ggk-lemon-sour-4"
     },
     {
@@ -21011,7 +21011,7 @@
       "tags": [
         "gk-vinegar"
       ],
-      "imageId": "gk-vinegar-bottle",
+      "imageId": "gkq-acetic",
       "id": "wow-ggk-vinegar-3"
     },
     {
@@ -21029,7 +21029,7 @@
       "tags": [
         "gk-vinegar"
       ],
-      "imageId": "gk-vinegar-bottle",
+      "imageId": "gkq-pickling",
       "id": "wow-ggk-vinegar-4"
     },
     {
@@ -21101,7 +21101,7 @@
       "tags": [
         "gk-yogurt"
       ],
-      "imageId": "gk-yogurt-bowl",
+      "imageId": "gkq-lactic",
       "id": "wow-ggk-yogurt-3"
     },
     {
@@ -21119,7 +21119,7 @@
       "tags": [
         "gk-yogurt"
       ],
-      "imageId": "sci-x-rays-see-inside",
+      "imageId": "gkq-gut",
       "id": "wow-ggk-yogurt-4"
     },
     {
@@ -21191,7 +21191,7 @@
       "tags": [
         "gk-popcorn"
       ],
-      "imageId": "gk-popcorn",
+      "imageId": "gkq-kernel",
       "id": "wow-ggk-popcorn-3"
     },
     {
@@ -21209,7 +21209,7 @@
       "tags": [
         "gk-popcorn"
       ],
-      "imageId": "gk-popcorn",
+      "imageId": "gkq-pressure",
       "id": "wow-ggk-popcorn-4"
     },
     {
@@ -21281,7 +21281,7 @@
       "tags": [
         "gk-glow-worm"
       ],
-      "imageId": "sci-light-travels-straight",
+      "imageId": "gkq-bioluminescence",
       "id": "wow-ggk-glow-worm-3"
     },
     {
@@ -21299,7 +21299,7 @@
       "tags": [
         "gk-glow-worm"
       ],
-      "imageId": "sci-insect-six-legs",
+      "imageId": "gkq-abdomen",
       "id": "wow-ggk-glow-worm-4"
     },
     {
@@ -21371,7 +21371,7 @@
       "tags": [
         "gk-electric-eel"
       ],
-      "imageId": "sci-static-electricity",
+      "imageId": "gkq-electric-pulse",
       "id": "wow-ggk-electric-eel-3"
     },
     {
@@ -21389,7 +21389,7 @@
       "tags": [
         "gk-electric-eel"
       ],
-      "imageId": "gk-electric-eel",
+      "imageId": "gkq-stun",
       "id": "wow-ggk-electric-eel-4"
     },
     {
@@ -21461,7 +21461,7 @@
       "tags": [
         "gk-fireflies-light"
       ],
-      "imageId": "gk-glowing-fungus",
+      "imageId": "gkq-efficient",
       "id": "wow-ggk-fireflies-light-3"
     },
     {
@@ -21479,7 +21479,7 @@
       "tags": [
         "gk-fireflies-light"
       ],
-      "imageId": "gk-glowing-fungus",
+      "imageId": "gkq-fungi",
       "id": "wow-ggk-fireflies-light-4"
     },
     {
@@ -21551,7 +21551,7 @@
       "tags": [
         "gk-colour-mood"
       ],
-      "imageId": "gk-colourful-paints",
+      "imageId": "gkq-mood",
       "id": "wow-ggk-colour-mood-3"
     },
     {
@@ -21569,7 +21569,7 @@
       "tags": [
         "gk-colour-mood"
       ],
-      "imageId": "gk-colourful-paints",
+      "imageId": "gkq-culture",
       "id": "wow-ggk-colour-mood-4"
     },
     {
@@ -22522,6 +22522,433 @@
       "thumb": "images/standardized/gk-colourful-paints.thumb.webp",
       "width": 1280,
       "height": 960
+    },
+    {
+      "id": "gkq-solid",
+      "full": "images/standardized/gkq-solid.webp",
+      "thumb": "images/standardized/gkq-solid.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pole",
+      "full": "images/standardized/gkq-pole.webp",
+      "thumb": "images/standardized/gkq-pole.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-attract",
+      "full": "images/standardized/gkq-attract.webp",
+      "thumb": "images/standardized/gkq-attract.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-circuit",
+      "full": "images/standardized/gkq-circuit.webp",
+      "thumb": "images/standardized/gkq-circuit.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-current",
+      "full": "images/standardized/gkq-current.webp",
+      "thumb": "images/standardized/gkq-current.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-vibration",
+      "full": "images/standardized/gkq-vibration.webp",
+      "thumb": "images/standardized/gkq-vibration.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-wave",
+      "full": "images/standardized/gkq-wave.webp",
+      "thumb": "images/standardized/gkq-wave.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-second",
+      "full": "images/standardized/gkq-second.webp",
+      "thumb": "images/standardized/gkq-second.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-speed",
+      "full": "images/standardized/gkq-speed.webp",
+      "thumb": "images/standardized/gkq-speed.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-primary",
+      "full": "images/standardized/gkq-primary.webp",
+      "thumb": "images/standardized/gkq-primary.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-secondary",
+      "full": "images/standardized/gkq-secondary.webp",
+      "thumb": "images/standardized/gkq-secondary.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-tension",
+      "full": "images/standardized/gkq-tension.webp",
+      "thumb": "images/standardized/gkq-tension.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-film",
+      "full": "images/standardized/gkq-film.webp",
+      "thumb": "images/standardized/gkq-film.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-temperature",
+      "full": "images/standardized/gkq-temperature.webp",
+      "thumb": "images/standardized/gkq-temperature.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-celsius",
+      "full": "images/standardized/gkq-celsius.webp",
+      "thumb": "images/standardized/gkq-celsius.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-shadow",
+      "full": "images/standardized/gkq-shadow.webp",
+      "thumb": "images/standardized/gkq-shadow.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-source",
+      "full": "images/standardized/gkq-source.webp",
+      "thumb": "images/standardized/gkq-source.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-reflection",
+      "full": "images/standardized/gkq-reflection.webp",
+      "thumb": "images/standardized/gkq-reflection.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-periscope",
+      "full": "images/standardized/gkq-periscope.webp",
+      "thumb": "images/standardized/gkq-periscope.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-lens",
+      "full": "images/standardized/gkq-lens.webp",
+      "thumb": "images/standardized/gkq-lens.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-magnify",
+      "full": "images/standardized/gkq-magnify.webp",
+      "thumb": "images/standardized/gkq-magnify.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-charge",
+      "full": "images/standardized/gkq-charge.webp",
+      "thumb": "images/standardized/gkq-charge.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-signal",
+      "full": "images/standardized/gkq-signal.webp",
+      "thumb": "images/standardized/gkq-signal.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-inventor",
+      "full": "images/standardized/gkq-inventor.webp",
+      "thumb": "images/standardized/gkq-inventor.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-filament",
+      "full": "images/standardized/gkq-filament.webp",
+      "thumb": "images/standardized/gkq-filament.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-led",
+      "full": "images/standardized/gkq-led.webp",
+      "thumb": "images/standardized/gkq-led.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-lift",
+      "full": "images/standardized/gkq-lift.webp",
+      "thumb": "images/standardized/gkq-lift.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-shutter",
+      "full": "images/standardized/gkq-shutter.webp",
+      "thumb": "images/standardized/gkq-shutter.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-magnetic-field",
+      "full": "images/standardized/gkq-magnetic-field.webp",
+      "thumb": "images/standardized/gkq-magnetic-field.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-navigation",
+      "full": "images/standardized/gkq-navigation.webp",
+      "thumb": "images/standardized/gkq-navigation.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-microscope",
+      "full": "images/standardized/gkq-microscope.webp",
+      "thumb": "images/standardized/gkq-microscope.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-cell",
+      "full": "images/standardized/gkq-cell.webp",
+      "thumb": "images/standardized/gkq-cell.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-robot",
+      "full": "images/standardized/gkq-robot.webp",
+      "thumb": "images/standardized/gkq-robot.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-program",
+      "full": "images/standardized/gkq-program.webp",
+      "thumb": "images/standardized/gkq-program.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-data",
+      "full": "images/standardized/gkq-data.webp",
+      "thumb": "images/standardized/gkq-data.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-keeper",
+      "full": "images/standardized/gkq-keeper.webp",
+      "thumb": "images/standardized/gkq-keeper.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-visibility",
+      "full": "images/standardized/gkq-visibility.webp",
+      "thumb": "images/standardized/gkq-visibility.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-refrigerator",
+      "full": "images/standardized/gkq-refrigerator.webp",
+      "thumb": "images/standardized/gkq-refrigerator.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-acid",
+      "full": "images/standardized/gkq-acid.webp",
+      "thumb": "images/standardized/gkq-acid.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-vitamin",
+      "full": "images/standardized/gkq-vitamin.webp",
+      "thumb": "images/standardized/gkq-vitamin.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-acetic",
+      "full": "images/standardized/gkq-acetic.webp",
+      "thumb": "images/standardized/gkq-acetic.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pickling",
+      "full": "images/standardized/gkq-pickling.webp",
+      "thumb": "images/standardized/gkq-pickling.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-lactic",
+      "full": "images/standardized/gkq-lactic.webp",
+      "thumb": "images/standardized/gkq-lactic.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-gut",
+      "full": "images/standardized/gkq-gut.webp",
+      "thumb": "images/standardized/gkq-gut.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-kernel",
+      "full": "images/standardized/gkq-kernel.webp",
+      "thumb": "images/standardized/gkq-kernel.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-bioluminescence",
+      "full": "images/standardized/gkq-bioluminescence.webp",
+      "thumb": "images/standardized/gkq-bioluminescence.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-abdomen",
+      "full": "images/standardized/gkq-abdomen.webp",
+      "thumb": "images/standardized/gkq-abdomen.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-electric-pulse",
+      "full": "images/standardized/gkq-electric-pulse.webp",
+      "thumb": "images/standardized/gkq-electric-pulse.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-stun",
+      "full": "images/standardized/gkq-stun.webp",
+      "thumb": "images/standardized/gkq-stun.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-fungi",
+      "full": "images/standardized/gkq-fungi.webp",
+      "thumb": "images/standardized/gkq-fungi.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-mood",
+      "full": "images/standardized/gkq-mood.webp",
+      "thumb": "images/standardized/gkq-mood.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-culture",
+      "full": "images/standardized/gkq-culture.webp",
+      "thumb": "images/standardized/gkq-culture.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-bacteria",
+      "full": "images/standardized/gkq-bacteria.webp",
+      "thumb": "images/standardized/gkq-bacteria.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-dissolve",
+      "full": "images/standardized/gkq-dissolve.webp",
+      "thumb": "images/standardized/gkq-dissolve.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-droplet",
+      "full": "images/standardized/gkq-droplet.webp",
+      "thumb": "images/standardized/gkq-droplet.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-efficient",
+      "full": "images/standardized/gkq-efficient.webp",
+      "thumb": "images/standardized/gkq-efficient.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pressure",
+      "full": "images/standardized/gkq-pressure.webp",
+      "thumb": "images/standardized/gkq-pressure.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-sensor",
+      "full": "images/standardized/gkq-sensor.webp",
+      "thumb": "images/standardized/gkq-sensor.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-static",
+      "full": "images/standardized/gkq-static.webp",
+      "thumb": "images/standardized/gkq-static.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-thrust",
+      "full": "images/standardized/gkq-thrust.webp",
+      "thumb": "images/standardized/gkq-thrust.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-vapour",
+      "full": "images/standardized/gkq-vapour.webp",
+      "thumb": "images/standardized/gkq-vapour.thumb.webp",
+      "width": 1280,
+      "height": 960
     }
   ],
   "attributions": {
@@ -23347,8 +23774,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_traversing_loose_pack_ice_entering_the_Durville_Sea,_Dec._1913_(2869002271).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-bar-magnet": {
       "title": "Bar-magnet-iron-filings max",
@@ -23356,8 +23782,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-light-bulb": {
       "title": "Closeup of mini-light",
@@ -23365,8 +23790,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_mini-light.JPG",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-sound-waves": {
       "title": "Compressions and rarefactions in a sound wave",
@@ -23374,8 +23798,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compressions_and_rarefactions_in_a_sound_wave.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-light-rays": {
       "title": "Cooking Rays",
@@ -23383,8 +23806,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooking_Rays.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-colour-paints": {
       "title": "A young man paints a picture for the dowry of a young girl. Wellcome V0039022",
@@ -23392,8 +23814,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_young_man_paints_a_picture_for_the_dowry_of_a_young_girl._Wellcome_V0039022.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-soap-bubbles": {
       "title": "002 2014 03 18 Brechung",
@@ -23401,8 +23822,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:002_2014_03_18_Brechung.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-oil-and-water": {
       "title": "Blue hour fog over Preemraff oil refinery by Brofjorden",
@@ -23410,8 +23830,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_hour_fog_over_Preemraff_oil_refinery_by_Brofjorden.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-thermometer": {
       "title": "2023 Termometr kuchenny",
@@ -23419,8 +23838,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Termometr_kuchenny.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-shadow-on-ground": {
       "title": "Bells Hill Burial Ground wood",
@@ -23428,8 +23846,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bells_Hill_Burial_Ground_wood.JPG",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-mirror-reflection": {
       "title": "Aks The Reflection Taj Mahal",
@@ -23437,8 +23854,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-magnifying-glass": {
       "title": "A magnifying glass",
@@ -23446,8 +23862,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_magnifying_glass.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-balloon-static": {
       "title": "A paratrooper drops from a static balloon during training, 2 October 1942. TR48",
@@ -23455,8 +23870,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_paratrooper_drops_from_a_static_balloon_during_training,_2_October_1942._TR48.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-old-telephone": {
       "title": "House interior with an old wall-mounted telephone, Île d'Orléans",
@@ -23464,8 +23878,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_interior_with_an_old_wall-mounted_telephone,_%C3%8Ele_d'Orl%C3%A9ans.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-light-bulb-glowing": {
       "title": "A glowing bulb in the dark, Jaipur, Rajasthan, India (2017)",
@@ -23473,8 +23886,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_glowing_bulb_in_the_dark,_Jaipur,_Rajasthan,_India_(2017).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-airplane-flying": {
       "title": "\"Infância\" sculpture (Samuel Torres de Carvalho, 1993) with an airplane flying overhead, Jardim Mário Soares, Lisbon, Portugal julesvernex2",
@@ -23482,8 +23894,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Inf%C3%A2ncia%22_sculpture_(Samuel_Torres_de_Carvalho,_1993)_with_an_airplane_flying_overhead,_Jardim_M%C3%A1rio_Soares,_Lisbon,_Portugal_julesvernex2.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-camera": {
       "title": "2016 Konica Auto S3 1",
@@ -23491,8 +23902,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Konica_Auto_S3_1.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-compass": {
       "title": "1780s lack and wood compass from China",
@@ -23500,8 +23910,7 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1780s_lack_and_wood_compass_from_China.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-microscope": {
       "title": "Barbara McClintock (1902-1992) shown in her laboratory in 1947",
@@ -23509,8 +23918,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-robot": {
       "title": "Artaic Mosaic Fabrication Robot",
@@ -23518,8 +23926,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artaic_Mosaic_Fabrication_Robot.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-computer": {
       "title": "2014 Modding komputera 01",
@@ -23527,8 +23934,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Modding_komputera_01.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-lighthouse": {
       "title": "2016-11-13 01 Kjeungskjær Lighthouse, Sør-Trøndelag, Norway",
@@ -23536,8 +23942,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-11-13_01_Kjeungskj%C3%A6r_Lighthouse,_S%C3%B8r-Tr%C3%B8ndelag,_Norway.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-refrigerator": {
       "title": "'Silent Knight' refrigerator brand badge",
@@ -23545,8 +23950,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Silent_Knight'_refrigerator_brand_badge.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-lemons": {
       "title": "Citrus flower 2019-06-13 09-54-06 (C)-PSD",
@@ -23554,8 +23958,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_flower_2019-06-13_09-54-06_(C)-PSD.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-vinegar-bottle": {
       "title": "BALSAMIC VINEGAR WITH PROTECTIVE GEOGRAPHICAL SIGN.חומץ בלסמי עם סימון הגנה גאוגרפי",
@@ -23563,8 +23966,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BALSAMIC_VINEGAR_WITH_PROTECTIVE_GEOGRAPHICAL_SIGN.%D7%97%D7%95%D7%9E%D7%A5_%D7%91%D7%9C%D7%A1%D7%9E%D7%99_%D7%A2%D7%9D_%D7%A1%D7%99%D7%9E%D7%95%D7%9F_%D7%94%D7%92%D7%A0%D7%94_%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-yogurt-bowl": {
       "title": "A bowl of frozen yogurt",
@@ -23572,8 +23974,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bowl_of_frozen_yogurt.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-popcorn": {
       "title": "A man preparing popcorn and selling",
@@ -23581,8 +23982,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_preparing_popcorn_and_selling.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-fireflies": {
       "title": "Church of the Fireflies",
@@ -23590,8 +23990,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Fireflies.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-electric-eel": {
       "title": "Anguilles électriques 3 espèces Nature 10 sept 2019 C. David de Santana et al",
@@ -23599,8 +23998,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguilles_%C3%A9lectriques_3_esp%C3%A8ces_Nature_10_sept_2019_C._David_de_Santana_et_al.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-glowing-fungus": {
       "title": "Birds and nature (1904) (14563844567)",
@@ -23608,8 +24006,7 @@
       "license": "No restrictions",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_and_nature_(1904)_(14563844567).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-colourful-paints": {
       "title": "A watercolour sky (potw2114a)",
@@ -23617,8 +24014,495 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_watercolour_sky_(potw2114a).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-solid": {
+      "title": "Birchwood Slavnoe 2012 G1",
+      "creator": "George Chernilevsky",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birchwood_Slavnoe_2012_G1.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pole": {
+      "title": "020260516 143431 Poles debating the EBU algorithm",
+      "creator": "Auctor quaerendae",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:020260516_143431_Poles_debating_the_EBU_algorithm.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-attract": {
+      "title": "Attract-the-one-logo",
+      "creator": "Trkprft",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attract-the-one-logo.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-circuit": {
+      "title": "Electrical circuit demonstration closeup",
+      "creator": "Anselm Schüler",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrical_circuit_demonstration_closeup.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-current": {
+      "title": "Circuit diagram of quadrature wattmeter method for three-wire or four-wire three-phase networks measuring current of phase A",
+      "creator": "Alej27",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circuit_diagram_of_quadrature_wattmeter_method_for_three-wire_or_four-wire_three-phase_networks_measuring_current_of_phase_A.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-vibration": {
+      "title": "AlternateVibration-ParallelVibration",
+      "creator": "Wbvtrainer",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlternateVibration-ParallelVibration.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-wave": {
+      "title": "2006-01-14 Surface waves",
+      "creator": "Roger McLassus",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-second": {
+      "title": "2018-10-05 Liechtenstein, Triesenberg, Bergstrasse (KPFC) 05",
+      "creator": "Rafael P. D. Suppmann",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-10-05_Liechtenstein,_Triesenberg,_Bergstrasse_(KPFC)_05.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-speed": {
+      "title": "10 speed limit",
+      "creator": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_speed_limit.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-primary": {
+      "title": "2024 Szkoła podstawowa w Trzebieszowicach",
+      "creator": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Szko%C5%82a_podstawowa_w_Trzebieszowicach.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-secondary": {
+      "title": "A high school classroom in North Carolina 04",
+      "creator": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-tension": {
+      "title": "\"Poise and Tension\" - geograph.org.uk - 7830941",
+      "creator": "Oliver Dixon",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Poise_and_Tension%22_-_geograph.org.uk_-_7830941.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-film": {
+      "title": "Battling Butler ad in Motion Picture News, 1926",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battling_Butler_ad_in_Motion_Picture_News,_1926.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-temperature": {
+      "title": "2015-08-09 Color Max-min Temperature Map NOAA",
+      "creator": "National Centers for Environmental Prediction",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-08-09_Color_Max-min_Temperature_Map_NOAA.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-celsius": {
+      "title": "-10 degree Celsius - Flickr - Stiller Beobachter",
+      "creator": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-10_degree_Celsius_-_Flickr_-_Stiller_Beobachter.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-shadow": {
+      "title": "20190227 FIS NWSC Seefeld Men CC 15km Janosch Brugger 850 5030",
+      "creator": "Granada",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190227_FIS_NWSC_Seefeld_Men_CC_15km_Janosch_Brugger_850_5030.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-source": {
+      "title": "Anse Source d'Argent 2-La Digue",
+      "creator": "Tobias Alt, Tobi 87",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anse_Source_d'Argent_2-La_Digue.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-reflection": {
+      "title": "Aks The Reflection Taj Mahal",
+      "creator": "Antrix3",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-periscope": {
+      "title": "Dictionnaire des termes militaires etc-periscope- p220",
+      "creator": "Larousse, collectif",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dictionnaire_des_termes_militaires_etc-periscope-_p220.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-lens": {
+      "title": "Camera lens Helios 44 M",
+      "creator": "Dmitry Makeev",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_lens_Helios_44_M.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-magnify": {
+      "title": "A magnifying glass",
+      "creator": "PLBechly",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_magnifying_glass.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-charge": {
+      "title": "Bivio electric charge station 20220812",
+      "creator": "Moliva",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bivio_electric_charge_station_20220812.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-signal": {
+      "title": "AM and FM signal modulation",
+      "creator": "Overvoltage",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AM_and_FM_signal_modulation.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-inventor": {
+      "title": "Adele De Berri",
+      "creator": "Unknown Author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adele_De_Berri.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-filament": {
+      "title": "1 kg petg filament in packaging",
+      "creator": "Suit",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_kg_petg_filament_in_packaging.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-led": {
+      "title": "3mm LED Orange Clear",
+      "creator": "Mister rf",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:3mm_LED_Orange_Clear.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-lift": {
+      "title": "1990s Otis elevator control switches",
+      "creator": "Baron Maddock",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990s_Otis_elevator_control_switches.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-shutter": {
+      "title": "Argus C3 Shutter",
+      "creator": "책읽는달팽",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argus_C3_Shutter.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-magnetic-field": {
+      "title": "Ferrofluid in magnetic field",
+      "creator": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrofluid_in_magnetic_field.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-navigation": {
+      "title": "Ancient navigation signs above ancient port Anafi, 226094",
+      "creator": "Zde",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_navigation_signs_above_ancient_port_Anafi,_226094.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-microscope": {
+      "title": "Barbara McClintock (1902-1992) shown in her laboratory in 1947",
+      "creator": "Smithsonian Institution/Science Service; Restored by Adam Cuerden",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-cell": {
+      "title": "A cluster of basaloid cells on a smear taken from a patient with basal cell carcinoma",
+      "creator": "Carcarrot",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cluster_of_basaloid_cells_on_a_smear_taken_from_a_patient_with_basal_cell_carcinoma.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-robot": {
+      "title": "Artaic Mosaic Fabrication Robot",
+      "creator": "Eba1968",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artaic_Mosaic_Fabrication_Robot.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-program": {
+      "title": "(Python Library) context menu",
+      "creator": "Saleguas",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Python_Library)_context_menu.gif",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-data": {
+      "title": "Data-driven vs data-brokering",
+      "creator": "Jasraj Raghuwanshi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Data-driven_vs_data-brokering.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-keeper": {
+      "title": "A goal keeper 3",
+      "creator": "Dammy Kaka",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_goal_keeper_3.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-visibility": {
+      "title": "Chilean Naval Aviation Roundel (Low Visibility)",
+      "creator": "Fufufafa1988",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Naval_Aviation_Roundel_(Low_Visibility).png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-refrigerator": {
+      "title": "'Silent Knight' refrigerator brand badge",
+      "creator": "TrimmerinWiki",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Silent_Knight'_refrigerator_brand_badge.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-acid": {
+      "title": "03a, Back-Acid migration and water damage to lithograph",
+      "creator": "Heritage Preservation Department - MNHS",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:03a,_Back-Acid_migration_and_water_damage_to_lithograph.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-vitamin": {
+      "title": "500 mg calcium supplements with vitamin D",
+      "creator": "Ragesoss",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:500_mg_calcium_supplements_with_vitamin_D.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-acetic": {
+      "title": "Acetic-acid-dissociation-2D-curly-arrows",
+      "creator": "Ben Mills",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acetic-acid-dissociation-2D-curly-arrows.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pickling": {
+      "title": "02021 0693 (2) Pickled food of Poland, Pickled mushrooms",
+      "creator": "Silar",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02021_0693_(2)_Pickled_food_of_Poland,_Pickled_mushrooms.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-lactic": {
+      "title": "Biochemistry of lactic acid",
+      "creator": "Verma divya",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biochemistry_of_lactic_acid.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-gut": {
+      "title": "20220711 Final 50 Bazuna Gdansk University of Technology",
+      "creator": "LukaszKatlewa",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220711_Final_50_Bazuna_Gdansk_University_of_Technology.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-kernel": {
+      "title": "Bildegnu",
+      "creator": "Lars martin4",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bildegnu.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-bioluminescence": {
+      "title": "Aliivibrio fischeri",
+      "creator": "nicholas",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aliivibrio_fischeri.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-abdomen": {
+      "title": "Abdomen-periumbilical region",
+      "creator": "7mike5000",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdomen-periumbilical_region.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-electric-pulse": {
+      "title": "Aral Pulse, GVV Laichinger Alb (LRM 20260313 175837)",
+      "creator": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aral_Pulse,_GVV_Laichinger_Alb_(LRM_20260313_175837).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-stun": {
+      "title": "A stun gun designed to appear as a black smartphone",
+      "creator": "U.S. Transportation Security Administration",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_stun_gun_designed_to_appear_as_a_black_smartphone.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-fungi": {
+      "title": "Agaricales-20191229-RM-101505",
+      "creator": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agaricales-20191229-RM-101505.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-mood": {
+      "title": "1966 Boris Parygin Public Mood book spread",
+      "creator": "Boris Parygin",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Boris_Parygin_Public_Mood_book_spread.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-culture": {
+      "title": "All Souls' Day celebration 01",
+      "creator": "MuhammadAmdadHossain",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Souls'_Day_celebration_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-bacteria": {
+      "title": "Bacillus bacteria growth under the microscope",
+      "creator": "Korinna",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacillus_bacteria_growth_under_the_microscope.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-dissolve": {
+      "title": "Autumnal Retreat in Old Quebec- A Canvas of Fading Reds and Vibrant Oranges",
+      "creator": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumnal_Retreat_in_Old_Quebec-_A_Canvas_of_Fading_Reds_and_Vibrant_Oranges.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-droplet": {
+      "title": "A water droplet DWR-coated surface2 edit1",
+      "creator": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_water_droplet_DWR-coated_surface2_edit1.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-efficient": {
+      "title": "Alokacni efektivnost 1",
+      "creator": "Petr Musil",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alokacni_efektivnost_1.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pressure": {
+      "title": "Ames Process pressure vessel lower",
+      "creator": "Unknown (see ticket)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ames_Process_pressure_vessel_lower.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-sensor": {
+      "title": "26.2 MP CMOS full-frame sensor of Canon mirrorless RP camera",
+      "creator": "Islander61",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26.2_MP_CMOS_full-frame_sensor_of_Canon_mirrorless_RP_camera.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-static": {
+      "title": "1 Static",
+      "creator": "Tom Saimon (תום סיימון)",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Static.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-thrust": {
+      "title": "1997 Thrust SSC",
+      "creator": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Thrust_SSC.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-vapour": {
+      "title": "6201 Princess Elizabeth at Reading 2 (8234773354)",
+      "creator": "Martin Stone from Reading, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:6201_Princess_Elizabeth_at_Reading_2_(8234773354).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }

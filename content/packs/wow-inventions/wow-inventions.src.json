@@ -1,6 +1,6 @@
 {
   "packId": "wow-inventions",
-  "packVersion": "1.2.1",
+  "packVersion": "1.2.2",
   "schemaVersion": 1,
   "title": "Wow Inventions",
   "description": "Clever inventions and how they came to be.",
@@ -19006,7 +19006,7 @@
       "tags": [
         "gk-printing-press"
       ],
-      "imageId": "gk-printing-press",
+      "imageId": "gkq-printing",
       "id": "wow-ggk-printing-press-3"
     },
     {
@@ -19024,7 +19024,7 @@
       "tags": [
         "gk-printing-press"
       ],
-      "imageId": "inv-printing-press",
+      "imageId": "gkq-movable-type",
       "id": "wow-ggk-printing-press-4"
     },
     {
@@ -19096,7 +19096,7 @@
       "tags": [
         "gk-wheel"
       ],
-      "imageId": "gk-wooden-wheel",
+      "imageId": "gkq-invent",
       "id": "wow-ggk-wheel-3"
     },
     {
@@ -19114,7 +19114,7 @@
       "tags": [
         "gk-wheel"
       ],
-      "imageId": "inv-wheel-old",
+      "imageId": "gkq-axle",
       "id": "wow-ggk-wheel-4"
     },
     {
@@ -19186,7 +19186,7 @@
       "tags": [
         "gk-bicycle-gears"
       ],
-      "imageId": "inv-wheel-old",
+      "imageId": "gkq-gear",
       "id": "wow-ggk-bicycle-gears-3"
     },
     {
@@ -19204,7 +19204,7 @@
       "tags": [
         "gk-bicycle-gears"
       ],
-      "imageId": "gk-bicycle-gears",
+      "imageId": "gkq-pedal",
       "id": "wow-ggk-bicycle-gears-4"
     },
     {
@@ -19276,7 +19276,7 @@
       "tags": [
         "gk-clock"
       ],
-      "imageId": "gk-clock-face",
+      "imageId": "gkq-pendulum",
       "id": "wow-ggk-clock-3"
     },
     {
@@ -19294,7 +19294,7 @@
       "tags": [
         "gk-clock"
       ],
-      "imageId": "gk-clock-face",
+      "imageId": "gkq-quartz",
       "id": "wow-ggk-clock-4"
     },
     {
@@ -19366,7 +19366,7 @@
       "tags": [
         "gk-big-ben"
       ],
-      "imageId": "gk-big-ben-clock",
+      "imageId": "gkq-bell",
       "id": "wow-ggk-big-ben-3"
     },
     {
@@ -19384,7 +19384,7 @@
       "tags": [
         "gk-big-ben"
       ],
-      "imageId": "gk-big-ben-clock",
+      "imageId": "gkq-accurate",
       "id": "wow-ggk-big-ben-4"
     },
     {
@@ -19456,7 +19456,7 @@
       "tags": [
         "gk-wright-brothers"
       ],
-      "imageId": "inv-steam-engine",
+      "imageId": "gkq-powered",
       "id": "wow-ggk-wright-brothers-3"
     },
     {
@@ -19474,7 +19474,7 @@
       "tags": [
         "gk-wright-brothers"
       ],
-      "imageId": "gk-early-airplane",
+      "imageId": "gkq-controlled",
       "id": "wow-ggk-wright-brothers-4"
     },
     {
@@ -19546,7 +19546,7 @@
       "tags": [
         "gk-gutenberg"
       ],
-      "imageId": "gk-old-books",
+      "imageId": "gkq-literacy",
       "id": "wow-ggk-gutenberg-3"
     },
     {
@@ -19564,7 +19564,7 @@
       "tags": [
         "gk-gutenberg"
       ],
-      "imageId": "gk-old-books",
+      "imageId": "gkq-spread",
       "id": "wow-ggk-gutenberg-4"
     },
     {
@@ -20445,6 +20445,104 @@
       "id": "gk-old-books",
       "full": "images/standardized/gk-old-books.webp",
       "thumb": "images/standardized/gk-old-books.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-printing",
+      "full": "images/standardized/gkq-printing.webp",
+      "thumb": "images/standardized/gkq-printing.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-movable-type",
+      "full": "images/standardized/gkq-movable-type.webp",
+      "thumb": "images/standardized/gkq-movable-type.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-invent",
+      "full": "images/standardized/gkq-invent.webp",
+      "thumb": "images/standardized/gkq-invent.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-axle",
+      "full": "images/standardized/gkq-axle.webp",
+      "thumb": "images/standardized/gkq-axle.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-gear",
+      "full": "images/standardized/gkq-gear.webp",
+      "thumb": "images/standardized/gkq-gear.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pedal",
+      "full": "images/standardized/gkq-pedal.webp",
+      "thumb": "images/standardized/gkq-pedal.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-pendulum",
+      "full": "images/standardized/gkq-pendulum.webp",
+      "thumb": "images/standardized/gkq-pendulum.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-quartz",
+      "full": "images/standardized/gkq-quartz.webp",
+      "thumb": "images/standardized/gkq-quartz.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-bell",
+      "full": "images/standardized/gkq-bell.webp",
+      "thumb": "images/standardized/gkq-bell.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-accurate",
+      "full": "images/standardized/gkq-accurate.webp",
+      "thumb": "images/standardized/gkq-accurate.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-powered",
+      "full": "images/standardized/gkq-powered.webp",
+      "thumb": "images/standardized/gkq-powered.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-controlled",
+      "full": "images/standardized/gkq-controlled.webp",
+      "thumb": "images/standardized/gkq-controlled.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-literacy",
+      "full": "images/standardized/gkq-literacy.webp",
+      "thumb": "images/standardized/gkq-literacy.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gkq-spread",
+      "full": "images/standardized/gkq-spread.webp",
+      "thumb": "images/standardized/gkq-spread.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -21384,8 +21482,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1890_Reliance_Printing_Press.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-wooden-wheel": {
       "title": "2023.04.25 Wooden Wheel Vieraskovaja 59 Tsna Minsk Belarus",
@@ -21393,8 +21490,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023.04.25_Wooden_Wheel_Vieraskovaja_59_Tsna_Minsk_Belarus.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-bicycle-gears": {
       "title": "Campagnolo Centaur Ergopower shifters on a handlebar",
@@ -21402,8 +21498,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campagnolo_Centaur_Ergopower_shifters_on_a_handlebar.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-clock-face": {
       "title": "Antique clock dial (Unsplash)",
@@ -21411,8 +21506,7 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_clock_dial_(Unsplash).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-big-ben-clock": {
       "title": "Big Ben, Londres, Inglaterra, 2014-08-07, DD 014",
@@ -21420,8 +21514,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Ben,_Londres,_Inglaterra,_2014-08-07,_DD_014.JPG",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-early-airplane": {
       "title": "011218-N-9769P-047 F-A-18 With Weapons Ready for Mission",
@@ -21429,8 +21522,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:011218-N-9769P-047_F-A-18_With_Weapons_Ready_for_Mission.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "gk-old-books": {
       "title": "Bath Old Books - geograph.org.uk - 979359",
@@ -21438,8 +21530,119 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bath_Old_Books_-_geograph.org.uk_-_979359.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-printing": {
+      "title": "3D Printing",
+      "creator": "MukhtaromST",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:3D_Printing.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-movable-type": {
+      "title": "Beijing printing museum.bronze movable types",
+      "creator": "Popolon",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beijing_printing_museum.bronze_movable_types.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-invent": {
+      "title": "Histoire Romaine - estampe - Batt.a Fontana invent. 1573 - btv1b8446772x (01 of 35)",
+      "creator": "Fontana, Giovanni Battista (1525-1587). Graveur",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Histoire_Romaine_-_estampe_-_Batt.a_Fontana_invent._1573_-_btv1b8446772x_(01_of_35).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-axle": {
+      "title": "Axle Bracket (362994995)",
+      "creator": "dave_7 from Lethbridge, Canada",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axle_Bracket_(362994995).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-gear": {
+      "title": "A gear wheel that washed up on the beach (9273493350)",
+      "creator": "David Whelan",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_gear_wheel_that_washed_up_on_the_beach_(9273493350).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pedal": {
+      "title": "\"Press the foot pedal to dispense hand sanitizer\" machine at a Guitar Center in Clearwater, Florida, Jan 2021 (01)",
+      "creator": "MatthewHoobin",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Press_the_foot_pedal_to_dispense_hand_sanitizer%22_machine_at_a_Guitar_Center_in_Clearwater,_Florida,_Jan_2021_(01).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-pendulum": {
+      "title": "2020 Pendulum (Gijs Assmann) (1)",
+      "creator": "Ceescamel",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Pendulum_(Gijs_Assmann)_(1).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-quartz": {
+      "title": "Aschamalmite and quartz 01",
+      "creator": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aschamalmite_and_quartz_01.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-bell": {
+      "title": "1000 Three domes of Oia in Santorini Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-accurate": {
+      "title": "Accuracy International AWM Users",
+      "creator": "TruncateVirus99",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Accuracy_International_AWM_Users.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-powered": {
+      "title": "1879 Siemens & Halske Wernerwerk Electric locomotive - front",
+      "creator": "User:Mattes",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1879_Siemens_%26_Halske_Wernerwerk_Electric_locomotive_-_front.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-controlled": {
+      "title": "Boeing 720 Controlled Impact Demonstration",
+      "creator": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_720_Controlled_Impact_Demonstration.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-literacy": {
+      "title": "1750 literacy Europe",
+      "creator": "Ly.n0m",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1750_literacy_Europe.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gkq-spread": {
+      "title": "(20251115) Brotaufstrich Alaska Seelachs 04",
+      "creator": "Roy Zuo",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(20251115)_Brotaufstrich_Alaska_Seelachs_04.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }
