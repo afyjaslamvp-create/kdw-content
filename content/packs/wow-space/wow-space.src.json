@@ -14485,7 +14485,7 @@
       "tags": [
         "gk-earth-round"
       ],
-      "imageId": "armadillo-armour-ball",
+      "imageId": "gk-earth-from-space",
       "id": "wow-ggk-earth-round-1"
     },
     {
@@ -14503,7 +14503,7 @@
       "tags": [
         "gk-earth-round"
       ],
-      "imageId": "neptune-long-year",
+      "imageId": "gk-earth-from-space",
       "id": "wow-ggk-earth-round-2"
     },
     {
@@ -14521,7 +14521,7 @@
       "tags": [
         "gk-earth-round"
       ],
-      "imageId": "armadillo-armour-ball",
+      "imageId": "gk-earth-from-space",
       "id": "wow-ggk-earth-round-3"
     },
     {
@@ -14575,7 +14575,7 @@
       "tags": [
         "gk-seasons-tilt"
       ],
-      "imageId": "earth-spin-speed",
+      "imageId": "gk-four-seasons",
       "id": "wow-ggk-seasons-tilt-1"
     },
     {
@@ -14593,7 +14593,7 @@
       "tags": [
         "gk-seasons-tilt"
       ],
-      "imageId": "blood-cells-live",
+      "imageId": "gk-four-seasons",
       "id": "wow-ggk-seasons-tilt-2"
     },
     {
@@ -14665,7 +14665,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "star-nosed-mole-fast-eater",
+      "imageId": "gk-the-sun",
       "id": "wow-ggk-sun-star-1"
     },
     {
@@ -14701,7 +14701,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "star-nosed-mole-fast-eater",
+      "imageId": "space-is-silent",
       "id": "wow-ggk-sun-star-3"
     },
     {
@@ -14719,7 +14719,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "solar-eclipse-shadow",
+      "imageId": "gk-the-sun",
       "id": "wow-ggk-sun-star-4"
     },
     {
@@ -14737,7 +14737,7 @@
       "tags": [
         "gk-sun-star"
       ],
-      "imageId": "star-nosed-mole-fast-eater",
+      "imageId": "gk-the-sun",
       "id": "wow-ggk-sun-star-5"
     },
     {
@@ -14755,7 +14755,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-crescent-moon",
       "id": "wow-ggk-moon-phases-1"
     },
     {
@@ -14773,7 +14773,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-crescent-moon",
       "id": "wow-ggk-moon-phases-2"
     },
     {
@@ -14809,7 +14809,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-crescent-moon",
       "id": "wow-ggk-moon-phases-4"
     },
     {
@@ -14827,7 +14827,7 @@
       "tags": [
         "gk-moon-phases"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-crescent-moon",
       "id": "wow-ggk-moon-phases-5"
     },
     {
@@ -14845,7 +14845,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gk-water-splash-cup",
       "id": "wow-ggk-air-takes-space-1"
     },
     {
@@ -14863,7 +14863,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "jaguar-loves-water",
+      "imageId": "gk-water-splash-cup",
       "id": "wow-ggk-air-takes-space-2"
     },
     {
@@ -14881,7 +14881,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "etruscan-shrew-tiny",
+      "imageId": "gk-water-splash-cup",
       "id": "wow-ggk-air-takes-space-3"
     },
     {
@@ -14917,7 +14917,7 @@
       "tags": [
         "gk-air-takes-space"
       ],
-      "imageId": "etruscan-shrew-tiny",
+      "imageId": "gk-water-splash-cup",
       "id": "wow-ggk-air-takes-space-5"
     },
     {
@@ -14935,7 +14935,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "ant-lift-weight",
+      "imageId": "gk-rocket-launch",
       "id": "wow-ggk-rocket-1"
     },
     {
@@ -14953,7 +14953,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "space-is-silent",
+      "imageId": "gk-rocket-launch",
       "id": "wow-ggk-rocket-2"
     },
     {
@@ -14989,7 +14989,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "gk-rocket-launch",
+      "imageId": "space-is-silent",
       "id": "wow-ggk-rocket-4"
     },
     {
@@ -15007,7 +15007,7 @@
       "tags": [
         "gk-rocket"
       ],
-      "imageId": "rocket-mostly-fuel",
+      "imageId": "rocket-push",
       "id": "wow-ggk-rocket-5"
     },
     {
@@ -15043,7 +15043,7 @@
       "tags": [
         "gk-satellite"
       ],
-      "imageId": "gps-24-satellites",
+      "imageId": "gk-satellite-in-orbit",
       "id": "wow-ggk-satellite-2"
     },
     {
@@ -15079,7 +15079,7 @@
       "tags": [
         "gk-satellite"
       ],
-      "imageId": "sci-weather-forecast",
+      "imageId": "gk-satellite-in-orbit",
       "id": "wow-ggk-satellite-4"
     },
     {
@@ -15097,7 +15097,7 @@
       "tags": [
         "gk-satellite"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-satellite-in-orbit",
       "id": "wow-ggk-satellite-5"
     },
     {
@@ -15115,7 +15115,7 @@
       "tags": [
         "gk-telescope"
       ],
-      "imageId": "crow-makes-tools",
+      "imageId": "gk-telescope",
       "id": "wow-ggk-telescope-1"
     },
     {
@@ -15151,7 +15151,7 @@
       "tags": [
         "gk-telescope"
       ],
-      "imageId": "telescope-looks-back",
+      "imageId": "gk-telescope",
       "id": "wow-ggk-telescope-3"
     },
     {
@@ -15187,7 +15187,7 @@
       "tags": [
         "gk-telescope"
       ],
-      "imageId": "anglerfish-light",
+      "imageId": "black-holes-trap-light",
       "id": "wow-ggk-telescope-5"
     },
     {
@@ -15205,7 +15205,7 @@
       "tags": [
         "gk-moon-landing"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "gk-moon-landing",
       "id": "wow-ggk-moon-landing-1"
     },
     {
@@ -15223,7 +15223,7 @@
       "tags": [
         "gk-moon-landing"
       ],
-      "imageId": "hist-b-apollo-computer",
+      "imageId": "gk-moon-landing",
       "id": "wow-ggk-moon-landing-2"
     },
     {
@@ -15259,7 +15259,7 @@
       "tags": [
         "gk-moon-landing"
       ],
-      "imageId": "wolves-no-moon",
+      "imageId": "venus-hottest-planet",
       "id": "wow-ggk-moon-landing-4"
     },
     {
@@ -15331,7 +15331,7 @@
       "tags": [
         "gk-aurora"
       ],
-      "imageId": "earth-aurora-poles",
+      "imageId": "gk-northern-lights",
       "id": "wow-ggk-aurora-3"
     },
     {
@@ -15349,7 +15349,7 @@
       "tags": [
         "gk-aurora"
       ],
-      "imageId": "fox-magnetic-hunt",
+      "imageId": "g-force-astronaut",
       "id": "wow-ggk-aurora-4"
     },
     {
@@ -15367,7 +15367,7 @@
       "tags": [
         "gk-aurora"
       ],
-      "imageId": "earth-aurora-poles",
+      "imageId": "gk-northern-lights",
       "id": "wow-ggk-aurora-5"
     }
   ],
@@ -16041,97 +16041,6 @@
       "id": "gk-northern-lights",
       "full": "images/standardized/gk-northern-lights.webp",
       "thumb": "images/standardized/gk-northern-lights.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "armadillo-armour-ball",
-      "full": "images/standardized/armadillo-armour-ball.webp",
-      "thumb": "images/standardized/armadillo-armour-ball.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "blood-cells-live",
-      "full": "images/standardized/blood-cells-live.webp",
-      "thumb": "images/standardized/blood-cells-live.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "star-nosed-mole-fast-eater",
-      "full": "images/standardized/star-nosed-mole-fast-eater.webp",
-      "thumb": "images/standardized/star-nosed-mole-fast-eater.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "wolves-no-moon",
-      "full": "images/standardized/wolves-no-moon.webp",
-      "thumb": "images/standardized/wolves-no-moon.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "jaguar-loves-water",
-      "full": "images/standardized/jaguar-loves-water.webp",
-      "thumb": "images/standardized/jaguar-loves-water.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "etruscan-shrew-tiny",
-      "full": "images/standardized/etruscan-shrew-tiny.webp",
-      "thumb": "images/standardized/etruscan-shrew-tiny.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "ant-lift-weight",
-      "full": "images/standardized/ant-lift-weight.webp",
-      "thumb": "images/standardized/ant-lift-weight.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "sci-weather-forecast",
-      "full": "images/standardized/sci-weather-forecast.webp",
-      "thumb": "images/standardized/sci-weather-forecast.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "crow-makes-tools",
-      "full": "images/standardized/crow-makes-tools.webp",
-      "thumb": "images/standardized/crow-makes-tools.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "anglerfish-light",
-      "full": "images/standardized/anglerfish-light.webp",
-      "thumb": "images/standardized/anglerfish-light.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "hist-b-apollo-computer",
-      "full": "images/standardized/hist-b-apollo-computer.webp",
-      "thumb": "images/standardized/hist-b-apollo-computer.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "earth-aurora-poles",
-      "full": "images/standardized/earth-aurora-poles.webp",
-      "thumb": "images/standardized/earth-aurora-poles.thumb.webp",
-      "width": 1280,
-      "height": 960
-    },
-    {
-      "id": "fox-magnetic-hunt",
-      "full": "images/standardized/fox-magnetic-hunt.webp",
-      "thumb": "images/standardized/fox-magnetic-hunt.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -16914,110 +16823,6 @@
       "attributionRequired": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
-    },
-    "armadillo-armour-ball": {
-      "title": "Brazilian Three-banded Armadillo area",
-      "creator": "Chermundy",
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazilian_Three-banded_Armadillo_area.png",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "blood-cells-live": {
-      "title": "A red blood cell in a capillary, pancreatic tissue - TEM",
-      "creator": "Louisa Howard",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_red_blood_cell_in_a_capillary,_pancreatic_tissue_-_TEM.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "star-nosed-mole-fast-eater": {
-      "title": "Baby star-nosed moles",
-      "creator": "Hillbraith",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_star-nosed_moles.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "wolves-no-moon": {
-      "title": "DE-ST 15-0-86-080 Wulkow COA",
-      "creator": "Jörg Mantzsch",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DE-ST_15-0-86-080_Wulkow_COA.png",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "jaguar-loves-water": {
-      "title": "159 Wounded male Jaguar in Encontro das Águas State Park Photo by Giles Laurent",
-      "creator": "Giles Laurent",
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:159_Wounded_male_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "etruscan-shrew-tiny": {
-      "title": "Etruscan shrew 01",
-      "creator": "srendgen",
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Etruscan_shrew_01.JPG",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "ant-lift-weight": {
-      "title": "An ant on leaf",
-      "creator": "DKDEVS",
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_ant_on_leaf.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "sci-weather-forecast": {
-      "title": "Davis Instruments weather station",
-      "creator": "Cjp24",
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davis_Instruments_weather_station.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "crow-makes-tools": {
-      "title": "CorvusMoneduloidesKeulemans",
-      "creator": "John Gerrard Keulemans",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CorvusMoneduloidesKeulemans.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "anglerfish-light": {
-      "title": "Burning Man 2013 Anglerfish! (9660401914)",
-      "creator": "Dan Rademacher from Oakland, CA, USA",
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burning_Man_2013_Anglerfish!_(9660401914).jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "hist-b-apollo-computer": {
-      "title": "Agc dsky",
-      "creator": "The original uploader was Grabert at German Wikipedia.",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agc_dsky.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "earth-aurora-poles": {
-      "title": "Aurora Above Triangular Peak1",
-      "creator": "Eric Kilby",
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_Above_Triangular_Peak1.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    "fox-magnetic-hunt": {
-      "title": "Americana Fox - Red Fox",
-      "creator": "W. Kuhnert",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Americana_Fox_-_Red_Fox.jpg",
-      "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 }
