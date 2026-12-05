@@ -1,6 +1,6 @@
 {
   "packId": "wow-history",
-  "packVersion": "1.1.1",
+  "packVersion": "1.2.1",
   "schemaVersion": 1,
   "title": "Wow History",
   "description": "Wow facts from long ago and far away.",
@@ -11789,6 +11789,1038 @@
       "difficulty": 1,
       "learningObjectives": [],
       "relatedIds": []
+    },
+    {
+      "id": "gk-fossils",
+      "title": "Fossils Are Ancient Remains",
+      "summary": "Fossils are the remains of living things turned to stone.",
+      "grade1": {
+        "body": "Fossils are the remains of living things turned to stone.",
+        "keyWords": [
+          "fossil",
+          "buried"
+        ]
+      },
+      "grade2": {
+        "body": "When a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+        "keyWords": [
+          "fossil",
+          "buried"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-fossils-explanation",
+          "title": "How fossils are ancient remains works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "When a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time."
+          ]
+        },
+        {
+          "id": "gk-fossils-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Turned to stone",
+              "text": "Fossils form when remains become rock.",
+              "imageId": "gk-dinosaur-fossil"
+            },
+            {
+              "title": "Very old",
+              "text": "They can be millions of years old."
+            },
+            {
+              "title": "Clues to the past",
+              "text": "Fossils tell us about ancient life."
+            }
+          ]
+        },
+        {
+          "id": "gk-fossils-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fossil",
+              "definition": "Ancient remains preserved in rock."
+            },
+            {
+              "term": "buried",
+              "definition": "Covered by soil or rock."
+            }
+          ]
+        },
+        {
+          "id": "gk-fossils-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-fossils-1"
+        }
+      ],
+      "imageIds": [
+        "gk-dinosaur-fossil"
+      ],
+      "keywords": [
+        "fossil",
+        "dinosaurs",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-great-wall",
+      "title": "The Great Wall Is Enormous",
+      "summary": "The Great Wall of China stretches for thousands of kilometres.",
+      "grade1": {
+        "body": "The Great Wall of China stretches for thousands of kilometres.",
+        "keyWords": [
+          "empire",
+          "myth"
+        ]
+      },
+      "grade2": {
+        "body": "The Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+        "keyWords": [
+          "empire",
+          "myth"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-great-wall-explanation",
+          "title": "How the great wall is enormous works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth."
+          ]
+        },
+        {
+          "id": "gk-great-wall-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "20,000 km",
+              "text": "The wall is tens of thousands of kilometres long.",
+              "imageId": "gk-great-wall-of-china"
+            },
+            {
+              "title": "Built over centuries",
+              "text": "Different emperors built parts."
+            },
+            {
+              "title": "Not visible from Moon",
+              "text": "That is a popular myth."
+            }
+          ]
+        },
+        {
+          "id": "gk-great-wall-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "empire",
+              "definition": "A large territory ruled by one leader."
+            },
+            {
+              "term": "myth",
+              "definition": "A story that many believe but is not true."
+            }
+          ]
+        },
+        {
+          "id": "gk-great-wall-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-great-wall-1"
+        }
+      ],
+      "imageIds": [
+        "gk-great-wall-of-china"
+      ],
+      "keywords": [
+        "Great Wall",
+        "China",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-pyramids",
+      "title": "The Pyramids Are Ancient Tombs",
+      "summary": "The Egyptian pyramids were built as tombs for pharaohs.",
+      "grade1": {
+        "body": "The Egyptian pyramids were built as tombs for pharaohs.",
+        "keyWords": [
+          "pharaoh",
+          "sledge"
+        ]
+      },
+      "grade2": {
+        "body": "The pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+        "keyWords": [
+          "pharaoh",
+          "sledge"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-pyramids-explanation",
+          "title": "How the pyramids are ancient tombs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place."
+          ]
+        },
+        {
+          "id": "gk-pyramids-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Tombs for pharaohs",
+              "text": "Pyramids held a ruler's body and treasures.",
+              "imageId": "gk-egyptian-pyramids"
+            },
+            {
+              "title": "2 million blocks",
+              "text": "The Great Pyramid used about that many."
+            },
+            {
+              "title": "Built with ramps",
+              "text": "Workers dragged stones up slopes."
+            }
+          ]
+        },
+        {
+          "id": "gk-pyramids-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pharaoh",
+              "definition": "An ancient Egyptian ruler."
+            },
+            {
+              "term": "sledge",
+              "definition": "A flat board dragged over the ground."
+            }
+          ]
+        },
+        {
+          "id": "gk-pyramids-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-pyramids-1"
+        }
+      ],
+      "imageIds": [
+        "gk-egyptian-pyramids"
+      ],
+      "keywords": [
+        "pyramids",
+        "Egypt",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-colosseum",
+      "title": "The Colosseum Held Games",
+      "summary": "The Colosseum in Rome is an ancient stadium.",
+      "grade1": {
+        "body": "The Colosseum in Rome is an ancient stadium.",
+        "keyWords": [
+          "arena",
+          "awning"
+        ]
+      },
+      "grade2": {
+        "body": "The Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+        "keyWords": [
+          "arena",
+          "awning"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-colosseum-explanation",
+          "title": "How the colosseum held games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin."
+          ]
+        },
+        {
+          "id": "gk-colosseum-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "50,000 seats",
+              "text": "That is roughly how many people it held.",
+              "imageId": "gk-roman-colosseum"
+            },
+            {
+              "title": "Sunshades",
+              "text": "Large awnings covered the seating."
+            },
+            {
+              "title": "Underground rooms",
+              "text": "They held animals and stage equipment."
+            }
+          ]
+        },
+        {
+          "id": "gk-colosseum-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "arena",
+              "definition": "A circular space for games and shows."
+            },
+            {
+              "term": "awning",
+              "definition": "A cloth shade stretched overhead."
+            }
+          ]
+        },
+        {
+          "id": "gk-colosseum-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-colosseum-1"
+        }
+      ],
+      "imageIds": [
+        "gk-roman-colosseum"
+      ],
+      "keywords": [
+        "Colosseum",
+        "Rome",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-eiffel",
+      "title": "The Eiffel Tower Was Temporary",
+      "summary": "The Eiffel Tower was meant to stand for only 20 years.",
+      "grade1": {
+        "body": "The Eiffel Tower was meant to stand for only 20 years.",
+        "keyWords": [
+          "iron",
+          "fair"
+        ]
+      },
+      "grade2": {
+        "body": "The Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+        "keyWords": [
+          "iron",
+          "fair"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-eiffel-explanation",
+          "title": "How the eiffel tower was temporary works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year."
+          ]
+        },
+        {
+          "id": "gk-eiffel-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Built in 1889",
+              "text": "For a Paris world's fair.",
+              "imageId": "gk-eiffel-tower"
+            },
+            {
+              "title": "Meant to be temporary",
+              "text": "It was to last just 20 years."
+            },
+            {
+              "title": "Radio saved it",
+              "text": "Its height made it useful for antennas."
+            }
+          ]
+        },
+        {
+          "id": "gk-eiffel-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "iron",
+              "definition": "A strong metal used in building."
+            },
+            {
+              "term": "fair",
+              "definition": "A large exhibition of inventions and cultures."
+            }
+          ]
+        },
+        {
+          "id": "gk-eiffel-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-eiffel-1"
+        }
+      ],
+      "imageIds": [
+        "gk-eiffel-tower"
+      ],
+      "keywords": [
+        "Eiffel",
+        "Paris",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-titanic",
+      "title": "The Titanic's Fateful Voyage",
+      "summary": "The Titanic sank on its first trip in 1912.",
+      "grade1": {
+        "body": "The Titanic sank on its first trip in 1912.",
+        "keyWords": [
+          "iceberg",
+          "lifeboat"
+        ]
+      },
+      "grade2": {
+        "body": "The Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+        "keyWords": [
+          "iceberg",
+          "lifeboat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-titanic-explanation",
+          "title": "How the titanic's fateful voyage works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today."
+          ]
+        },
+        {
+          "id": "gk-titanic-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "First voyage",
+              "text": "It sank in 1912 on its first trip.",
+              "imageId": "gk-titanic-ship"
+            },
+            {
+              "title": "Hit an iceberg",
+              "text": "A collision tore the ship open."
+            },
+            {
+              "title": "New safety rules",
+              "text": "Lifeboat numbers changed after the disaster."
+            }
+          ]
+        },
+        {
+          "id": "gk-titanic-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "iceberg",
+              "definition": "A huge floating piece of ice."
+            },
+            {
+              "term": "lifeboat",
+              "definition": "A small boat used to escape a sinking ship."
+            }
+          ]
+        },
+        {
+          "id": "gk-titanic-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-titanic-1"
+        }
+      ],
+      "imageIds": [
+        "gk-titanic-ship"
+      ],
+      "keywords": [
+        "Titanic",
+        "ship",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-rosetta-stone",
+      "title": "The Rosetta Stone Unlocks Writing",
+      "summary": "The Rosetta Stone helped decode Egyptian hieroglyphs.",
+      "grade1": {
+        "body": "The Rosetta Stone helped decode Egyptian hieroglyphs.",
+        "keyWords": [
+          "hieroglyph",
+          "decode"
+        ]
+      },
+      "grade2": {
+        "body": "The Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+        "keyWords": [
+          "hieroglyph",
+          "decode"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-rosetta-stone-explanation",
+          "title": "How the rosetta stone unlocks writing works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt."
+          ]
+        },
+        {
+          "id": "gk-rosetta-stone-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Found in 1799",
+              "text": "French soldiers discovered it in Egypt.",
+              "imageId": "gk-rosetta-stone"
+            },
+            {
+              "title": "Three scripts",
+              "text": "The same text appeared in three ways."
+            },
+            {
+              "title": "Decoded hieroglyphs",
+              "text": "Greek helped crack the ancient writing."
+            }
+          ]
+        },
+        {
+          "id": "gk-rosetta-stone-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "hieroglyph",
+              "definition": "A picture symbol used in ancient Egypt."
+            },
+            {
+              "term": "decode",
+              "definition": "To work out the meaning of a code."
+            }
+          ]
+        },
+        {
+          "id": "gk-rosetta-stone-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-rosetta-stone-4"
+        }
+      ],
+      "imageIds": [
+        "gk-rosetta-stone"
+      ],
+      "keywords": [
+        "Rosetta Stone",
+        "Egypt",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-silk-road",
+      "title": "The Silk Road Linked Continents",
+      "summary": "The Silk Road was a network of ancient trade routes.",
+      "grade1": {
+        "body": "The Silk Road was a network of ancient trade routes.",
+        "keyWords": [
+          "trade",
+          "route"
+        ]
+      },
+      "grade2": {
+        "body": "The Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+        "keyWords": [
+          "trade",
+          "route"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-silk-road-explanation",
+          "title": "How the silk road linked continents works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too."
+          ]
+        },
+        {
+          "id": "gk-silk-road-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Many routes",
+              "text": "It was a network, not one road.",
+              "imageId": "gk-silk-road-desert"
+            },
+            {
+              "title": "Silk and spices",
+              "text": "Valuable goods travelled west."
+            },
+            {
+              "title": "Ideas spread",
+              "text": "Religions and inventions moved too."
+            }
+          ]
+        },
+        {
+          "id": "gk-silk-road-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "trade",
+              "definition": "The buying and selling of goods."
+            },
+            {
+              "term": "route",
+              "definition": "A path used for travelling."
+            }
+          ]
+        },
+        {
+          "id": "gk-silk-road-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-silk-road-4"
+        }
+      ],
+      "imageIds": [
+        "gk-silk-road-desert"
+      ],
+      "keywords": [
+        "Silk Road",
+        "trade",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-viking",
+      "title": "Vikings Were More Than Raiders",
+      "summary": "Vikings were farmers, traders and explorers too.",
+      "grade1": {
+        "body": "Vikings were farmers, traders and explorers too.",
+        "keyWords": [
+          "Scandinavia",
+          "longship"
+        ]
+      },
+      "grade2": {
+        "body": "The Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+        "keyWords": [
+          "Scandinavia",
+          "longship"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-viking-explanation",
+          "title": "How vikings were more than raiders works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus."
+          ]
+        },
+        {
+          "id": "gk-viking-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Not just raiders",
+              "text": "Many Vikings were farmers and traders.",
+              "imageId": "gk-viking-longship"
+            },
+            {
+              "title": "Longships",
+              "text": "Their ships were fast and shallow."
+            },
+            {
+              "title": "Reached America",
+              "text": "They got there about 500 years before Columbus."
+            }
+          ]
+        },
+        {
+          "id": "gk-viking-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Scandinavia",
+              "definition": "The northern part of Europe."
+            },
+            {
+              "term": "longship",
+              "definition": "A long narrow Viking ship."
+            }
+          ]
+        },
+        {
+          "id": "gk-viking-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-viking-1"
+        }
+      ],
+      "imageIds": [
+        "gk-viking-longship"
+      ],
+      "keywords": [
+        "Vikings",
+        "history",
+        "ships"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-olympics",
+      "title": "The Olympics Are Ancient",
+      "summary": "The Olympic Games began in ancient Greece.",
+      "grade1": {
+        "body": "The Olympic Games began in ancient Greece.",
+        "keyWords": [
+          "athlete",
+          "festival"
+        ]
+      },
+      "grade2": {
+        "body": "The first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+        "keyWords": [
+          "athlete",
+          "festival"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-olympics-explanation",
+          "title": "How the olympics are ancient works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years."
+          ]
+        },
+        {
+          "id": "gk-olympics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Ancient Greece",
+              "text": "The first games were thousands of years ago.",
+              "imageId": "gk-olympic-rings"
+            },
+            {
+              "title": "Honoured Zeus",
+              "text": "They were a religious festival."
+            },
+            {
+              "title": "Modern in 1896",
+              "text": "The games returned in Athens."
+            }
+          ]
+        },
+        {
+          "id": "gk-olympics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "athlete",
+              "definition": "A person who plays sport seriously."
+            },
+            {
+              "term": "festival",
+              "definition": "A special celebration."
+            }
+          ]
+        },
+        {
+          "id": "gk-olympics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-olympics-1"
+        }
+      ],
+      "imageIds": [
+        "gk-olympic-rings"
+      ],
+      "keywords": [
+        "Olympics",
+        "Greece",
+        "sport"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-nelson-mandela",
+      "title": "Nelson Mandela's Long Walk",
+      "summary": "Nelson Mandela spent 27 years in prison for fairness.",
+      "grade1": {
+        "body": "Nelson Mandela spent 27 years in prison for fairness.",
+        "keyWords": [
+          "prison",
+          "equality"
+        ]
+      },
+      "grade2": {
+        "body": "Nelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+        "keyWords": [
+          "prison",
+          "equality"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-nelson-mandela-explanation",
+          "title": "How nelson mandela's long walk works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Nelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds."
+          ]
+        },
+        {
+          "id": "gk-nelson-mandela-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "27 years",
+              "text": "He was imprisoned for that long.",
+              "imageId": "gk-nelson-mandela"
+            },
+            {
+              "title": "Fought inequality",
+              "text": "He worked for equal rights."
+            },
+            {
+              "title": "Became president",
+              "text": "He led South Africa."
+            }
+          ]
+        },
+        {
+          "id": "gk-nelson-mandela-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "prison",
+              "definition": "A place where people are kept as punishment."
+            },
+            {
+              "term": "equality",
+              "definition": "Being treated the same as others."
+            }
+          ]
+        },
+        {
+          "id": "gk-nelson-mandela-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-nelson-mandela-4"
+        }
+      ],
+      "imageIds": [
+        "gk-nelson-mandela"
+      ],
+      "keywords": [
+        "Mandela",
+        "South Africa",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-rosa-parks",
+      "title": "Rosa Parks Said No",
+      "summary": "Rosa Parks helped change unfair bus rules.",
+      "grade1": {
+        "body": "Rosa Parks helped change unfair bus rules.",
+        "keyWords": [
+          "boycott",
+          "protest"
+        ]
+      },
+      "grade2": {
+        "body": "In 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+        "keyWords": [
+          "boycott",
+          "protest"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-rosa-parks-explanation",
+          "title": "How rosa parks said no works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights."
+          ]
+        },
+        {
+          "id": "gk-rosa-parks-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "In 1955",
+              "text": "She refused to move on a bus.",
+              "imageId": "gk-historic-bus"
+            },
+            {
+              "title": "Bus boycott",
+              "text": "People stopped using the buses in protest."
+            },
+            {
+              "title": "Equal rights",
+              "text": "Her act helped the civil rights movement."
+            }
+          ]
+        },
+        {
+          "id": "gk-rosa-parks-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "boycott",
+              "definition": "Refusing to use something as a protest."
+            },
+            {
+              "term": "protest",
+              "definition": "Showing you disagree with something unfair."
+            }
+          ]
+        },
+        {
+          "id": "gk-rosa-parks-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-rosa-parks-4"
+        }
+      ],
+      "imageIds": [
+        "gk-historic-bus"
+      ],
+      "keywords": [
+        "Rosa Parks",
+        "rights",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -21659,6 +22691,1086 @@
         "hist-b-first-phone-call"
       ],
       "imageId": "hist-b-first-phone-call"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How do fossils form in total?",
+      "options": [
+        "Where the flowers are",
+        "As tombs for pharaohs",
+        "Remains turn to stone",
+        "They were hand-copied"
+      ],
+      "answerIndex": 2,
+      "explanation": "Quick burial and time preserve them.\n\nWhen a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+      "difficulty": 1,
+      "tags": [
+        "gk-fossils"
+      ],
+      "imageId": "gk-dinosaur-fossil",
+      "id": "wow-ggk-fossils-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What do fossils tell us?",
+      "options": [
+        "Johannes Gutenberg",
+        "They were valuable",
+        "For a world's fair",
+        "About ancient life"
+      ],
+      "answerIndex": 3,
+      "explanation": "They show how life changed over time.\n\nWhen a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+      "difficulty": 1,
+      "tags": [
+        "gk-fossils"
+      ],
+      "imageId": "gk-dinosaur-fossil",
+      "id": "wow-ggk-fossils-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'fossil' mean in total?",
+      "options": [
+        "Ancient remains preserved in rock.",
+        "To work out the meaning of a code.",
+        "A cloth shade stretched overhead.",
+        "To run very fast for a short time."
+      ],
+      "answerIndex": 0,
+      "explanation": "fossil: Ancient remains preserved in rock.\n\nWhen a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+      "difficulty": 1,
+      "tags": [
+        "gk-fossils"
+      ],
+      "imageId": "gk-dinosaur-fossil",
+      "id": "wow-ggk-fossils-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'buried' mean?",
+      "options": [
+        "The home of a bee colony.",
+        "To make something new.",
+        "Covered by soil or rock.",
+        "Making no sound at all."
+      ],
+      "answerIndex": 2,
+      "explanation": "buried: Covered by soil or rock.\n\nWhen a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+      "difficulty": 1,
+      "tags": [
+        "gk-fossils"
+      ],
+      "imageId": "gk-dinosaur-fossil",
+      "id": "wow-ggk-fossils-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fossils is correct?",
+      "options": [
+        "They held animals and stage equipment.",
+        "Fossils form when remains become rock.",
+        "Many Vikings were farmers and traders.",
+        "Dolphins use clicks to see with sound."
+      ],
+      "answerIndex": 1,
+      "explanation": "Fossils form when remains become rock.\n\nWhen a plant or animal dies and is quickly buried, its remains can slowly turn into stone over millions of years. These fossils tell us about creatures that lived long ago, like dinosaurs. Scientists study fossils to learn how life on Earth has changed over time.",
+      "difficulty": 1,
+      "tags": [
+        "gk-fossils"
+      ],
+      "imageId": "gk-dinosaur-fossil",
+      "id": "wow-ggk-fossils-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long is the Great Wall?",
+      "options": [
+        "The blue whale",
+        "It uses copper",
+        "Watching games",
+        "Over 20,000 km"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is very long but not visible from space.\n\nThe Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-great-wall"
+      ],
+      "imageId": "gk-great-wall-of-china",
+      "id": "wow-ggk-great-wall-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Was it built all at once?",
+      "options": [
+        "Three",
+        "Barter",
+        "No",
+        "Greek"
+      ],
+      "answerIndex": 2,
+      "explanation": "Different emperors built parts over centuries.\n\nThe Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-great-wall"
+      ],
+      "imageId": "gk-great-wall-of-china",
+      "id": "wow-ggk-great-wall-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'empire' mean?",
+      "options": [
+        "A flat board dragged over the ground.",
+        "A large territory ruled by one leader.",
+        "A circular space for games and shows.",
+        "A picture symbol used in ancient Egypt."
+      ],
+      "answerIndex": 1,
+      "explanation": "empire: A large territory ruled by one leader.\n\nThe Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-great-wall"
+      ],
+      "imageId": "gk-great-wall-of-china",
+      "id": "wow-ggk-great-wall-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'myth' mean?",
+      "options": [
+        "A story that many believe but is not true.",
+        "The tiny building blocks of living things.",
+        "Showing you disagree with something unfair.",
+        "A small boat used to escape a sinking ship."
+      ],
+      "answerIndex": 0,
+      "explanation": "myth: A story that many believe but is not true.\n\nThe Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-great-wall"
+      ],
+      "imageId": "gk-great-wall-of-china",
+      "id": "wow-ggk-great-wall-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about great wall is correct?",
+      "options": [
+        "Swimming stops its main heart, so octopuses crawl.",
+        "Elephants remember places and friends for years.",
+        "The wall is tens of thousands of kilometres long.",
+        "A giraffe's tongue is about 45 centimetres long."
+      ],
+      "answerIndex": 2,
+      "explanation": "The wall is tens of thousands of kilometres long.\n\nThe Great Wall of China is a series of walls built over many centuries to protect the country. It is more than 20,000 kilometres long, which is about half the distance around the Earth. It is so long that you cannot see it from the Moon, a common myth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-great-wall"
+      ],
+      "imageId": "gk-great-wall-of-china",
+      "id": "wow-ggk-great-wall-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why were pyramids built?",
+      "options": [
+        "Where the flowers are",
+        "Remains turn to stone",
+        "As tombs for pharaohs",
+        "They were hand-copied"
+      ],
+      "answerIndex": 2,
+      "explanation": "They held the ruler's treasures.\n\nThe pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+      "difficulty": 1,
+      "tags": [
+        "gk-pyramids"
+      ],
+      "imageId": "gk-egyptian-pyramids",
+      "id": "wow-ggk-pyramids-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How were the stones moved?",
+      "options": [
+        "On sledges and ramps",
+        "About 45 centimetres",
+        "Give up her bus seat",
+        "Remains turn to stone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Workers dragged them into place.\n\nThe pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+      "difficulty": 1,
+      "tags": [
+        "gk-pyramids"
+      ],
+      "imageId": "gk-egyptian-pyramids",
+      "id": "wow-ggk-pyramids-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'pharaoh' mean?",
+      "options": [
+        "A long narrow Viking ship.",
+        "The two holes of the nose.",
+        "Awake and active at night.",
+        "An ancient Egyptian ruler."
+      ],
+      "answerIndex": 3,
+      "explanation": "pharaoh: An ancient Egyptian ruler.\n\nThe pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+      "difficulty": 1,
+      "tags": [
+        "gk-pyramids"
+      ],
+      "imageId": "gk-egyptian-pyramids",
+      "id": "wow-ggk-pyramids-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'sledge' mean?",
+      "options": [
+        "A circular space for games and shows.",
+        "A flat board dragged over the ground.",
+        "Colours that help an animal blend in.",
+        "A part that senses things like taste."
+      ],
+      "answerIndex": 1,
+      "explanation": "sledge: A flat board dragged over the ground.\n\nThe pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+      "difficulty": 1,
+      "tags": [
+        "gk-pyramids"
+      ],
+      "imageId": "gk-egyptian-pyramids",
+      "id": "wow-ggk-pyramids-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pyramids is correct?",
+      "options": [
+        "Pyramids held a ruler's body and treasures.",
+        "Lifeboat numbers changed after the disaster.",
+        "A blue whale can be as long as three buses.",
+        "Special sensors on the feet do the tasting."
+      ],
+      "answerIndex": 0,
+      "explanation": "Pyramids held a ruler's body and treasures.\n\nThe pyramids of Egypt are huge stone tombs built for pharaohs over 4,000 years ago. The Great Pyramid was made from about 2 million stone blocks. Workers dragged the blocks on sledges across sand, probably using ramps to lift them into place.",
+      "difficulty": 1,
+      "tags": [
+        "gk-pyramids"
+      ],
+      "imageId": "gk-egyptian-pyramids",
+      "id": "wow-ggk-pyramids-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What was the Colosseum used for?",
+      "options": [
+        "The blue whale",
+        "It uses copper",
+        "Over 20,000 km",
+        "Watching games"
+      ],
+      "answerIndex": 3,
+      "explanation": "It was a huge ancient stadium.\n\nThe Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+      "difficulty": 1,
+      "tags": [
+        "gk-colosseum"
+      ],
+      "imageId": "gk-roman-colosseum",
+      "id": "wow-ggk-colosseum-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How many people fit inside?",
+      "options": [
+        "About 50,000",
+        "North America",
+        "More reading",
+        "A bus boycott"
+      ],
+      "answerIndex": 0,
+      "explanation": "That is a big crowd.\n\nThe Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+      "difficulty": 1,
+      "tags": [
+        "gk-colosseum"
+      ],
+      "imageId": "gk-roman-colosseum",
+      "id": "wow-ggk-colosseum-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'arena' mean?",
+      "options": [
+        "A flat board dragged over the ground.",
+        "A circular space for games and shows.",
+        "Colours that help an animal blend in.",
+        "A part that senses things like taste."
+      ],
+      "answerIndex": 1,
+      "explanation": "arena: A circular space for games and shows.\n\nThe Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+      "difficulty": 1,
+      "tags": [
+        "gk-colosseum"
+      ],
+      "imageId": "gk-roman-colosseum",
+      "id": "wow-ggk-colosseum-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'awning' mean?",
+      "options": [
+        "Ancient remains preserved in rock.",
+        "Being treated the same as others.",
+        "A cloth shade stretched overhead.",
+        "A strong metal used in building."
+      ],
+      "answerIndex": 2,
+      "explanation": "awning: A cloth shade stretched overhead.\n\nThe Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+      "difficulty": 1,
+      "tags": [
+        "gk-colosseum"
+      ],
+      "imageId": "gk-roman-colosseum",
+      "id": "wow-ggk-colosseum-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about colosseum is correct?",
+      "options": [
+        "The father balances the egg on his feet.",
+        "Books once took months to write by hand.",
+        "Wheels reduce the effort to move things.",
+        "That is roughly how many people it held."
+      ],
+      "answerIndex": 3,
+      "explanation": "That is roughly how many people it held.\n\nThe Colosseum was built in Rome almost 2,000 years ago. It could hold about 50,000 people who came to watch games and shows. It had huge awnings to shade the crowd and underground rooms for animals and performers. Today it is a famous ruin.",
+      "difficulty": 1,
+      "tags": [
+        "gk-colosseum"
+      ],
+      "imageId": "gk-roman-colosseum",
+      "id": "wow-ggk-colosseum-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why was the Eiffel Tower built?",
+      "options": [
+        "About ancient life",
+        "They were valuable",
+        "Johannes Gutenberg",
+        "For a world's fair"
+      ],
+      "answerIndex": 3,
+      "explanation": "In Paris in 1889.\n\nThe Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-eiffel"
+      ],
+      "imageId": "gk-eiffel-tower",
+      "id": "wow-ggk-eiffel-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why was it kept?",
+      "options": [
+        "It works in any weather",
+        "It decoded hieroglyphs",
+        "With signature whistles",
+        "It was useful for radio"
+      ],
+      "answerIndex": 3,
+      "explanation": "It was meant to be pulled down.\n\nThe Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-eiffel"
+      ],
+      "imageId": "gk-eiffel-tower",
+      "id": "wow-ggk-eiffel-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'iron' mean?",
+      "options": [
+        "A cloth shade stretched overhead.",
+        "The buying and selling of goods.",
+        "A strong metal used in building.",
+        "A group of ants living together."
+      ],
+      "answerIndex": 2,
+      "explanation": "iron: A strong metal used in building.\n\nThe Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-eiffel"
+      ],
+      "imageId": "gk-eiffel-tower",
+      "id": "wow-ggk-eiffel-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'fair' mean?",
+      "options": [
+        "A reddish metal that can carry oxygen in blood.",
+        "A place where people are kept as punishment.",
+        "A large exhibition of inventions and cultures.",
+        "A living thing like a mushroom, without leaves."
+      ],
+      "answerIndex": 2,
+      "explanation": "fair: A large exhibition of inventions and cultures.\n\nThe Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-eiffel"
+      ],
+      "imageId": "gk-eiffel-tower",
+      "id": "wow-ggk-eiffel-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eiffel is correct?",
+      "options": [
+        "That is a popular myth.",
+        "For a Paris world's fair.",
+        "Money has changed a lot.",
+        "The press made books cheap."
+      ],
+      "answerIndex": 1,
+      "explanation": "For a Paris world's fair.\n\nThe Eiffel Tower was built in Paris in 1889 for a world's fair. Gustave Eiffel's iron tower was meant to be taken down after 20 years, but it became so useful, especially for radio, that it was kept. Today about 7 million people visit it each year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-eiffel"
+      ],
+      "imageId": "gk-eiffel-tower",
+      "id": "wow-ggk-eiffel-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What did the Titanic hit?",
+      "options": [
+        "Tiny krill",
+        "An iceberg",
+        "The father",
+        "It freezes"
+      ],
+      "answerIndex": 1,
+      "explanation": "It sank in the Atlantic in 1912.\n\nThe Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+      "difficulty": 1,
+      "tags": [
+        "gk-titanic"
+      ],
+      "imageId": "gk-titanic-ship",
+      "id": "wow-ggk-titanic-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What changed after the disaster?",
+      "options": [
+        "Shells and cattle",
+        "Ship safety rules",
+        "About once a week",
+        "To check for eggs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Including more lifeboats.\n\nThe Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+      "difficulty": 1,
+      "tags": [
+        "gk-titanic"
+      ],
+      "imageId": "gk-titanic-ship",
+      "id": "wow-ggk-titanic-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'iceberg' mean?",
+      "options": [
+        "The rod a wheel turns around.",
+        "The outer covering of a tree.",
+        "A huge floating piece of ice.",
+        "Having an engine to drive it."
+      ],
+      "answerIndex": 2,
+      "explanation": "iceberg: A huge floating piece of ice.\n\nThe Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+      "difficulty": 1,
+      "tags": [
+        "gk-titanic"
+      ],
+      "imageId": "gk-titanic-ship",
+      "id": "wow-ggk-titanic-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'lifeboat' mean?",
+      "options": [
+        "Showing you disagree with something unfair.",
+        "Something that is unique to one individual.",
+        "A small boat used to escape a sinking ship.",
+        "Tiny shrimp-like creatures that whales eat."
+      ],
+      "answerIndex": 2,
+      "explanation": "lifeboat: A small boat used to escape a sinking ship.\n\nThe Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+      "difficulty": 1,
+      "tags": [
+        "gk-titanic"
+      ],
+      "imageId": "gk-titanic-ship",
+      "id": "wow-ggk-titanic-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about titanic is correct?",
+      "options": [
+        "They can be millions of years old.",
+        "It sank in 1912 on its first trip.",
+        "Potters used wheels to shape clay.",
+        "Large awnings covered the seating."
+      ],
+      "answerIndex": 1,
+      "explanation": "It sank in 1912 on its first trip.\n\nThe Titanic was a huge ship that was believed to be unsinkable. On its first voyage in 1912 it hit an iceberg in the Atlantic and sank. There were not enough lifeboats for everyone. The disaster led to new safety rules for ships that are still used today.",
+      "difficulty": 1,
+      "tags": [
+        "gk-titanic"
+      ],
+      "imageId": "gk-titanic-ship",
+      "id": "wow-ggk-titanic-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why is the Rosetta Stone important?",
+      "options": [
+        "It was useful for radio",
+        "It decoded hieroglyphs",
+        "Remains turn to stone",
+        "As tombs for pharaohs"
+      ],
+      "answerIndex": 1,
+      "explanation": "It repeated a message in known languages.\n\nThe Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosetta-stone"
+      ],
+      "imageId": "gk-rosetta-stone",
+      "id": "wow-ggk-rosetta-stone-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What language helped decode it?",
+      "options": [
+        "Fungus",
+        "Barter",
+        "Greek",
+        "Three"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scholars could already read Greek.\n\nThe Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosetta-stone"
+      ],
+      "imageId": "gk-rosetta-stone",
+      "id": "wow-ggk-rosetta-stone-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'hieroglyph' mean?",
+      "options": [
+        "A large territory ruled by one leader.",
+        "A picture symbol used in ancient Egypt.",
+        "Refusing to use something as a protest.",
+        "A person who travels to discover places."
+      ],
+      "answerIndex": 1,
+      "explanation": "hieroglyph: A picture symbol used in ancient Egypt.\n\nThe Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosetta-stone"
+      ],
+      "imageId": "gk-rosetta-stone",
+      "id": "wow-ggk-rosetta-stone-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'decode' mean?",
+      "options": [
+        "To work out the meaning of a code.",
+        "Ancient remains preserved in rock.",
+        "A cloth shade stretched overhead.",
+        "To run very fast for a short time."
+      ],
+      "answerIndex": 0,
+      "explanation": "decode: To work out the meaning of a code.\n\nThe Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosetta-stone"
+      ],
+      "imageId": "gk-rosetta-stone",
+      "id": "wow-ggk-rosetta-stone-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rosetta stone is correct?",
+      "options": [
+        "Its height made it useful for antennas.",
+        "French soldiers discovered it in Egypt.",
+        "The Great Pyramid used about that many.",
+        "The first powered flight was that year."
+      ],
+      "answerIndex": 1,
+      "explanation": "French soldiers discovered it in Egypt.\n\nThe Rosetta Stone is a slab of rock found in Egypt in 1799. It carries the same message in three scripts, including hieroglyphs and Greek. Because scholars could read Greek, they worked out what the hieroglyphs meant, unlocking the writing of ancient Egypt.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosetta-stone"
+      ],
+      "imageId": "gk-rosetta-stone",
+      "id": "wow-ggk-rosetta-stone-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Was the Silk Road a single road?",
+      "options": [
+        "Three",
+        "Barter",
+        "No",
+        "Greek"
+      ],
+      "answerIndex": 2,
+      "explanation": "It was many connected routes.\n\nThe Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+      "difficulty": 2,
+      "tags": [
+        "gk-silk-road"
+      ],
+      "imageId": "gk-silk-road-desert",
+      "id": "wow-ggk-silk-road-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What travelled on it?",
+      "options": [
+        "Watching games",
+        "Over 20,000 km",
+        "Goods and ideas",
+        "By echolocation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Silk, spices, and new beliefs.\n\nThe Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+      "difficulty": 2,
+      "tags": [
+        "gk-silk-road"
+      ],
+      "imageId": "gk-silk-road-desert",
+      "id": "wow-ggk-silk-road-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'trade' mean?",
+      "options": [
+        "A cloth shade stretched overhead.",
+        "A strong metal used in building.",
+        "The buying and selling of goods.",
+        "A group of ants living together."
+      ],
+      "answerIndex": 2,
+      "explanation": "trade: The buying and selling of goods.\n\nThe Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+      "difficulty": 2,
+      "tags": [
+        "gk-silk-road"
+      ],
+      "imageId": "gk-silk-road-desert",
+      "id": "wow-ggk-silk-road-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'route' mean?",
+      "options": [
+        "To melt after being frozen.",
+        "A path used for travelling.",
+        "Strong and not easily hurt.",
+        "Making many copies of text."
+      ],
+      "answerIndex": 1,
+      "explanation": "route: A path used for travelling.\n\nThe Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+      "difficulty": 2,
+      "tags": [
+        "gk-silk-road"
+      ],
+      "imageId": "gk-silk-road-desert",
+      "id": "wow-ggk-silk-road-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about silk road is correct?",
+      "options": [
+        "A collision tore the ship open.",
+        "These were early forms of money.",
+        "It was a network, not one road.",
+        "Different emperors built parts."
+      ],
+      "answerIndex": 2,
+      "explanation": "It was a network, not one road.\n\nThe Silk Road was not one road but many routes linking China to Europe and the Middle East. Traders carried silk, spices and other goods over mountains and deserts for thousands of years. Ideas, religions and inventions travelled along these routes too.",
+      "difficulty": 2,
+      "tags": [
+        "gk-silk-road"
+      ],
+      "imageId": "gk-silk-road-desert",
+      "id": "wow-ggk-silk-road-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Were all Vikings raiders?",
+      "options": [
+        "Three",
+        "Barter",
+        "No",
+        "Greek"
+      ],
+      "answerIndex": 2,
+      "explanation": "Many were farmers and traders.\n\nThe Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+      "difficulty": 1,
+      "tags": [
+        "gk-viking"
+      ],
+      "imageId": "gk-viking-longship",
+      "id": "wow-ggk-viking-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Where did Vikings reach?",
+      "options": [
+        "With its feet",
+        "A bus boycott",
+        "North America",
+        "A grandmother"
+      ],
+      "answerIndex": 2,
+      "explanation": "Long before Columbus.\n\nThe Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+      "difficulty": 1,
+      "tags": [
+        "gk-viking"
+      ],
+      "imageId": "gk-viking-longship",
+      "id": "wow-ggk-viking-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'Scandinavia' mean?",
+      "options": [
+        "The northern part of Europe.",
+        "To swap goods without money.",
+        "The money used in a country.",
+        "A plant flavouring for food."
+      ],
+      "answerIndex": 0,
+      "explanation": "Scandinavia: The northern part of Europe.\n\nThe Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+      "difficulty": 1,
+      "tags": [
+        "gk-viking"
+      ],
+      "imageId": "gk-viking-longship",
+      "id": "wow-ggk-viking-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'longship' mean?",
+      "options": [
+        "An ancient Egyptian ruler.",
+        "The two holes of the nose.",
+        "Awake and active at night.",
+        "A long narrow Viking ship."
+      ],
+      "answerIndex": 3,
+      "explanation": "longship: A long narrow Viking ship.\n\nThe Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+      "difficulty": 1,
+      "tags": [
+        "gk-viking"
+      ],
+      "imageId": "gk-viking-longship",
+      "id": "wow-ggk-viking-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about viking is correct?",
+      "options": [
+        "Fossils form when remains become rock.",
+        "Many Vikings were farmers and traders.",
+        "They held animals and stage equipment.",
+        "Dolphins use clicks to see with sound."
+      ],
+      "answerIndex": 1,
+      "explanation": "Many Vikings were farmers and traders.\n\nThe Vikings came from Scandinavia over a thousand years ago. Although some raided villages, many were farmers, traders and skilled shipbuilders. Their longships were fast and shallow, so they could sail up rivers. Vikings even reached North America long before Columbus.",
+      "difficulty": 1,
+      "tags": [
+        "gk-viking"
+      ],
+      "imageId": "gk-viking-longship",
+      "id": "wow-ggk-viking-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Where did the Olympics begin?",
+      "options": [
+        "About once a week",
+        "In ancient Greece",
+        "To check for eggs",
+        "By finding things"
+      ],
+      "answerIndex": 1,
+      "explanation": "Almost 3,000 years ago.\n\nThe first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-olympics"
+      ],
+      "imageId": "gk-olympic-rings",
+      "id": "wow-ggk-olympics-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "When did the modern games start?",
+      "options": [
+        "Smelling",
+        "The male",
+        "Fungus",
+        "In 1896"
+      ],
+      "answerIndex": 3,
+      "explanation": "In Athens.\n\nThe first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-olympics"
+      ],
+      "imageId": "gk-olympic-rings",
+      "id": "wow-ggk-olympics-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'athlete' mean?",
+      "options": [
+        "A long time with little or no rain.",
+        "A huge reptile that lived long ago.",
+        "A warm skin flap that holds an egg.",
+        "A person who plays sport seriously."
+      ],
+      "answerIndex": 3,
+      "explanation": "athlete: A person who plays sport seriously.\n\nThe first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-olympics"
+      ],
+      "imageId": "gk-olympic-rings",
+      "id": "wow-ggk-olympics-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'festival' mean?",
+      "options": [
+        "Making no sound at all.",
+        "To work out or decide.",
+        "A special celebration.",
+        "To point at a target."
+      ],
+      "answerIndex": 2,
+      "explanation": "festival: A special celebration.\n\nThe first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-olympics"
+      ],
+      "imageId": "gk-olympic-rings",
+      "id": "wow-ggk-olympics-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about olympics is correct?",
+      "options": [
+        "The first games were thousands of years ago.",
+        "A blue whale can be as long as three buses.",
+        "Dolphins copy another's whistle to call them.",
+        "Octopus blood is blue because it uses copper."
+      ],
+      "answerIndex": 0,
+      "explanation": "The first games were thousands of years ago.\n\nThe first Olympic Games were held in Greece almost 3,000 years ago. They honoured the god Zeus and included running, wrestling and throwing. The modern Olympics began in 1896 and now bring athletes from around the world together every four years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-olympics"
+      ],
+      "imageId": "gk-olympic-rings",
+      "id": "wow-ggk-olympics-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long was Mandela in prison?",
+      "options": [
+        "It rolls",
+        "In China",
+        "The bark",
+        "27 years"
+      ],
+      "answerIndex": 3,
+      "explanation": "He never stopped believing in fairness.\n\nNelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+      "difficulty": 2,
+      "tags": [
+        "gk-nelson-mandela"
+      ],
+      "imageId": "gk-nelson-mandela",
+      "id": "wow-ggk-nelson-mandela-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What did he become?",
+      "options": [
+        "In China",
+        "It rolls",
+        "President",
+        "An iceberg"
+      ],
+      "answerIndex": 2,
+      "explanation": "Of South Africa.\n\nNelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+      "difficulty": 2,
+      "tags": [
+        "gk-nelson-mandela"
+      ],
+      "imageId": "gk-nelson-mandela",
+      "id": "wow-ggk-nelson-mandela-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'prison' mean?",
+      "options": [
+        "A place where people are kept as punishment.",
+        "Tiny shrimp-like creatures that whales eat.",
+        "A small boat used to escape a sinking ship.",
+        "Showing you disagree with something unfair."
+      ],
+      "answerIndex": 0,
+      "explanation": "prison: A place where people are kept as punishment.\n\nNelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+      "difficulty": 2,
+      "tags": [
+        "gk-nelson-mandela"
+      ],
+      "imageId": "gk-nelson-mandela",
+      "id": "wow-ggk-nelson-mandela-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'equality' mean?",
+      "options": [
+        "Ancient remains preserved in rock.",
+        "A cloth shade stretched overhead.",
+        "Being treated the same as others.",
+        "A strong metal used in building."
+      ],
+      "answerIndex": 2,
+      "explanation": "equality: Being treated the same as others.\n\nNelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+      "difficulty": 2,
+      "tags": [
+        "gk-nelson-mandela"
+      ],
+      "imageId": "gk-nelson-mandela",
+      "id": "wow-ggk-nelson-mandela-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nelson mandela is correct?",
+      "options": [
+        "He was imprisoned for that long.",
+        "These were early forms of money.",
+        "It comes back to life in spring.",
+        "They were copied slowly by hand."
+      ],
+      "answerIndex": 0,
+      "explanation": "He was imprisoned for that long.\n\nNelson Mandela fought against unfair laws in South Africa. He was put in prison for 27 years, but he never gave up. When he was freed, he helped bring peace and equal rights to his country and became its president. His birthday, 18 July, is now a day of good deeds.",
+      "difficulty": 2,
+      "tags": [
+        "gk-nelson-mandela"
+      ],
+      "imageId": "gk-nelson-mandela",
+      "id": "wow-ggk-nelson-mandela-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What did Rosa Parks refuse to do?",
+      "options": [
+        "Give up her bus seat",
+        "About 45 centimetres",
+        "On sledges and ramps",
+        "Remains turn to stone"
+      ],
+      "answerIndex": 0,
+      "explanation": "The rules were unfair.\n\nIn 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosa-parks"
+      ],
+      "imageId": "gk-historic-bus",
+      "id": "wow-ggk-rosa-parks-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What protest followed?",
+      "options": [
+        "With its feet",
+        "North America",
+        "A bus boycott",
+        "A grandmother"
+      ],
+      "answerIndex": 2,
+      "explanation": "People stopped riding the buses.\n\nIn 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosa-parks"
+      ],
+      "imageId": "gk-historic-bus",
+      "id": "wow-ggk-rosa-parks-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'boycott' mean?",
+      "options": [
+        "A large territory ruled by one leader.",
+        "Refusing to use something as a protest.",
+        "A picture symbol used in ancient Egypt.",
+        "A person who travels to discover places."
+      ],
+      "answerIndex": 1,
+      "explanation": "boycott: Refusing to use something as a protest.\n\nIn 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosa-parks"
+      ],
+      "imageId": "gk-historic-bus",
+      "id": "wow-ggk-rosa-parks-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'protest' mean?",
+      "options": [
+        "A small boat used to escape a sinking ship.",
+        "Something that is unique to one individual.",
+        "Showing you disagree with something unfair.",
+        "Tiny shrimp-like creatures that whales eat."
+      ],
+      "answerIndex": 2,
+      "explanation": "protest: Showing you disagree with something unfair.\n\nIn 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosa-parks"
+      ],
+      "imageId": "gk-historic-bus",
+      "id": "wow-ggk-rosa-parks-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rosa parks is correct?",
+      "options": [
+        "It was to last just 20 years.",
+        "Roots, bark, seeds and fruit.",
+        "She refused to move on a bus.",
+        "Learning reached more people."
+      ],
+      "answerIndex": 2,
+      "explanation": "She refused to move on a bus.\n\nIn 1955 in America, Rosa Parks refused to give up her seat on a bus to a white passenger, as the unjust rules demanded. Her brave act sparked a protest called the Montgomery Bus Boycott. It became an important step in the fight for equal rights.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rosa-parks"
+      ],
+      "imageId": "gk-historic-bus",
+      "id": "wow-ggk-rosa-parks-5"
     }
   ],
   "assets": [
@@ -22618,6 +24730,90 @@
       "id": "hist-b-first-phone-call",
       "full": "images/standardized/hist-b-first-phone-call.webp",
       "thumb": "images/standardized/hist-b-first-phone-call.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-dinosaur-fossil",
+      "full": "images/standardized/gk-dinosaur-fossil.webp",
+      "thumb": "images/standardized/gk-dinosaur-fossil.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-great-wall-of-china",
+      "full": "images/standardized/gk-great-wall-of-china.webp",
+      "thumb": "images/standardized/gk-great-wall-of-china.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-egyptian-pyramids",
+      "full": "images/standardized/gk-egyptian-pyramids.webp",
+      "thumb": "images/standardized/gk-egyptian-pyramids.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-roman-colosseum",
+      "full": "images/standardized/gk-roman-colosseum.webp",
+      "thumb": "images/standardized/gk-roman-colosseum.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-eiffel-tower",
+      "full": "images/standardized/gk-eiffel-tower.webp",
+      "thumb": "images/standardized/gk-eiffel-tower.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-titanic-ship",
+      "full": "images/standardized/gk-titanic-ship.webp",
+      "thumb": "images/standardized/gk-titanic-ship.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-rosetta-stone",
+      "full": "images/standardized/gk-rosetta-stone.webp",
+      "thumb": "images/standardized/gk-rosetta-stone.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-silk-road-desert",
+      "full": "images/standardized/gk-silk-road-desert.webp",
+      "thumb": "images/standardized/gk-silk-road-desert.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-viking-longship",
+      "full": "images/standardized/gk-viking-longship.webp",
+      "thumb": "images/standardized/gk-viking-longship.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-olympic-rings",
+      "full": "images/standardized/gk-olympic-rings.webp",
+      "thumb": "images/standardized/gk-olympic-rings.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-nelson-mandela",
+      "full": "images/standardized/gk-nelson-mandela.webp",
+      "thumb": "images/standardized/gk-nelson-mandela.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-historic-bus",
+      "full": "images/standardized/gk-historic-bus.webp",
+      "thumb": "images/standardized/gk-historic-bus.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -23718,6 +25914,114 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Marble_Statue_(28418117631).jpg",
       "attributionRequired": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gk-dinosaur-fossil": {
+      "title": "Dinosaur Fossil Population Graph Mesozoic",
+      "creator": "Aec1383",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_Fossil_Population_Graph_Mesozoic.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-great-wall-of-china": {
+      "title": "20090529 Great Wall 8125",
+      "creator": "Jakub Hałun",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8125.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-egyptian-pyramids": {
+      "title": "A Sketch of the Great Pyramids by William Simpson",
+      "creator": "William Simpson",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Sketch_of_the_Great_Pyramids_by_William_Simpson.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-roman-colosseum": {
+      "title": "Arnsberg, Neheim, Unfinished model of the Colosseum -- 2013 -- 4127",
+      "creator": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsberg,_Neheim,_Unfinished_model_of_the_Colosseum_--_2013_--_4127.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-eiffel-tower": {
+      "title": "Contorno da Torre Eiffel com o Dirigível Nº6 - 1-13651-0000-0000, Acervo do Museu Paulista da USP",
+      "creator": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contorno_da_Torre_Eiffel_com_o_Dirig%C3%ADvel_N%C2%BA6_-_1-13651-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-titanic-ship": {
+      "title": "First Class Titanic Menu, April 10, 1912",
+      "creator": "Henry Aldridge &amp; Son in Devizes, Wilts.",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Class_Titanic_Menu,_April_10,_1912.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-rosetta-stone": {
+      "title": "3D Rendering of the Rosetta Stone",
+      "creator": "Abarmpoutis",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:3D_Rendering_of_the_Rosetta_Stone.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-silk-road-desert": {
+      "title": "20160507 China 6060 Jiayuguan sRGB (29881741122)",
+      "creator": "Dan Lundberg",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160507_China_6060_Jiayuguan_sRGB_(29881741122).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-viking-longship": {
+      "title": "Gamla stan Viking longship 2004 P1000150",
+      "creator": "BeckenhamBear",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gamla_stan_Viking_longship_2004_P1000150.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-olympic-rings": {
+      "title": "Europa-Rundwanderweg Dobel - Griechenland 02",
+      "creator": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa-Rundwanderweg_Dobel_-_Griechenland_02.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-nelson-mandela": {
+      "title": "Funchal (Madeira, Portugal), Memorial a Nelson Mandela -- 2025 -- 1146",
+      "creator": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Memorial_a_Nelson_Mandela_--_2025_--_1146.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-historic-bus": {
+      "title": "A historic bus shelter on the A367 - geograph.org.uk - 6071208",
+      "creator": "Neil Owen",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_historic_bus_shelter_on_the_A367_-_geograph.org.uk_-_6071208.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     }
   }
 }

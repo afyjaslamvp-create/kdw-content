@@ -1,6 +1,6 @@
 {
   "packId": "wow-world",
-  "packVersion": "1.1.1",
+  "packVersion": "1.2.1",
   "schemaVersion": 1,
   "title": "Wow Around the World",
   "description": "Amazing facts about countries, cultures and records.",
@@ -18132,6 +18132,1210 @@
       "difficulty": 1,
       "learningObjectives": [],
       "relatedIds": []
+    },
+    {
+      "id": "gk-continents-seven",
+      "title": "Earth Has Seven Continents",
+      "summary": "The Earth's land is split into seven big continents.",
+      "grade1": {
+        "body": "The Earth's land is split into seven big continents.",
+        "keyWords": [
+          "continent",
+          "population"
+        ]
+      },
+      "grade2": {
+        "body": "The Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+        "keyWords": [
+          "continent",
+          "population"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-continents-seven-explanation",
+          "title": "How earth has seven continents works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth."
+          ]
+        },
+        {
+          "id": "gk-continents-seven-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Seven continents",
+              "text": "There are seven large land areas.",
+              "imageId": "gk-world-map"
+            },
+            {
+              "title": "Asia is biggest",
+              "text": "Asia is the largest continent."
+            },
+            {
+              "title": "Australia is both",
+              "text": "Australia is a country and a continent."
+            }
+          ]
+        },
+        {
+          "id": "gk-continents-seven-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "continent",
+              "definition": "One of Earth's seven huge land areas."
+            },
+            {
+              "term": "population",
+              "definition": "The number of people living somewhere."
+            }
+          ]
+        },
+        {
+          "id": "gk-continents-seven-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-continents-seven-1"
+        }
+      ],
+      "imageIds": [
+        "gk-world-map"
+      ],
+      "keywords": [
+        "continents",
+        "world",
+        "geography"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-nile-long",
+      "title": "The Nile Is a Very Long River",
+      "summary": "The Nile is one of the longest rivers in the world.",
+      "grade1": {
+        "body": "The Nile is one of the longest rivers in the world.",
+        "keyWords": [
+          "floodplain",
+          "soil"
+        ]
+      },
+      "grade2": {
+        "body": "The Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+        "keyWords": [
+          "floodplain",
+          "soil"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-nile-long-explanation",
+          "title": "How the nile is a very long river works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming."
+          ]
+        },
+        {
+          "id": "gk-nile-long-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "6,650 km",
+              "text": "The Nile is thousands of kilometres long.",
+              "imageId": "gk-nile-river"
+            },
+            {
+              "title": "Flows north",
+              "text": "It runs north to the Mediterranean."
+            },
+            {
+              "title": "Ancient Egypt",
+              "text": "Farming grew beside the Nile."
+            }
+          ]
+        },
+        {
+          "id": "gk-nile-long-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "floodplain",
+              "definition": "Flat land beside a river that floods."
+            },
+            {
+              "term": "soil",
+              "definition": "The top layer of earth where plants grow."
+            }
+          ]
+        },
+        {
+          "id": "gk-nile-long-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-nile-long-1"
+        }
+      ],
+      "imageIds": [
+        "gk-nile-river"
+      ],
+      "keywords": [
+        "river",
+        "Nile",
+        "Africa"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-lake-big",
+      "title": "The Caspian Sea Is the Biggest Lake",
+      "summary": "The Caspian Sea is the world's largest lake.",
+      "grade1": {
+        "body": "The Caspian Sea is the world's largest lake.",
+        "keyWords": [
+          "sturgeon",
+          "caviar"
+        ]
+      },
+      "grade2": {
+        "body": "The Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+        "keyWords": [
+          "sturgeon",
+          "caviar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-lake-big-explanation",
+          "title": "How the caspian sea is the biggest lake works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar."
+          ]
+        },
+        {
+          "id": "gk-lake-big-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Actually a lake",
+              "text": "The Caspian is surrounded by land.",
+              "imageId": "gk-caspian-sea"
+            },
+            {
+              "title": "Huge",
+              "text": "It holds more water than all Great Lakes combined."
+            },
+            {
+              "title": "Salty",
+              "text": "Its water is salty like the sea."
+            }
+          ]
+        },
+        {
+          "id": "gk-lake-big-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sturgeon",
+              "definition": "A large fish with bony plates."
+            },
+            {
+              "term": "caviar",
+              "definition": "The eggs of a sturgeon, eaten as a delicacy."
+            }
+          ]
+        },
+        {
+          "id": "gk-lake-big-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-lake-big-4"
+        }
+      ],
+      "imageIds": [
+        "gk-caspian-sea"
+      ],
+      "keywords": [
+        "lake",
+        "Caspian",
+        "water"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-flags-colours",
+      "title": "Flags Have Meanings",
+      "summary": "The colours and shapes on a flag often tell a story.",
+      "grade1": {
+        "body": "The colours and shapes on a flag often tell a story.",
+        "keyWords": [
+          "symbol",
+          "embassy"
+        ]
+      },
+      "grade2": {
+        "body": "A flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+        "keyWords": [
+          "symbol",
+          "embassy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-flags-colours-explanation",
+          "title": "How flags have meanings works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events."
+          ]
+        },
+        {
+          "id": "gk-flags-colours-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Symbols",
+              "text": "Flag designs stand for things.",
+              "imageId": "gk-colourful-flags"
+            },
+            {
+              "title": "Nepal is unique",
+              "text": "Its flag is two triangles, not a rectangle."
+            },
+            {
+              "title": "Flown worldwide",
+              "text": "Flags represent countries at events."
+            }
+          ]
+        },
+        {
+          "id": "gk-flags-colours-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "symbol",
+              "definition": "A picture that stands for something."
+            },
+            {
+              "term": "embassy",
+              "definition": "A country's office in another land."
+            }
+          ]
+        },
+        {
+          "id": "gk-flags-colours-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-flags-colours-1"
+        }
+      ],
+      "imageIds": [
+        "gk-colourful-flags"
+      ],
+      "keywords": [
+        "flags",
+        "countries",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-capitals",
+      "title": "Every Country Has a Capital",
+      "summary": "A capital city is where a country's government meets.",
+      "grade1": {
+        "body": "A capital city is where a country's government meets.",
+        "keyWords": [
+          "capital",
+          "government"
+        ]
+      },
+      "grade2": {
+        "body": "A capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+        "keyWords": [
+          "capital",
+          "government"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-capitals-explanation",
+          "title": "How every country has a capital works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government."
+          ]
+        },
+        {
+          "id": "gk-capitals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Seat of government",
+              "text": "Leaders work in the capital.",
+              "imageId": "gk-parliament-building"
+            },
+            {
+              "title": "Australia's is Canberra",
+              "text": "Not Sydney or Melbourne."
+            },
+            {
+              "title": "South Africa has three",
+              "text": "It has three capitals."
+            }
+          ]
+        },
+        {
+          "id": "gk-capitals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "capital",
+              "definition": "The main city of a country."
+            },
+            {
+              "term": "government",
+              "definition": "The group that runs a country."
+            }
+          ]
+        },
+        {
+          "id": "gk-capitals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-capitals-1"
+        }
+      ],
+      "imageIds": [
+        "gk-parliament-building"
+      ],
+      "keywords": [
+        "capital",
+        "cities",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-languages-most",
+      "title": "Many Languages Are Spoken",
+      "summary": "There are about 7,000 languages in the world.",
+      "grade1": {
+        "body": "There are about 7,000 languages in the world.",
+        "keyWords": [
+          "native speaker",
+          "endangered"
+        ]
+      },
+      "grade2": {
+        "body": "Experts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+        "keyWords": [
+          "native speaker",
+          "endangered"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-languages-most-explanation",
+          "title": "How many languages are spoken works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Experts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them."
+          ]
+        },
+        {
+          "id": "gk-languages-most-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "About 7,000",
+              "text": "That is roughly how many languages exist.",
+              "imageId": "gk-books-of-many-languages"
+            },
+            {
+              "title": "Mandarin is biggest",
+              "text": "It has the most native speakers."
+            },
+            {
+              "title": "Some are endangered",
+              "text": "A few have very few speakers left."
+            }
+          ]
+        },
+        {
+          "id": "gk-languages-most-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "native speaker",
+              "definition": "Someone who grew up speaking a language."
+            },
+            {
+              "term": "endangered",
+              "definition": "At risk of disappearing."
+            }
+          ]
+        },
+        {
+          "id": "gk-languages-most-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-languages-most-1"
+        }
+      ],
+      "imageIds": [
+        "gk-books-of-many-languages"
+      ],
+      "keywords": [
+        "languages",
+        "world",
+        "cultures"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-passport",
+      "title": "A Passport Lets You Travel",
+      "summary": "A passport is an official travel document.",
+      "grade1": {
+        "body": "A passport is an official travel document.",
+        "keyWords": [
+          "passport",
+          "identity"
+        ]
+      },
+      "grade2": {
+        "body": "A passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+        "keyWords": [
+          "passport",
+          "identity"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-passport-explanation",
+          "title": "How a passport lets you travel works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes."
+          ]
+        },
+        {
+          "id": "gk-passport-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Proves identity",
+              "text": "It shows who you are.",
+              "imageId": "gk-passport"
+            },
+            {
+              "title": "Needed abroad",
+              "text": "Most countries require it for entry."
+            },
+            {
+              "title": "Stamped on arrival",
+              "text": "Officials record your visit."
+            }
+          ]
+        },
+        {
+          "id": "gk-passport-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "passport",
+              "definition": "An official document for international travel."
+            },
+            {
+              "term": "identity",
+              "definition": "Who a person is."
+            }
+          ]
+        },
+        {
+          "id": "gk-passport-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-passport-1"
+        }
+      ],
+      "imageIds": [
+        "gk-passport"
+      ],
+      "keywords": [
+        "passport",
+        "travel",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-news-paper",
+      "title": "Newspapers Tell the News",
+      "summary": "Newspapers report what is happening in the world.",
+      "grade1": {
+        "body": "Newspapers report what is happening in the world.",
+        "keyWords": [
+          "journalist",
+          "source"
+        ]
+      },
+      "grade2": {
+        "body": "A newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+        "keyWords": [
+          "journalist",
+          "source"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-news-paper-explanation",
+          "title": "How newspapers tell the news works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years."
+          ]
+        },
+        {
+          "id": "gk-news-paper-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Reports events",
+              "text": "Newspapers tell you what happened.",
+              "imageId": "gk-newspapers"
+            },
+            {
+              "title": "Journalists check",
+              "text": "They gather and verify facts."
+            },
+            {
+              "title": "Many sections",
+              "text": "News, sport, weather and more."
+            }
+          ]
+        },
+        {
+          "id": "gk-news-paper-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "journalist",
+              "definition": "A person who reports the news."
+            },
+            {
+              "term": "source",
+              "definition": "Where information comes from."
+            }
+          ]
+        },
+        {
+          "id": "gk-news-paper-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-news-paper-1"
+        }
+      ],
+      "imageIds": [
+        "gk-newspapers"
+      ],
+      "keywords": [
+        "newspaper",
+        "news",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-postcards",
+      "title": "Postcards Travel by Post",
+      "summary": "A postcard is a quick way to send a message.",
+      "grade1": {
+        "body": "A postcard is a quick way to send a message.",
+        "keyWords": [
+          "postage",
+          "stamp"
+        ]
+      },
+      "grade2": {
+        "body": "A postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+        "keyWords": [
+          "postage",
+          "stamp"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-postcards-explanation",
+          "title": "How postcards travel by post works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday."
+          ]
+        },
+        {
+          "id": "gk-postcards-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Picture on one side",
+              "text": "The other side holds your message.",
+              "imageId": "gk-postcards"
+            },
+            {
+              "title": "Needs a stamp",
+              "text": "A stamp pays for postage."
+            },
+            {
+              "title": "Holiday favourite",
+              "text": "People send them when travelling."
+            }
+          ]
+        },
+        {
+          "id": "gk-postcards-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "postage",
+              "definition": "The cost of sending a letter."
+            },
+            {
+              "term": "stamp",
+              "definition": "A small sticker showing postage paid."
+            }
+          ]
+        },
+        {
+          "id": "gk-postcards-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-postcards-1"
+        }
+      ],
+      "imageIds": [
+        "gk-postcards"
+      ],
+      "keywords": [
+        "postcard",
+        "mail",
+        "travel"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-time-zones",
+      "title": "The World Has Time Zones",
+      "summary": "Different places have different local times.",
+      "grade1": {
+        "body": "Different places have different local times.",
+        "keyWords": [
+          "time zone",
+          "standard"
+        ]
+      },
+      "grade2": {
+        "body": "The Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+        "keyWords": [
+          "time zone",
+          "standard"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-time-zones-explanation",
+          "title": "How the world has time zones works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard."
+          ]
+        },
+        {
+          "id": "gk-time-zones-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sun rises at different times",
+              "text": "That is why zones exist.",
+              "imageId": "gk-world-clock"
+            },
+            {
+              "title": "Noon varies",
+              "text": "It can be midnight elsewhere."
+            },
+            {
+              "title": "Railways standardised",
+              "text": "Trains needed matching timetables."
+            }
+          ]
+        },
+        {
+          "id": "gk-time-zones-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "time zone",
+              "definition": "A region sharing the same local time."
+            },
+            {
+              "term": "standard",
+              "definition": "A usual rule or measure."
+            }
+          ]
+        },
+        {
+          "id": "gk-time-zones-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-time-zones-4"
+        }
+      ],
+      "imageIds": [
+        "gk-world-clock"
+      ],
+      "keywords": [
+        "time zones",
+        "world",
+        "geography"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-antarctica",
+      "title": "Antarctica Is a Frozen Continent",
+      "summary": "Antarctica is the coldest place on Earth.",
+      "grade1": {
+        "body": "Antarctica is the coldest place on Earth.",
+        "keyWords": [
+          "continent",
+          "research"
+        ]
+      },
+      "grade2": {
+        "body": "Antarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+        "keyWords": [
+          "continent",
+          "research"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-antarctica-explanation",
+          "title": "How antarctica is a frozen continent works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Antarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts."
+          ]
+        },
+        {
+          "id": "gk-antarctica-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Coldest continent",
+              "text": "Antarctica is frozen and very windy.",
+              "imageId": "gk-antarctica-penguins"
+            },
+            {
+              "title": "No permanent people",
+              "text": "Only visiting scientists live there."
+            },
+            {
+              "title": "Penguins live there",
+              "text": "Coasts host penguins and seals."
+            }
+          ]
+        },
+        {
+          "id": "gk-antarctica-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "continent",
+              "definition": "One of Earth's huge land areas."
+            },
+            {
+              "term": "research",
+              "definition": "Careful study to find out facts."
+            }
+          ]
+        },
+        {
+          "id": "gk-antarctica-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-antarctica-1"
+        }
+      ],
+      "imageIds": [
+        "gk-antarctica-penguins"
+      ],
+      "keywords": [
+        "Antarctica",
+        "ice",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-continents-africa",
+      "title": "Africa Is Huge and Varied",
+      "summary": "Africa is the second largest continent.",
+      "grade1": {
+        "body": "Africa is the second largest continent.",
+        "keyWords": [
+          "savanna",
+          "equator"
+        ]
+      },
+      "grade2": {
+        "body": "Africa is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+        "keyWords": [
+          "savanna",
+          "equator"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-continents-africa-explanation",
+          "title": "How africa is huge and varied works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Africa is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages."
+          ]
+        },
+        {
+          "id": "gk-continents-africa-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Second largest",
+              "text": "Only Asia is bigger.",
+              "imageId": "gk-african-savanna"
+            },
+            {
+              "title": "Many landscapes",
+              "text": "Deserts, forests, mountains and savannas."
+            },
+            {
+              "title": "Over 50 countries",
+              "text": "With more than a billion people."
+            }
+          ]
+        },
+        {
+          "id": "gk-continents-africa-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "savanna",
+              "definition": "A grassy plain with scattered trees."
+            },
+            {
+              "term": "equator",
+              "definition": "The imaginary line around Earth's middle."
+            }
+          ]
+        },
+        {
+          "id": "gk-continents-africa-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-continents-africa-1"
+        }
+      ],
+      "imageIds": [
+        "gk-african-savanna"
+      ],
+      "keywords": [
+        "Africa",
+        "continent",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-asia-big",
+      "title": "Asia Is the Largest Continent",
+      "summary": "Asia covers more land than any other continent.",
+      "grade1": {
+        "body": "Asia covers more land than any other continent.",
+        "keyWords": [
+          "Himalayas",
+          "Gobi"
+        ]
+      },
+      "grade2": {
+        "body": "Asia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+        "keyWords": [
+          "Himalayas",
+          "Gobi"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-asia-big-explanation",
+          "title": "How asia is the largest continent works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Asia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia."
+          ]
+        },
+        {
+          "id": "gk-asia-big-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Largest continent",
+              "text": "Asia covers the most land.",
+              "imageId": "gk-asia-landscape"
+            },
+            {
+              "title": "High mountains",
+              "text": "The Himalayas are in Asia."
+            },
+            {
+              "title": "Most people",
+              "text": "Over half the world lives there."
+            }
+          ]
+        },
+        {
+          "id": "gk-asia-big-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Himalayas",
+              "definition": "The highest mountain range on Earth."
+            },
+            {
+              "term": "Gobi",
+              "definition": "A large desert in Asia."
+            }
+          ]
+        },
+        {
+          "id": "gk-asia-big-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-asia-big-1"
+        }
+      ],
+      "imageIds": [
+        "gk-asia-landscape"
+      ],
+      "keywords": [
+        "Asia",
+        "continent",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-europe",
+      "title": "Europe Is a Small Continent",
+      "summary": "Europe is small but has many countries.",
+      "grade1": {
+        "body": "Europe is small but has many countries.",
+        "keyWords": [
+          "currency",
+          "Alps"
+        ]
+      },
+      "grade2": {
+        "body": "Europe is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+        "keyWords": [
+          "currency",
+          "Alps"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-europe-explanation",
+          "title": "How europe is a small continent works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Europe is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union."
+          ]
+        },
+        {
+          "id": "gk-europe-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Small continent",
+              "text": "Only Australia is smaller.",
+              "imageId": "gk-european-city"
+            },
+            {
+              "title": "Many countries",
+              "text": "Dozens fit into a small area."
+            },
+            {
+              "title": "Shared currency",
+              "text": "Many countries use the euro."
+            }
+          ]
+        },
+        {
+          "id": "gk-europe-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "currency",
+              "definition": "The money used in a country."
+            },
+            {
+              "term": "Alps",
+              "definition": "A mountain range in Europe."
+            }
+          ]
+        },
+        {
+          "id": "gk-europe-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-europe-1"
+        }
+      ],
+      "imageIds": [
+        "gk-european-city"
+      ],
+      "keywords": [
+        "Europe",
+        "continent",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -33312,6 +34516,1266 @@
         "world-c-handbells"
       ],
       "imageId": "world-c-handbells"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How many continents are there in total?",
+      "options": [
+        "Nepal",
+        "Asia",
+        "Three",
+        "Seven"
+      ],
+      "answerIndex": 3,
+      "explanation": "Africa, Antarctica, Asia, Australia, Europe and the Americas.\n\nThe Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-seven"
+      ],
+      "imageId": "gk-world-map",
+      "id": "wow-ggk-continents-seven-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which continent is the largest?",
+      "options": [
+        "Asia",
+        "Three",
+        "Nepal",
+        "Fat"
+      ],
+      "answerIndex": 0,
+      "explanation": "Asia is home to more than half the world's people.\n\nThe Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-seven"
+      ],
+      "imageId": "gk-world-map",
+      "id": "wow-ggk-continents-seven-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'continent' mean?",
+      "options": [
+        "A region sharing the same local time.",
+        "One of Earth's seven huge land areas.",
+        "Colours that help an animal blend in.",
+        "A part that senses things like taste."
+      ],
+      "answerIndex": 1,
+      "explanation": "continent: One of Earth's seven huge land areas.\n\nThe Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-seven"
+      ],
+      "imageId": "gk-world-map",
+      "id": "wow-ggk-continents-seven-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'population' mean?",
+      "options": [
+        "Colours that help an animal blend in.",
+        "The number of people living somewhere.",
+        "The power to do things and stay alive.",
+        "A region sharing the same local time."
+      ],
+      "answerIndex": 1,
+      "explanation": "population: The number of people living somewhere.\n\nThe Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-seven"
+      ],
+      "imageId": "gk-world-map",
+      "id": "wow-ggk-continents-seven-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about continents seven is correct?",
+      "options": [
+        "A wood frog can freeze in winter.",
+        "A brood pouch keeps the egg cosy.",
+        "There are seven large land areas.",
+        "Jellyfish have no brain or heart."
+      ],
+      "answerIndex": 2,
+      "explanation": "There are seven large land areas.\n\nThe Earth's land is divided into seven large areas called continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Australia is both a country and a continent. Asia is the biggest continent and holds more than half of all the people on Earth.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-seven"
+      ],
+      "imageId": "gk-world-map",
+      "id": "wow-ggk-continents-seven-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "About how long is the Nile?",
+      "options": [
+        "No, only seconds",
+        "About two months",
+        "6,650 kilometres",
+        "In a belly pouch"
+      ],
+      "answerIndex": 2,
+      "explanation": "It is one of the world's longest rivers.\n\nThe Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+      "difficulty": 1,
+      "tags": [
+        "gk-nile-long"
+      ],
+      "imageId": "gk-nile-river",
+      "id": "wow-ggk-nile-long-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why did ancient Egypt grow by the Nile?",
+      "options": [
+        "To measure gaps",
+        "Rich flood soil",
+        "In North Africa",
+        "By echolocation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Floods made the soil good for farming.\n\nThe Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+      "difficulty": 1,
+      "tags": [
+        "gk-nile-long"
+      ],
+      "imageId": "gk-nile-river",
+      "id": "wow-ggk-nile-long-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'floodplain' mean?",
+      "options": [
+        "Colours that help an animal blend in.",
+        "Flat land beside a river that floods.",
+        "A part that senses things like taste.",
+        "A tiny sign that something was there."
+      ],
+      "answerIndex": 1,
+      "explanation": "floodplain: Flat land beside a river that floods.\n\nThe Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+      "difficulty": 1,
+      "tags": [
+        "gk-nile-long"
+      ],
+      "imageId": "gk-nile-river",
+      "id": "wow-ggk-nile-long-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'soil' mean?",
+      "options": [
+        "A large group of insects living together.",
+        "The imaginary line around Earth's middle.",
+        "The very cold land around the South Pole.",
+        "The top layer of earth where plants grow."
+      ],
+      "answerIndex": 3,
+      "explanation": "soil: The top layer of earth where plants grow.\n\nThe Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+      "difficulty": 1,
+      "tags": [
+        "gk-nile-long"
+      ],
+      "imageId": "gk-nile-river",
+      "id": "wow-ggk-nile-long-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nile long is correct?",
+      "options": [
+        "Large nostrils help it take in extra air.",
+        "The dark colour protects it from the sun.",
+        "Deserts, forests, mountains and savannas.",
+        "The Nile is thousands of kilometres long."
+      ],
+      "answerIndex": 3,
+      "explanation": "The Nile is thousands of kilometres long.\n\nThe Nile in Africa is about 6,650 kilometres long, one of the longest rivers on Earth. It flows north through many countries before reaching the Mediterranean Sea. Long ago, ancient Egypt grew beside the Nile because its floodwaters made the soil rich for farming.",
+      "difficulty": 1,
+      "tags": [
+        "gk-nile-long"
+      ],
+      "imageId": "gk-nile-river",
+      "id": "wow-ggk-nile-long-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Is the Caspian Sea really a sea?",
+      "options": [
+        "It is less dense",
+        "Tiny water drops",
+        "No, it is a lake",
+        "About two months"
+      ],
+      "answerIndex": 2,
+      "explanation": "It is surrounded by land.\n\nThe Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+      "difficulty": 2,
+      "tags": [
+        "gk-lake-big"
+      ],
+      "imageId": "gk-caspian-sea",
+      "id": "wow-ggk-lake-big-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What fish lives in the Caspian?",
+      "options": [
+        "It floats",
+        "Sturgeon",
+        "Smelling",
+        "The male"
+      ],
+      "answerIndex": 1,
+      "explanation": "Its eggs are known as caviar.\n\nThe Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+      "difficulty": 2,
+      "tags": [
+        "gk-lake-big"
+      ],
+      "imageId": "gk-caspian-sea",
+      "id": "wow-ggk-lake-big-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'sturgeon' mean?",
+      "options": [
+        "Not smooth; a little scratchy.",
+        "To become shorter through use.",
+        "A natural solid found in rocks.",
+        "A large fish with bony plates."
+      ],
+      "answerIndex": 3,
+      "explanation": "sturgeon: A large fish with bony plates.\n\nThe Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+      "difficulty": 2,
+      "tags": [
+        "gk-lake-big"
+      ],
+      "imageId": "gk-caspian-sea",
+      "id": "wow-ggk-lake-big-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'caviar' mean?",
+      "options": [
+        "The eggs of a sturgeon, eaten as a delicacy.",
+        "Finding objects by bouncing sound off them.",
+        "Tiny shrimp-like creatures that whales eat.",
+        "Something that is unique to one individual."
+      ],
+      "answerIndex": 0,
+      "explanation": "caviar: The eggs of a sturgeon, eaten as a delicacy.\n\nThe Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+      "difficulty": 2,
+      "tags": [
+        "gk-lake-big"
+      ],
+      "imageId": "gk-caspian-sea",
+      "id": "wow-ggk-lake-big-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about lake big is correct?",
+      "options": [
+        "Heating melts ice and boils water.",
+        "The Caspian is surrounded by land.",
+        "Bees dance to share where food is.",
+        "They drop nuts so cars crack them."
+      ],
+      "answerIndex": 1,
+      "explanation": "The Caspian is surrounded by land.\n\nThe Caspian Sea is called a sea, but it is actually the world's largest lake because it is completely surrounded by land. It holds more water than all the Great Lakes together. Its water is salty, and it is home to the sturgeon fish, whose eggs are the luxury food caviar.",
+      "difficulty": 2,
+      "tags": [
+        "gk-lake-big"
+      ],
+      "imageId": "gk-caspian-sea",
+      "id": "wow-ggk-lake-big-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does a flag represent?",
+      "options": [
+        "Canberra",
+        "No, small",
+        "A country",
+        "In cities"
+      ],
+      "answerIndex": 2,
+      "explanation": "Its design can have special meanings.\n\nA flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+      "difficulty": 1,
+      "tags": [
+        "gk-flags-colours"
+      ],
+      "imageId": "gk-colourful-flags",
+      "id": "wow-ggk-flags-colours-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which country has a triangular flag?",
+      "options": [
+        "Seven",
+        "Asia",
+        "Three",
+        "Nepal"
+      ],
+      "answerIndex": 3,
+      "explanation": "Its flag is two triangles.\n\nA flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+      "difficulty": 1,
+      "tags": [
+        "gk-flags-colours"
+      ],
+      "imageId": "gk-colourful-flags",
+      "id": "wow-ggk-flags-colours-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'symbol' mean?",
+      "options": [
+        "The highest mountain range on Earth.",
+        "A grassy plain with scattered trees.",
+        "A picture that stands for something.",
+        "Something used to make a job easier."
+      ],
+      "answerIndex": 2,
+      "explanation": "symbol: A picture that stands for something.\n\nA flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+      "difficulty": 1,
+      "tags": [
+        "gk-flags-colours"
+      ],
+      "imageId": "gk-colourful-flags",
+      "id": "wow-ggk-flags-colours-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'embassy' mean?",
+      "options": [
+        "A long time with little or no rain.",
+        "A huge reptile that lived long ago.",
+        "A warm skin flap that holds an egg.",
+        "A country's office in another land."
+      ],
+      "answerIndex": 3,
+      "explanation": "embassy: A country's office in another land.\n\nA flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+      "difficulty": 1,
+      "tags": [
+        "gk-flags-colours"
+      ],
+      "imageId": "gk-colourful-flags",
+      "id": "wow-ggk-flags-colours-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about flags colours is correct?",
+      "options": [
+        "News, sport, weather and more.",
+        "The hump does not store water.",
+        "Flag designs stand for things.",
+        "Asia is the largest continent."
+      ],
+      "answerIndex": 2,
+      "explanation": "Flag designs stand for things.\n\nA flag is a symbol for a country. Its colours and shapes can stand for things like peace, courage or the land. The flag of Nepal is not a rectangle, it is two stacked triangles, the only national flag of its shape. Flags are flown at embassies and sports events.",
+      "difficulty": 1,
+      "tags": [
+        "gk-flags-colours"
+      ],
+      "imageId": "gk-colourful-flags",
+      "id": "wow-ggk-flags-colours-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is a capital city?",
+      "options": [
+        "To protect it from the sun",
+        "Where the government works",
+        "To travel between countries",
+        "Energy when food is scarce"
+      ],
+      "answerIndex": 1,
+      "explanation": "Laws are made there.\n\nA capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+      "difficulty": 1,
+      "tags": [
+        "gk-capitals"
+      ],
+      "imageId": "gk-parliament-building",
+      "id": "wow-ggk-capitals-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is Australia's capital?",
+      "options": [
+        "Railways",
+        "The euro",
+        "The male",
+        "Canberra"
+      ],
+      "answerIndex": 3,
+      "explanation": "Not Sydney or Melbourne.\n\nA capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+      "difficulty": 1,
+      "tags": [
+        "gk-capitals"
+      ],
+      "imageId": "gk-parliament-building",
+      "id": "wow-ggk-capitals-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'capital' mean?",
+      "options": [
+        "To melt after being frozen.",
+        "The main city of a country.",
+        "Strong and not easily hurt.",
+        "A mountain range in Europe."
+      ],
+      "answerIndex": 1,
+      "explanation": "capital: The main city of a country.\n\nA capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+      "difficulty": 1,
+      "tags": [
+        "gk-capitals"
+      ],
+      "imageId": "gk-parliament-building",
+      "id": "wow-ggk-capitals-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'government' mean?",
+      "options": [
+        "Where information comes from.",
+        "One of Earth's huge land areas.",
+        "The group that runs a country.",
+        "A person who reports the news."
+      ],
+      "answerIndex": 2,
+      "explanation": "government: The group that runs a country.\n\nA capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+      "difficulty": 1,
+      "tags": [
+        "gk-capitals"
+      ],
+      "imageId": "gk-parliament-building",
+      "id": "wow-ggk-capitals-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about capitals is correct?",
+      "options": [
+        "They gather and verify facts.",
+        "Officials record your visit.",
+        "Many countries use the euro.",
+        "Leaders work in the capital."
+      ],
+      "answerIndex": 3,
+      "explanation": "Leaders work in the capital.\n\nA capital city is the place where a country's leaders work and make laws. The capital of Australia is Canberra, not Sydney or Melbourne as many people guess. Some countries have more than one capital; South Africa has three, for different parts of government.",
+      "difficulty": 1,
+      "tags": [
+        "gk-capitals"
+      ],
+      "imageId": "gk-parliament-building",
+      "id": "wow-ggk-capitals-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How many languages are spoken in the world?",
+      "options": [
+        "Tiny krill",
+        "Journalists",
+        "The father",
+        "About 7,000"
+      ],
+      "answerIndex": 3,
+      "explanation": "That is a rough estimate.\n\nExperts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+      "difficulty": 1,
+      "tags": [
+        "gk-languages-most"
+      ],
+      "imageId": "gk-books-of-many-languages",
+      "id": "wow-ggk-languages-most-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which has the most native speakers?",
+      "options": [
+        "About two months",
+        "Reports the news",
+        "Mandarin Chinese",
+        "No, only seconds"
+      ],
+      "answerIndex": 2,
+      "explanation": "Then Spanish and English.\n\nExperts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+      "difficulty": 1,
+      "tags": [
+        "gk-languages-most"
+      ],
+      "imageId": "gk-books-of-many-languages",
+      "id": "wow-ggk-languages-most-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'native speaker' mean?",
+      "options": [
+        "A moving belt that carries things along.",
+        "The very cold land around the South Pole.",
+        "The imaginary line around Earth's middle.",
+        "Someone who grew up speaking a language."
+      ],
+      "answerIndex": 3,
+      "explanation": "native speaker: Someone who grew up speaking a language.\n\nExperts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+      "difficulty": 1,
+      "tags": [
+        "gk-languages-most"
+      ],
+      "imageId": "gk-books-of-many-languages",
+      "id": "wow-ggk-languages-most-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'endangered' mean?",
+      "options": [
+        "Very old, from long ago.",
+        "At risk of disappearing.",
+        "A large desert in Asia.",
+        "A usual rule or measure."
+      ],
+      "answerIndex": 1,
+      "explanation": "endangered: At risk of disappearing.\n\nExperts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+      "difficulty": 1,
+      "tags": [
+        "gk-languages-most"
+      ],
+      "imageId": "gk-books-of-many-languages",
+      "id": "wow-ggk-languages-most-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about languages most is correct?",
+      "options": [
+        "Large nostrils help it take in extra air.",
+        "Deserts, forests, mountains and savannas.",
+        "The dark colour protects it from the sun.",
+        "That is roughly how many languages exist."
+      ],
+      "answerIndex": 3,
+      "explanation": "That is roughly how many languages exist.\n\nExperts think there are around 7,000 languages spoken today. Mandarin Chinese has the most native speakers, followed by Spanish and English. Some languages have only a few speakers left and are in danger of disappearing, so people work to record and protect them.",
+      "difficulty": 1,
+      "tags": [
+        "gk-languages-most"
+      ],
+      "imageId": "gk-books-of-many-languages",
+      "id": "wow-ggk-languages-most-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is a passport for?",
+      "options": [
+        "Where the government works",
+        "Their eyes cannot move much",
+        "To travel between countries",
+        "To protect it from the sun"
+      ],
+      "answerIndex": 2,
+      "explanation": "It proves your identity.\n\nA passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+      "difficulty": 1,
+      "tags": [
+        "gk-passport"
+      ],
+      "imageId": "gk-passport",
+      "id": "wow-ggk-passport-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is in a passport?",
+      "options": [
+        "Add a stamp and address",
+        "With signature whistles",
+        "Scientists and penguins",
+        "Your photo and details"
+      ],
+      "answerIndex": 3,
+      "explanation": "And official stamps.\n\nA passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+      "difficulty": 1,
+      "tags": [
+        "gk-passport"
+      ],
+      "imageId": "gk-passport",
+      "id": "wow-ggk-passport-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'passport' mean?",
+      "options": [
+        "A reddish metal that can carry oxygen in blood.",
+        "A living thing like a mushroom, without leaves.",
+        "Tiny shrimp-like creatures that whales eat.",
+        "An official document for international travel."
+      ],
+      "answerIndex": 3,
+      "explanation": "passport: An official document for international travel.\n\nA passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+      "difficulty": 1,
+      "tags": [
+        "gk-passport"
+      ],
+      "imageId": "gk-passport",
+      "id": "wow-ggk-passport-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'identity' mean?",
+      "options": [
+        "To set free.",
+        "A large desert in Asia.",
+        "One thousand million.",
+        "Who a person is."
+      ],
+      "answerIndex": 3,
+      "explanation": "identity: Who a person is.\n\nA passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+      "difficulty": 1,
+      "tags": [
+        "gk-passport"
+      ],
+      "imageId": "gk-passport",
+      "id": "wow-ggk-passport-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about passport is correct?",
+      "options": [
+        "Not Sydney or Melbourne.",
+        "It shows who you are.",
+        "Only Asia is bigger.",
+        "It has three capitals."
+      ],
+      "answerIndex": 1,
+      "explanation": "It shows who you are.\n\nA passport is a small book or card issued by your country. It proves who you are and lets you travel to other countries. It contains your photo and details, and other countries stamp or scan it when you arrive. Some countries also allow electronic travel passes.",
+      "difficulty": 1,
+      "tags": [
+        "gk-passport"
+      ],
+      "imageId": "gk-passport",
+      "id": "wow-ggk-passport-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does a newspaper do?",
+      "options": [
+        "About two months",
+        "Mandarin Chinese",
+        "Reports the news",
+        "No, only seconds"
+      ],
+      "answerIndex": 2,
+      "explanation": "It tells you about recent events.\n\nA newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-news-paper"
+      ],
+      "imageId": "gk-newspapers",
+      "id": "wow-ggk-news-paper-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Who writes news reports?",
+      "options": [
+        "Tiny krill",
+        "About 7,000",
+        "The father",
+        "Journalists"
+      ],
+      "answerIndex": 3,
+      "explanation": "They check their facts.\n\nA newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-news-paper"
+      ],
+      "imageId": "gk-newspapers",
+      "id": "wow-ggk-news-paper-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'journalist' mean?",
+      "options": [
+        "A person who reports the news.",
+        "A thorny tree common in Africa.",
+        "One of Earth's huge land areas.",
+        "The group that runs a country."
+      ],
+      "answerIndex": 0,
+      "explanation": "journalist: A person who reports the news.\n\nA newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-news-paper"
+      ],
+      "imageId": "gk-newspapers",
+      "id": "wow-ggk-news-paper-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'source' mean in total?",
+      "options": [
+        "To say or do something again.",
+        "The money used in a country.",
+        "Where information comes from.",
+        "The group that runs a country."
+      ],
+      "answerIndex": 2,
+      "explanation": "source: Where information comes from.\n\nA newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-news-paper"
+      ],
+      "imageId": "gk-newspapers",
+      "id": "wow-ggk-news-paper-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about news paper is correct?",
+      "options": [
+        "A few have very few speakers left.",
+        "Newspapers tell you what happened.",
+        "Trains needed matching timetables.",
+        "Bees dance to share where food is."
+      ],
+      "answerIndex": 1,
+      "explanation": "Newspapers tell you what happened.\n\nA newspaper is a printed or online set of reports about recent events. Journalists gather facts by interviewing people and checking sources. Newspapers have sections for local news, world news, sport and weather. Printing news on paper dates back hundreds of years.",
+      "difficulty": 1,
+      "tags": [
+        "gk-news-paper"
+      ],
+      "imageId": "gk-newspapers",
+      "id": "wow-ggk-news-paper-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How do you send a postcard?",
+      "options": [
+        "Add a stamp and address",
+        "With signature whistles",
+        "A new one moves forward",
+        "They drop them for cars"
+      ],
+      "answerIndex": 0,
+      "explanation": "Then post it.\n\nA postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+      "difficulty": 1,
+      "tags": [
+        "gk-postcards"
+      ],
+      "imageId": "gk-postcards",
+      "id": "wow-ggk-postcards-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "When do people send postcards?",
+      "options": [
+        "Tiny krill",
+        "On holiday",
+        "The father",
+        "It freezes"
+      ],
+      "answerIndex": 1,
+      "explanation": "To share where they are.\n\nA postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+      "difficulty": 1,
+      "tags": [
+        "gk-postcards"
+      ],
+      "imageId": "gk-postcards",
+      "id": "wow-ggk-postcards-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'postage' mean?",
+      "options": [
+        "To notice or find something.",
+        "The cost of sending a letter.",
+        "A family group of elephants.",
+        "To say or do something again."
+      ],
+      "answerIndex": 1,
+      "explanation": "postage: The cost of sending a letter.\n\nA postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+      "difficulty": 1,
+      "tags": [
+        "gk-postcards"
+      ],
+      "imageId": "gk-postcards",
+      "id": "wow-ggk-postcards-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'stamp' mean?",
+      "options": [
+        "Colours that help an animal blend in.",
+        "A small sticker showing postage paid.",
+        "A part that senses things like taste.",
+        "A tiny sign that something was there."
+      ],
+      "answerIndex": 1,
+      "explanation": "stamp: A small sticker showing postage paid.\n\nA postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+      "difficulty": 1,
+      "tags": [
+        "gk-postcards"
+      ],
+      "imageId": "gk-postcards",
+      "id": "wow-ggk-postcards-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about postcards is correct?",
+      "options": [
+        "Bees dance to share where food is.",
+        "The other side holds your message.",
+        "They drop nuts so cars crack them.",
+        "Dogs smell far better than people."
+      ],
+      "answerIndex": 1,
+      "explanation": "The other side holds your message.\n\nA postcard is a small card with a picture on one side and a short message on the other. You write an address, add a stamp and send it through the postal service. People have sent postcards for over 150 years, often while on holiday.",
+      "difficulty": 1,
+      "tags": [
+        "gk-postcards"
+      ],
+      "imageId": "gk-postcards",
+      "id": "wow-ggk-postcards-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why do time zones exist?",
+      "options": [
+        "Deserts, forests and savannas",
+        "Hundreds of millions of years",
+        "The Sun rises at different times",
+        "With huge light-gathering eyes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Noon differs around the world.\n\nThe Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+      "difficulty": 2,
+      "tags": [
+        "gk-time-zones"
+      ],
+      "imageId": "gk-world-clock",
+      "id": "wow-ggk-time-zones-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What helped make standard time?",
+      "options": [
+        "Canberra",
+        "The euro",
+        "The male",
+        "Railways"
+      ],
+      "answerIndex": 3,
+      "explanation": "They needed shared timetables.\n\nThe Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+      "difficulty": 2,
+      "tags": [
+        "gk-time-zones"
+      ],
+      "imageId": "gk-world-clock",
+      "id": "wow-ggk-time-zones-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'time zone' mean?",
+      "options": [
+        "One of Earth's seven huge land areas.",
+        "A region sharing the same local time.",
+        "Colours that help an animal blend in.",
+        "A part that senses things like taste."
+      ],
+      "answerIndex": 1,
+      "explanation": "time zone: A region sharing the same local time.\n\nThe Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+      "difficulty": 2,
+      "tags": [
+        "gk-time-zones"
+      ],
+      "imageId": "gk-world-clock",
+      "id": "wow-ggk-time-zones-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'standard' mean?",
+      "options": [
+        "Very old, from long ago.",
+        "A usual rule or measure.",
+        "A large desert in Asia.",
+        "At risk of disappearing."
+      ],
+      "answerIndex": 1,
+      "explanation": "standard: A usual rule or measure.\n\nThe Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+      "difficulty": 2,
+      "tags": [
+        "gk-time-zones"
+      ],
+      "imageId": "gk-world-clock",
+      "id": "wow-ggk-time-zones-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about time zones is correct?",
+      "options": [
+        "That is why zones exist.",
+        "Asia covers the most land.",
+        "Not Sydney or Melbourne.",
+        "It has three capitals."
+      ],
+      "answerIndex": 0,
+      "explanation": "That is why zones exist.\n\nThe Earth is divided into time zones because the Sun rises at different times around the world. When it is noon where you live, it might be midnight on the other side of the planet. Time zones were introduced so that noon roughly matches the Sun being highest, and railways helped make them standard.",
+      "difficulty": 2,
+      "tags": [
+        "gk-time-zones"
+      ],
+      "imageId": "gk-world-clock",
+      "id": "wow-ggk-time-zones-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is Antarctica?",
+      "options": [
+        "It moves so slowly",
+        "With a waggle dance",
+        "About once a week",
+        "A frozen continent"
+      ],
+      "answerIndex": 3,
+      "explanation": "Around the South Pole.\n\nAntarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+      "difficulty": 1,
+      "tags": [
+        "gk-antarctica"
+      ],
+      "imageId": "gk-antarctica-penguins",
+      "id": "wow-ggk-antarctica-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Who lives there?",
+      "options": [
+        "Scientists and penguins",
+        "With signature whistles",
+        "Your photo and details",
+        "Second largest continent"
+      ],
+      "answerIndex": 0,
+      "explanation": "No permanent residents.\n\nAntarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+      "difficulty": 1,
+      "tags": [
+        "gk-antarctica"
+      ],
+      "imageId": "gk-antarctica-penguins",
+      "id": "wow-ggk-antarctica-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'continent' mean in total?",
+      "options": [
+        "The young stage of a butterfly.",
+        "A large slow-moving body of ice.",
+        "One of Earth's huge land areas.",
+        "A thorny tree common in Africa."
+      ],
+      "answerIndex": 2,
+      "explanation": "continent: One of Earth's huge land areas.\n\nAntarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+      "difficulty": 1,
+      "tags": [
+        "gk-antarctica"
+      ],
+      "imageId": "gk-antarctica-penguins",
+      "id": "wow-ggk-antarctica-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'research' mean?",
+      "options": [
+        "Careful study to find out facts.",
+        "The number of people in a place.",
+        "A group of ants living together.",
+        "A large slow-moving body of ice."
+      ],
+      "answerIndex": 0,
+      "explanation": "research: Careful study to find out facts.\n\nAntarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+      "difficulty": 1,
+      "tags": [
+        "gk-antarctica"
+      ],
+      "imageId": "gk-antarctica-penguins",
+      "id": "wow-ggk-antarctica-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about antarctica is correct?",
+      "options": [
+        "Flags represent countries at events.",
+        "Antarctic is land surrounded by sea.",
+        "Antarctica is frozen and very windy.",
+        "Most countries require it for entry."
+      ],
+      "answerIndex": 2,
+      "explanation": "Antarctica is frozen and very windy.\n\nAntarctica is a huge continent covered in ice, around the South Pole. It is the coldest, windiest and driest continent, and no people live there permanently. Scientists work at research stations in summer. Penguins and seals live along its coasts.",
+      "difficulty": 1,
+      "tags": [
+        "gk-antarctica"
+      ],
+      "imageId": "gk-antarctica-penguins",
+      "id": "wow-ggk-antarctica-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How big is Africa?",
+      "options": [
+        "To find water and friends",
+        "Second largest continent",
+        "With signature whistles",
+        "Scientists and penguins"
+      ],
+      "answerIndex": 1,
+      "explanation": "After Asia.\n\nAfrica is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-africa"
+      ],
+      "imageId": "gk-african-savanna",
+      "id": "wow-ggk-continents-africa-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What landscapes does Africa have?",
+      "options": [
+        "Hundreds of millions of years",
+        "To travel between countries",
+        "Deserts, forests and savannas",
+        "With huge light-gathering eyes"
+      ],
+      "answerIndex": 2,
+      "explanation": "And high mountains.\n\nAfrica is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-africa"
+      ],
+      "imageId": "gk-african-savanna",
+      "id": "wow-ggk-continents-africa-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'savanna' mean?",
+      "options": [
+        "The highest mountain range on Earth.",
+        "A grassy plain with scattered trees.",
+        "A picture that stands for something.",
+        "Flat land beside a river that floods."
+      ],
+      "answerIndex": 1,
+      "explanation": "savanna: A grassy plain with scattered trees.\n\nAfrica is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-africa"
+      ],
+      "imageId": "gk-african-savanna",
+      "id": "wow-ggk-continents-africa-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'equator' mean in total?",
+      "options": [
+        "A large group of insects living together.",
+        "The top layer of earth where plants grow.",
+        "The very cold land around the South Pole.",
+        "The imaginary line around Earth's middle."
+      ],
+      "answerIndex": 3,
+      "explanation": "equator: The imaginary line around Earth's middle.\n\nAfrica is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-africa"
+      ],
+      "imageId": "gk-african-savanna",
+      "id": "wow-ggk-continents-africa-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about continents africa is correct?",
+      "options": [
+        "Not Sydney or Melbourne.",
+        "Only Asia is bigger.",
+        "It has three capitals.",
+        "It shows who you are."
+      ],
+      "answerIndex": 1,
+      "explanation": "Only Asia is bigger.\n\nAfrica is the second largest continent after Asia. It has the Sahara desert in the north and rainforests near the equator, with mountains and savannas in between. More than 50 countries are in Africa, and over a billion people live there, speaking many languages.",
+      "difficulty": 1,
+      "tags": [
+        "gk-continents-africa"
+      ],
+      "imageId": "gk-african-savanna",
+      "id": "wow-ggk-continents-africa-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which is the largest continent in total?",
+      "options": [
+        "Brown",
+        "Nepal",
+        "Seven",
+        "Asia"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is bigger than all others.\n\nAsia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+      "difficulty": 1,
+      "tags": [
+        "gk-asia-big"
+      ],
+      "imageId": "gk-asia-landscape",
+      "id": "wow-ggk-asia-big-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What mountain range is in Asia?",
+      "options": [
+        "The Himalayas",
+        "With its feet",
+        "Over 8 billion",
+        "A grandmother"
+      ],
+      "answerIndex": 0,
+      "explanation": "They include Mount Everest.\n\nAsia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+      "difficulty": 1,
+      "tags": [
+        "gk-asia-big"
+      ],
+      "imageId": "gk-asia-landscape",
+      "id": "wow-ggk-asia-big-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'Himalayas' mean?",
+      "options": [
+        "A grassy plain with scattered trees.",
+        "The highest mountain range on Earth.",
+        "A picture that stands for something.",
+        "One of Earth's seven huge land areas."
+      ],
+      "answerIndex": 1,
+      "explanation": "Himalayas: The highest mountain range on Earth.\n\nAsia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+      "difficulty": 1,
+      "tags": [
+        "gk-asia-big"
+      ],
+      "imageId": "gk-asia-landscape",
+      "id": "wow-ggk-asia-big-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'Gobi' mean?",
+      "options": [
+        "At risk of disappearing.",
+        "A usual rule or measure.",
+        "A large desert in Asia.",
+        "Making no sound at all."
+      ],
+      "answerIndex": 2,
+      "explanation": "Gobi: A large desert in Asia.\n\nAsia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+      "difficulty": 1,
+      "tags": [
+        "gk-asia-big"
+      ],
+      "imageId": "gk-asia-landscape",
+      "id": "wow-ggk-asia-big-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about asia big is correct?",
+      "options": [
+        "Only Australia is smaller.",
+        "Asia covers the most land.",
+        "Many countries use the euro.",
+        "Rice needs lots of water."
+      ],
+      "answerIndex": 1,
+      "explanation": "Asia covers the most land.\n\nAsia is the biggest continent, stretching from the Middle East to Japan. It contains the Himalaya mountains, the Gobi desert and huge rivers. More than half of all people on Earth live in Asia, in countries like China, India and Indonesia.",
+      "difficulty": 1,
+      "tags": [
+        "gk-asia-big"
+      ],
+      "imageId": "gk-asia-landscape",
+      "id": "wow-ggk-asia-big-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Is Europe a large continent?",
+      "options": [
+        "Canberra",
+        "A country",
+        "No, small",
+        "In cities"
+      ],
+      "answerIndex": 2,
+      "explanation": "Only Australia is smaller.\n\nEurope is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+      "difficulty": 1,
+      "tags": [
+        "gk-europe"
+      ],
+      "imageId": "gk-european-city",
+      "id": "wow-ggk-europe-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What money do many Europeans use?",
+      "options": [
+        "Canberra",
+        "Railways",
+        "The male",
+        "The euro"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is a shared currency.\n\nEurope is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+      "difficulty": 1,
+      "tags": [
+        "gk-europe"
+      ],
+      "imageId": "gk-european-city",
+      "id": "wow-ggk-europe-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'currency' mean in total?",
+      "options": [
+        "The money used in a country.",
+        "A family group of elephants.",
+        "The main city of a country.",
+        "Where information comes from."
+      ],
+      "answerIndex": 0,
+      "explanation": "currency: The money used in a country.\n\nEurope is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+      "difficulty": 1,
+      "tags": [
+        "gk-europe"
+      ],
+      "imageId": "gk-european-city",
+      "id": "wow-ggk-europe-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'Alps' mean?",
+      "options": [
+        "To melt after being frozen.",
+        "A mountain range in Europe.",
+        "Strong and not easily hurt.",
+        "The main city of a country."
+      ],
+      "answerIndex": 1,
+      "explanation": "Alps: A mountain range in Europe.\n\nEurope is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+      "difficulty": 1,
+      "tags": [
+        "gk-europe"
+      ],
+      "imageId": "gk-european-city",
+      "id": "wow-ggk-europe-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about europe is correct?",
+      "options": [
+        "The Himalayas are in Asia.",
+        "Asia covers the most land.",
+        "Only Australia is smaller.",
+        "Leaders work in the capital."
+      ],
+      "answerIndex": 2,
+      "explanation": "Only Australia is smaller.\n\nEurope is the second smallest continent, but it has dozens of countries packed into it. It has mountains like the Alps, rivers like the Danube, and a long coastline. Many countries use the same currency, the euro, and work together in the European Union.",
+      "difficulty": 1,
+      "tags": [
+        "gk-europe"
+      ],
+      "imageId": "gk-european-city",
+      "id": "wow-ggk-europe-5"
     }
   ],
   "assets": [
@@ -34789,6 +37253,104 @@
       "id": "world-c-handbells",
       "full": "images/standardized/world-c-handbells.webp",
       "thumb": "images/standardized/world-c-handbells.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-world-map",
+      "full": "images/standardized/gk-world-map.webp",
+      "thumb": "images/standardized/gk-world-map.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-nile-river",
+      "full": "images/standardized/gk-nile-river.webp",
+      "thumb": "images/standardized/gk-nile-river.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-caspian-sea",
+      "full": "images/standardized/gk-caspian-sea.webp",
+      "thumb": "images/standardized/gk-caspian-sea.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-colourful-flags",
+      "full": "images/standardized/gk-colourful-flags.webp",
+      "thumb": "images/standardized/gk-colourful-flags.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-parliament-building",
+      "full": "images/standardized/gk-parliament-building.webp",
+      "thumb": "images/standardized/gk-parliament-building.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-books-of-many-languages",
+      "full": "images/standardized/gk-books-of-many-languages.webp",
+      "thumb": "images/standardized/gk-books-of-many-languages.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-passport",
+      "full": "images/standardized/gk-passport.webp",
+      "thumb": "images/standardized/gk-passport.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-newspapers",
+      "full": "images/standardized/gk-newspapers.webp",
+      "thumb": "images/standardized/gk-newspapers.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-postcards",
+      "full": "images/standardized/gk-postcards.webp",
+      "thumb": "images/standardized/gk-postcards.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-world-clock",
+      "full": "images/standardized/gk-world-clock.webp",
+      "thumb": "images/standardized/gk-world-clock.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-antarctica-penguins",
+      "full": "images/standardized/gk-antarctica-penguins.webp",
+      "thumb": "images/standardized/gk-antarctica-penguins.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-african-savanna",
+      "full": "images/standardized/gk-african-savanna.webp",
+      "thumb": "images/standardized/gk-african-savanna.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-asia-landscape",
+      "full": "images/standardized/gk-asia-landscape.webp",
+      "thumb": "images/standardized/gk-asia-landscape.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-european-city",
+      "full": "images/standardized/gk-european-city.webp",
+      "thumb": "images/standardized/gk-european-city.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -36481,6 +39043,132 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20110810_North_Face_of_Everest_Tibet_China_Panoramic.jpg",
       "attributionRequired": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gk-world-map": {
+      "title": "1598 map of the world - Orbis Terrae Compendiosa Descriptio",
+      "creator": "Giuseppe Rosaccio",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1598_map_of_the_world_-_Orbis_Terrae_Compendiosa_Descriptio.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-nile-river": {
+      "title": "Cairo skyline, Panoramic view, Egypt",
+      "creator": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-caspian-sea": {
+      "title": "Area reductions arising from sea level decline scenarios for ecologically important areas in the Caspian Sea",
+      "creator": "Court, Rebecca, Lattuada, Matteo, Shumeyko, Nataliya, Baimukanov, Mirgaliy, Eybatov, Tariyel, Kaidarova, Altynay, Mamedov, Elchin V., Rustamov, Eldar, Tasmagambetova, Aselle, Prange, Matthias, Wilke, Thomas, Hassall, Christopher, Goodman, Simon J.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Area_reductions_arising_from_sea_level_decline_scenarios_for_ecologically_important_areas_in_the_Caspian_Sea.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-colourful-flags": {
+      "title": "Banderatoris ( francia )",
+      "creator": "Txavas",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banderatoris_(_francia_).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-parliament-building": {
+      "title": "20190503 Hungarian Parliament Building 1814 2263 DxO",
+      "creator": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190503_Hungarian_Parliament_Building_1814_2263_DxO.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-books-of-many-languages": {
+      "title": "A catalogue of books, in various languages; including many scarce articles; among which are, folio Fleuron T060460-1",
+      "creator": "Barker, J. (James)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_catalogue_of_books,_in_various_languages%3B_including_many_scarce_articles%3B_among_which_are,_folio_Fleuron_T060460-1.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-passport": {
+      "title": "2025 Passport of Japan",
+      "creator": "The Nikkei",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Passport_of_Japan.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-newspapers": {
+      "title": "01940s newspapers",
+      "creator": "Marsilar",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01940s_newspapers.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-postcards": {
+      "title": "Bird's-eye View of Brattleboro, VT",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird's-eye_View_of_Brattleboro,_VT.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-world-clock": {
+      "title": "001 Weltzeituhr Alexanderplatz - World Time Clock at Alexanderplatz, Berlin, Germany",
+      "creator": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Weltzeituhr_Alexanderplatz_-_World_Time_Clock_at_Alexanderplatz,_Berlin,_Germany.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-antarctica-penguins": {
+      "title": "2019-03-03 Chinstrap penguin on Barrientos Island, Antarctica",
+      "creator": "Gordon Leggett",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-african-savanna": {
+      "title": "021 African savanna hare in the Serengeti National Park Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:021_African_savanna_hare_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-asia-landscape": {
+      "title": "Bhaga River Darcha Gemur Lahaul Jun24 A7CR 00231",
+      "creator": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhaga_River_Darcha_Gemur_Lahaul_Jun24_A7CR_00231.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-european-city": {
+      "title": "Earth's City Lights by DMSP, 1994-1995 (large)",
+      "creator": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth's_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "packId": "wow-space",
-  "packVersion": "1.1.1",
+  "packVersion": "1.2.1",
   "schemaVersion": 1,
   "title": "Wow Space",
   "description": "Amazing facts about space, planets and astronauts.",
@@ -7403,6 +7403,866 @@
       "difficulty": 1,
       "learningObjectives": [],
       "relatedIds": []
+    },
+    {
+      "id": "gk-earth-round",
+      "title": "The Earth Is Round",
+      "summary": "The Earth is a giant ball floating in space.",
+      "grade1": {
+        "body": "The Earth is a giant ball floating in space.",
+        "keyWords": [
+          "spheroid",
+          "orbit"
+        ]
+      },
+      "grade2": {
+        "body": "The Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+        "keyWords": [
+          "spheroid",
+          "orbit"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-earth-round-explanation",
+          "title": "How the earth is round works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year."
+          ]
+        },
+        {
+          "id": "gk-earth-round-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Nearly a ball",
+              "text": "The Earth is almost round, a little squashed.",
+              "imageId": "gk-earth-from-space"
+            },
+            {
+              "title": "Spins daily",
+              "text": "The Earth turns once every 24 hours."
+            },
+            {
+              "title": "Orbits the Sun",
+              "text": "It travels around the Sun once a year."
+            }
+          ]
+        },
+        {
+          "id": "gk-earth-round-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "spheroid",
+              "definition": "A shape like a ball, slightly squashed."
+            },
+            {
+              "term": "orbit",
+              "definition": "The path around another object in space."
+            }
+          ]
+        },
+        {
+          "id": "gk-earth-round-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-earth-round-1"
+        }
+      ],
+      "imageIds": [
+        "gk-earth-from-space"
+      ],
+      "keywords": [
+        "earth",
+        "planet",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-seasons-tilt",
+      "title": "Seasons Happen Because Earth Tilts",
+      "summary": "The Earth's tilt gives us spring, summer, autumn and winter.",
+      "grade1": {
+        "body": "The Earth's tilt gives us spring, summer, autumn and winter.",
+        "keyWords": [
+          "tilt",
+          "equator"
+        ]
+      },
+      "grade2": {
+        "body": "The Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+        "keyWords": [
+          "tilt",
+          "equator"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-seasons-tilt-explanation",
+          "title": "How seasons happen because earth tilts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all."
+          ]
+        },
+        {
+          "id": "gk-seasons-tilt-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Earth's tilt",
+              "text": "The planet leans to one side.",
+              "imageId": "gk-four-seasons"
+            },
+            {
+              "title": "Lean towards = summer",
+              "text": "Summer comes when your half tilts to the Sun."
+            },
+            {
+              "title": "Equator stays warm",
+              "text": "Equator countries have little seasonal change."
+            }
+          ]
+        },
+        {
+          "id": "gk-seasons-tilt-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tilt",
+              "definition": "To lean at an angle."
+            },
+            {
+              "term": "equator",
+              "definition": "The imaginary line around Earth's middle."
+            }
+          ]
+        },
+        {
+          "id": "gk-seasons-tilt-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-seasons-tilt-4"
+        }
+      ],
+      "imageIds": [
+        "gk-four-seasons"
+      ],
+      "keywords": [
+        "seasons",
+        "earth",
+        "sun"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-sun-star",
+      "title": "The Sun Is a Star",
+      "summary": "The Sun is the closest star to Earth.",
+      "grade1": {
+        "body": "The Sun is the closest star to Earth.",
+        "keyWords": [
+          "star",
+          "solar system"
+        ]
+      },
+      "grade2": {
+        "body": "The Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+        "keyWords": [
+          "star",
+          "solar system"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-sun-star-explanation",
+          "title": "How the sun is a star works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together."
+          ]
+        },
+        {
+          "id": "gk-sun-star-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Closest star",
+              "text": "The Sun is the nearest star to Earth.",
+              "imageId": "gk-the-sun"
+            },
+            {
+              "title": "Eight minutes",
+              "text": "Its light takes eight minutes to reach us."
+            },
+            {
+              "title": "Holds the system",
+              "text": "Its gravity keeps planets in orbit."
+            }
+          ]
+        },
+        {
+          "id": "gk-sun-star-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "star",
+              "definition": "A huge glowing ball of gas in space."
+            },
+            {
+              "term": "solar system",
+              "definition": "The Sun and everything that orbits it."
+            }
+          ]
+        },
+        {
+          "id": "gk-sun-star-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-sun-star-1"
+        }
+      ],
+      "imageIds": [
+        "gk-the-sun"
+      ],
+      "keywords": [
+        "sun",
+        "star",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-moon-phases",
+      "title": "The Moon Changes Shape",
+      "summary": "The Moon seems to change shape every night.",
+      "grade1": {
+        "body": "The Moon seems to change shape every night.",
+        "keyWords": [
+          "crescent",
+          "phase"
+        ]
+      },
+      "grade2": {
+        "body": "The Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+        "keyWords": [
+          "crescent",
+          "phase"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-moon-phases-explanation",
+          "title": "How the moon changes shape works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days."
+          ]
+        },
+        {
+          "id": "gk-moon-phases-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Not really changing",
+              "text": "The Moon's shape stays the same.",
+              "imageId": "gk-crescent-moon"
+            },
+            {
+              "title": "Sunlight we see",
+              "text": "Phases are how much of the lit side we can see."
+            },
+            {
+              "title": "29-day cycle",
+              "text": "A full cycle of phases takes about 29 days."
+            }
+          ]
+        },
+        {
+          "id": "gk-moon-phases-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "crescent",
+              "definition": "A thin curved sliver of the Moon."
+            },
+            {
+              "term": "phase",
+              "definition": "One stage of the Moon's appearance."
+            }
+          ]
+        },
+        {
+          "id": "gk-moon-phases-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-moon-phases-1"
+        }
+      ],
+      "imageIds": [
+        "gk-crescent-moon"
+      ],
+      "keywords": [
+        "moon",
+        "phases",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-air-takes-space",
+      "title": "Air Takes Up Space",
+      "summary": "Air is invisible but it still takes up room.",
+      "grade1": {
+        "body": "Air is invisible but it still takes up room.",
+        "keyWords": [
+          "particle",
+          "pressure"
+        ]
+      },
+      "grade2": {
+        "body": "Even though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+        "keyWords": [
+          "particle",
+          "pressure"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-air-takes-space-explanation",
+          "title": "How air takes up space works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Even though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly."
+          ]
+        },
+        {
+          "id": "gk-air-takes-space-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Air is real",
+              "text": "Air is made of tiny moving particles.",
+              "imageId": "gk-water-splash-cup"
+            },
+            {
+              "title": "Takes up room",
+              "text": "Trapped air keeps water out of a cup."
+            },
+            {
+              "title": "Has weight",
+              "text": "Air presses down on us all the time."
+            }
+          ]
+        },
+        {
+          "id": "gk-air-takes-space-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "particle",
+              "definition": "A tiny piece of matter."
+            },
+            {
+              "term": "pressure",
+              "definition": "The force of air pushing on things."
+            }
+          ]
+        },
+        {
+          "id": "gk-air-takes-space-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-air-takes-space-1"
+        }
+      ],
+      "imageIds": [
+        "gk-water-splash-cup"
+      ],
+      "keywords": [
+        "air",
+        "science",
+        "experiment"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-rocket",
+      "title": "Rockets Need Fuel to Launch",
+      "summary": "A rocket pushes itself upward by shooting gas down.",
+      "grade1": {
+        "body": "A rocket pushes itself upward by shooting gas down.",
+        "keyWords": [
+          "thrust",
+          "launch"
+        ]
+      },
+      "grade2": {
+        "body": "A rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+        "keyWords": [
+          "thrust",
+          "launch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-rocket-explanation",
+          "title": "How rockets need fuel to launch works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit."
+          ]
+        },
+        {
+          "id": "gk-rocket-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Carries its fuel",
+              "text": "A rocket brings fuel and oxygen with it.",
+              "imageId": "gk-rocket-launch"
+            },
+            {
+              "title": "Gas pushes down",
+              "text": "The rocket is pushed up as gas shoots out."
+            },
+            {
+              "title": "Works in space",
+              "text": "It does not need air around it."
+            }
+          ]
+        },
+        {
+          "id": "gk-rocket-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "thrust",
+              "definition": "The force that pushes a rocket upward."
+            },
+            {
+              "term": "launch",
+              "definition": "To send a rocket into space."
+            }
+          ]
+        },
+        {
+          "id": "gk-rocket-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-rocket-4"
+        }
+      ],
+      "imageIds": [
+        "gk-rocket-launch"
+      ],
+      "keywords": [
+        "rocket",
+        "space",
+        "science"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-satellite",
+      "title": "Satellites Orbit the Earth",
+      "summary": "A satellite is a machine that circles the Earth.",
+      "grade1": {
+        "body": "A satellite is a machine that circles the Earth.",
+        "keyWords": [
+          "satellite",
+          "forecast"
+        ]
+      },
+      "grade2": {
+        "body": "A satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+        "keyWords": [
+          "satellite",
+          "forecast"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-satellite-explanation",
+          "title": "How satellites orbit the earth works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth."
+          ]
+        },
+        {
+          "id": "gk-satellite-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Natural or made",
+              "text": "The Moon is a natural satellite.",
+              "imageId": "gk-satellite-in-orbit"
+            },
+            {
+              "title": "Helpful jobs",
+              "text": "Satellites do weather and communication."
+            },
+            {
+              "title": "Falling around",
+              "text": "They keep missing the ground as they orbit."
+            }
+          ]
+        },
+        {
+          "id": "gk-satellite-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "satellite",
+              "definition": "An object that orbits a larger body."
+            },
+            {
+              "term": "forecast",
+              "definition": "A prediction of what the weather will do."
+            }
+          ]
+        },
+        {
+          "id": "gk-satellite-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-satellite-4"
+        }
+      ],
+      "imageIds": [
+        "gk-satellite-in-orbit"
+      ],
+      "keywords": [
+        "satellite",
+        "space",
+        "technology"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-telescope",
+      "title": "A Telescope Sees Far Away",
+      "summary": "A telescope makes distant objects look closer.",
+      "grade1": {
+        "body": "A telescope makes distant objects look closer.",
+        "keyWords": [
+          "telescope",
+          "galaxy"
+        ]
+      },
+      "grade2": {
+        "body": "A telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+        "keyWords": [
+          "telescope",
+          "galaxy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-telescope-explanation",
+          "title": "How a telescope sees far away works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away."
+          ]
+        },
+        {
+          "id": "gk-telescope-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Gathers light",
+              "text": "Telescopes collect light to see faint objects.",
+              "imageId": "gk-telescope"
+            },
+            {
+              "title": "Galileo saw moons",
+              "text": "He saw moons around Jupiter in 1609."
+            },
+            {
+              "title": "Space telescopes",
+              "text": "Hubble orbits Earth above the atmosphere."
+            }
+          ]
+        },
+        {
+          "id": "gk-telescope-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "telescope",
+              "definition": "An instrument for viewing distant objects."
+            },
+            {
+              "term": "galaxy",
+              "definition": "A huge group of stars."
+            }
+          ]
+        },
+        {
+          "id": "gk-telescope-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-telescope-4"
+        }
+      ],
+      "imageIds": [
+        "gk-telescope"
+      ],
+      "keywords": [
+        "telescope",
+        "stars",
+        "science"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-moon-landing",
+      "title": "People Walked on the Moon",
+      "summary": "The first humans landed on the Moon in 1969.",
+      "grade1": {
+        "body": "The first humans landed on the Moon in 1969.",
+        "keyWords": [
+          "astronaut",
+          "orbit"
+        ]
+      },
+      "grade2": {
+        "body": "In 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+        "keyWords": [
+          "astronaut",
+          "orbit"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-moon-landing-explanation",
+          "title": "How people walked on the moon works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972."
+          ]
+        },
+        {
+          "id": "gk-moon-landing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "In 1969",
+              "text": "Apollo 11 landed the first people.",
+              "imageId": "gk-moon-landing"
+            },
+            {
+              "title": "Armstrong first",
+              "text": "He stepped onto the Moon first."
+            },
+            {
+              "title": "Six landings",
+              "text": "Six missions put people on the Moon."
+            }
+          ]
+        },
+        {
+          "id": "gk-moon-landing-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "astronaut",
+              "definition": "A person trained to travel in space."
+            },
+            {
+              "term": "orbit",
+              "definition": "To travel around a planet or moon."
+            }
+          ]
+        },
+        {
+          "id": "gk-moon-landing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-moon-landing-1"
+        }
+      ],
+      "imageIds": [
+        "gk-moon-landing"
+      ],
+      "keywords": [
+        "Moon",
+        "Apollo",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-aurora",
+      "title": "The Northern Lights Glow",
+      "summary": "The aurora lights up the night sky near the poles.",
+      "grade1": {
+        "body": "The aurora lights up the night sky near the poles.",
+        "keyWords": [
+          "aurora",
+          "magnetic"
+        ]
+      },
+      "grade2": {
+        "body": "The aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+        "keyWords": [
+          "aurora",
+          "magnetic"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-aurora-explanation",
+          "title": "How the northern lights glow works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south."
+          ]
+        },
+        {
+          "id": "gk-aurora-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Glowing sky",
+              "text": "Coloured lights appear near the poles.",
+              "imageId": "gk-northern-lights"
+            },
+            {
+              "title": "From the Sun",
+              "text": "Charged particles cause it."
+            },
+            {
+              "title": "Air glows",
+              "text": "Gases light up when hit."
+            }
+          ]
+        },
+        {
+          "id": "gk-aurora-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "aurora",
+              "definition": "The glowing lights near the poles."
+            },
+            {
+              "term": "magnetic",
+              "definition": "Relating to a magnet's force."
+            }
+          ]
+        },
+        {
+          "id": "gk-aurora-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-aurora-4"
+        }
+      ],
+      "imageIds": [
+        "gk-northern-lights"
+      ],
+      "keywords": [
+        "aurora",
+        "sky",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -13609,6 +14469,906 @@
         "moon-dust-sharp"
       ],
       "imageId": "moon-dust-sharp"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What shape is the Earth?",
+      "options": [
+        "A grandmother",
+        "A seismograph",
+        "Almost a ball",
+        "About 29 days"
+      ],
+      "answerIndex": 2,
+      "explanation": "It is a spheroid, a squashed ball.\n\nThe Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-earth-round"
+      ],
+      "imageId": "gk-earth-from-space",
+      "id": "wow-ggk-earth-round-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long does Earth take to go around the Sun?",
+      "options": [
+        "Very hot",
+        "24 hours",
+        "A geyser",
+        "One year"
+      ],
+      "answerIndex": 3,
+      "explanation": "That is what a year means.\n\nThe Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-earth-round"
+      ],
+      "imageId": "gk-earth-from-space",
+      "id": "wow-ggk-earth-round-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'spheroid' mean?",
+      "options": [
+        "Melted rock under the Earth's surface.",
+        "A shape like a ball, slightly squashed.",
+        "A simple web of nerves without a brain.",
+        "The line where the sky meets the ground."
+      ],
+      "answerIndex": 1,
+      "explanation": "spheroid: A shape like a ball, slightly squashed.\n\nThe Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-earth-round"
+      ],
+      "imageId": "gk-earth-from-space",
+      "id": "wow-ggk-earth-round-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'orbit' mean?",
+      "options": [
+        "A moving belt that carries things along.",
+        "The line where the sky meets the ground.",
+        "The curved path around a planet or star.",
+        "The path around another object in space."
+      ],
+      "answerIndex": 3,
+      "explanation": "orbit: The path around another object in space.\n\nThe Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-earth-round"
+      ],
+      "imageId": "gk-earth-from-space",
+      "id": "wow-ggk-earth-round-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about earth round is correct?",
+      "options": [
+        "Octopus blood is blue because it uses copper.",
+        "Earth's gravity keeps our feet on the ground.",
+        "The Earth is almost round, a little squashed.",
+        "Summer comes when your half tilts to the Sun."
+      ],
+      "answerIndex": 2,
+      "explanation": "The Earth is almost round, a little squashed.\n\nThe Earth is roughly a ball, but it is slightly squashed at the top and bottom, so scientists call it a spheroid. It is so big that from the ground it looks flat, but from space you can see its curved edge. The Earth spins once a day and travels around the Sun once a year.",
+      "difficulty": 1,
+      "tags": [
+        "gk-earth-round"
+      ],
+      "imageId": "gk-earth-from-space",
+      "id": "wow-ggk-earth-round-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why do we have seasons in total?",
+      "options": [
+        "By echolocation",
+        "Earth is tilted",
+        "Plates slipping",
+        "Follows the Sun"
+      ],
+      "answerIndex": 1,
+      "explanation": "The tilt changes how much Sun we get.\n\nThe Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+      "difficulty": 2,
+      "tags": [
+        "gk-seasons-tilt"
+      ],
+      "imageId": "gk-four-seasons",
+      "id": "wow-ggk-seasons-tilt-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "When is it summer where you live?",
+      "options": [
+        "To protect it from the sun",
+        "When tilted toward the Sun",
+        "Heated water under pressure",
+        "Energy when food is scarce"
+      ],
+      "answerIndex": 1,
+      "explanation": "Your half of Earth leans sunward.\n\nThe Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+      "difficulty": 2,
+      "tags": [
+        "gk-seasons-tilt"
+      ],
+      "imageId": "gk-four-seasons",
+      "id": "wow-ggk-seasons-tilt-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'tilt' mean?",
+      "options": [
+        "A pushing force.",
+        "To lean at an angle.",
+        "Making no sound at all.",
+        "Turning towards the Sun."
+      ],
+      "answerIndex": 1,
+      "explanation": "tilt: To lean at an angle.\n\nThe Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+      "difficulty": 2,
+      "tags": [
+        "gk-seasons-tilt"
+      ],
+      "imageId": "gk-four-seasons",
+      "id": "wow-ggk-seasons-tilt-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'equator' mean?",
+      "options": [
+        "A large group of insects living together.",
+        "Melted rock that has reached the surface.",
+        "The very cold land around the South Pole.",
+        "The imaginary line around Earth's middle."
+      ],
+      "answerIndex": 3,
+      "explanation": "equator: The imaginary line around Earth's middle.\n\nThe Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+      "difficulty": 2,
+      "tags": [
+        "gk-seasons-tilt"
+      ],
+      "imageId": "gk-four-seasons",
+      "id": "wow-ggk-seasons-tilt-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about seasons tilt is correct?",
+      "options": [
+        "The hump does not store water.",
+        "Pressure builds underground.",
+        "The planet leans to one side.",
+        "Astronauts bounce on the Moon."
+      ],
+      "answerIndex": 2,
+      "explanation": "The planet leans to one side.\n\nThe Earth is tilted to one side. As it goes around the Sun, sometimes your half of the world leans towards the Sun and gets summer, and sometimes it leans away and gets winter. Spring and autumn are the in-between times. Places near the equator barely change season at all.",
+      "difficulty": 2,
+      "tags": [
+        "gk-seasons-tilt"
+      ],
+      "imageId": "gk-four-seasons",
+      "id": "wow-ggk-seasons-tilt-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is the Sun in total?",
+      "options": [
+        "A star",
+        "Three",
+        "East",
+        "Fungus"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is the closest star to Earth.\n\nThe Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+      "difficulty": 1,
+      "tags": [
+        "gk-sun-star"
+      ],
+      "imageId": "gk-the-sun",
+      "id": "wow-ggk-sun-star-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long does sunlight take to reach us?",
+      "options": [
+        "About eight minutes",
+        "Warm spring weather",
+        "Gas shoots downward",
+        "With a waggle dance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Light travels very fast but the Sun is far.\n\nThe Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+      "difficulty": 1,
+      "tags": [
+        "gk-sun-star"
+      ],
+      "imageId": "gk-the-sun",
+      "id": "wow-ggk-sun-star-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'star' mean?",
+      "options": [
+        "A person trained to travel in space.",
+        "An object that orbits a larger body.",
+        "A huge glowing ball of gas in space.",
+        "Something used to make a job easier."
+      ],
+      "answerIndex": 2,
+      "explanation": "star: A huge glowing ball of gas in space.\n\nThe Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+      "difficulty": 1,
+      "tags": [
+        "gk-sun-star"
+      ],
+      "imageId": "gk-the-sun",
+      "id": "wow-ggk-sun-star-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'solar system' mean?",
+      "options": [
+        "The force that pushes a rocket upward.",
+        "The power to do things and stay alive.",
+        "The Sun and everything that orbits it.",
+        "A shape like a ball, slightly squashed."
+      ],
+      "answerIndex": 2,
+      "explanation": "solar system: The Sun and everything that orbits it.\n\nThe Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+      "difficulty": 1,
+      "tags": [
+        "gk-sun-star"
+      ],
+      "imageId": "gk-the-sun",
+      "id": "wow-ggk-sun-star-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sun star is correct?",
+      "options": [
+        "An older female often leads the herd.",
+        "The Sun is the nearest star to Earth.",
+        "It can only sprint for a few seconds.",
+        "They carry leaves to feed the fungus."
+      ],
+      "answerIndex": 1,
+      "explanation": "The Sun is the nearest star to Earth.\n\nThe Sun is a huge ball of hot gas, just like other stars, but it is the closest one to us. It is about 150 million kilometres away and its light takes about eight minutes to reach Earth. The Sun's gravity holds the whole solar system together.",
+      "difficulty": 1,
+      "tags": [
+        "gk-sun-star"
+      ],
+      "imageId": "gk-the-sun",
+      "id": "wow-ggk-sun-star-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why does the Moon seem to change shape?",
+      "options": [
+        "To protect it from the sun",
+        "We see different lit parts",
+        "They carry their own oxygen",
+        "Energy when food is scarce"
+      ],
+      "answerIndex": 1,
+      "explanation": "As it orbits, the sunlit area we see changes.\n\nThe Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-phases"
+      ],
+      "imageId": "gk-crescent-moon",
+      "id": "wow-ggk-moon-phases-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long is a full cycle of Moon phases?",
+      "options": [
+        "With its feet",
+        "Almost a ball",
+        "About 29 days",
+        "A grandmother"
+      ],
+      "answerIndex": 2,
+      "explanation": "That is roughly one month.\n\nThe Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-phases"
+      ],
+      "imageId": "gk-crescent-moon",
+      "id": "wow-ggk-moon-phases-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'crescent' mean?",
+      "options": [
+        "A stiff hair on an animal's face.",
+        "A thin curved sliver of the Moon.",
+        "The rising and falling of the sea.",
+        "To travel around a planet or moon."
+      ],
+      "answerIndex": 1,
+      "explanation": "crescent: A thin curved sliver of the Moon.\n\nThe Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-phases"
+      ],
+      "imageId": "gk-crescent-moon",
+      "id": "wow-ggk-moon-phases-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'phase' mean?",
+      "options": [
+        "A long time with little or no rain.",
+        "A huge reptile that lived long ago.",
+        "A warm skin flap that holds an egg.",
+        "One stage of the Moon's appearance."
+      ],
+      "answerIndex": 3,
+      "explanation": "phase: One stage of the Moon's appearance.\n\nThe Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-phases"
+      ],
+      "imageId": "gk-crescent-moon",
+      "id": "wow-ggk-moon-phases-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about moon phases is correct?",
+      "options": [
+        "The Moon's shape stays the same.",
+        "The Moon is a natural satellite.",
+        "It comes back to life in spring.",
+        "Coasts get two high tides daily."
+      ],
+      "answerIndex": 0,
+      "explanation": "The Moon's shape stays the same.\n\nThe Moon does not really change shape. As it travels around the Earth, we see different amounts of its sunlit side. Sometimes we see a full round Moon, sometimes just a thin crescent, and sometimes none at all. One complete cycle takes about 29 days.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-phases"
+      ],
+      "imageId": "gk-crescent-moon",
+      "id": "wow-ggk-moon-phases-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Does air take up space?",
+      "options": [
+        "Yes",
+        "Oxygen",
+        "No",
+        "Three"
+      ],
+      "answerIndex": 0,
+      "explanation": "Trapped air stops water entering a cup.\n\nEven though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+      "difficulty": 1,
+      "tags": [
+        "gk-air-takes-space"
+      ],
+      "imageId": "gk-water-splash-cup",
+      "id": "wow-ggk-air-takes-space-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why must a cup tilt to fill with water?",
+      "options": [
+        "It turns to steam",
+        "So air can escape",
+        "By photosynthesis",
+        "Tiny sticky hairs"
+      ],
+      "answerIndex": 1,
+      "explanation": "The trapped air has to get out first.\n\nEven though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+      "difficulty": 1,
+      "tags": [
+        "gk-air-takes-space"
+      ],
+      "imageId": "gk-water-splash-cup",
+      "id": "wow-ggk-air-takes-space-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'particle' mean?",
+      "options": [
+        "To keep heat in or out.",
+        "A huge group of stars.",
+        "A single grain of corn.",
+        "A tiny piece of matter."
+      ],
+      "answerIndex": 3,
+      "explanation": "particle: A tiny piece of matter.\n\nEven though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+      "difficulty": 1,
+      "tags": [
+        "gk-air-takes-space"
+      ],
+      "imageId": "gk-water-splash-cup",
+      "id": "wow-ggk-air-takes-space-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'pressure' mean in total?",
+      "options": [
+        "A body part that makes a substance.",
+        "A machine with blades spun by wind.",
+        "A huge reptile that lived long ago.",
+        "The force of air pushing on things."
+      ],
+      "answerIndex": 3,
+      "explanation": "pressure: The force of air pushing on things.\n\nEven though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+      "difficulty": 1,
+      "tags": [
+        "gk-air-takes-space"
+      ],
+      "imageId": "gk-water-splash-cup",
+      "id": "wow-ggk-air-takes-space-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about air takes space is correct?",
+      "options": [
+        "Light travels that far in one second.",
+        "Air is made of tiny moving particles.",
+        "Glasses use lenses to sharpen vision.",
+        "Air above pushes less than air below."
+      ],
+      "answerIndex": 1,
+      "explanation": "Air is made of tiny moving particles.\n\nEven though you cannot see it, air is made of tiny particles and takes up space. If you push an upside-down cup into water, the air trapped inside stops the water from filling it. That trapped air is why a cup must tilt for water to pour in properly.",
+      "difficulty": 1,
+      "tags": [
+        "gk-air-takes-space"
+      ],
+      "imageId": "gk-water-splash-cup",
+      "id": "wow-ggk-air-takes-space-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How does a rocket lift off?",
+      "options": [
+        "Moons around Jupiter",
+        "Gas shoots downward",
+        "About eight minutes",
+        "Lift from its wings"
+      ],
+      "answerIndex": 1,
+      "explanation": "The force pushes the rocket up.\n\nA rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rocket"
+      ],
+      "imageId": "gk-rocket-launch",
+      "id": "wow-ggk-rocket-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why can rockets fly in space?",
+      "options": [
+        "We see different lit parts",
+        "Makes far things look close",
+        "They carry their own oxygen",
+        "Light is faster than sound"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is no air in space.\n\nA rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rocket"
+      ],
+      "imageId": "gk-rocket-launch",
+      "id": "wow-ggk-rocket-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'thrust' mean in total?",
+      "options": [
+        "The Sun and everything that orbits it.",
+        "The force that pushes a rocket upward.",
+        "A shape like a ball, slightly squashed.",
+        "How much mass is packed into a space."
+      ],
+      "answerIndex": 1,
+      "explanation": "thrust: The force that pushes a rocket upward.\n\nA rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rocket"
+      ],
+      "imageId": "gk-rocket-launch",
+      "id": "wow-ggk-rocket-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'launch' mean?",
+      "options": [
+        "Relating to a magnet's force.",
+        "How hot or cold something is.",
+        "To send a rocket into space.",
+        "A pulling force in a surface."
+      ],
+      "answerIndex": 2,
+      "explanation": "launch: To send a rocket into space.\n\nA rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rocket"
+      ],
+      "imageId": "gk-rocket-launch",
+      "id": "wow-ggk-rocket-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rocket is correct?",
+      "options": [
+        "Floating ice keeps ponds warm underneath.",
+        "A rocket brings fuel and oxygen with it.",
+        "Thermometers show how hot or cold it is.",
+        "Satellites do weather and communication."
+      ],
+      "answerIndex": 1,
+      "explanation": "A rocket brings fuel and oxygen with it.\n\nA rocket carries its own fuel and oxygen. When the fuel burns, hot gas shoots out of the bottom at high speed, pushing the rocket upward. This works even in space where there is no air to push against. Rockets launch satellites and astronauts into orbit.",
+      "difficulty": 2,
+      "tags": [
+        "gk-rocket"
+      ],
+      "imageId": "gk-rocket-launch",
+      "id": "wow-ggk-rocket-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What is a satellite?",
+      "options": [
+        "Hundreds of millions of years",
+        "Factories and dangerous places",
+        "Something that orbits a planet",
+        "With huge light-gathering eyes"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Moon is one example.\n\nA satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+      "difficulty": 2,
+      "tags": [
+        "gk-satellite"
+      ],
+      "imageId": "gk-satellite-in-orbit",
+      "id": "wow-ggk-satellite-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How do satellites help us?",
+      "options": [
+        "About once a week",
+        "Weather and calls",
+        "To check for eggs",
+        "By finding things"
+      ],
+      "answerIndex": 1,
+      "explanation": "They carry signals and take pictures.\n\nA satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+      "difficulty": 2,
+      "tags": [
+        "gk-satellite"
+      ],
+      "imageId": "gk-satellite-in-orbit",
+      "id": "wow-ggk-satellite-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'satellite' mean?",
+      "options": [
+        "A person trained to travel in space.",
+        "A huge glowing ball of gas in space.",
+        "An object that orbits a larger body.",
+        "Something used to make a job easier."
+      ],
+      "answerIndex": 2,
+      "explanation": "satellite: An object that orbits a larger body.\n\nA satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+      "difficulty": 2,
+      "tags": [
+        "gk-satellite"
+      ],
+      "imageId": "gk-satellite-in-orbit",
+      "id": "wow-ggk-satellite-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'forecast' mean?",
+      "options": [
+        "The very cold land around the South Pole.",
+        "A prediction of what the weather will do.",
+        "A large group of insects living together.",
+        "The path around another object in space."
+      ],
+      "answerIndex": 1,
+      "explanation": "forecast: A prediction of what the weather will do.\n\nA satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+      "difficulty": 2,
+      "tags": [
+        "gk-satellite"
+      ],
+      "imageId": "gk-satellite-in-orbit",
+      "id": "wow-ggk-satellite-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about satellite is correct?",
+      "options": [
+        "The Moon is a natural satellite.",
+        "It comes back to life in spring.",
+        "Crows can bend wire into a hook.",
+        "The Moon's shape stays the same."
+      ],
+      "answerIndex": 0,
+      "explanation": "The Moon is a natural satellite.\n\nA satellite is an object that orbits a planet. Some are natural, like the Moon, while others are made by people. Artificial satellites help with weather forecasts, phone calls and TV signals. They stay in orbit because they are moving sideways fast enough to keep falling around the Earth.",
+      "difficulty": 2,
+      "tags": [
+        "gk-satellite"
+      ],
+      "imageId": "gk-satellite-in-orbit",
+      "id": "wow-ggk-satellite-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does a telescope do in total?",
+      "options": [
+        "Light is faster than sound",
+        "They carry their own oxygen",
+        "Makes far things look close",
+        "To protect it from the sun"
+      ],
+      "answerIndex": 2,
+      "explanation": "It gathers and focuses light.\n\nA telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+      "difficulty": 2,
+      "tags": [
+        "gk-telescope"
+      ],
+      "imageId": "gk-telescope",
+      "id": "wow-ggk-telescope-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What did Galileo discover?",
+      "options": [
+        "Moons around Jupiter",
+        "About 45 centimetres",
+        "Cooking and pickling",
+        "Melting takes energy"
+      ],
+      "answerIndex": 0,
+      "explanation": "He saw them with his telescope.\n\nA telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+      "difficulty": 2,
+      "tags": [
+        "gk-telescope"
+      ],
+      "imageId": "gk-telescope",
+      "id": "wow-ggk-telescope-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'telescope' mean?",
+      "options": [
+        "Something that is unique to one individual.",
+        "An instrument for viewing distant objects.",
+        "Tiny shrimp-like creatures that whales eat.",
+        "Finding objects by bouncing sound off them."
+      ],
+      "answerIndex": 1,
+      "explanation": "telescope: An instrument for viewing distant objects.\n\nA telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+      "difficulty": 2,
+      "tags": [
+        "gk-telescope"
+      ],
+      "imageId": "gk-telescope",
+      "id": "wow-ggk-telescope-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'galaxy' mean?",
+      "options": [
+        "To keep heat in or out.",
+        "A huge group of stars.",
+        "A tiny piece of matter.",
+        "One half of the brain."
+      ],
+      "answerIndex": 1,
+      "explanation": "galaxy: A huge group of stars.\n\nA telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+      "difficulty": 2,
+      "tags": [
+        "gk-telescope"
+      ],
+      "imageId": "gk-telescope",
+      "id": "wow-ggk-telescope-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about telescope is correct?",
+      "options": [
+        "It could circle Earth seven times in a second.",
+        "Sloths move more slowly than any other mammal.",
+        "An octopus has three hearts that work together.",
+        "Telescopes collect light to see faint objects."
+      ],
+      "answerIndex": 3,
+      "explanation": "Telescopes collect light to see faint objects.\n\nA telescope gathers light from faraway things using lenses or mirrors, making them look bigger and brighter. Galileo used an early telescope in 1609 to see moons around Jupiter. Modern telescopes, like the Hubble Space Telescope, are so powerful they can see galaxies billions of light-years away.",
+      "difficulty": 2,
+      "tags": [
+        "gk-telescope"
+      ],
+      "imageId": "gk-telescope",
+      "id": "wow-ggk-telescope-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Who first stepped on the Moon?",
+      "options": [
+        "About 100 km/h",
+        "The blue whale",
+        "It uses copper",
+        "Neil Armstrong"
+      ],
+      "answerIndex": 3,
+      "explanation": "In 1969 on Apollo 11.\n\nIn 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-landing"
+      ],
+      "imageId": "gk-moon-landing",
+      "id": "wow-ggk-moon-landing-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How many Apollo missions landed?",
+      "options": [
+        "Six",
+        "Fat",
+        "Yes",
+        "No"
+      ],
+      "answerIndex": 0,
+      "explanation": "Between 1969 and 1972.\n\nIn 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-landing"
+      ],
+      "imageId": "gk-moon-landing",
+      "id": "wow-ggk-moon-landing-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'astronaut' mean?",
+      "options": [
+        "An object that orbits a larger body.",
+        "A huge glowing ball of gas in space.",
+        "A person trained to travel in space.",
+        "Something used to make a job easier."
+      ],
+      "answerIndex": 2,
+      "explanation": "astronaut: A person trained to travel in space.\n\nIn 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-landing"
+      ],
+      "imageId": "gk-moon-landing",
+      "id": "wow-ggk-moon-landing-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'orbit' mean altogether?",
+      "options": [
+        "The rising and falling of the sea.",
+        "To travel around a planet or moon.",
+        "The glowing lights near the poles.",
+        "To run very fast for a short time."
+      ],
+      "answerIndex": 1,
+      "explanation": "orbit: To travel around a planet or moon.\n\nIn 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-landing"
+      ],
+      "imageId": "gk-moon-landing",
+      "id": "wow-ggk-moon-landing-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about moon landing is correct?",
+      "options": [
+        "Bees dance to share where food is.",
+        "Apollo 11 landed the first people.",
+        "They drop nuts so cars crack them.",
+        "Dogs smell far better than people."
+      ],
+      "answerIndex": 1,
+      "explanation": "Apollo 11 landed the first people.\n\nIn 1969, Apollo 11 took Neil Armstrong and Buzz Aldrin to the Moon, while Michael Collins orbited above. Armstrong said it was 'one small step for man' as he stepped onto the surface. Six Apollo missions landed astronauts on the Moon between 1969 and 1972.",
+      "difficulty": 1,
+      "tags": [
+        "gk-moon-landing"
+      ],
+      "imageId": "gk-moon-landing",
+      "id": "wow-ggk-moon-landing-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What causes the Northern Lights?",
+      "options": [
+        "A new one moves forward",
+        "With signature whistles",
+        "Where the flowers are",
+        "Particles from the Sun"
+      ],
+      "answerIndex": 3,
+      "explanation": "They hit gases in the air.\n\nThe aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+      "difficulty": 2,
+      "tags": [
+        "gk-aurora"
+      ],
+      "imageId": "gk-northern-lights",
+      "id": "wow-ggk-aurora-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What are they called in the south?",
+      "options": [
+        "Many kilometres",
+        "Southern Lights",
+        "By echolocation",
+        "To measure gaps"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aurora Australis.\n\nThe aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+      "difficulty": 2,
+      "tags": [
+        "gk-aurora"
+      ],
+      "imageId": "gk-northern-lights",
+      "id": "wow-ggk-aurora-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'aurora' mean?",
+      "options": [
+        "The glowing lights near the poles.",
+        "To travel around a planet or moon.",
+        "A thin curved sliver of the Moon.",
+        "To run very fast for a short time."
+      ],
+      "answerIndex": 0,
+      "explanation": "aurora: The glowing lights near the poles.\n\nThe aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+      "difficulty": 2,
+      "tags": [
+        "gk-aurora"
+      ],
+      "imageId": "gk-northern-lights",
+      "id": "wow-ggk-aurora-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'magnetic' mean?",
+      "options": [
+        "A family group of elephants.",
+        "Relating to a magnet's force.",
+        "To send a rocket into space.",
+        "To say or do something again."
+      ],
+      "answerIndex": 1,
+      "explanation": "magnetic: Relating to a magnet's force.\n\nThe aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+      "difficulty": 2,
+      "tags": [
+        "gk-aurora"
+      ],
+      "imageId": "gk-northern-lights",
+      "id": "wow-ggk-aurora-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about aurora is correct?",
+      "options": [
+        "It travels around the Sun once a year.",
+        "Coloured lights appear near the poles.",
+        "Dolphins use clicks to see with sound.",
+        "Soft feathers make no sound in flight."
+      ],
+      "answerIndex": 1,
+      "explanation": "Coloured lights appear near the poles.\n\nThe aurora, or Northern Lights, is a display of green, pink and purple light in the sky. It happens when particles from the Sun are pulled towards the poles by Earth's magnetic field and hit gases in the air, making them glow. It is called the Southern Lights in the south.",
+      "difficulty": 2,
+      "tags": [
+        "gk-aurora"
+      ],
+      "imageId": "gk-northern-lights",
+      "id": "wow-ggk-aurora-5"
     }
   ],
   "assets": [
@@ -14211,6 +15971,76 @@
       "id": "moon-dust-sharp",
       "full": "images/standardized/moon-dust-sharp.webp",
       "thumb": "images/standardized/moon-dust-sharp.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-earth-from-space",
+      "full": "images/standardized/gk-earth-from-space.webp",
+      "thumb": "images/standardized/gk-earth-from-space.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-four-seasons",
+      "full": "images/standardized/gk-four-seasons.webp",
+      "thumb": "images/standardized/gk-four-seasons.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-the-sun",
+      "full": "images/standardized/gk-the-sun.webp",
+      "thumb": "images/standardized/gk-the-sun.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-crescent-moon",
+      "full": "images/standardized/gk-crescent-moon.webp",
+      "thumb": "images/standardized/gk-crescent-moon.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-water-splash-cup",
+      "full": "images/standardized/gk-water-splash-cup.webp",
+      "thumb": "images/standardized/gk-water-splash-cup.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-rocket-launch",
+      "full": "images/standardized/gk-rocket-launch.webp",
+      "thumb": "images/standardized/gk-rocket-launch.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-satellite-in-orbit",
+      "full": "images/standardized/gk-satellite-in-orbit.webp",
+      "thumb": "images/standardized/gk-satellite-in-orbit.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-telescope",
+      "full": "images/standardized/gk-telescope.webp",
+      "thumb": "images/standardized/gk-telescope.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-moon-landing",
+      "full": "images/standardized/gk-moon-landing.webp",
+      "thumb": "images/standardized/gk-moon-landing.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-northern-lights",
+      "full": "images/standardized/gk-northern-lights.webp",
+      "thumb": "images/standardized/gk-northern-lights.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -14903,6 +16733,96 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
       "attributionRequired": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gk-earth-from-space": {
+      "title": "Africa and Europe from a Million Miles Away",
+      "creator": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-four-seasons": {
+      "title": "Four Seasons Hinitsa",
+      "creator": "MariaSmith89",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hinitsa.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-the-sun": {
+      "title": "'The Sun' bus (9661587335)",
+      "creator": "grassrootsgroundswell",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:'The_Sun'_bus_(9661587335).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-crescent-moon": {
+      "title": "2023 Ramadan crescent moon1",
+      "creator": "Bibiire1",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Ramadan_crescent_moon1.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-water-splash-cup": {
+      "title": "47th Rustman (10061550)",
+      "creator": "U.S. Army USAGKA by Sherman Hogue",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:47th_Rustman_(10061550).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-rocket-launch": {
+      "title": "4th FW Strike Eagles assist shuttle launch",
+      "creator": "Capt. John Peltier, USAF",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_FW_Strike_Eagles_assist_shuttle_launch.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-satellite-in-orbit": {
+      "title": "Africa and Europe from a Million Miles Away",
+      "creator": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-telescope": {
+      "title": "20\" Obsession",
+      "creator": "NathanScientific",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20%22_Obsession.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-moon-landing": {
+      "title": "Apollo 11 Landing Site & West Crater",
+      "creator": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Landing_Site_%26_West_Crater.png",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-northern-lights": {
+      "title": "039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     }
   }
 }

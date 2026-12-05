@@ -1,6 +1,6 @@
 {
   "packId": "wow-inventions",
-  "packVersion": "1.1.1",
+  "packVersion": "1.2.1",
   "schemaVersion": 1,
   "title": "Wow Inventions",
   "description": "Clever inventions and how they came to be.",
@@ -9983,6 +9983,608 @@
       "difficulty": 1,
       "learningObjectives": [],
       "relatedIds": []
+    },
+    {
+      "id": "gk-printing-press",
+      "title": "The Printing Press Changed Books",
+      "summary": "The printing press made books much faster to make.",
+      "grade1": {
+        "body": "The printing press made books much faster to make.",
+        "keyWords": [
+          "printing",
+          "movable type"
+        ]
+      },
+      "grade2": {
+        "body": "Before the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+        "keyWords": [
+          "printing",
+          "movable type"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-printing-press-explanation",
+          "title": "How the printing press changed books works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Before the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world."
+          ]
+        },
+        {
+          "id": "gk-printing-press-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hand-copied before",
+              "text": "Books once took months to write by hand.",
+              "imageId": "gk-printing-press"
+            },
+            {
+              "title": "Movable letters",
+              "text": "Gutenberg used metal type that could be rearranged."
+            },
+            {
+              "title": "Spread knowledge",
+              "text": "More books meant more people could learn."
+            }
+          ]
+        },
+        {
+          "id": "gk-printing-press-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "printing",
+              "definition": "Making many copies of text."
+            },
+            {
+              "term": "movable type",
+              "definition": "Reusable letters for printing."
+            }
+          ]
+        },
+        {
+          "id": "gk-printing-press-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-printing-press-4"
+        }
+      ],
+      "imageIds": [
+        "gk-printing-press"
+      ],
+      "keywords": [
+        "printing",
+        "books",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 2,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-wheel",
+      "title": "The Wheel Made Travel Easier",
+      "summary": "The wheel is one of the oldest great inventions.",
+      "grade1": {
+        "body": "The wheel is one of the oldest great inventions.",
+        "keyWords": [
+          "invent",
+          "axle"
+        ]
+      },
+      "grade2": {
+        "body": "The wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+        "keyWords": [
+          "invent",
+          "axle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-wheel-explanation",
+          "title": "How the wheel made travel easier works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars."
+          ]
+        },
+        {
+          "id": "gk-wheel-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Very old",
+              "text": "Wheels date back about 5,500 years.",
+              "imageId": "gk-wooden-wheel"
+            },
+            {
+              "title": "Started with pottery",
+              "text": "Potters used wheels to shape clay."
+            },
+            {
+              "title": "Rolling is easy",
+              "text": "Wheels reduce the effort to move things."
+            }
+          ]
+        },
+        {
+          "id": "gk-wheel-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "invent",
+              "definition": "To make something new."
+            },
+            {
+              "term": "axle",
+              "definition": "The rod a wheel turns around."
+            }
+          ]
+        },
+        {
+          "id": "gk-wheel-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-wheel-1"
+        }
+      ],
+      "imageIds": [
+        "gk-wooden-wheel"
+      ],
+      "keywords": [
+        "wheel",
+        "invention",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-bicycle-gears",
+      "title": "Bicycle Gears Help You Climb",
+      "summary": "Gears make pedalling easier on hills.",
+      "grade1": {
+        "body": "Gears make pedalling easier on hills.",
+        "keyWords": [
+          "gear",
+          "pedal"
+        ]
+      },
+      "grade2": {
+        "body": "A bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+        "keyWords": [
+          "gear",
+          "pedal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-bicycle-gears-explanation",
+          "title": "How bicycle gears help you climb works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel."
+          ]
+        },
+        {
+          "id": "gk-bicycle-gears-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Low gear climbs",
+              "text": "An easy gear helps on hills.",
+              "imageId": "gk-bicycle-gears"
+            },
+            {
+              "title": "High gear is fast",
+              "text": "A hard gear suits flat roads."
+            },
+            {
+              "title": "Chain transfers",
+              "text": "The chain turns the back wheel."
+            }
+          ]
+        },
+        {
+          "id": "gk-bicycle-gears-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gear",
+              "definition": "A toothed wheel that changes speed or effort."
+            },
+            {
+              "term": "pedal",
+              "definition": "The part you push with your feet."
+            }
+          ]
+        },
+        {
+          "id": "gk-bicycle-gears-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-bicycle-gears-1"
+        }
+      ],
+      "imageIds": [
+        "gk-bicycle-gears"
+      ],
+      "keywords": [
+        "bicycle",
+        "gears",
+        "science"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-clock",
+      "title": "Clocks Keep Time",
+      "summary": "A clock measures and shows the time of day.",
+      "grade1": {
+        "body": "A clock measures and shows the time of day.",
+        "keyWords": [
+          "pendulum",
+          "quartz"
+        ]
+      },
+      "grade2": {
+        "body": "Clocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+        "keyWords": [
+          "pendulum",
+          "quartz"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-clock-explanation",
+          "title": "How clocks keep time works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Clocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens."
+          ]
+        },
+        {
+          "id": "gk-clock-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Repeating motion",
+              "text": "Clocks use something that repeats evenly.",
+              "imageId": "gk-clock-face"
+            },
+            {
+              "title": "Quartz crystal",
+              "text": "Modern clocks use a vibrating crystal."
+            },
+            {
+              "title": "Ancient clocks",
+              "text": "Mechanical clocks began about 700 years ago."
+            }
+          ]
+        },
+        {
+          "id": "gk-clock-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pendulum",
+              "definition": "A swinging weight that keeps time."
+            },
+            {
+              "term": "quartz",
+              "definition": "A crystal used in many clocks."
+            }
+          ]
+        },
+        {
+          "id": "gk-clock-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-clock-1"
+        }
+      ],
+      "imageIds": [
+        "gk-clock-face"
+      ],
+      "keywords": [
+        "clock",
+        "time",
+        "invention"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-big-ben",
+      "title": "Big Ben Is a Clock Tower",
+      "summary": "Big Ben is the name of the bell, not the tower.",
+      "grade1": {
+        "body": "Big Ben is the name of the bell, not the tower.",
+        "keyWords": [
+          "bell",
+          "accurate"
+        ]
+      },
+      "grade2": {
+        "body": "Big Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+        "keyWords": [
+          "bell",
+          "accurate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-big-ben-explanation",
+          "title": "How big ben is a clock tower works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Big Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides."
+          ]
+        },
+        {
+          "id": "gk-big-ben-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Big Ben is the bell",
+              "text": "The tower is the Elizabeth Tower.",
+              "imageId": "gk-big-ben-clock"
+            },
+            {
+              "title": "Four faces",
+              "text": "You can see the clock from any direction."
+            },
+            {
+              "title": "Very accurate",
+              "text": "It keeps time to a second."
+            }
+          ]
+        },
+        {
+          "id": "gk-big-ben-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "bell",
+              "definition": "A metal object that rings when struck."
+            },
+            {
+              "term": "accurate",
+              "definition": "Very correct and precise."
+            }
+          ]
+        },
+        {
+          "id": "gk-big-ben-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-big-ben-1"
+        }
+      ],
+      "imageIds": [
+        "gk-big-ben-clock"
+      ],
+      "keywords": [
+        "Big Ben",
+        "London",
+        "clock"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-wright-brothers",
+      "title": "The First Powered Flight",
+      "summary": "The Wright brothers flew the first aeroplane in 1903.",
+      "grade1": {
+        "body": "The Wright brothers flew the first aeroplane in 1903.",
+        "keyWords": [
+          "powered",
+          "controlled"
+        ]
+      },
+      "grade2": {
+        "body": "Orville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+        "keyWords": [
+          "powered",
+          "controlled"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-wright-brothers-explanation",
+          "title": "How the first powered flight works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Orville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever."
+          ]
+        },
+        {
+          "id": "gk-wright-brothers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "In 1903",
+              "text": "The first powered flight was that year.",
+              "imageId": "gk-early-airplane"
+            },
+            {
+              "title": "12 seconds",
+              "text": "The first flight lasted only that long."
+            },
+            {
+              "title": "Kitty Hawk",
+              "text": "It happened in North Carolina, USA."
+            }
+          ]
+        },
+        {
+          "id": "gk-wright-brothers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "powered",
+              "definition": "Having an engine to drive it."
+            },
+            {
+              "term": "controlled",
+              "definition": "Guided by the pilot."
+            }
+          ]
+        },
+        {
+          "id": "gk-wright-brothers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-wright-brothers-1"
+        }
+      ],
+      "imageIds": [
+        "gk-early-airplane"
+      ],
+      "keywords": [
+        "flight",
+        "Wright brothers",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gk-gutenberg",
+      "title": "Books Became Common",
+      "summary": "Printing helped more people learn to read.",
+      "grade1": {
+        "body": "Printing helped more people learn to read.",
+        "keyWords": [
+          "literacy",
+          "spread"
+        ]
+      },
+      "grade2": {
+        "body": "Before printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+        "keyWords": [
+          "literacy",
+          "spread"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gk-gutenberg-explanation",
+          "title": "How books became common works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Before printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe."
+          ]
+        },
+        {
+          "id": "gk-gutenberg-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Books were rare",
+              "text": "They were copied slowly by hand.",
+              "imageId": "gk-old-books"
+            },
+            {
+              "title": "Many copies fast",
+              "text": "The press made books cheap."
+            },
+            {
+              "title": "Ideas spread",
+              "text": "Learning reached more people."
+            }
+          ]
+        },
+        {
+          "id": "gk-gutenberg-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "literacy",
+              "definition": "The ability to read and write."
+            },
+            {
+              "term": "spread",
+              "definition": "To reach more places or people."
+            }
+          ]
+        },
+        {
+          "id": "gk-gutenberg-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "wow-ggk-gutenberg-1"
+        }
+      ],
+      "imageIds": [
+        "gk-old-books"
+      ],
+      "keywords": [
+        "printing",
+        "books",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -18352,6 +18954,636 @@
         "inv-bubble-wrap"
       ],
       "imageId": "inv-bubble-wrap"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Who invented the printing press in Europe?",
+      "options": [
+        "About ancient life",
+        "They were valuable",
+        "For a world's fair",
+        "Johannes Gutenberg"
+      ],
+      "answerIndex": 3,
+      "explanation": "Around the year 1440.\n\nBefore the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+      "difficulty": 2,
+      "tags": [
+        "gk-printing-press"
+      ],
+      "imageId": "gk-printing-press",
+      "id": "wow-ggk-printing-press-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why was it important?",
+      "options": [
+        "It spread knowledge",
+        "Warm spring weather",
+        "The Wright brothers",
+        "With a waggle dance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Books became cheaper and more common.\n\nBefore the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+      "difficulty": 2,
+      "tags": [
+        "gk-printing-press"
+      ],
+      "imageId": "gk-printing-press",
+      "id": "wow-ggk-printing-press-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'printing' mean?",
+      "options": [
+        "To melt after being frozen.",
+        "Making many copies of text.",
+        "Strong and not easily hurt.",
+        "A path used for travelling."
+      ],
+      "answerIndex": 1,
+      "explanation": "printing: Making many copies of text.\n\nBefore the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+      "difficulty": 2,
+      "tags": [
+        "gk-printing-press"
+      ],
+      "imageId": "gk-printing-press",
+      "id": "wow-ggk-printing-press-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'movable type' mean?",
+      "options": [
+        "To reach more places or people.",
+        "The rod a wheel turns around.",
+        "Reusable letters for printing.",
+        "The ability to read and write."
+      ],
+      "answerIndex": 2,
+      "explanation": "movable type: Reusable letters for printing.\n\nBefore the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+      "difficulty": 2,
+      "tags": [
+        "gk-printing-press"
+      ],
+      "imageId": "gk-printing-press",
+      "id": "wow-ggk-printing-press-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about printing press is correct?",
+      "options": [
+        "The father balances the egg on his feet.",
+        "Wheels reduce the effort to move things.",
+        "That is roughly how many people it held.",
+        "Books once took months to write by hand."
+      ],
+      "answerIndex": 3,
+      "explanation": "Books once took months to write by hand.\n\nBefore the printing press, books were copied by hand, which took months. Johannes Gutenberg's press, invented around 1440, used movable metal letters to print pages quickly. This meant more people could read and learn, spreading ideas across Europe and the world.",
+      "difficulty": 2,
+      "tags": [
+        "gk-printing-press"
+      ],
+      "imageId": "gk-printing-press",
+      "id": "wow-ggk-printing-press-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What was the wheel first used for?",
+      "options": [
+        "Barter",
+        "27 years",
+        "In China",
+        "Pottery"
+      ],
+      "answerIndex": 3,
+      "explanation": "Potters spun clay to make pots.\n\nThe wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wheel"
+      ],
+      "imageId": "gk-wooden-wheel",
+      "id": "wow-ggk-wheel-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why does a wheel help?",
+      "options": [
+        "In China",
+        "27 years",
+        "The bark",
+        "It rolls"
+      ],
+      "answerIndex": 3,
+      "explanation": "Rolling takes less effort than dragging.\n\nThe wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wheel"
+      ],
+      "imageId": "gk-wooden-wheel",
+      "id": "wow-ggk-wheel-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'invent' mean?",
+      "options": [
+        "Guided by the pilot.",
+        "Making no sound at all.",
+        "Covered by soil or rock.",
+        "To make something new."
+      ],
+      "answerIndex": 3,
+      "explanation": "invent: To make something new.\n\nThe wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wheel"
+      ],
+      "imageId": "gk-wooden-wheel",
+      "id": "wow-ggk-wheel-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'axle' mean?",
+      "options": [
+        "A huge floating piece of ice.",
+        "The outer covering of a tree.",
+        "The rod a wheel turns around.",
+        "Having an engine to drive it."
+      ],
+      "answerIndex": 2,
+      "explanation": "axle: The rod a wheel turns around.\n\nThe wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wheel"
+      ],
+      "imageId": "gk-wooden-wheel",
+      "id": "wow-ggk-wheel-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about wheel is correct?",
+      "options": [
+        "It happened in North Carolina, USA.",
+        "Fossils tell us about ancient life.",
+        "Religions and inventions moved too.",
+        "Wheels date back about 5,500 years."
+      ],
+      "answerIndex": 3,
+      "explanation": "Wheels date back about 5,500 years.\n\nThe wheel was invented about 5,500 years ago, first for pottery and then for carts. Before wheels, people dragged heavy loads, which was very hard work. The wheel rolls, so it needs much less effort to move things, and it led to carts, wagons and eventually cars.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wheel"
+      ],
+      "imageId": "gk-wooden-wheel",
+      "id": "wow-ggk-wheel-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which gear helps you climb a hill?",
+      "options": [
+        "The father",
+        "A low gear",
+        "Tiny krill",
+        "A vibration"
+      ],
+      "answerIndex": 1,
+      "explanation": "It makes pedalling easier.\n\nA bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+      "difficulty": 1,
+      "tags": [
+        "gk-bicycle-gears"
+      ],
+      "imageId": "gk-bicycle-gears",
+      "id": "wow-ggk-bicycle-gears-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What carries the pedalling to the wheel?",
+      "options": [
+        "Tiny krill",
+        "The chain",
+        "It floats",
+        "The father"
+      ],
+      "answerIndex": 1,
+      "explanation": "It links the gears.\n\nA bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+      "difficulty": 1,
+      "tags": [
+        "gk-bicycle-gears"
+      ],
+      "imageId": "gk-bicycle-gears",
+      "id": "wow-ggk-bicycle-gears-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'gear' mean?",
+      "options": [
+        "Something that is unique to one individual.",
+        "A reddish metal that can carry oxygen in blood.",
+        "Tiny shrimp-like creatures that whales eat.",
+        "A toothed wheel that changes speed or effort."
+      ],
+      "answerIndex": 3,
+      "explanation": "gear: A toothed wheel that changes speed or effort.\n\nA bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+      "difficulty": 1,
+      "tags": [
+        "gk-bicycle-gears"
+      ],
+      "imageId": "gk-bicycle-gears",
+      "id": "wow-ggk-bicycle-gears-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'pedal' mean?",
+      "options": [
+        "Tiny living things, some harmful.",
+        "A moving up-and-down disturbance.",
+        "The part you push with your feet.",
+        "To make something unable to move."
+      ],
+      "answerIndex": 2,
+      "explanation": "pedal: The part you push with your feet.\n\nA bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+      "difficulty": 1,
+      "tags": [
+        "gk-bicycle-gears"
+      ],
+      "imageId": "gk-bicycle-gears",
+      "id": "wow-ggk-bicycle-gears-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about bicycle gears is correct?",
+      "options": [
+        "An easy gear helps on hills.",
+        "It shows cells and bacteria.",
+        "They turn alcohol into acid.",
+        "It stuns prey and navigates."
+      ],
+      "answerIndex": 0,
+      "explanation": "An easy gear helps on hills.\n\nA bicycle has gears that change how hard it is to pedal. A low gear makes each pedal turn easier, which helps when climbing a hill, while a high gear lets you go faster on flat ground. The chain carries the turning from the pedals to the back wheel.",
+      "difficulty": 1,
+      "tags": [
+        "gk-bicycle-gears"
+      ],
+      "imageId": "gk-bicycle-gears",
+      "id": "wow-ggk-bicycle-gears-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does a clock measure?",
+      "options": [
+        "Time",
+        "Fat",
+        "Grey",
+        "Three"
+      ],
+      "answerIndex": 0,
+      "explanation": "It shows the hours and minutes.\n\nClocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+      "difficulty": 1,
+      "tags": [
+        "gk-clock"
+      ],
+      "imageId": "gk-clock-face",
+      "id": "wow-ggk-clock-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What keeps a quartz clock steady?",
+      "options": [
+        "A vibrating crystal",
+        "Warm spring weather",
+        "They use less power",
+        "With a waggle dance"
+      ],
+      "answerIndex": 0,
+      "explanation": "It oscillates at a steady rate.\n\nClocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+      "difficulty": 1,
+      "tags": [
+        "gk-clock"
+      ],
+      "imageId": "gk-clock-face",
+      "id": "wow-ggk-clock-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'pendulum' mean?",
+      "options": [
+        "To run very fast for a short time.",
+        "A swinging weight that keeps time.",
+        "A message carried by electricity.",
+        "A person who makes something new."
+      ],
+      "answerIndex": 1,
+      "explanation": "pendulum: A swinging weight that keeps time.\n\nClocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+      "difficulty": 1,
+      "tags": [
+        "gk-clock"
+      ],
+      "imageId": "gk-clock-face",
+      "id": "wow-ggk-clock-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'quartz' mean?",
+      "options": [
+        "The rod a wheel turns around.",
+        "To become shorter through use.",
+        "A crystal used in many clocks.",
+        "Not smooth; a little scratchy."
+      ],
+      "answerIndex": 2,
+      "explanation": "quartz: A crystal used in many clocks.\n\nClocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+      "difficulty": 1,
+      "tags": [
+        "gk-clock"
+      ],
+      "imageId": "gk-clock-face",
+      "id": "wow-ggk-clock-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about clock is correct?",
+      "options": [
+        "Large nostrils help it take in extra air.",
+        "You can see the clock from any direction.",
+        "The dark colour protects it from the sun.",
+        "Clocks use something that repeats evenly."
+      ],
+      "answerIndex": 3,
+      "explanation": "Clocks use something that repeats evenly.\n\nClocks measure time using something that repeats regularly. Old clocks used swinging pendulums, while modern quartz clocks use a tiny vibrating crystal. The first mechanical clocks appeared in Europe about 700 years ago, and today clocks are in phones, watches and ovens.",
+      "difficulty": 1,
+      "tags": [
+        "gk-clock"
+      ],
+      "imageId": "gk-clock-face",
+      "id": "wow-ggk-clock-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Is Big Ben the tower or the bell?",
+      "options": [
+        "The male",
+        "The bell",
+        "Tiny krill",
+        "Smelling"
+      ],
+      "answerIndex": 1,
+      "explanation": "The tower is the Elizabeth Tower.\n\nBig Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+      "difficulty": 1,
+      "tags": [
+        "gk-big-ben"
+      ],
+      "imageId": "gk-big-ben-clock",
+      "id": "wow-ggk-big-ben-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why are there four clock faces?",
+      "options": [
+        "So all sides can see it",
+        "With signature whistles",
+        "A new one moves forward",
+        "They drop them for cars"
+      ],
+      "answerIndex": 0,
+      "explanation": "One face per direction.\n\nBig Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+      "difficulty": 1,
+      "tags": [
+        "gk-big-ben"
+      ],
+      "imageId": "gk-big-ben-clock",
+      "id": "wow-ggk-big-ben-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'bell' mean?",
+      "options": [
+        "The power to do things and stay alive.",
+        "A metal object that rings when struck.",
+        "To make something complex or detailed.",
+        "A large whale with a hump-shaped back."
+      ],
+      "answerIndex": 1,
+      "explanation": "bell: A metal object that rings when struck.\n\nBig Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+      "difficulty": 1,
+      "tags": [
+        "gk-big-ben"
+      ],
+      "imageId": "gk-big-ben-clock",
+      "id": "wow-ggk-big-ben-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'accurate' mean?",
+      "options": [
+        "Very correct and precise.",
+        "Awake and active at night.",
+        "The two holes of the nose.",
+        "The home of a bee colony."
+      ],
+      "answerIndex": 0,
+      "explanation": "accurate: Very correct and precise.\n\nBig Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+      "difficulty": 1,
+      "tags": [
+        "gk-big-ben"
+      ],
+      "imageId": "gk-big-ben-clock",
+      "id": "wow-ggk-big-ben-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about big ben is correct?",
+      "options": [
+        "A wood frog can freeze in winter.",
+        "A brood pouch keeps the egg cosy.",
+        "The tower is the Elizabeth Tower.",
+        "Jellyfish have no brain or heart."
+      ],
+      "answerIndex": 2,
+      "explanation": "The tower is the Elizabeth Tower.\n\nBig Ben is in London and is one of the most famous clocks in the world. Strictly speaking, Big Ben is the name of the great bell inside, while the tower is called the Elizabeth Tower. The clock keeps time to within a second and has four faces so it can be seen from all sides.",
+      "difficulty": 1,
+      "tags": [
+        "gk-big-ben"
+      ],
+      "imageId": "gk-big-ben-clock",
+      "id": "wow-ggk-big-ben-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Who made the first powered flight in total?",
+      "options": [
+        "The Wright brothers",
+        "With a waggle dance",
+        "Lift from its wings",
+        "It spread knowledge"
+      ],
+      "answerIndex": 0,
+      "explanation": "In 1903.\n\nOrville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wright-brothers"
+      ],
+      "imageId": "gk-early-airplane",
+      "id": "wow-ggk-wright-brothers-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "How long was the first flight?",
+      "options": [
+        "About 12 seconds",
+        "No, only seconds",
+        "About two months",
+        "Ship safety rules"
+      ],
+      "answerIndex": 0,
+      "explanation": "A very short hop.\n\nOrville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wright-brothers"
+      ],
+      "imageId": "gk-early-airplane",
+      "id": "wow-ggk-wright-brothers-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'powered' mean?",
+      "options": [
+        "The rod a wheel turns around.",
+        "The outer covering of a tree.",
+        "Having an engine to drive it.",
+        "A huge floating piece of ice."
+      ],
+      "answerIndex": 2,
+      "explanation": "powered: Having an engine to drive it.\n\nOrville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wright-brothers"
+      ],
+      "imageId": "gk-early-airplane",
+      "id": "wow-ggk-wright-brothers-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'controlled' mean?",
+      "options": [
+        "Guided by the pilot.",
+        "To find your way.",
+        "Making no sound at all.",
+        "To make something new."
+      ],
+      "answerIndex": 0,
+      "explanation": "controlled: Guided by the pilot.\n\nOrville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wright-brothers"
+      ],
+      "imageId": "gk-early-airplane",
+      "id": "wow-ggk-wright-brothers-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about wright brothers is correct?",
+      "options": [
+        "Its height made it useful for antennas.",
+        "The first powered flight was that year.",
+        "The Great Pyramid used about that many.",
+        "French soldiers discovered it in Egypt."
+      ],
+      "answerIndex": 1,
+      "explanation": "The first powered flight was that year.\n\nOrville and Wilbur Wright made the first controlled, powered flight in 1903 at Kitty Hawk, USA. Their plane flew for just 12 seconds, about the length of a football field. Within a few years, planes could fly for many minutes, changing travel forever.",
+      "difficulty": 1,
+      "tags": [
+        "gk-wright-brothers"
+      ],
+      "imageId": "gk-early-airplane",
+      "id": "wow-ggk-wright-brothers-5"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Why were books rare before printing?",
+      "options": [
+        "Where the flowers are",
+        "Remains turn to stone",
+        "They were hand-copied",
+        "As tombs for pharaohs"
+      ],
+      "answerIndex": 2,
+      "explanation": "That took a long time.\n\nBefore printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+      "difficulty": 1,
+      "tags": [
+        "gk-gutenberg"
+      ],
+      "imageId": "gk-old-books",
+      "id": "wow-ggk-gutenberg-1"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What did cheaper books cause?",
+      "options": [
+        "More reading",
+        "North America",
+        "About 50,000",
+        "A bus boycott"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ideas spread faster.\n\nBefore printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+      "difficulty": 1,
+      "tags": [
+        "gk-gutenberg"
+      ],
+      "imageId": "gk-old-books",
+      "id": "wow-ggk-gutenberg-2"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'literacy' mean?",
+      "options": [
+        "The rod a wheel turns around.",
+        "The ability to read and write.",
+        "A huge floating piece of ice.",
+        "Reusable letters for printing."
+      ],
+      "answerIndex": 1,
+      "explanation": "literacy: The ability to read and write.\n\nBefore printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+      "difficulty": 1,
+      "tags": [
+        "gk-gutenberg"
+      ],
+      "imageId": "gk-old-books",
+      "id": "wow-ggk-gutenberg-3"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "What does 'spread' mean?",
+      "options": [
+        "The young stage of a butterfly.",
+        "Reusable letters for printing.",
+        "A thorny tree common in Africa.",
+        "To reach more places or people."
+      ],
+      "answerIndex": 3,
+      "explanation": "spread: To reach more places or people.\n\nBefore printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+      "difficulty": 1,
+      "tags": [
+        "gk-gutenberg"
+      ],
+      "imageId": "gk-old-books",
+      "id": "wow-ggk-gutenberg-4"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gutenberg is correct?",
+      "options": [
+        "They were copied slowly by hand.",
+        "These were early forms of money.",
+        "It comes back to life in spring.",
+        "He was imprisoned for that long."
+      ],
+      "answerIndex": 0,
+      "explanation": "They were copied slowly by hand.\n\nBefore printing, books were rare because each had to be copied by hand. The printing press made many copies quickly, so books became cheaper. More people learned to read, and new ideas about science and religion spread quickly across Europe.",
+      "difficulty": 1,
+      "tags": [
+        "gk-gutenberg"
+      ],
+      "imageId": "gk-old-books",
+      "id": "wow-ggk-gutenberg-5"
     }
   ],
   "assets": [
@@ -19164,6 +20396,55 @@
       "id": "inv-bubble-wrap",
       "full": "images/standardized/inv-bubble-wrap.webp",
       "thumb": "images/standardized/inv-bubble-wrap.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-printing-press",
+      "full": "images/standardized/gk-printing-press.webp",
+      "thumb": "images/standardized/gk-printing-press.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-wooden-wheel",
+      "full": "images/standardized/gk-wooden-wheel.webp",
+      "thumb": "images/standardized/gk-wooden-wheel.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-bicycle-gears",
+      "full": "images/standardized/gk-bicycle-gears.webp",
+      "thumb": "images/standardized/gk-bicycle-gears.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-clock-face",
+      "full": "images/standardized/gk-clock-face.webp",
+      "thumb": "images/standardized/gk-clock-face.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-big-ben-clock",
+      "full": "images/standardized/gk-big-ben-clock.webp",
+      "thumb": "images/standardized/gk-big-ben-clock.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-early-airplane",
+      "full": "images/standardized/gk-early-airplane.webp",
+      "thumb": "images/standardized/gk-early-airplane.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "gk-old-books",
+      "full": "images/standardized/gk-old-books.webp",
+      "thumb": "images/standardized/gk-old-books.thumb.webp",
       "width": 1280,
       "height": 960
     }
@@ -20096,6 +21377,69 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Miranda_850_0051.jpg",
       "attributionRequired": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gk-printing-press": {
+      "title": "1890 Reliance Printing Press",
+      "creator": "Mbrickn",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1890_Reliance_Printing_Press.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-wooden-wheel": {
+      "title": "2023.04.25 Wooden Wheel Vieraskovaja 59 Tsna Minsk Belarus",
+      "creator": "Tess Mattew",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023.04.25_Wooden_Wheel_Vieraskovaja_59_Tsna_Minsk_Belarus.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-bicycle-gears": {
+      "title": "Campagnolo Centaur Ergopower shifters on a handlebar",
+      "creator": "Ximeg",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campagnolo_Centaur_Ergopower_shifters_on_a_handlebar.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-clock-face": {
+      "title": "Antique clock dial (Unsplash)",
+      "creator": "Brooke Campbell bcampbell",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_clock_dial_(Unsplash).jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-big-ben-clock": {
+      "title": "Big Ben, Londres, Inglaterra, 2014-08-07, DD 014",
+      "creator": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Ben,_Londres,_Inglaterra,_2014-08-07,_DD_014.JPG",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-early-airplane": {
+      "title": "011218-N-9769P-047 F-A-18 With Weapons Ready for Mission",
+      "creator": "U.S. Navy photo by Photographer's Mate 3rd Class Jayme Pastoric.",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:011218-N-9769P-047_F-A-18_With_Weapons_Ready_for_Mission.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+    },
+    "gk-old-books": {
+      "title": "Bath Old Books - geograph.org.uk - 979359",
+      "creator": "Stephen McKay",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bath_Old_Books_-_geograph.org.uk_-_979359.jpg",
+      "attributionRequired": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     }
   }
 }
