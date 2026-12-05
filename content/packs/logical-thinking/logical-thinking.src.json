@@ -1,6 +1,6 @@
 {
   "packId": "logical-thinking",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Logical Thinking",
   "description": "Puzzles, patterns and careful thinking.",
@@ -25,7 +25,68 @@
         "logic",
         "patterns"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "In a sequence, each step follows the same rule.",
+        "keyWords": [
+          "logic",
+          "patterns"
+        ]
+      },
+      "grade2": {
+        "body": "In a sequence, each step follows the same rule. 2, 4, 6, 8 comes from adding 2 each time. When you cannot see the rule, try the next few numbers - sometimes the rule is only clear later. Each step in a sequence follows a rule. Adding two each time gives 2, 4, 6, 8. Sometimes you need to write a few more terms to see the pattern.",
+        "keyWords": [
+          "logic",
+          "patterns"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sequences-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "In a sequence, each step follows the same rule."
+          ]
+        },
+        {
+          "id": "sequences-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "In a sequence, each step follows the same rule. 2, 4, 6, 8 comes from adding 2 each time. When you cannot see the rule, try the next few numbers - sometimes the rule is only clear later. Each step in a sequence follows a rule. Adding two each time gives 2, 4, 6, 8. Sometimes you need to write a few more terms to see the pattern."
+          ]
+        },
+        {
+          "id": "sequences-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Each step in a sequence follows a rule."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Adding two each time gives 2, 4, 6, 8."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Sometimes you need to write a few more terms to see the pattern."
+            }
+          ]
+        },
+        {
+          "id": "sequences-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-legacy-sequences"
+        }
+      ]
     },
     {
       "id": "odd-one-out",
@@ -44,7 +105,68 @@
         "logic",
         "reasoning"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When three things share a feature and one does not, that one is the odd one out.",
+        "keyWords": [
+          "logic",
+          "reasoning"
+        ]
+      },
+      "grade2": {
+        "body": "When three things share a feature and one does not, that one is the odd one out. A square, a circle and a triangle are all shapes, but a square and a triangle have corners and a circle does not. The odd one out breaks the shared rule. Look for the feature most of them share. There can be more than one good answer if you explain it.",
+        "keyWords": [
+          "logic",
+          "reasoning"
+        ]
+      },
+      "sections": [
+        {
+          "id": "odd-one-out-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When three things share a feature and one does not, that one is the odd one out."
+          ]
+        },
+        {
+          "id": "odd-one-out-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When three things share a feature and one does not, that one is the odd one out. A square, a circle and a triangle are all shapes, but a square and a triangle have corners and a circle does not. The odd one out breaks the shared rule. Look for the feature most of them share. There can be more than one good answer if you explain it."
+          ]
+        },
+        {
+          "id": "odd-one-out-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The odd one out breaks the shared rule."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Look for the feature most of them share."
+            },
+            {
+              "title": "Fact 3",
+              "text": "There can be more than one good answer if you explain it."
+            }
+          ]
+        },
+        {
+          "id": "odd-one-out-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "lt-q3"
+        }
+      ]
     },
     {
       "id": "sorting",
@@ -63,7 +185,68 @@
         "logic",
         "sorting"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Sorting is one of the most useful thinking skills.",
+        "keyWords": [
+          "logic",
+          "sorting"
+        ]
+      },
+      "grade2": {
+        "body": "Sorting is one of the most useful thinking skills. You can sort by colour, size, shape, sound or any rule you choose. Good sorters often notice that a thing can fit in more than one group. Sorting uses a rule you choose. The same object can belong to more than one group. Sorting helps us find patterns.",
+        "keyWords": [
+          "logic",
+          "sorting"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sorting-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Sorting is one of the most useful thinking skills."
+          ]
+        },
+        {
+          "id": "sorting-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Sorting is one of the most useful thinking skills. You can sort by colour, size, shape, sound or any rule you choose. Good sorters often notice that a thing can fit in more than one group. Sorting uses a rule you choose. The same object can belong to more than one group. Sorting helps us find patterns."
+          ]
+        },
+        {
+          "id": "sorting-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Sorting uses a rule you choose."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The same object can belong to more than one group."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Sorting helps us find patterns."
+            }
+          ]
+        },
+        {
+          "id": "sorting-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-legacy-sorting"
+        }
+      ]
     },
     {
       "id": "clues",
@@ -82,7 +265,68 @@
         "logic",
         "puzzles"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When a puzzle gives you clues, write down what you know and cross things out as you find them out.",
+        "keyWords": [
+          "logic",
+          "puzzles"
+        ]
+      },
+      "grade2": {
+        "body": "When a puzzle gives you clues, write down what you know and cross things out as you find them out. A clue like 'it is not red and it is taller than the box' is two clues in one sentence. Write down what you know as you go. Some clues have two parts in them. Look for clues that rule things out.",
+        "keyWords": [
+          "logic",
+          "puzzles"
+        ]
+      },
+      "sections": [
+        {
+          "id": "clues-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When a puzzle gives you clues, write down what you know and cross things out as you find them out."
+          ]
+        },
+        {
+          "id": "clues-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When a puzzle gives you clues, write down what you know and cross things out as you find them out. A clue like 'it is not red and it is taller than the box' is two clues in one sentence. Write down what you know as you go. Some clues have two parts in them. Look for clues that rule things out."
+          ]
+        },
+        {
+          "id": "clues-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Write down what you know as you go."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Some clues have two parts in them."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Look for clues that rule things out."
+            }
+          ]
+        },
+        {
+          "id": "clues-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-legacy-clues"
+        }
+      ]
     },
     {
       "id": "lateral",
@@ -101,7 +345,68 @@
         "logic",
         "thinking"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Some puzzles cannot be solved by thinking in the usual way.",
+        "keyWords": [
+          "logic",
+          "thinking"
+        ]
+      },
+      "grade2": {
+        "body": "Some puzzles cannot be solved by thinking in the usual way. You have to look at the problem from a different angle. Asking 'why' instead of 'how' is often the key. Sideways thinking means looking at the problem differently. Asking why can unlock a stuck puzzle. Different ideas can all lead to a good answer.",
+        "keyWords": [
+          "logic",
+          "thinking"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lateral-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Some puzzles cannot be solved by thinking in the usual way."
+          ]
+        },
+        {
+          "id": "lateral-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Some puzzles cannot be solved by thinking in the usual way. You have to look at the problem from a different angle. Asking 'why' instead of 'how' is often the key. Sideways thinking means looking at the problem differently. Asking why can unlock a stuck puzzle. Different ideas can all lead to a good answer."
+          ]
+        },
+        {
+          "id": "lateral-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Sideways thinking means looking at the problem differently."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Asking why can unlock a stuck puzzle."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Different ideas can all lead to a good answer."
+            }
+          ]
+        },
+        {
+          "id": "lateral-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-legacy-lateral"
+        }
+      ]
     },
     {
       "id": "planning",
@@ -120,7 +425,3040 @@
         "logic",
         "planning"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Before you start a job, think about the steps.",
+        "keyWords": [
+          "logic",
+          "planning"
+        ]
+      },
+      "grade2": {
+        "body": "Before you start a job, think about the steps. What has to be done first? What could go wrong? Planning a trip, a game or a piece of work makes it go more smoothly. Plan the steps before you start. Think about what could go wrong and be ready. A plan can be changed as you learn more.",
+        "keyWords": [
+          "logic",
+          "planning"
+        ]
+      },
+      "sections": [
+        {
+          "id": "planning-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Before you start a job, think about the steps."
+          ]
+        },
+        {
+          "id": "planning-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Before you start a job, think about the steps. What has to be done first? What could go wrong? Planning a trip, a game or a piece of work makes it go more smoothly. Plan the steps before you start. Think about what could go wrong and be ready. A plan can be changed as you learn more."
+          ]
+        },
+        {
+          "id": "planning-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Plan the steps before you start."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Think about what could go wrong and be ready."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A plan can be changed as you learn more."
+            }
+          ]
+        },
+        {
+          "id": "planning-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-legacy-planning"
+        }
+      ]
+    },
+    {
+      "id": "sequences-numbers",
+      "title": "Number sequences",
+      "summary": "Find the rule, then continue.",
+      "grade1": {
+        "body": "In 3, 6, 9, 12 the rule is add 3. Sequences have rules!",
+        "keyWords": [
+          "sequence",
+          "rule",
+          "term"
+        ]
+      },
+      "grade2": {
+        "body": "A number sequence follows a rule - add, subtract, multiply or repeat. 3, 6, 9, 12 adds 3; 2, 4, 8, 16 doubles. To continue: find the rule, then apply it. Some sequences repeat a group (A, B, A, B...).",
+        "keyWords": [
+          "term"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sequences-numbers-explanation",
+          "title": "How number sequences works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A number sequence follows a rule - add, subtract, multiply or repeat. 3, 6, 9, 12 adds 3; 2, 4, 8, 16 doubles. To continue: find the rule, then apply it. Some sequences repeat a group (A, B, A, B...)."
+          ]
+        },
+        {
+          "id": "sequences-numbers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Add 3",
+              "text": "3, 6, 9, 12 adds 3 each time.",
+              "imageId": "sequence"
+            },
+            {
+              "title": "Doubling",
+              "text": "2, 4, 8, 16 doubles."
+            }
+          ]
+        },
+        {
+          "id": "sequences-numbers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sequence",
+              "definition": "Numbers/ shapes in a rule-based order."
+            },
+            {
+              "term": "rule",
+              "definition": "The pattern step."
+            },
+            {
+              "term": "term",
+              "definition": "One item in a sequence."
+            }
+          ]
+        },
+        {
+          "id": "sequences-numbers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gsequences-numbers-1"
+        }
+      ],
+      "imageIds": [
+        "sequence"
+      ],
+      "keywords": [
+        "sequences",
+        "patterns",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "shape-patterns",
+      "title": "Shape and colour patterns",
+      "summary": "Repeating groups of shapes.",
+      "grade1": {
+        "body": "Patterns can be shapes too: red, blue, red, blue... what comes next? Blue!",
+        "keyWords": [
+          "pattern",
+          "repeating unit"
+        ]
+      },
+      "grade2": {
+        "body": "Patterns repeat a group: circle-square-circle-square → next is circle. ABAB, AAB AAB, ABC ABC ABC are pattern types. Finding the repeating unit lets you continue any pattern. Patterns are everywhere - tiles, clothes, music.",
+        "keyWords": [
+          "pattern",
+          "repeating unit"
+        ]
+      },
+      "sections": [
+        {
+          "id": "shape-patterns-explanation",
+          "title": "How shape and colour patterns works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Patterns repeat a group: circle-square-circle-square → next is circle. ABAB, AAB AAB, ABC ABC ABC are pattern types. Finding the repeating unit lets you continue any pattern. Patterns are everywhere - tiles, clothes, music."
+          ]
+        },
+        {
+          "id": "shape-patterns-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Find the unit",
+              "text": "The repeating group.",
+              "imageId": "sorting-blocks"
+            },
+            {
+              "title": "ABAB",
+              "text": "Two-item repeat."
+            }
+          ]
+        },
+        {
+          "id": "shape-patterns-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pattern",
+              "definition": "A repeating arrangement."
+            },
+            {
+              "term": "repeating unit",
+              "definition": "The group that repeats."
+            }
+          ]
+        },
+        {
+          "id": "shape-patterns-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gshape-patterns-1"
+        }
+      ],
+      "imageIds": [
+        "sorting-blocks"
+      ],
+      "keywords": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "odd-one-out-puzzles",
+      "title": "Odd one out puzzles",
+      "summary": "Which item doesn't belong? Why?",
+      "grade1": {
+        "body": "In dog, cat, rabbit, car - the car is the odd one out because it's not an animal.",
+        "keyWords": [
+          "category",
+          "odd one out"
+        ]
+      },
+      "grade2": {
+        "body": "Odd-one-out: one item differs by a category - living vs not, colour, shape, size, use. Sometimes there are several right answers - explain your reason! e.g. in apple, banana, carrot, plum: carrot is odd (a root vegetable, others are fruits).",
+        "keyWords": [
+          "category",
+          "odd one out"
+        ]
+      },
+      "sections": [
+        {
+          "id": "odd-one-out-puzzles-explanation",
+          "title": "How odd one out puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Odd-one-out: one item differs by a category - living vs not, colour, shape, size, use. Sometimes there are several right answers - explain your reason! e.g. in apple, banana, carrot, plum: carrot is odd (a root vegetable, others are fruits)."
+          ]
+        },
+        {
+          "id": "odd-one-out-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Give a reason",
+              "text": "Always explain why.",
+              "imageId": "odd-one-out"
+            },
+            {
+              "title": "Category",
+              "text": "Living, colour, shape..."
+            }
+          ]
+        },
+        {
+          "id": "odd-one-out-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "category",
+              "definition": "A group sharing a feature."
+            },
+            {
+              "term": "odd one out",
+              "definition": "The item that doesn't fit."
+            }
+          ]
+        },
+        {
+          "id": "odd-one-out-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-godd-one-out-puzzles-1"
+        }
+      ],
+      "imageIds": [
+        "odd-one-out"
+      ],
+      "keywords": [
+        "odd one out",
+        "categories",
+        "puzzles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sorting-groups",
+      "title": "Sorting into groups",
+      "summary": "Group by shared features.",
+      "grade1": {
+        "body": "Sorting means putting things into groups with the same feature - all red things together.",
+        "keyWords": [
+          "sort",
+          "classify",
+          "Venn diagram"
+        ]
+      },
+      "grade2": {
+        "body": "Sorting (classifying) groups objects by one feature at a time: colour, size, shape, type. Then you can count and compare groups easily. Venn diagrams show groups that overlap - e.g. 'red' and 'round' both include a red ball.",
+        "keyWords": [
+          "Venn diagram"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sorting-groups-explanation",
+          "title": "How sorting into groups works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sorting (classifying) groups objects by one feature at a time: colour, size, shape, type. Then you can count and compare groups easily. Venn diagrams show groups that overlap - e.g. 'red' and 'round' both include a red ball."
+          ]
+        },
+        {
+          "id": "sorting-groups-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One feature at a time",
+              "text": "Colour, size, shape, type.",
+              "imageId": "sorting-blocks"
+            },
+            {
+              "title": "Venn diagram",
+              "text": "Overlapping circles for groups."
+            }
+          ]
+        },
+        {
+          "id": "sorting-groups-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sort",
+              "definition": "To group by a shared feature."
+            },
+            {
+              "term": "classify",
+              "definition": "To put into classes/groups."
+            },
+            {
+              "term": "Venn diagram",
+              "definition": "A diagram of overlapping sets."
+            }
+          ]
+        },
+        {
+          "id": "sorting-groups-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gsorting-groups-1"
+        }
+      ],
+      "imageIds": [
+        "sorting-blocks"
+      ],
+      "keywords": [
+        "sorting",
+        "groups",
+        "classifying"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "clue-puzzles",
+      "title": "Solving clue puzzles",
+      "summary": "Read clues carefully; eliminate options.",
+      "grade1": {
+        "body": "Clue puzzles: read every clue, cross out what's impossible, and find the answer.",
+        "keyWords": [
+          "clue",
+          "eliminate",
+          "logic grid"
+        ]
+      },
+      "grade2": {
+        "body": "To solve a clue puzzle: 1) read all clues, 2) make a grid or list, 3) mark what's true/false, 4) eliminate impossible options step by step, 5) check the answer fits every clue. Logic grids (like Einstein's riddle) work this way.",
+        "keyWords": [
+          "logic grid"
+        ]
+      },
+      "sections": [
+        {
+          "id": "clue-puzzles-explanation",
+          "title": "How solving clue puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "To solve a clue puzzle: 1) read all clues, 2) make a grid or list, 3) mark what's true/false, 4) eliminate impossible options step by step, 5) check the answer fits every clue. Logic grids (like Einstein's riddle) work this way."
+          ]
+        },
+        {
+          "id": "clue-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Eliminate",
+              "text": "Cross out impossible options.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "Check all clues",
+              "text": "The answer must fit every clue."
+            }
+          ]
+        },
+        {
+          "id": "clue-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "clue",
+              "definition": "A hint that narrows the answer."
+            },
+            {
+              "term": "eliminate",
+              "definition": "To rule out."
+            },
+            {
+              "term": "logic grid",
+              "definition": "A table for tracking clues."
+            }
+          ]
+        },
+        {
+          "id": "clue-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gclue-puzzles-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "clues",
+        "puzzles",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lateral-thinking",
+      "title": "Creative sideways thinking",
+      "summary": "Look at problems from a new angle.",
+      "grade1": {
+        "body": "Sideways thinking means looking at a problem in a new way to find a clever answer.",
+        "keyWords": [
+          "lateral thinking",
+          "perspective"
+        ]
+      },
+      "grade2": {
+        "body": "Lateral thinking (Edward de Bono) solves problems by changing perspective, not more effort. Example: two coins add to 30 fils, one is not a 10-fils coin - they can be 20 + 10! Asking 'why?' five times digs to the root cause.",
+        "keyWords": [
+          "lateral thinking",
+          "perspective"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lateral-thinking-explanation",
+          "title": "How creative sideways thinking works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Lateral thinking (Edward de Bono) solves problems by changing perspective, not more effort. Example: two coins add to 30 fils, one is not a 10-fils coin - they can be 20 + 10! Asking 'why?' five times digs to the root cause."
+          ]
+        },
+        {
+          "id": "lateral-thinking-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Change perspective",
+              "text": "Not just more effort.",
+              "imageId": "lightbulb-think"
+            },
+            {
+              "title": "Why? five times",
+              "text": "Finds the root cause."
+            }
+          ]
+        },
+        {
+          "id": "lateral-thinking-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lateral thinking",
+              "definition": "Sideways, creative problem-solving."
+            },
+            {
+              "term": "perspective",
+              "definition": "Your angle of view."
+            }
+          ]
+        },
+        {
+          "id": "lateral-thinking-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-glateral-thinking-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb-think"
+      ],
+      "keywords": [
+        "lateral thinking",
+        "creativity",
+        "problems"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "planning-steps",
+      "title": "Planning a project",
+      "summary": "Goal, steps, time, check.",
+      "grade1": {
+        "body": "Before a big job, plan: what's the goal? What steps? How long? Then check your work.",
+        "keyWords": [
+          "plan",
+          "resources",
+          "goal"
+        ]
+      },
+      "grade2": {
+        "body": "Planning steps: 1) define the goal clearly, 2) list the steps in order, 3) estimate time and resources, 4) do it, 5) check the result against the goal, 6) improve. A plan saves time and prevents mistakes - like building a Lego set with the instructions!",
+        "keyWords": [
+          "goal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "planning-steps-explanation",
+          "title": "How planning a project works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Planning steps: 1) define the goal clearly, 2) list the steps in order, 3) estimate time and resources, 4) do it, 5) check the result against the goal, 6) improve. A plan saves time and prevents mistakes - like building a Lego set with the instructions!"
+          ]
+        },
+        {
+          "id": "planning-steps-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Steps in order",
+              "text": "Sequence matters.",
+              "imageId": "planning-board"
+            },
+            {
+              "title": "Check at the end",
+              "text": "Compare to the goal."
+            }
+          ]
+        },
+        {
+          "id": "planning-steps-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "plan",
+              "definition": "A set of steps toward a goal."
+            },
+            {
+              "term": "resources",
+              "definition": "What you need - time, materials, help."
+            },
+            {
+              "term": "goal",
+              "definition": "What you want to achieve."
+            }
+          ]
+        },
+        {
+          "id": "planning-steps-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gplanning-steps-1"
+        }
+      ],
+      "imageIds": [
+        "planning-board"
+      ],
+      "keywords": [
+        "planning",
+        "steps",
+        "projects"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cause-and-effect",
+      "title": "Cause and effect",
+      "summary": "One thing leads to another.",
+      "grade1": {
+        "body": "Cause is why something happens; effect is what happens. Rain (cause) → wet ground (effect).",
+        "keyWords": [
+          "cause",
+          "effect",
+          "chain"
+        ]
+      },
+      "grade2": {
+        "body": "Cause → effect chains explain the world: because the Sun heats the sea (cause), water evaporates (effect), forming clouds, which bring rain. Drawing a chain helps solve problems - find the real cause to fix the effect.",
+        "keyWords": [
+          "chain"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cause-and-effect-explanation",
+          "title": "How cause and effect works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Cause → effect chains explain the world: because the Sun heats the sea (cause), water evaporates (effect), forming clouds, which bring rain. Drawing a chain helps solve problems - find the real cause to fix the effect."
+          ]
+        },
+        {
+          "id": "cause-and-effect-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Chain",
+              "text": "Causes link to effects.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "Fix the cause",
+              "text": "To change the effect."
+            }
+          ]
+        },
+        {
+          "id": "cause-and-effect-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "cause",
+              "definition": "Why something happens."
+            },
+            {
+              "term": "effect",
+              "definition": "What happens as a result."
+            },
+            {
+              "term": "chain",
+              "definition": "Linked causes and effects."
+            }
+          ]
+        },
+        {
+          "id": "cause-and-effect-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gcause-and-effect-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "cause effect",
+        "chains",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "true-false-logic",
+      "title": "True, false, not enough info",
+      "summary": "Use only the facts given.",
+      "grade1": {
+        "body": "In logic puzzles, mark each statement true, false, or 'not enough information'.",
+        "keyWords": [
+          "statement",
+          "syllogism",
+          "valid"
+        ]
+      },
+      "grade2": {
+        "body": "Logic statements: use ONLY the facts given. 'All cats are animals' + 'Tom is a cat' → Tom is an animal (true). If facts don't say, the answer is 'not enough information' - don't use outside knowledge! Syllogisms are logic chains like this.",
+        "keyWords": [
+          "valid"
+        ]
+      },
+      "sections": [
+        {
+          "id": "true-false-logic-explanation",
+          "title": "How true, false, not enough info works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Logic statements: use ONLY the facts given. 'All cats are animals' + 'Tom is a cat' → Tom is an animal (true). If facts don't say, the answer is 'not enough information' - don't use outside knowledge! Syllogisms are logic chains like this."
+          ]
+        },
+        {
+          "id": "true-false-logic-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Only given facts",
+              "text": "No outside knowledge.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "Not enough info",
+              "text": "A valid third answer."
+            }
+          ]
+        },
+        {
+          "id": "true-false-logic-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "statement",
+              "definition": "A sentence that can be true/false."
+            },
+            {
+              "term": "syllogism",
+              "definition": "A logical argument from two statements."
+            },
+            {
+              "term": "valid",
+              "definition": "Logically correct."
+            }
+          ]
+        },
+        {
+          "id": "true-false-logic-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gtrue-false-logic-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "logic",
+        "true false",
+        "statements"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "estimation-logic",
+      "title": "Estimating and checking",
+      "summary": "Is the answer reasonable?",
+      "grade1": {
+        "body": "After solving, ask: does my answer make sense? 9 + 8 can't be 15!",
+        "keyWords": [
+          "estimate",
+          "reasonable"
+        ]
+      },
+      "grade2": {
+        "body": "Check answers by estimation: round numbers (48 + 21 ≈ 50 + 20 = 70, so 69 is reasonable; 107 is not). Also check the size (a classroom can't be 100 m long) and the last digit. Estimation catches silly mistakes fast.",
+        "keyWords": [
+          "estimate",
+          "reasonable"
+        ]
+      },
+      "sections": [
+        {
+          "id": "estimation-logic-explanation",
+          "title": "How estimating and checking works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Check answers by estimation: round numbers (48 + 21 ≈ 50 + 20 = 70, so 69 is reasonable; 107 is not). Also check the size (a classroom can't be 100 m long) and the last digit. Estimation catches silly mistakes fast."
+          ]
+        },
+        {
+          "id": "estimation-logic-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Round first",
+              "text": "48 + 21 ≈ 70.",
+              "imageId": "lightbulb-think"
+            },
+            {
+              "title": "Check size",
+              "text": "Is it a sensible size?"
+            }
+          ]
+        },
+        {
+          "id": "estimation-logic-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "estimate",
+              "definition": "A close guess to check answers."
+            },
+            {
+              "term": "reasonable",
+              "definition": "Plausible/sensible."
+            }
+          ]
+        },
+        {
+          "id": "estimation-logic-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gestimation-logic-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb-think"
+      ],
+      "keywords": [
+        "estimation",
+        "checking",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "deductive-reasoning",
+      "title": "Deduction",
+      "summary": "From general rules to specific answers.",
+      "grade1": {
+        "body": "Deduction: use general rules to work out specific facts - like a detective!",
+        "keyWords": [
+          "deduction",
+          "premise",
+          "conclusion"
+        ]
+      },
+      "grade2": {
+        "body": "Deduction goes from general to specific: 'All mammals are warm-blooded. Whales are mammals. Therefore whales are warm-blooded.' Sherlock Holmes used deduction. If the rules are true, the conclusion must be true - that's what makes deduction powerful.",
+        "keyWords": [
+          "conclusion"
+        ]
+      },
+      "sections": [
+        {
+          "id": "deductive-reasoning-explanation",
+          "title": "How deduction works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Deduction goes from general to specific: 'All mammals are warm-blooded. Whales are mammals. Therefore whales are warm-blooded.' Sherlock Holmes used deduction. If the rules are true, the conclusion must be true - that's what makes deduction powerful."
+          ]
+        },
+        {
+          "id": "deductive-reasoning-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "General to specific",
+              "text": "Rules → facts.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "Must be true",
+              "text": "If rules are true."
+            }
+          ]
+        },
+        {
+          "id": "deductive-reasoning-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "deduction",
+              "definition": "Logical reasoning from rules to facts."
+            },
+            {
+              "term": "premise",
+              "definition": "A starting fact/rule."
+            },
+            {
+              "term": "conclusion",
+              "definition": "What logically follows."
+            }
+          ]
+        },
+        {
+          "id": "deductive-reasoning-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gdeductive-reasoning-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "deduction",
+        "logic",
+        "detective"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "analogies",
+      "title": "Analogies",
+      "summary": "A is to B as C is to...?",
+      "grade1": {
+        "body": "An analogy compares: 'Hand is to arm as foot is to ___?' - leg!",
+        "keyWords": [
+          "analogy",
+          "relationship"
+        ]
+      },
+      "grade2": {
+        "body": "Analogies test relationships: hot : cold :: day : night (opposites); wheel : car :: wing : aeroplane (part : whole); bee : hive :: lion : den (animal : home). Write the relationship in words, then apply it: 'doctor : hospital :: teacher : school'.",
+        "keyWords": [
+          "analogy",
+          "relationship"
+        ]
+      },
+      "sections": [
+        {
+          "id": "analogies-explanation",
+          "title": "How analogies works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Analogies test relationships: hot : cold :: day : night (opposites); wheel : car :: wing : aeroplane (part : whole); bee : hive :: lion : den (animal : home). Write the relationship in words, then apply it: 'doctor : hospital :: teacher : school'."
+          ]
+        },
+        {
+          "id": "analogies-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Part to whole",
+              "text": "Wheel : car.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "Opposites",
+              "text": "Hot : cold."
+            }
+          ]
+        },
+        {
+          "id": "analogies-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "analogy",
+              "definition": "A comparison of relationships: A:B :: C:D."
+            },
+            {
+              "term": "relationship",
+              "definition": "How things connect - part/whole, opposite..."
+            }
+          ]
+        },
+        {
+          "id": "analogies-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-ganalogies-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "analogies",
+        "relationships",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "riddles",
+      "title": "Solving riddles",
+      "summary": "Think about words and meanings.",
+      "grade1": {
+        "body": "Riddles use word tricks: 'What has hands but cannot clap?' - a clock!",
+        "keyWords": [
+          "riddle",
+          "clue"
+        ]
+      },
+      "grade2": {
+        "body": "Riddles play on double meanings, descriptions and logic. Tips: read slowly, think about what the words could also mean, and check the answer fits the clue. 'I have keys but no locks' - a piano (or a map!). Sharing riddles is a fun way to train the brain.",
+        "keyWords": [
+          "riddle",
+          "clue"
+        ]
+      },
+      "sections": [
+        {
+          "id": "riddles-explanation",
+          "title": "How solving riddles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Riddles play on double meanings, descriptions and logic. Tips: read slowly, think about what the words could also mean, and check the answer fits the clue. 'I have keys but no locks' - a piano (or a map!). Sharing riddles is a fun way to train the brain."
+          ]
+        },
+        {
+          "id": "riddles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Word tricks",
+              "text": "Double meanings.",
+              "imageId": "lightbulb-think"
+            },
+            {
+              "title": "Check the fit",
+              "text": "Answer must fit the clue."
+            }
+          ]
+        },
+        {
+          "id": "riddles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "riddle",
+              "definition": "A puzzling question with a clever answer."
+            },
+            {
+              "term": "clue",
+              "definition": "A hint."
+            }
+          ]
+        },
+        {
+          "id": "riddles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-griddles-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb-think"
+      ],
+      "keywords": [
+        "riddles",
+        "word play",
+        "puzzles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "probability-logic",
+      "title": "Likely or unlikely?",
+      "summary": "Chance words: certain, likely, unlikely, impossible.",
+      "grade1": {
+        "body": "Probability words: certain (always), likely (probably), unlikely (probably not), impossible (never).",
+        "keyWords": [
+          "certain",
+          "likely / unlikely",
+          "impossible"
+        ]
+      },
+      "grade2": {
+        "body": "Describe chance with words: picking a red ball from a bag of 1 red + 9 blue is unlikely (1 in 10). Rolling a 7 on a dice is impossible. The Sun rising tomorrow is (practically) certain. Numbers can express it: 1/10 chance.",
+        "keyWords": [
+          "impossible"
+        ]
+      },
+      "sections": [
+        {
+          "id": "probability-logic-explanation",
+          "title": "How likely or unlikely? works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Describe chance with words: picking a red ball from a bag of 1 red + 9 blue is unlikely (1 in 10). Rolling a 7 on a dice is impossible. The Sun rising tomorrow is (practically) certain. Numbers can express it: 1/10 chance."
+          ]
+        },
+        {
+          "id": "probability-logic-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1 in 10",
+              "text": "Unlikely.",
+              "imageId": "odd-one-out"
+            },
+            {
+              "title": "7 on a dice",
+              "text": "Impossible."
+            }
+          ]
+        },
+        {
+          "id": "probability-logic-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "certain",
+              "definition": "Will happen (chance = 1)."
+            },
+            {
+              "term": "likely / unlikely",
+              "definition": "Probably / probably not."
+            },
+            {
+              "term": "impossible",
+              "definition": "Will never happen (chance = 0)."
+            }
+          ]
+        },
+        {
+          "id": "probability-logic-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gprobability-logic-1"
+        }
+      ],
+      "imageIds": [
+        "odd-one-out"
+      ],
+      "keywords": [
+        "probability",
+        "chance",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "truth-tables",
+      "title": "Simple truth tables",
+      "summary": "AND, OR, NOT.",
+      "grade1": {
+        "body": "Logic words AND, OR, NOT combine statements: 'Sunny AND warm' is true only if both are true.",
+        "keyWords": [
+          "AND",
+          "OR",
+          "NOT",
+          "truth table"
+        ]
+      },
+      "grade2": {
+        "body": "NOT flips truth: NOT sunny = cloudy-ish (not sunny). AND needs both true. OR needs at least one true. Truth tables list all combinations - handy for puzzles and computer logic (0 = false, 1 = true).",
+        "keyWords": [
+          "NOT",
+          "truth table"
+        ]
+      },
+      "sections": [
+        {
+          "id": "truth-tables-explanation",
+          "title": "How simple truth tables works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "NOT flips truth: NOT sunny = cloudy-ish (not sunny). AND needs both true. OR needs at least one true. Truth tables list all combinations - handy for puzzles and computer logic (0 = false, 1 = true)."
+          ]
+        },
+        {
+          "id": "truth-tables-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "AND = both",
+              "text": "Both must be true.",
+              "imageId": "clue-card"
+            },
+            {
+              "title": "OR = at least one",
+              "text": "One or both."
+            }
+          ]
+        },
+        {
+          "id": "truth-tables-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "AND",
+              "definition": "Both statements true."
+            },
+            {
+              "term": "OR",
+              "definition": "At least one true."
+            },
+            {
+              "term": "NOT",
+              "definition": "Flips true/false."
+            },
+            {
+              "term": "truth table",
+              "definition": "A table of all true/false combos."
+            }
+          ]
+        },
+        {
+          "id": "truth-tables-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gtruth-tables-1"
+        }
+      ],
+      "imageIds": [
+        "clue-card"
+      ],
+      "keywords": [
+        "logic",
+        "AND OR NOT",
+        "truth tables"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "venn-puzzles",
+      "title": "Venn diagram puzzles",
+      "summary": "Where does each item go?",
+      "grade1": {
+        "body": "Venn diagrams use circles: put items in the right overlap - e.g. 'can fly' + 'lives in water'.",
+        "keyWords": [
+          "set",
+          "overlap"
+        ]
+      },
+      "grade2": {
+        "body": "A Venn diagram has overlapping circles for two groups. Items go: only in circle A, only in B, in the overlap (both), or outside (neither). Example: circle A 'can fly', circle B 'lives in water' → duck in the overlap, bat only in A, fish only in B, dog outside.",
+        "keyWords": [
+          "set",
+          "overlap"
+        ]
+      },
+      "sections": [
+        {
+          "id": "venn-puzzles-explanation",
+          "title": "How venn diagram puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A Venn diagram has overlapping circles for two groups. Items go: only in circle A, only in B, in the overlap (both), or outside (neither). Example: circle A 'can fly', circle B 'lives in water' → duck in the overlap, bat only in A, fish only in B, dog outside."
+          ]
+        },
+        {
+          "id": "venn-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Overlap = both",
+              "text": "Items in the middle have both features.",
+              "imageId": "sorting-blocks"
+            },
+            {
+              "title": "Outside = neither",
+              "text": "Dog fits neither."
+            }
+          ]
+        },
+        {
+          "id": "venn-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "set",
+              "definition": "A group of items."
+            },
+            {
+              "term": "overlap",
+              "definition": "Where circles cross - items in both sets."
+            }
+          ]
+        },
+        {
+          "id": "venn-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gvenn-puzzles-1"
+        }
+      ],
+      "imageIds": [
+        "sorting-blocks"
+      ],
+      "keywords": [
+        "Venn diagrams",
+        "sets",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "coding-basics",
+      "title": "Simple coding logic",
+      "summary": "Instructions in order; loops repeat.",
+      "grade1": {
+        "body": "Computers follow exact instructions: move forward, turn, repeat 4 times.",
+        "keyWords": [
+          "code",
+          "loop",
+          "conditional (IF)",
+          "debug"
+        ]
+      },
+      "grade2": {
+        "body": "Coding is giving precise steps: sequence (do A, then B), loops (repeat 4 times), and conditionals (IF raining THEN take umbrella). Debugging means finding and fixing mistakes in your steps. Games like Minecraft or Scratch teach this - block coding makes it visual!",
+        "keyWords": [
+          "conditional (IF)",
+          "debug"
+        ]
+      },
+      "sections": [
+        {
+          "id": "coding-basics-explanation",
+          "title": "How simple coding logic works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Coding is giving precise steps: sequence (do A, then B), loops (repeat 4 times), and conditionals (IF raining THEN take umbrella). Debugging means finding and fixing mistakes in your steps. Games like Minecraft or Scratch teach this - block coding makes it visual!"
+          ]
+        },
+        {
+          "id": "coding-basics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Loop = repeat",
+              "text": "Repeat blocks.",
+              "imageId": "planning-board"
+            },
+            {
+              "title": "IF = conditional",
+              "text": "Only if true."
+            }
+          ]
+        },
+        {
+          "id": "coding-basics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "code",
+              "definition": "Instructions a computer follows."
+            },
+            {
+              "term": "loop",
+              "definition": "Repeating steps."
+            },
+            {
+              "term": "conditional (IF)",
+              "definition": "Do something only if a condition is true."
+            },
+            {
+              "term": "debug",
+              "definition": "Find and fix errors."
+            }
+          ]
+        },
+        {
+          "id": "coding-basics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gcoding-basics-1"
+        }
+      ],
+      "imageIds": [
+        "planning-board"
+      ],
+      "keywords": [
+        "coding",
+        "loops",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pattern-recognition",
+      "title": "Spotting patterns",
+      "summary": "Look for what repeats or changes.",
+      "grade1": {
+        "body": "Pattern-spotting: what repeats? What changes each step? That's the pattern.",
+        "keyWords": [
+          "pattern",
+          "prediction"
+        ]
+      },
+      "grade2": {
+        "body": "To spot a pattern: list the items, find the repeating unit or the step change (add 2, double, rotate). Then predict the next items and test your prediction. Patterns are in numbers, shapes, sounds, nature (spirals in shells!) and data.",
+        "keyWords": [
+          "pattern",
+          "prediction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pattern-recognition-explanation",
+          "title": "How spotting patterns works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "To spot a pattern: list the items, find the repeating unit or the step change (add 2, double, rotate). Then predict the next items and test your prediction. Patterns are in numbers, shapes, sounds, nature (spirals in shells!) and data."
+          ]
+        },
+        {
+          "id": "pattern-recognition-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Repeating unit",
+              "text": "Or step change.",
+              "imageId": "sequence"
+            },
+            {
+              "title": "Predict then test",
+              "text": "Check your guess."
+            }
+          ]
+        },
+        {
+          "id": "pattern-recognition-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pattern",
+              "definition": "A repeating/ changing arrangement."
+            },
+            {
+              "term": "prediction",
+              "definition": "A guess about what's next."
+            }
+          ]
+        },
+        {
+          "id": "pattern-recognition-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gpattern-recognition-1"
+        }
+      ],
+      "imageIds": [
+        "sequence"
+      ],
+      "keywords": [
+        "patterns",
+        "prediction",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "matrix-puzzles",
+      "title": "3x3 matrix puzzles",
+      "summary": "Rows and columns change the same way.",
+      "grade1": {
+        "body": "In a 3x3 grid puzzle, each row (and column) follows the same change - find it!",
+        "keyWords": [
+          "matrix",
+          "rule"
+        ]
+      },
+      "grade2": {
+        "body": "Matrix puzzles: look across a row - shapes add, rotate or change colour step by step; the same rule usually applies down columns. Use row 1 and 2 to work out the rule, apply to row 3 to find the missing piece, and check the columns agree.",
+        "keyWords": [
+          "matrix",
+          "rule"
+        ]
+      },
+      "sections": [
+        {
+          "id": "matrix-puzzles-explanation",
+          "title": "How 3x3 matrix puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Matrix puzzles: look across a row - shapes add, rotate or change colour step by step; the same rule usually applies down columns. Use row 1 and 2 to work out the rule, apply to row 3 to find the missing piece, and check the columns agree."
+          ]
+        },
+        {
+          "id": "matrix-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Same rule across/down",
+              "text": "Rows and columns.",
+              "imageId": "sorting-blocks"
+            },
+            {
+              "title": "Check both",
+              "text": "Verify columns too."
+            }
+          ]
+        },
+        {
+          "id": "matrix-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "matrix",
+              "definition": "A grid of items."
+            },
+            {
+              "term": "rule",
+              "definition": "The step change."
+            }
+          ]
+        },
+        {
+          "id": "matrix-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gmatrix-puzzles-1"
+        }
+      ],
+      "imageIds": [
+        "sorting-blocks"
+      ],
+      "keywords": [
+        "matrix puzzles",
+        "grids",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lateral-riddles",
+      "title": "Lateral thinking riddles",
+      "summary": "The answer is often surprising.",
+      "grade1": {
+        "body": "Lateral riddles have surprising answers - 'A man pushes his car to a hotel and says he's bankrupt. Why?' (Monopoly!)",
+        "keyWords": [
+          "lateral puzzle",
+          "assumption"
+        ]
+      },
+      "grade2": {
+        "body": "Lateral puzzles (like Paul Sloane's) need creative assumptions: the answer often involves wordplay or an unexpected context (a game, a dream). Ask yes/no questions to narrow it down. Example: the 'man in the rain without an umbrella or hat, yet not a hair wet' - he's bald!",
+        "keyWords": [
+          "lateral puzzle",
+          "assumption"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lateral-riddles-explanation",
+          "title": "How lateral thinking riddles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Lateral puzzles (like Paul Sloane's) need creative assumptions: the answer often involves wordplay or an unexpected context (a game, a dream). Ask yes/no questions to narrow it down. Example: the 'man in the rain without an umbrella or hat, yet not a hair wet' - he's bald!"
+          ]
+        },
+        {
+          "id": "lateral-riddles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Monopoly answer",
+              "text": "He was playing the game.",
+              "imageId": "lightbulb-think"
+            },
+            {
+              "title": "Bald man",
+              "text": "No hair to get wet!"
+            }
+          ]
+        },
+        {
+          "id": "lateral-riddles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lateral puzzle",
+              "definition": "A riddle needing a creative leap."
+            },
+            {
+              "term": "assumption",
+              "definition": "Something you assume."
+            }
+          ]
+        },
+        {
+          "id": "lateral-riddles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-glateral-riddles-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb-think"
+      ],
+      "keywords": [
+        "lateral puzzles",
+        "riddles",
+        "creative"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "strategy-games",
+      "title": "Game strategy",
+      "summary": "Think ahead: what will my move cause?",
+      "grade1": {
+        "body": "In chess and board games, think two moves ahead - what will happen after your move?",
+        "keyWords": [
+          "strategy",
+          "consequences"
+        ]
+      },
+      "grade2": {
+        "body": "Strategy: plan several moves ahead, consider your opponent's best replies, control the centre (chess), and protect your key pieces. In any game, ask 'if I do this, what happens next?' Good players think about consequences, not just the next move.",
+        "keyWords": [
+          "strategy",
+          "consequences"
+        ]
+      },
+      "sections": [
+        {
+          "id": "strategy-games-explanation",
+          "title": "How game strategy works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Strategy: plan several moves ahead, consider your opponent's best replies, control the centre (chess), and protect your key pieces. In any game, ask 'if I do this, what happens next?' Good players think about consequences, not just the next move."
+          ]
+        },
+        {
+          "id": "strategy-games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Think ahead",
+              "text": "Several moves.",
+              "imageId": "planning-board"
+            },
+            {
+              "title": "Consider replies",
+              "text": "Opponent's best response."
+            }
+          ]
+        },
+        {
+          "id": "strategy-games-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "strategy",
+              "definition": "A plan to win."
+            },
+            {
+              "term": "consequences",
+              "definition": "What follows a move."
+            }
+          ]
+        },
+        {
+          "id": "strategy-games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gstrategy-games-1"
+        }
+      ],
+      "imageIds": [
+        "planning-board"
+      ],
+      "keywords": [
+        "strategy",
+        "games",
+        "thinking ahead"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "brain-teasers",
+      "title": "Brain teasers",
+      "summary": "Fun puzzles that stretch your thinking.",
+      "grade1": {
+        "body": "Brain teasers are short puzzles that make you think in new ways. Have fun with them!",
+        "keyWords": [
+          "brain teaser",
+          "assumption"
+        ]
+      },
+      "grade2": {
+        "body": "Classic brain teasers: 'A farmer has 17 sheep and all but 9 die - how many left?' (9). 'Which weighs more: a kilo of steel or a kilo of feathers?' (same!). They teach careful reading and not trusting assumptions. Try making your own!",
+        "keyWords": [
+          "brain teaser",
+          "assumption"
+        ]
+      },
+      "sections": [
+        {
+          "id": "brain-teasers-explanation",
+          "title": "How brain teasers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Classic brain teasers: 'A farmer has 17 sheep and all but 9 die - how many left?' (9). 'Which weighs more: a kilo of steel or a kilo of feathers?' (same!). They teach careful reading and not trusting assumptions. Try making your own!"
+          ]
+        },
+        {
+          "id": "brain-teasers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "All but 9",
+              "text": "9 sheep left.",
+              "imageId": "lightbulb-think"
+            },
+            {
+              "title": "Kilo vs kilo",
+              "text": "Equal!"
+            }
+          ]
+        },
+        {
+          "id": "brain-teasers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "brain teaser",
+              "definition": "A short tricky puzzle."
+            },
+            {
+              "term": "assumption",
+              "definition": "Something taken for granted."
+            }
+          ]
+        },
+        {
+          "id": "brain-teasers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gbrain-teasers-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb-think"
+      ],
+      "keywords": [
+        "brain teasers",
+        "puzzles",
+        "fun"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "steps-and-order",
+      "title": "Steps and Order",
+      "summary": "Putting things in the right sequence.",
+      "grade1": {
+        "body": "Some puzzles ask you to put events in the right order.",
+        "keyWords": [
+          "sequence",
+          "clue"
+        ]
+      },
+      "grade2": {
+        "body": "Ordering puzzles ask what must come first, what comes next and what happens last. The trick is to look for clues: something that must happen before another, or a cause that comes before its effect. You can also use what you already know about the world, like the order of the days of the week or how you would wash a car, and then check that your answer makes sense from start to finish.",
+        "keyWords": [
+          "sequence",
+          "clue"
+        ]
+      },
+      "sections": [
+        {
+          "id": "steps-and-order-explanation",
+          "title": "How steps and order works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ordering puzzles ask what must come first, what comes next and what happens last. The trick is to look for clues: something that must happen before another, or a cause that comes before its effect. You can also use what you already know about the world, like the order of the days of the week or how you would wash a car, and then check that your answer makes sense from start to finish."
+          ]
+        },
+        {
+          "id": "steps-and-order-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Clues first",
+              "text": "Look for the link that says what must come first."
+            },
+            {
+              "title": "Check it through",
+              "text": "Read your order from the start to make sure it flows."
+            }
+          ]
+        },
+        {
+          "id": "steps-and-order-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sequence",
+              "definition": "Things arranged in the right order."
+            },
+            {
+              "term": "clue",
+              "definition": "A hint that helps you decide."
+            }
+          ]
+        },
+        {
+          "id": "steps-and-order-diagram",
+          "title": "Steps and Order diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "steps-and-order-diagram",
+              "imageId": "steps-and-order-steps",
+              "caption": "Diagram of Steps and Order",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "steps-and-order-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gsteps-and-order-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "ordering",
+        "sequences",
+        "logic"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "eliminating-choices",
+      "title": "Eliminating Choices",
+      "summary": "Narrowing answers down one by one.",
+      "grade1": {
+        "body": "You can find the answer by ruling out the wrong choices.",
+        "keyWords": [
+          "eliminate",
+          "option"
+        ]
+      },
+      "grade2": {
+        "body": "When you have several possible answers, start by crossing out the ones you know cannot be right. Each clue removes a few more, and soon only one is left. This is called elimination and it works well in multiple choice questions and in everyday situations like finding a missing shoe in a dark room. The trick is to work carefully and never cross out an option too early.",
+        "keyWords": [
+          "eliminate",
+          "option"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eliminating-choices-explanation",
+          "title": "How eliminating choices works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "When you have several possible answers, start by crossing out the ones you know cannot be right. Each clue removes a few more, and soon only one is left. This is called elimination and it works well in multiple choice questions and in everyday situations like finding a missing shoe in a dark room. The trick is to work carefully and never cross out an option too early."
+          ]
+        },
+        {
+          "id": "eliminating-choices-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One clue at a time",
+              "text": "Each clue rules out a few more choices."
+            },
+            {
+              "title": "Keep the last one",
+              "text": "Do not rule out an answer until you are sure."
+            }
+          ]
+        },
+        {
+          "id": "eliminating-choices-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "eliminate",
+              "definition": "To rule something out."
+            },
+            {
+              "term": "option",
+              "definition": "One of the possible answers."
+            }
+          ]
+        },
+        {
+          "id": "eliminating-choices-diagram",
+          "title": "Eliminating Choices diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "eliminating-choices-diagram",
+              "imageId": "eliminating-choices-steps",
+              "caption": "Diagram of Eliminating Choices",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "eliminating-choices-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-geliminating-choices-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "elimination",
+        "choices",
+        "reasoning"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "working-backwards",
+      "title": "Working Backwards",
+      "summary": "Starting at the end to find the start.",
+      "grade1": {
+        "body": "Some puzzles are easier if you start from the final answer.",
+        "keyWords": [
+          "reverse",
+          "outcome"
+        ]
+      },
+      "grade2": {
+        "body": "When a puzzle tells you the ending, working backwards can reveal the beginning. If the last picture shows a tidy room and the clue says the ball was in the box, then the ball must have come out before the tidying. This way of thinking is used every day by people who plan events, organise their time and check their answers, and it turns a hard puzzle into a series of easy ones.",
+        "keyWords": [
+          "reverse",
+          "outcome"
+        ]
+      },
+      "sections": [
+        {
+          "id": "working-backwards-explanation",
+          "title": "How working backwards works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "When a puzzle tells you the ending, working backwards can reveal the beginning. If the last picture shows a tidy room and the clue says the ball was in the box, then the ball must have come out before the tidying. This way of thinking is used every day by people who plan events, organise their time and check their answers, and it turns a hard puzzle into a series of easy ones."
+          ]
+        },
+        {
+          "id": "working-backwards-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "End first",
+              "text": "The ending often makes the steps before it clear."
+            },
+            {
+              "title": "Everyday skill",
+              "text": "Timetables and plans often work best backwards."
+            }
+          ]
+        },
+        {
+          "id": "working-backwards-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "reverse",
+              "definition": "To go in the opposite direction."
+            },
+            {
+              "term": "outcome",
+              "definition": "The result at the end."
+            }
+          ]
+        },
+        {
+          "id": "working-backwards-diagram",
+          "title": "Working Backwards diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "working-backwards-diagram",
+              "imageId": "working-backwards-steps",
+              "caption": "Diagram of Working Backwards",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "working-backwards-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gworking-backwards-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "working backwards",
+        "reasoning",
+        "puzzles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "logic-grid-puzzles",
+      "title": "Logic Grid Puzzles",
+      "summary": "Solving puzzles with a grid of clues.",
+      "grade1": {
+        "body": "A logic grid helps you match things up using clues.",
+        "keyWords": [
+          "grid",
+          "cross off"
+        ]
+      },
+      "grade2": {
+        "body": "A logic grid is a chart with rows and columns that you fill in as you read the clues. If the clue says the tall person is not wearing red, you mark a cross in that square, and when only one square in a row is left empty you know the answer. The grid keeps everything in front of you, so you never have to remember it all in your head, and puzzles of three or four categories can be surprisingly tricky.",
+        "keyWords": [
+          "grid",
+          "cross off"
+        ]
+      },
+      "sections": [
+        {
+          "id": "logic-grid-puzzles-explanation",
+          "title": "How logic grid puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A logic grid is a chart with rows and columns that you fill in as you read the clues. If the clue says the tall person is not wearing red, you mark a cross in that square, and when only one square in a row is left empty you know the answer. The grid keeps everything in front of you, so you never have to remember it all in your head, and puzzles of three or four categories can be surprisingly tricky."
+          ]
+        },
+        {
+          "id": "logic-grid-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Cross things off",
+              "text": "Mark a cross where a match cannot be."
+            },
+            {
+              "title": "Last empty square",
+              "text": "When only one option is left, that is the answer."
+            }
+          ]
+        },
+        {
+          "id": "logic-grid-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "grid",
+              "definition": "A chart of rows and columns."
+            },
+            {
+              "term": "cross off",
+              "definition": "To rule out by marking it."
+            }
+          ]
+        },
+        {
+          "id": "logic-grid-puzzles-diagram",
+          "title": "Logic Grid Puzzles diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "logic-grid-puzzles-diagram",
+              "imageId": "logic-grid-puzzles-steps",
+              "caption": "Diagram of Logic Grid Puzzles",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "logic-grid-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-glogic-grid-puzzles-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "logic grid",
+        "puzzles",
+        "clues"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "breaking-codes",
+      "title": "Breaking Codes",
+      "summary": "Sending secret messages safely.",
+      "grade1": {
+        "body": "A code hides a message so other people cannot read it.",
+        "keyWords": [
+          "code",
+          "cipher"
+        ]
+      },
+      "grade2": {
+        "body": "Simple codes go back thousands of years. A Caesar shift moves each letter along the alphabet by a fixed number of steps, and a substitution code swaps one letter for another. Coded messages were used in war, and today the same ideas sit underneath modern encryption, which uses maths that is very hard to crack without the key. Cracking a code needs patience, pattern spotting and testing guesses.",
+        "keyWords": [
+          "code",
+          "cipher"
+        ]
+      },
+      "sections": [
+        {
+          "id": "breaking-codes-explanation",
+          "title": "How breaking codes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Simple codes go back thousands of years. A Caesar shift moves each letter along the alphabet by a fixed number of steps, and a substitution code swaps one letter for another. Coded messages were used in war, and today the same ideas sit underneath modern encryption, which uses maths that is very hard to crack without the key. Cracking a code needs patience, pattern spotting and testing guesses."
+          ]
+        },
+        {
+          "id": "breaking-codes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Caesar shift",
+              "text": "A simple code that slides the alphabet along."
+            },
+            {
+              "title": "Key or no key",
+              "text": "A good code is impossible to read without the key."
+            }
+          ]
+        },
+        {
+          "id": "breaking-codes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "code",
+              "definition": "A system that hides a message."
+            },
+            {
+              "term": "cipher",
+              "definition": "A method of encoding a message."
+            }
+          ]
+        },
+        {
+          "id": "breaking-codes-diagram",
+          "title": "Breaking Codes diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "breaking-codes-diagram",
+              "imageId": "breaking-codes-steps",
+              "caption": "Diagram of Breaking Codes",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "breaking-codes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gbreaking-codes-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "codes",
+        "ciphers",
+        "messages"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "reasoning-with-statements",
+      "title": "Reasoning with Statements",
+      "summary": "Drawing conclusions from facts.",
+      "grade1": {
+        "body": "Smart conclusions follow from the facts you are given.",
+        "keyWords": [
+          "syllogism",
+          "premise"
+        ]
+      },
+      "grade2": {
+        "body": "If all cats are mammals and Fluffy is a cat, then Fluffy is a mammal. That kind of step is called a syllogism, and it is the foundation of logic. When you reason from statements, check that each step really follows, because a small hidden assumption can make a whole argument fall apart. These rules are used in law, science and every good detective story.",
+        "keyWords": [
+          "syllogism",
+          "premise"
+        ]
+      },
+      "sections": [
+        {
+          "id": "reasoning-with-statements-explanation",
+          "title": "How reasoning with statements works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "If all cats are mammals and Fluffy is a cat, then Fluffy is a mammal. That kind of step is called a syllogism, and it is the foundation of logic. When you reason from statements, check that each step really follows, because a small hidden assumption can make a whole argument fall apart. These rules are used in law, science and every good detective story."
+          ]
+        },
+        {
+          "id": "reasoning-with-statements-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two facts, one conclusion",
+              "text": "A syllogism links two statements to a conclusion."
+            },
+            {
+              "title": "Check each step",
+              "text": "One wrong assumption ruins the whole chain."
+            }
+          ]
+        },
+        {
+          "id": "reasoning-with-statements-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "syllogism",
+              "definition": "A reasoning step from two statements to a conclusion."
+            },
+            {
+              "term": "premise",
+              "definition": "A statement used as the starting point."
+            }
+          ]
+        },
+        {
+          "id": "reasoning-with-statements-diagram",
+          "title": "Reasoning with Statements diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "reasoning-with-statements-diagram",
+              "imageId": "reasoning-with-statements-steps",
+              "caption": "Diagram of Reasoning with Statements",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "reasoning-with-statements-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-greasoning-with-statements-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "logic",
+        "syllogism",
+        "reasoning"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tricky-puzzles",
+      "title": "Tricky Puzzles",
+      "summary": "Puzzles where the obvious answer is wrong.",
+      "grade1": {
+        "body": "Some puzzles are designed to catch you out.",
+        "keyWords": [
+          "trick",
+          "assumption"
+        ]
+      },
+      "grade2": {
+        "body": "Tricky puzzles work by making you apply a rule in the wrong way, or by hiding an assumption. A classic asks why a man pushes his car to a pub but not when he is drunk, and the answer is that he is not pushing the car at all. The skill is to slow down, read every word carefully and ask what the question is really asking before you answer.",
+        "keyWords": [
+          "trick",
+          "assumption"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tricky-puzzles-explanation",
+          "title": "How tricky puzzles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Tricky puzzles work by making you apply a rule in the wrong way, or by hiding an assumption. A classic asks why a man pushes his car to a pub but not when he is drunk, and the answer is that he is not pushing the car at all. The skill is to slow down, read every word carefully and ask what the question is really asking before you answer."
+          ]
+        },
+        {
+          "id": "tricky-puzzles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Read every word",
+              "text": "Often the clue is in the exact wording."
+            },
+            {
+              "title": "Question the question",
+              "text": "Ask what is really being asked."
+            }
+          ]
+        },
+        {
+          "id": "tricky-puzzles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "trick",
+              "definition": "A question designed to catch you out."
+            },
+            {
+              "term": "assumption",
+              "definition": "Something you accept without checking."
+            }
+          ]
+        },
+        {
+          "id": "tricky-puzzles-diagram",
+          "title": "Tricky Puzzles diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tricky-puzzles-diagram",
+              "imageId": "tricky-puzzles-steps",
+              "caption": "Diagram of Tricky Puzzles",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tricky-puzzles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gtricky-puzzles-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "tricky puzzles",
+        "lateral thinking",
+        "riddles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "memory-skills",
+      "title": "Memory Skills",
+      "summary": "How to remember more and forget less.",
+      "grade1": {
+        "body": "Your memory gets better when you use it well.",
+        "keyWords": [
+          "memory",
+          "chunk"
+        ]
+      },
+      "grade2": {
+        "body": "Remembering works better when new information is joined to something you already know, which is why linking ideas helps so much. Chunking long lists into smaller groups, such as remembering a phone number in pairs, uses the same trick. Practising recall, spacing study sessions out and sleeping well all help, because the brain tidies up memories during sleep.",
+        "keyWords": [
+          "memory",
+          "chunk"
+        ]
+      },
+      "sections": [
+        {
+          "id": "memory-skills-explanation",
+          "title": "How memory skills works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Remembering works better when new information is joined to something you already know, which is why linking ideas helps so much. Chunking long lists into smaller groups, such as remembering a phone number in pairs, uses the same trick. Practising recall, spacing study sessions out and sleeping well all help, because the brain tidies up memories during sleep."
+          ]
+        },
+        {
+          "id": "memory-skills-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Chunking",
+              "text": "Groups of items are easier to remember than long lists."
+            },
+            {
+              "title": "Sleep tidies up",
+              "text": "Memories are organised during deep sleep."
+            }
+          ]
+        },
+        {
+          "id": "memory-skills-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "memory",
+              "definition": "The ability to recall things you have learned."
+            },
+            {
+              "term": "chunk",
+              "definition": "A small group of items remembered together."
+            }
+          ]
+        },
+        {
+          "id": "memory-skills-diagram",
+          "title": "Memory Skills diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "memory-skills-diagram",
+              "imageId": "memory-skills-steps",
+              "caption": "Diagram of Memory Skills",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "memory-skills-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gmemory-skills-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "memory",
+        "learning",
+        "recall"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "clever-riddles",
+      "title": "Clever Riddles",
+      "summary": "Questions with a twist in the answer.",
+      "grade1": {
+        "body": "A good riddle makes you think in a different way.",
+        "keyWords": [
+          "riddle",
+          "pun"
+        ]
+      },
+      "grade2": {
+        "body": "Riddles play with the words: what has many keys but opens no locks, or what gets wetter the more it dries. Solving them means testing what each word in the question really means, and looking for answers that fit every clue rather than just the first. Riddles are one of the oldest forms of puzzle, told for thousands of years, and they train the mind to be flexible.",
+        "keyWords": [
+          "riddle",
+          "pun"
+        ]
+      },
+      "sections": [
+        {
+          "id": "clever-riddles-explanation",
+          "title": "How clever riddles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Riddles play with the words: what has many keys but opens no locks, or what gets wetter the more it dries. Solving them means testing what each word in the question really means, and looking for answers that fit every clue rather than just the first. Riddles are one of the oldest forms of puzzle, told for thousands of years, and they train the mind to be flexible."
+          ]
+        },
+        {
+          "id": "clever-riddles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Every word matters",
+              "text": "The answer must fit all the clues, not just some."
+            },
+            {
+              "title": "Very old tradition",
+              "text": "Riddles have been told for thousands of years."
+            }
+          ]
+        },
+        {
+          "id": "clever-riddles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "riddle",
+              "definition": "A question with a tricky answer."
+            },
+            {
+              "term": "pun",
+              "definition": "A joke that plays with the meaning of a word."
+            }
+          ]
+        },
+        {
+          "id": "clever-riddles-diagram",
+          "title": "Clever Riddles diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "clever-riddles-diagram",
+              "imageId": "clever-riddles-steps",
+              "caption": "Diagram of Clever Riddles",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "clever-riddles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gclever-riddles-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "riddles",
+        "word puzzles",
+        "thinking"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "reading-diagrams",
+      "title": "Reading Diagrams",
+      "summary": "Understanding pictures that explain things.",
+      "grade1": {
+        "body": "A diagram shows how something works at a glance.",
+        "keyWords": [
+          "diagram",
+          "key"
+        ]
+      },
+      "grade2": {
+        "body": "Diagrams use shapes, arrows and labels instead of long sentences, so you can see how parts fit together. The skill is reading them properly: find the labels, follow the arrows to see which way things go, and look for the key that explains the symbols. Diagrams are used for maps, circuits, food chains and instruction manuals, and drawing your own is one of the best ways to check you have understood something.",
+        "keyWords": [
+          "diagram",
+          "key"
+        ]
+      },
+      "sections": [
+        {
+          "id": "reading-diagrams-explanation",
+          "title": "How reading diagrams works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Diagrams use shapes, arrows and labels instead of long sentences, so you can see how parts fit together. The skill is reading them properly: find the labels, follow the arrows to see which way things go, and look for the key that explains the symbols. Diagrams are used for maps, circuits, food chains and instruction manuals, and drawing your own is one of the best ways to check you have understood something."
+          ]
+        },
+        {
+          "id": "reading-diagrams-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Follow the arrows",
+              "text": "Arrows show the direction that things move."
+            },
+            {
+              "title": "Check the key",
+              "text": "The key explains what each symbol means."
+            }
+          ]
+        },
+        {
+          "id": "reading-diagrams-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "diagram",
+              "definition": "A picture that explains how something works."
+            },
+            {
+              "term": "key",
+              "definition": "The list that explains the symbols on a diagram."
+            }
+          ]
+        },
+        {
+          "id": "reading-diagrams-diagram",
+          "title": "Reading Diagrams diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "reading-diagrams-diagram",
+              "imageId": "reading-diagrams-steps",
+              "caption": "Diagram of Reading Diagrams",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "reading-diagrams-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-greading-diagrams-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "diagrams",
+        "labels",
+        "explaining"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "planning-a-schedule",
+      "title": "Planning a Schedule",
+      "summary": "Fitting everything into the day.",
+      "grade1": {
+        "body": "A good plan gives every job a time and a place.",
+        "keyWords": [
+          "schedule",
+          "estimate"
+        ]
+      },
+      "grade2": {
+        "body": "Planning a day means listing what has to be done, deciding what matters most and giving each task enough time. Long jobs are best split into steps, and the hardest task often goes first when you have the most energy. Remember to leave space for breaks and surprises, because a plan with no room to breathe is a plan that will not work.",
+        "keyWords": [
+          "schedule",
+          "estimate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "planning-a-schedule-explanation",
+          "title": "How planning a schedule works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Planning a day means listing what has to be done, deciding what matters most and giving each task enough time. Long jobs are best split into steps, and the hardest task often goes first when you have the most energy. Remember to leave space for breaks and surprises, because a plan with no room to breathe is a plan that will not work."
+          ]
+        },
+        {
+          "id": "planning-a-schedule-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hardest first",
+              "text": "Doing the hardest job when you are freshest works well."
+            },
+            {
+              "title": "Leave slack",
+              "text": "Plans need space for breaks and surprises."
+            }
+          ]
+        },
+        {
+          "id": "planning-a-schedule-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "schedule",
+              "definition": "A plan that says when each thing happens."
+            },
+            {
+              "term": "estimate",
+              "definition": "A sensible guess about how long something takes."
+            }
+          ]
+        },
+        {
+          "id": "planning-a-schedule-diagram",
+          "title": "Planning a Schedule diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "planning-a-schedule-diagram",
+              "imageId": "planning-a-schedule-steps",
+              "caption": "Diagram of Planning a Schedule",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "planning-a-schedule-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gplanning-a-schedule-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "planning",
+        "schedule",
+        "time"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "number-tricks",
+      "title": "Number Tricks",
+      "summary": "Clever patterns that make maths fun.",
+      "grade1": {
+        "body": "Some number patterns seem like magic until you spot the rule.",
+        "keyWords": [
+          "pattern",
+          "algebra"
+        ]
+      },
+      "grade2": {
+        "body": "Number tricks follow a rule that you can find if you look at the examples. Take any number, double it and add 5, and see what happens when you halve the answer and take away 2: you always get the number you started with. Patterns like this are the start of algebra, because they show that letters can stand for numbers, which is exactly what the letters in a formula do.",
+        "keyWords": [
+          "pattern",
+          "algebra"
+        ]
+      },
+      "sections": [
+        {
+          "id": "number-tricks-explanation",
+          "title": "How number tricks works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Number tricks follow a rule that you can find if you look at the examples. Take any number, double it and add 5, and see what happens when you halve the answer and take away 2: you always get the number you started with. Patterns like this are the start of algebra, because they show that letters can stand for numbers, which is exactly what the letters in a formula do."
+          ]
+        },
+        {
+          "id": "number-tricks-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Look for the rule",
+              "text": "Two or three examples usually show the pattern."
+            },
+            {
+              "title": "The start of algebra",
+              "text": "Letter rules stand for unknown numbers."
+            }
+          ]
+        },
+        {
+          "id": "number-tricks-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pattern",
+              "definition": "A rule that repeats."
+            },
+            {
+              "term": "algebra",
+              "definition": "Using letters to stand for numbers."
+            }
+          ]
+        },
+        {
+          "id": "number-tricks-diagram",
+          "title": "Number Tricks diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "number-tricks-diagram",
+              "imageId": "number-tricks-steps",
+              "caption": "Diagram of Number Tricks",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "number-tricks-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "logical-gnumber-tricks-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "number tricks",
+        "patterns",
+        "algebra"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -267,38 +3605,2600 @@
       "imageId": "sequence",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "logical-legacy-sequences",
+      "type": "true-false",
+      "prompt": "True or false: each step in a sequence follows a rule.",
+      "answer": true,
+      "explanation": "Each step in a sequence follows a rule.",
+      "difficulty": 1,
+      "tags": [
+        "sequences"
+      ]
+    },
+    {
+      "id": "logical-legacy-sorting",
+      "type": "fill-blank",
+      "prompt": "_____ is one of the most useful thinking skills.",
+      "acceptedAnswers": [
+        "sorting"
+      ],
+      "explanation": "Sorting is one of the most useful thinking skills.",
+      "difficulty": 1,
+      "tags": [
+        "sorting"
+      ]
+    },
+    {
+      "id": "logical-legacy-clues",
+      "type": "true-false",
+      "prompt": "True or false: write down what you know as you go.",
+      "answer": true,
+      "explanation": "Write down what you know as you go.",
+      "difficulty": 1,
+      "tags": [
+        "clues"
+      ]
+    },
+    {
+      "id": "logical-legacy-lateral",
+      "type": "fill-blank",
+      "prompt": "Some puzzles cannot be solved by _____ in the usual way.",
+      "acceptedAnswers": [
+        "thinking"
+      ],
+      "explanation": "Some puzzles cannot be solved by thinking in the usual way.",
+      "difficulty": 1,
+      "tags": [
+        "lateral"
+      ]
+    },
+    {
+      "id": "logical-legacy-planning",
+      "type": "fill-blank",
+      "prompt": "_____ a trip, a game or a piece of work makes it go more smoothly.",
+      "acceptedAnswers": [
+        "planning"
+      ],
+      "explanation": "Planning a trip, a game or a piece of work makes it go more smoothly.",
+      "difficulty": 1,
+      "tags": [
+        "planning"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What comes after 15 in 3, 6, 9, 12, 15?",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "Add 3: 18.",
+      "id": "logical-gsequences-numbers-1",
+      "difficulty": 1,
+      "tags": [
+        "sequences-numbers"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the rule in 2, 4, 8, 16?",
+      "acceptedAnswers": [
+        "Double each time (multiply by 2)"
+      ],
+      "explanation": "Doubling.",
+      "id": "logical-gsequences-numbers-2",
+      "difficulty": 1,
+      "tags": [
+        "sequences-numbers"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: add 3 - 3, 6, 9, 12 adds 3 each time.",
+      "answer": true,
+      "explanation": "3, 6, 9, 12 adds 3 each time.",
+      "id": "logical-gsequences-numbers-3",
+      "difficulty": 1,
+      "tags": [
+        "sequences-numbers"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A number _____ follows a rule - add, subtract, multiply or repeat.",
+      "acceptedAnswers": [
+        "sequence"
+      ],
+      "explanation": "sequence: Numbers/ shapes in a rule-based order.",
+      "id": "logical-gsequences-numbers-4",
+      "difficulty": 1,
+      "tags": [
+        "sequences-numbers"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about number sequences is true?",
+      "options": [
+        "Add 3",
+        "Doubling",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "3, 6, 9, 12 adds 3 each time.",
+      "id": "logical-gsequences-numbers-5",
+      "difficulty": 1,
+      "tags": [
+        "sequences-numbers"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In circle, square, circle, square, what comes next?",
+      "acceptedAnswers": [
+        "Circle"
+      ],
+      "explanation": "The unit repeats: circle.",
+      "id": "logical-gshape-patterns-1",
+      "difficulty": 1,
+      "tags": [
+        "shape-patterns"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the repeating group called?",
+      "acceptedAnswers": [
+        "The repeating unit"
+      ],
+      "explanation": "The unit.",
+      "id": "logical-gshape-patterns-2",
+      "difficulty": 1,
+      "tags": [
+        "shape-patterns"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: find the unit - The repeating group.",
+      "answer": true,
+      "explanation": "The repeating group.",
+      "id": "logical-gshape-patterns-3",
+      "difficulty": 1,
+      "tags": [
+        "shape-patterns"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s repeat a group: circle-square-circle-square → next is circle.",
+      "acceptedAnswers": [
+        "pattern"
+      ],
+      "explanation": "pattern: A repeating arrangement.",
+      "id": "logical-gshape-patterns-4",
+      "difficulty": 1,
+      "tags": [
+        "shape-patterns"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about shape and colour patterns is true?",
+      "options": [
+        "Find the unit",
+        "ABAB",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The repeating group.",
+      "id": "logical-gshape-patterns-5",
+      "difficulty": 1,
+      "tags": [
+        "shape-patterns"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which is the odd one out: apple, banana, carrot, plum?",
+      "acceptedAnswers": [
+        "Carrot - it's a root vegetable, the others are fruits"
+      ],
+      "explanation": "Carrot (different category).",
+      "id": "logical-godd-one-out-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "odd-one-out-puzzles"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why must you explain your odd-one-out answer?",
+      "acceptedAnswers": [
+        "Because reasons show the category you used"
+      ],
+      "explanation": "Reasons matter.",
+      "id": "logical-godd-one-out-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "odd-one-out-puzzles"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: give a reason - Always explain why.",
+      "answer": true,
+      "explanation": "Always explain why.",
+      "id": "logical-godd-one-out-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "odd-one-out-puzzles"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Odd-one-out: one item differs by a _____ - living vs not, colour, shape, size, use.",
+      "acceptedAnswers": [
+        "category"
+      ],
+      "explanation": "category: A group sharing a feature.",
+      "id": "logical-godd-one-out-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "odd-one-out-puzzles"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about odd one out puzzles is true?",
+      "options": [
+        "Give a reason",
+        "Category",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Always explain why.",
+      "id": "logical-godd-one-out-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "odd-one-out-puzzles"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name four ways to sort objects?",
+      "acceptedAnswers": [
+        "By colour, size, shape or type"
+      ],
+      "explanation": "Any four features.",
+      "id": "logical-gsorting-groups-1",
+      "difficulty": 1,
+      "tags": [
+        "sorting-groups"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What diagram shows overlapping groups?",
+      "acceptedAnswers": [
+        "A Venn diagram"
+      ],
+      "explanation": "A Venn diagram.",
+      "id": "logical-gsorting-groups-2",
+      "difficulty": 1,
+      "tags": [
+        "sorting-groups"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one feature at a time - Colour, size, shape, type.",
+      "answer": true,
+      "explanation": "Colour, size, shape, type.",
+      "id": "logical-gsorting-groups-3",
+      "difficulty": 1,
+      "tags": [
+        "sorting-groups"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ing (classifying) groups objects by one feature at a time: colour, size, shape, type.",
+      "acceptedAnswers": [
+        "sort"
+      ],
+      "explanation": "sort: To group by a shared feature.",
+      "id": "logical-gsorting-groups-4",
+      "difficulty": 1,
+      "tags": [
+        "sorting-groups"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sorting into groups is true?",
+      "options": [
+        "One feature at a time",
+        "Venn diagram",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Colour, size, shape, type.",
+      "id": "logical-gsorting-groups-5",
+      "difficulty": 1,
+      "tags": [
+        "sorting-groups"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do with impossible options in a clue puzzle?",
+      "acceptedAnswers": [
+        "Eliminate (cross them out)"
+      ],
+      "explanation": "Eliminate them.",
+      "id": "logical-gclue-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "clue-puzzles"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What must the final answer do?",
+      "acceptedAnswers": [
+        "Fit every clue"
+      ],
+      "explanation": "Fit all clues.",
+      "id": "logical-gclue-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "clue-puzzles"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eliminate - Cross out impossible options.",
+      "answer": true,
+      "explanation": "Cross out impossible options.",
+      "id": "logical-gclue-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "clue-puzzles"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "To solve a _____ puzzle: 1) read all clues, 2) make a grid or list, 3) mark what's true/false, 4) eliminate impossible options step by step, 5) check the answer fits every clue.",
+      "acceptedAnswers": [
+        "clue"
+      ],
+      "explanation": "clue: A hint that narrows the answer.",
+      "id": "logical-gclue-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "clue-puzzles"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about solving clue puzzles is true?",
+      "options": [
+        "Eliminate",
+        "Check all clues",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cross out impossible options.",
+      "id": "logical-gclue-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "clue-puzzles"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is solving problems from a new angle called?",
+      "acceptedAnswers": [
+        "Lateral (sideways) thinking"
+      ],
+      "explanation": "Lateral thinking.",
+      "id": "logical-glateral-thinking-1",
+      "difficulty": 1,
+      "tags": [
+        "lateral-thinking"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many 'why?' questions dig to a root cause?",
+      "acceptedAnswers": [
+        "About five"
+      ],
+      "explanation": "Five whys.",
+      "id": "logical-glateral-thinking-2",
+      "difficulty": 1,
+      "tags": [
+        "lateral-thinking"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: change perspective - Not just more effort.",
+      "answer": true,
+      "explanation": "Not just more effort.",
+      "id": "logical-glateral-thinking-3",
+      "difficulty": 1,
+      "tags": [
+        "lateral-thinking"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ (Edward de Bono) solves problems by changing perspective, not more effort.",
+      "acceptedAnswers": [
+        "lateral thinking",
+        "lateral-thinking"
+      ],
+      "explanation": "lateral thinking: Sideways, creative problem-solving.",
+      "id": "logical-glateral-thinking-4",
+      "difficulty": 1,
+      "tags": [
+        "lateral-thinking"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about creative sideways thinking is true?",
+      "options": [
+        "Change perspective",
+        "Why? five times",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Not just more effort.",
+      "id": "logical-glateral-thinking-5",
+      "difficulty": 1,
+      "tags": [
+        "lateral-thinking"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should a plan include besides steps?",
+      "acceptedAnswers": [
+        "Time/resources needed and a way to check the result"
+      ],
+      "explanation": "Time + check.",
+      "id": "logical-gplanning-steps-1",
+      "difficulty": 1,
+      "tags": [
+        "planning-steps"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why plan before a big job?",
+      "acceptedAnswers": [
+        "It saves time and prevents mistakes"
+      ],
+      "explanation": "Avoids errors.",
+      "id": "logical-gplanning-steps-2",
+      "difficulty": 1,
+      "tags": [
+        "planning-steps"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: steps in order - Sequence matters.",
+      "answer": true,
+      "explanation": "Sequence matters.",
+      "id": "logical-gplanning-steps-3",
+      "difficulty": 1,
+      "tags": [
+        "planning-steps"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ning steps: 1) define the goal clearly, 2) list the steps in order, 3) estimate time and resources, 4) do it, 5) check the result against the goal, 6) improve.",
+      "acceptedAnswers": [
+        "plan"
+      ],
+      "explanation": "plan: A set of steps toward a goal.",
+      "id": "logical-gplanning-steps-4",
+      "difficulty": 1,
+      "tags": [
+        "planning-steps"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about planning a project is true?",
+      "options": [
+        "Steps in order",
+        "Check at the end",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sequence matters.",
+      "id": "logical-gplanning-steps-5",
+      "difficulty": 1,
+      "tags": [
+        "planning-steps"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the 'why' of an event called?",
+      "acceptedAnswers": [
+        "The cause"
+      ],
+      "explanation": "The cause.",
+      "id": "logical-gcause-and-effect-1",
+      "difficulty": 1,
+      "tags": [
+        "cause-and-effect"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the result of a cause called?",
+      "acceptedAnswers": [
+        "The effect"
+      ],
+      "explanation": "The effect.",
+      "id": "logical-gcause-and-effect-2",
+      "difficulty": 1,
+      "tags": [
+        "cause-and-effect"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: chain - Causes link to effects.",
+      "answer": true,
+      "explanation": "Causes link to effects.",
+      "id": "logical-gcause-and-effect-3",
+      "difficulty": 1,
+      "tags": [
+        "cause-and-effect"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ → effect chains explain the world: because the Sun heats the sea (cause), water evaporates (effect), forming clouds, which bring rain.",
+      "acceptedAnswers": [
+        "cause"
+      ],
+      "explanation": "cause: Why something happens.",
+      "id": "logical-gcause-and-effect-4",
+      "difficulty": 1,
+      "tags": [
+        "cause-and-effect"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about cause and effect is true?",
+      "options": [
+        "Chain",
+        "Fix the cause",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Causes link to effects.",
+      "id": "logical-gcause-and-effect-5",
+      "difficulty": 1,
+      "tags": [
+        "cause-and-effect"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "If all birds can fly and Peng is a bird, can Peng fly? Using only these facts...?",
+      "acceptedAnswers": [
+        "True (by the given facts) - though real penguins can't!"
+      ],
+      "explanation": "Logic uses given facts only.",
+      "id": "logical-gtrue-false-logic-1",
+      "difficulty": 1,
+      "tags": [
+        "true-false-logic"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What answer do you give if the facts don't say?",
+      "acceptedAnswers": [
+        "Not enough information"
+      ],
+      "explanation": "Not enough info.",
+      "id": "logical-gtrue-false-logic-2",
+      "difficulty": 1,
+      "tags": [
+        "true-false-logic"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: only given facts - No outside knowledge.",
+      "answer": true,
+      "explanation": "No outside knowledge.",
+      "id": "logical-gtrue-false-logic-3",
+      "difficulty": 1,
+      "tags": [
+        "true-false-logic"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Logic _____s: use ONLY the facts given.",
+      "acceptedAnswers": [
+        "statement"
+      ],
+      "explanation": "statement: A sentence that can be true/false.",
+      "id": "logical-gtrue-false-logic-4",
+      "difficulty": 1,
+      "tags": [
+        "true-false-logic"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about true, false, not enough info is true?",
+      "options": [
+        "Only given facts",
+        "Not enough info",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "No outside knowledge.",
+      "id": "logical-gtrue-false-logic-5",
+      "difficulty": 1,
+      "tags": [
+        "true-false-logic"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is 107 a reasonable answer for 48 + 21?",
+      "acceptedAnswers": [
+        "No - about 70 is expected"
+      ],
+      "explanation": "No, too big.",
+      "id": "logical-gestimation-logic-1",
+      "difficulty": 1,
+      "tags": [
+        "estimation-logic"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you estimate 48 + 21 quickly?",
+      "acceptedAnswers": [
+        "Round: 50 + 20 = 70"
+      ],
+      "explanation": "≈ 70.",
+      "id": "logical-gestimation-logic-2",
+      "difficulty": 1,
+      "tags": [
+        "estimation-logic"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: round first - 48 + 21 ≈ 70.",
+      "answer": true,
+      "explanation": "48 + 21 ≈ 70.",
+      "id": "logical-gestimation-logic-3",
+      "difficulty": 1,
+      "tags": [
+        "estimation-logic"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Estimating and checking is known for: A close guess to check answers. The missing word is _____.",
+      "acceptedAnswers": [
+        "estimate"
+      ],
+      "explanation": "estimate: A close guess to check answers.",
+      "id": "logical-gestimation-logic-4",
+      "difficulty": 1,
+      "tags": [
+        "estimation-logic"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about estimating and checking is true?",
+      "options": [
+        "Round first",
+        "Check size",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "48 + 21 ≈ 70.",
+      "id": "logical-gestimation-logic-5",
+      "difficulty": 1,
+      "tags": [
+        "estimation-logic"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of reasoning goes from general rules to specific facts?",
+      "acceptedAnswers": [
+        "Deduction"
+      ],
+      "explanation": "Deduction.",
+      "id": "logical-gdeductive-reasoning-1",
+      "difficulty": 1,
+      "tags": [
+        "deductive-reasoning"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "If the premises are true, the conclusion...?",
+      "acceptedAnswers": [
+        "Must be true"
+      ],
+      "explanation": "Must be true.",
+      "id": "logical-gdeductive-reasoning-2",
+      "difficulty": 1,
+      "tags": [
+        "deductive-reasoning"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: general to specific - Rules → facts.",
+      "answer": true,
+      "explanation": "Rules → facts.",
+      "id": "logical-gdeductive-reasoning-3",
+      "difficulty": 1,
+      "tags": [
+        "deductive-reasoning"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ goes from general to specific: 'All mammals are warm-blooded.",
+      "acceptedAnswers": [
+        "deduction"
+      ],
+      "explanation": "deduction: Logical reasoning from rules to facts.",
+      "id": "logical-gdeductive-reasoning-4",
+      "difficulty": 1,
+      "tags": [
+        "deductive-reasoning"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about deduction is true?",
+      "options": [
+        "General to specific",
+        "Must be true",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rules → facts.",
+      "id": "logical-gdeductive-reasoning-5",
+      "difficulty": 1,
+      "tags": [
+        "deductive-reasoning"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Complete: wheel : car :: wing : ?",
+      "acceptedAnswers": [
+        "aeroplane (part : whole)"
+      ],
+      "explanation": "Wing : aeroplane.",
+      "id": "logical-ganalogies-1",
+      "difficulty": 1,
+      "tags": [
+        "analogies"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Complete: hot : cold :: day : ?",
+      "acceptedAnswers": [
+        "night (opposites)"
+      ],
+      "explanation": "Day : night.",
+      "id": "logical-ganalogies-2",
+      "difficulty": 1,
+      "tags": [
+        "analogies"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: part to whole - Wheel : car.",
+      "answer": true,
+      "explanation": "Wheel : car.",
+      "id": "logical-ganalogies-3",
+      "difficulty": 1,
+      "tags": [
+        "analogies"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Analogies is known for: A comparison of relationships: A:B :: C:D. The missing word is _____.",
+      "acceptedAnswers": [
+        "analogy"
+      ],
+      "explanation": "analogy: A comparison of relationships: A:B :: C:D.",
+      "id": "logical-ganalogies-4",
+      "difficulty": 1,
+      "tags": [
+        "analogies"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about analogies is true?",
+      "options": [
+        "Part to whole",
+        "Opposites",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wheel : car.",
+      "id": "logical-ganalogies-5",
+      "difficulty": 1,
+      "tags": [
+        "analogies"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What has hands but cannot clap?",
+      "acceptedAnswers": [
+        "A clock"
+      ],
+      "explanation": "A clock.",
+      "id": "logical-griddles-1",
+      "difficulty": 1,
+      "tags": [
+        "riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What has keys but no locks?",
+      "acceptedAnswers": [
+        "A piano (or a map)"
+      ],
+      "explanation": "Piano/map.",
+      "id": "logical-griddles-2",
+      "difficulty": 1,
+      "tags": [
+        "riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: word tricks - Double meanings.",
+      "answer": true,
+      "explanation": "Double meanings.",
+      "id": "logical-griddles-3",
+      "difficulty": 1,
+      "tags": [
+        "riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s play on double meanings, descriptions and logic.",
+      "acceptedAnswers": [
+        "riddle"
+      ],
+      "explanation": "riddle: A puzzling question with a clever answer.",
+      "id": "logical-griddles-4",
+      "difficulty": 1,
+      "tags": [
+        "riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about solving riddles is true?",
+      "options": [
+        "Word tricks",
+        "Check the fit",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Double meanings.",
+      "id": "logical-griddles-5",
+      "difficulty": 1,
+      "tags": [
+        "riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is rolling a 7 on a normal dice possible?",
+      "acceptedAnswers": [
+        "No - impossible"
+      ],
+      "explanation": "Impossible.",
+      "id": "logical-gprobability-logic-1",
+      "difficulty": 1,
+      "tags": [
+        "probability-logic"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What word means 'probably will happen'?",
+      "acceptedAnswers": [
+        "Likely"
+      ],
+      "explanation": "Likely.",
+      "id": "logical-gprobability-logic-2",
+      "difficulty": 1,
+      "tags": [
+        "probability-logic"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1 in 10 - Unlikely.",
+      "answer": true,
+      "explanation": "Unlikely.",
+      "id": "logical-gprobability-logic-3",
+      "difficulty": 1,
+      "tags": [
+        "probability-logic"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Sun rising tomorrow is (practically) _____.",
+      "acceptedAnswers": [
+        "certain"
+      ],
+      "explanation": "certain: Will happen (chance = 1).",
+      "id": "logical-gprobability-logic-4",
+      "difficulty": 1,
+      "tags": [
+        "probability-logic"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about likely or unlikely? is true?",
+      "options": [
+        "1 in 10",
+        "7 on a dice",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unlikely.",
+      "id": "logical-gprobability-logic-5",
+      "difficulty": 1,
+      "tags": [
+        "probability-logic"
+      ],
+      "imageId": "odd-one-out"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is 'rainy AND sunny' true at the same time?",
+      "acceptedAnswers": [
+        "Rarely/never - both must be true for AND"
+      ],
+      "explanation": "AND needs both true.",
+      "id": "logical-gtruth-tables-1",
+      "difficulty": 1,
+      "tags": [
+        "truth-tables"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does NOT do to a statement?",
+      "acceptedAnswers": [
+        "Flips it (true ↔ false)"
+      ],
+      "explanation": "NOT flips truth.",
+      "id": "logical-gtruth-tables-2",
+      "difficulty": 1,
+      "tags": [
+        "truth-tables"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: aND = both - Both must be true.",
+      "answer": true,
+      "explanation": "Both must be true.",
+      "id": "logical-gtruth-tables-3",
+      "difficulty": 1,
+      "tags": [
+        "truth-tables"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ needs both true.",
+      "acceptedAnswers": [
+        "and"
+      ],
+      "explanation": "AND: Both statements true.",
+      "id": "logical-gtruth-tables-4",
+      "difficulty": 1,
+      "tags": [
+        "truth-tables"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each simple truth tables word to its meaning:",
+      "pairs": [
+        {
+          "left": "AND",
+          "right": "Both statements true."
+        },
+        {
+          "left": "OR",
+          "right": "At least one true."
+        },
+        {
+          "left": "NOT",
+          "right": "Flips true/false."
+        },
+        {
+          "left": "truth table",
+          "right": "A table of all true/false combos."
+        }
+      ],
+      "explanation": "AND = Both statements true.; OR = At least one true.; NOT = Flips true/false.; truth table = A table of all true/false combos.",
+      "id": "logical-gtruth-tables-5",
+      "difficulty": 1,
+      "tags": [
+        "truth-tables"
+      ],
+      "imageId": "clue-card"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where does a duck go in 'can fly' + 'lives in water'?",
+      "acceptedAnswers": [
+        "In the overlap (both)"
+      ],
+      "explanation": "The overlap.",
+      "id": "logical-gvenn-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "venn-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where does an item with neither feature go?",
+      "acceptedAnswers": [
+        "Outside both circles"
+      ],
+      "explanation": "Outside.",
+      "id": "logical-gvenn-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "venn-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: overlap = both - Items in the middle have both features.",
+      "answer": true,
+      "explanation": "Items in the middle have both features.",
+      "id": "logical-gvenn-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "venn-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Venn diagram puzzles is known for: A group of items. The missing word is _____.",
+      "acceptedAnswers": [
+        "set"
+      ],
+      "explanation": "set: A group of items.",
+      "id": "logical-gvenn-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "venn-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about venn diagram puzzles is true?",
+      "options": [
+        "Overlap = both",
+        "Outside = neither",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Items in the middle have both features.",
+      "id": "logical-gvenn-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "venn-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What block repeats instructions?",
+      "acceptedAnswers": [
+        "A loop"
+      ],
+      "explanation": "A loop.",
+      "id": "logical-gcoding-basics-1",
+      "difficulty": 1,
+      "tags": [
+        "coding-basics"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is finding and fixing code errors called?",
+      "acceptedAnswers": [
+        "Debugging"
+      ],
+      "explanation": "Debugging.",
+      "id": "logical-gcoding-basics-2",
+      "difficulty": 1,
+      "tags": [
+        "coding-basics"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: loop = repeat - Repeat blocks.",
+      "answer": true,
+      "explanation": "Repeat blocks.",
+      "id": "logical-gcoding-basics-3",
+      "difficulty": 1,
+      "tags": [
+        "coding-basics"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Simple coding logic is known for: Instructions a computer follows. The missing word is _____.",
+      "acceptedAnswers": [
+        "code"
+      ],
+      "explanation": "code: Instructions a computer follows.",
+      "id": "logical-gcoding-basics-4",
+      "difficulty": 1,
+      "tags": [
+        "coding-basics"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each simple coding logic word to its meaning:",
+      "pairs": [
+        {
+          "left": "code",
+          "right": "Instructions a computer follows."
+        },
+        {
+          "left": "loop",
+          "right": "Repeating steps."
+        },
+        {
+          "left": "conditional (IF)",
+          "right": "Do something only if a condition is true."
+        },
+        {
+          "left": "debug",
+          "right": "Find and fix errors."
+        }
+      ],
+      "explanation": "code = Instructions a computer follows.; loop = Repeating steps.; conditional (IF) = Do something only if a condition is true.; debug = Find and fix errors.",
+      "id": "logical-gcoding-basics-5",
+      "difficulty": 1,
+      "tags": [
+        "coding-basics"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In 5, 7, 9, 11, what comes next?",
+      "acceptedAnswers": [
+        "13 (add 2)"
+      ],
+      "explanation": "13.",
+      "id": "logical-gpattern-recognition-1",
+      "difficulty": 1,
+      "tags": [
+        "pattern-recognition"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why test your prediction?",
+      "acceptedAnswers": [
+        "To check the pattern is right"
+      ],
+      "explanation": "Verify it.",
+      "id": "logical-gpattern-recognition-2",
+      "difficulty": 1,
+      "tags": [
+        "pattern-recognition"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: repeating unit - Or step change.",
+      "answer": true,
+      "explanation": "Or step change.",
+      "id": "logical-gpattern-recognition-3",
+      "difficulty": 1,
+      "tags": [
+        "pattern-recognition"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "To spot a _____: list the items, find the repeating unit or the step change (add 2, double, rotate).",
+      "acceptedAnswers": [
+        "pattern"
+      ],
+      "explanation": "pattern: A repeating/ changing arrangement.",
+      "id": "logical-gpattern-recognition-4",
+      "difficulty": 1,
+      "tags": [
+        "pattern-recognition"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about spotting patterns is true?",
+      "options": [
+        "Repeating unit",
+        "Predict then test",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Or step change.",
+      "id": "logical-gpattern-recognition-5",
+      "difficulty": 1,
+      "tags": [
+        "pattern-recognition"
+      ],
+      "imageId": "sequence"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In a 3x3 matrix, what rules usually apply?",
+      "acceptedAnswers": [
+        "The same rule across rows and down columns"
+      ],
+      "explanation": "Same rule both ways.",
+      "id": "logical-gmatrix-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "matrix-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why check the columns too?",
+      "acceptedAnswers": [
+        "To confirm the rule fits everywhere"
+      ],
+      "explanation": "Double-check.",
+      "id": "logical-gmatrix-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "matrix-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: same rule across/down - Rows and columns.",
+      "answer": true,
+      "explanation": "Rows and columns.",
+      "id": "logical-gmatrix-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "matrix-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ puzzles: look across a row - shapes add, rotate or change colour step by step; the same rule usually applies down columns.",
+      "acceptedAnswers": [
+        "matrix"
+      ],
+      "explanation": "matrix: A grid of items.",
+      "id": "logical-gmatrix-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "matrix-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about 3x3 matrix puzzles is true?",
+      "options": [
+        "Same rule across/down",
+        "Check both",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rows and columns.",
+      "id": "logical-gmatrix-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "matrix-puzzles"
+      ],
+      "imageId": "sorting-blocks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why was the man in the hotel puzzle bankrupt?",
+      "acceptedAnswers": [
+        "He was playing Monopoly"
+      ],
+      "explanation": "It was a board game.",
+      "id": "logical-glateral-riddles-1",
+      "difficulty": 1,
+      "tags": [
+        "lateral-riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How can a man walk in rain with no umbrella and dry hair?",
+      "acceptedAnswers": [
+        "He is bald"
+      ],
+      "explanation": "No hair!",
+      "id": "logical-glateral-riddles-2",
+      "difficulty": 1,
+      "tags": [
+        "lateral-riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: monopoly answer - He was playing the game.",
+      "answer": true,
+      "explanation": "He was playing the game.",
+      "id": "logical-glateral-riddles-3",
+      "difficulty": 1,
+      "tags": [
+        "lateral-riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s (like Paul Sloane's) need creative assumptions: the answer often involves wordplay or an unexpected context (a game, a dream).",
+      "acceptedAnswers": [
+        "lateral puzzle",
+        "lateral-puzzle"
+      ],
+      "explanation": "lateral puzzle: A riddle needing a creative leap.",
+      "id": "logical-glateral-riddles-4",
+      "difficulty": 1,
+      "tags": [
+        "lateral-riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about lateral thinking riddles is true?",
+      "options": [
+        "Monopoly answer",
+        "Bald man",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He was playing the game.",
+      "id": "logical-glateral-riddles-5",
+      "difficulty": 1,
+      "tags": [
+        "lateral-riddles"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do good game players think about?",
+      "acceptedAnswers": [
+        "Several moves ahead and the opponent's replies"
+      ],
+      "explanation": "Future consequences.",
+      "id": "logical-gstrategy-games-1",
+      "difficulty": 1,
+      "tags": [
+        "strategy-games"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a plan to win a game called?",
+      "acceptedAnswers": [
+        "Strategy"
+      ],
+      "explanation": "Strategy.",
+      "id": "logical-gstrategy-games-2",
+      "difficulty": 1,
+      "tags": [
+        "strategy-games"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: think ahead - Several moves.",
+      "answer": true,
+      "explanation": "Several moves.",
+      "id": "logical-gstrategy-games-3",
+      "difficulty": 1,
+      "tags": [
+        "strategy-games"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____: plan several moves ahead, consider your opponent's best replies, control the centre (chess), and protect your key pieces.",
+      "acceptedAnswers": [
+        "strategy"
+      ],
+      "explanation": "strategy: A plan to win.",
+      "id": "logical-gstrategy-games-4",
+      "difficulty": 1,
+      "tags": [
+        "strategy-games"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about game strategy is true?",
+      "options": [
+        "Think ahead",
+        "Consider replies",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Several moves.",
+      "id": "logical-gstrategy-games-5",
+      "difficulty": 1,
+      "tags": [
+        "strategy-games"
+      ],
+      "imageId": "planning-board"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "A farmer has 17 sheep, all but 9 die - how many are left?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "9 sheep.",
+      "id": "logical-gbrain-teasers-1",
+      "difficulty": 1,
+      "tags": [
+        "brain-teasers"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which is heavier: a kilo of steel or a kilo of feathers?",
+      "acceptedAnswers": [
+        "They weigh the same"
+      ],
+      "explanation": "Both 1 kg.",
+      "id": "logical-gbrain-teasers-2",
+      "difficulty": 1,
+      "tags": [
+        "brain-teasers"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: all but 9 - 9 sheep left.",
+      "answer": true,
+      "explanation": "9 sheep left.",
+      "id": "logical-gbrain-teasers-3",
+      "difficulty": 1,
+      "tags": [
+        "brain-teasers"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Classic _____s: 'A farmer has 17 sheep and all but 9 die - how many left?' (9).",
+      "acceptedAnswers": [
+        "brain teaser",
+        "brain-teaser"
+      ],
+      "explanation": "brain teaser: A short tricky puzzle.",
+      "id": "logical-gbrain-teasers-4",
+      "difficulty": 1,
+      "tags": [
+        "brain-teasers"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about brain teasers is true?",
+      "options": [
+        "All but 9",
+        "Kilo vs kilo",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "9 sheep left.",
+      "id": "logical-gbrain-teasers-5",
+      "difficulty": 1,
+      "tags": [
+        "brain-teasers"
+      ],
+      "imageId": "lightbulb-think"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the best clue for ordering events?",
+      "acceptedAnswers": [
+        "One thing must happen before another"
+      ],
+      "explanation": "Causes come before effects in a sequence.",
+      "id": "logical-gsteps-and-order-1",
+      "difficulty": 1,
+      "tags": [
+        "steps-and-order"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: clues first - Look for the link that says what must come first.",
+      "answer": true,
+      "explanation": "Look for the link that says what must come first.",
+      "id": "logical-gsteps-and-order-2",
+      "difficulty": 1,
+      "tags": [
+        "steps-and-order"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Steps and Order is known for: Things arranged in the right order. The missing word is _____.",
+      "acceptedAnswers": [
+        "sequence"
+      ],
+      "explanation": "sequence: Things arranged in the right order.",
+      "id": "logical-gsteps-and-order-3",
+      "difficulty": 1,
+      "tags": [
+        "steps-and-order"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about steps and order is true?",
+      "options": [
+        "Clues first",
+        "Check it through",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Look for the link that says what must come first.",
+      "id": "logical-gsteps-and-order-4",
+      "difficulty": 1,
+      "tags": [
+        "steps-and-order"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about steps and order is correct?",
+      "options": [
+        "Check it through",
+        "Clues first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Read your order from the start to make sure it flows.",
+      "id": "logical-gsteps-and-order-5",
+      "difficulty": 1,
+      "tags": [
+        "steps-and-order"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is elimination?",
+      "acceptedAnswers": [
+        "Ruling out answers that cannot be right"
+      ],
+      "explanation": "Doing it carefully leaves the right answer.",
+      "id": "logical-geliminating-choices-1",
+      "difficulty": 1,
+      "tags": [
+        "eliminating-choices"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one clue at a time - Each clue rules out a few more choices.",
+      "answer": true,
+      "explanation": "Each clue rules out a few more choices.",
+      "id": "logical-geliminating-choices-2",
+      "difficulty": 1,
+      "tags": [
+        "eliminating-choices"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Eliminating Choices is known for: To rule something out. The missing word is _____.",
+      "acceptedAnswers": [
+        "eliminate"
+      ],
+      "explanation": "eliminate: To rule something out.",
+      "id": "logical-geliminating-choices-3",
+      "difficulty": 1,
+      "tags": [
+        "eliminating-choices"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eliminating choices is true?",
+      "options": [
+        "One clue at a time",
+        "Keep the last one",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each clue rules out a few more choices.",
+      "id": "logical-geliminating-choices-4",
+      "difficulty": 1,
+      "tags": [
+        "eliminating-choices"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about eliminating choices is correct?",
+      "options": [
+        "Keep the last one",
+        "One clue at a time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Do not rule out an answer until you are sure.",
+      "id": "logical-geliminating-choices-5",
+      "difficulty": 1,
+      "tags": [
+        "eliminating-choices"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why can working backwards help?",
+      "acceptedAnswers": [
+        "The ending gives you a clue about what came before"
+      ],
+      "explanation": "It turns a hard puzzle into simpler steps.",
+      "id": "logical-gworking-backwards-1",
+      "difficulty": 1,
+      "tags": [
+        "working-backwards"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: end first - The ending often makes the steps before it clear.",
+      "answer": true,
+      "explanation": "The ending often makes the steps before it clear.",
+      "id": "logical-gworking-backwards-2",
+      "difficulty": 1,
+      "tags": [
+        "working-backwards"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Working Backwards is known for: To go in the opposite direction. The missing word is _____.",
+      "acceptedAnswers": [
+        "reverse"
+      ],
+      "explanation": "reverse: To go in the opposite direction.",
+      "id": "logical-gworking-backwards-3",
+      "difficulty": 1,
+      "tags": [
+        "working-backwards"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about working backwards is true?",
+      "options": [
+        "End first",
+        "Everyday skill",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The ending often makes the steps before it clear.",
+      "id": "logical-gworking-backwards-4",
+      "difficulty": 1,
+      "tags": [
+        "working-backwards"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about working backwards is correct?",
+      "options": [
+        "Everyday skill",
+        "End first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Timetables and plans often work best backwards.",
+      "id": "logical-gworking-backwards-5",
+      "difficulty": 1,
+      "tags": [
+        "working-backwards"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are logic grids helpful?",
+      "acceptedAnswers": [
+        "They keep all the clues visible"
+      ],
+      "explanation": "You do not have to remember the details in your head.",
+      "id": "logical-glogic-grid-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "logic-grid-puzzles"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cross things off - Mark a cross where a match cannot be.",
+      "answer": true,
+      "explanation": "Mark a cross where a match cannot be.",
+      "id": "logical-glogic-grid-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "logic-grid-puzzles"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A logic _____ is a chart with rows and columns that you fill in as you read the clues.",
+      "acceptedAnswers": [
+        "grid"
+      ],
+      "explanation": "grid: A chart of rows and columns.",
+      "id": "logical-glogic-grid-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "logic-grid-puzzles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about logic grid puzzles is true?",
+      "options": [
+        "Cross things off",
+        "Last empty square",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mark a cross where a match cannot be.",
+      "id": "logical-glogic-grid-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "logic-grid-puzzles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about logic grid puzzles is correct?",
+      "options": [
+        "Last empty square",
+        "Cross things off",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "When only one option is left, that is the answer.",
+      "id": "logical-glogic-grid-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "logic-grid-puzzles"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a Caesar shift?",
+      "acceptedAnswers": [
+        "Moving each letter a fixed number of places"
+      ],
+      "explanation": "The number of places is the key to the code.",
+      "id": "logical-gbreaking-codes-1",
+      "difficulty": 1,
+      "tags": [
+        "breaking-codes"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: caesar shift - A simple code that slides the alphabet along.",
+      "answer": true,
+      "explanation": "A simple code that slides the alphabet along.",
+      "id": "logical-gbreaking-codes-2",
+      "difficulty": 1,
+      "tags": [
+        "breaking-codes"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Simple _____s go back thousands of years.",
+      "acceptedAnswers": [
+        "code"
+      ],
+      "explanation": "code: A system that hides a message.",
+      "id": "logical-gbreaking-codes-3",
+      "difficulty": 1,
+      "tags": [
+        "breaking-codes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about breaking codes is true?",
+      "options": [
+        "Caesar shift",
+        "Key or no key",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A simple code that slides the alphabet along.",
+      "id": "logical-gbreaking-codes-4",
+      "difficulty": 1,
+      "tags": [
+        "breaking-codes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about breaking codes is correct?",
+      "options": [
+        "Key or no key",
+        "Caesar shift",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A good code is impossible to read without the key.",
+      "id": "logical-gbreaking-codes-5",
+      "difficulty": 1,
+      "tags": [
+        "breaking-codes"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a syllogism?",
+      "acceptedAnswers": [
+        "A conclusion drawn from two statements"
+      ],
+      "explanation": "Each step must follow from the facts before it.",
+      "id": "logical-greasoning-with-statements-1",
+      "difficulty": 1,
+      "tags": [
+        "reasoning-with-statements"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two facts, one conclusion - A syllogism links two statements to a conclusion.",
+      "answer": true,
+      "explanation": "A syllogism links two statements to a conclusion.",
+      "id": "logical-greasoning-with-statements-2",
+      "difficulty": 1,
+      "tags": [
+        "reasoning-with-statements"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "That kind of step is called a _____, and it is the foundation of logic.",
+      "acceptedAnswers": [
+        "syllogism"
+      ],
+      "explanation": "syllogism: A reasoning step from two statements to a conclusion.",
+      "id": "logical-greasoning-with-statements-3",
+      "difficulty": 1,
+      "tags": [
+        "reasoning-with-statements"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reasoning with statements is true?",
+      "options": [
+        "Two facts, one conclusion",
+        "Check each step",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A syllogism links two statements to a conclusion.",
+      "id": "logical-greasoning-with-statements-4",
+      "difficulty": 1,
+      "tags": [
+        "reasoning-with-statements"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about reasoning with statements is correct?",
+      "options": [
+        "Check each step",
+        "Two facts, one conclusion",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One wrong assumption ruins the whole chain.",
+      "id": "logical-greasoning-with-statements-5",
+      "difficulty": 1,
+      "tags": [
+        "reasoning-with-statements"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do before answering a tricky puzzle?",
+      "acceptedAnswers": [
+        "Read every word carefully"
+      ],
+      "explanation": "The wording usually holds the clue.",
+      "id": "logical-gtricky-puzzles-1",
+      "difficulty": 1,
+      "tags": [
+        "tricky-puzzles"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: read every word - Often the clue is in the exact wording.",
+      "answer": true,
+      "explanation": "Often the clue is in the exact wording.",
+      "id": "logical-gtricky-puzzles-2",
+      "difficulty": 1,
+      "tags": [
+        "tricky-puzzles"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____y puzzles work by making you apply a rule in the wrong way, or by hiding an assumption.",
+      "acceptedAnswers": [
+        "trick"
+      ],
+      "explanation": "trick: A question designed to catch you out.",
+      "id": "logical-gtricky-puzzles-3",
+      "difficulty": 1,
+      "tags": [
+        "tricky-puzzles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tricky puzzles is true?",
+      "options": [
+        "Read every word",
+        "Question the question",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Often the clue is in the exact wording.",
+      "id": "logical-gtricky-puzzles-4",
+      "difficulty": 1,
+      "tags": [
+        "tricky-puzzles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about tricky puzzles is correct?",
+      "options": [
+        "Question the question",
+        "Read every word",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ask what is really being asked.",
+      "id": "logical-gtricky-puzzles-5",
+      "difficulty": 1,
+      "tags": [
+        "tricky-puzzles"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is chunking?",
+      "acceptedAnswers": [
+        "Remembering items in small groups"
+      ],
+      "explanation": "Small groups are easier to hold in memory than long lists.",
+      "id": "logical-gmemory-skills-1",
+      "difficulty": 1,
+      "tags": [
+        "memory-skills"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: chunking - Groups of items are easier to remember than long lists.",
+      "answer": true,
+      "explanation": "Groups of items are easier to remember than long lists.",
+      "id": "logical-gmemory-skills-2",
+      "difficulty": 1,
+      "tags": [
+        "memory-skills"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ Skills is known for: The ability to recall things you have learned.",
+      "acceptedAnswers": [
+        "memory"
+      ],
+      "explanation": "memory: The ability to recall things you have learned.",
+      "id": "logical-gmemory-skills-3",
+      "difficulty": 1,
+      "tags": [
+        "memory-skills"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about memory skills is true?",
+      "options": [
+        "Chunking",
+        "Sleep tidies up",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Groups of items are easier to remember than long lists.",
+      "id": "logical-gmemory-skills-4",
+      "difficulty": 1,
+      "tags": [
+        "memory-skills"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about memory skills is correct?",
+      "options": [
+        "Sleep tidies up",
+        "Chunking",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Memories are organised during deep sleep.",
+      "id": "logical-gmemory-skills-5",
+      "difficulty": 1,
+      "tags": [
+        "memory-skills"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes a riddle hard to solve?",
+      "acceptedAnswers": [
+        "The words can mean more than one thing"
+      ],
+      "explanation": "You have to test each meaning of each word.",
+      "id": "logical-gclever-riddles-1",
+      "difficulty": 1,
+      "tags": [
+        "clever-riddles"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: every word matters - The answer must fit all the clues, not just some.",
+      "answer": true,
+      "explanation": "The answer must fit all the clues, not just some.",
+      "id": "logical-gclever-riddles-2",
+      "difficulty": 1,
+      "tags": [
+        "clever-riddles"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s play with the words: what has many keys but opens no locks, or what gets wetter the more it dries.",
+      "acceptedAnswers": [
+        "riddle"
+      ],
+      "explanation": "riddle: A question with a tricky answer.",
+      "id": "logical-gclever-riddles-3",
+      "difficulty": 1,
+      "tags": [
+        "clever-riddles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about clever riddles is true?",
+      "options": [
+        "Every word matters",
+        "Very old tradition",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The answer must fit all the clues, not just some.",
+      "id": "logical-gclever-riddles-4",
+      "difficulty": 1,
+      "tags": [
+        "clever-riddles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about clever riddles is correct?",
+      "options": [
+        "Very old tradition",
+        "Every word matters",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Riddles have been told for thousands of years.",
+      "id": "logical-gclever-riddles-5",
+      "difficulty": 1,
+      "tags": [
+        "clever-riddles"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you know which way things move in a diagram?",
+      "acceptedAnswers": [
+        "Follow the arrows"
+      ],
+      "explanation": "Arrows point in the direction of the flow.",
+      "id": "logical-greading-diagrams-1",
+      "difficulty": 1,
+      "tags": [
+        "reading-diagrams"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: follow the arrows - Arrows show the direction that things move.",
+      "answer": true,
+      "explanation": "Arrows show the direction that things move.",
+      "id": "logical-greading-diagrams-2",
+      "difficulty": 1,
+      "tags": [
+        "reading-diagrams"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s use shapes, arrows and labels instead of long sentences, so you can see how parts fit together.",
+      "acceptedAnswers": [
+        "diagram"
+      ],
+      "explanation": "diagram: A picture that explains how something works.",
+      "id": "logical-greading-diagrams-3",
+      "difficulty": 1,
+      "tags": [
+        "reading-diagrams"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reading diagrams is true?",
+      "options": [
+        "Follow the arrows",
+        "Check the key",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arrows show the direction that things move.",
+      "id": "logical-greading-diagrams-4",
+      "difficulty": 1,
+      "tags": [
+        "reading-diagrams"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about reading diagrams is correct?",
+      "options": [
+        "Check the key",
+        "Follow the arrows",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The key explains what each symbol means.",
+      "id": "logical-greading-diagrams-5",
+      "difficulty": 1,
+      "tags": [
+        "reading-diagrams"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is it smart to do the hardest job first?",
+      "acceptedAnswers": [
+        "You have the most energy early in the day"
+      ],
+      "explanation": "Starting when you are freshest helps you finish well.",
+      "id": "logical-gplanning-a-schedule-1",
+      "difficulty": 1,
+      "tags": [
+        "planning-a-schedule"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hardest first - Doing the hardest job when you are freshest works well.",
+      "answer": true,
+      "explanation": "Doing the hardest job when you are freshest works well.",
+      "id": "logical-gplanning-a-schedule-2",
+      "difficulty": 1,
+      "tags": [
+        "planning-a-schedule"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Planning a _____ is known for: A plan that says when each thing happens.",
+      "acceptedAnswers": [
+        "schedule"
+      ],
+      "explanation": "schedule: A plan that says when each thing happens.",
+      "id": "logical-gplanning-a-schedule-3",
+      "difficulty": 1,
+      "tags": [
+        "planning-a-schedule"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about planning a schedule is true?",
+      "options": [
+        "Hardest first",
+        "Leave slack",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Doing the hardest job when you are freshest works well.",
+      "id": "logical-gplanning-a-schedule-4",
+      "difficulty": 1,
+      "tags": [
+        "planning-a-schedule"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about planning a schedule is correct?",
+      "options": [
+        "Leave slack",
+        "Hardest first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plans need space for breaks and surprises.",
+      "id": "logical-gplanning-a-schedule-5",
+      "difficulty": 1,
+      "tags": [
+        "planning-a-schedule"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do number tricks help you learn?",
+      "acceptedAnswers": [
+        "The start of algebra"
+      ],
+      "explanation": "They show how letters can stand for numbers.",
+      "id": "logical-gnumber-tricks-1",
+      "difficulty": 1,
+      "tags": [
+        "number-tricks"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: look for the rule - Two or three examples usually show the pattern.",
+      "answer": true,
+      "explanation": "Two or three examples usually show the pattern.",
+      "id": "logical-gnumber-tricks-2",
+      "difficulty": 1,
+      "tags": [
+        "number-tricks"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s like this are the start of algebra, because they show that letters can stand for numbers, which is exactly what the letters in a formula do.",
+      "acceptedAnswers": [
+        "pattern"
+      ],
+      "explanation": "pattern: A rule that repeats.",
+      "id": "logical-gnumber-tricks-3",
+      "difficulty": 1,
+      "tags": [
+        "number-tricks"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about number tricks is true?",
+      "options": [
+        "Look for the rule",
+        "The start of algebra",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two or three examples usually show the pattern.",
+      "id": "logical-gnumber-tricks-4",
+      "difficulty": 1,
+      "tags": [
+        "number-tricks"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about number tricks is correct?",
+      "options": [
+        "The start of algebra",
+        "Look for the rule",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Letter rules stand for unknown numbers.",
+      "id": "logical-gnumber-tricks-5",
+      "difficulty": 1,
+      "tags": [
+        "number-tricks"
+      ]
     }
   ],
   "assets": [
     {
       "id": "sequence",
-      "full": "images/sequence.webp",
-      "thumb": "images/sequence.thumb.webp"
+      "full": "images/standardized/sequence.webp",
+      "thumb": "images/standardized/sequence.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "odd-one-out",
-      "full": "images/odd-one-out.webp",
-      "thumb": "images/odd-one-out.thumb.webp"
+      "full": "images/standardized/odd-one-out.webp",
+      "thumb": "images/standardized/odd-one-out.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "sorting-blocks",
-      "full": "images/sorting-blocks.webp",
-      "thumb": "images/sorting-blocks.thumb.webp"
+      "full": "images/standardized/sorting-blocks.webp",
+      "thumb": "images/standardized/sorting-blocks.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "clue-card",
-      "full": "images/clue-card.webp",
-      "thumb": "images/clue-card.thumb.webp"
+      "full": "images/standardized/clue-card.webp",
+      "thumb": "images/standardized/clue-card.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "lightbulb-think",
-      "full": "images/lightbulb-think.webp",
-      "thumb": "images/lightbulb-think.thumb.webp"
+      "full": "images/standardized/lightbulb-think.webp",
+      "thumb": "images/standardized/lightbulb-think.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "planning-board",
-      "full": "images/planning-board.webp",
-      "thumb": "images/planning-board.thumb.webp"
+      "full": "images/standardized/planning-board.webp",
+      "thumb": "images/standardized/planning-board.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "steps-and-order-steps",
+      "full": "images/logical-thinking/steps-and-order-steps.svg",
+      "thumb": "images/logical-thinking/steps-and-order-steps.svg",
+      "alt": "Putting events in order"
+    },
+    {
+      "id": "eliminating-choices-steps",
+      "full": "images/logical-thinking/eliminating-choices-steps.svg",
+      "thumb": "images/logical-thinking/eliminating-choices-steps.svg",
+      "alt": "Narrowing it down"
+    },
+    {
+      "id": "working-backwards-steps",
+      "full": "images/logical-thinking/working-backwards-steps.svg",
+      "thumb": "images/logical-thinking/working-backwards-steps.svg",
+      "alt": "Working backwards"
+    },
+    {
+      "id": "logic-grid-puzzles-steps",
+      "full": "images/logical-thinking/logic-grid-puzzles-steps.svg",
+      "thumb": "images/logical-thinking/logic-grid-puzzles-steps.svg",
+      "alt": "Using a logic grid"
+    },
+    {
+      "id": "breaking-codes-steps",
+      "full": "images/logical-thinking/breaking-codes-steps.svg",
+      "thumb": "images/logical-thinking/breaking-codes-steps.svg",
+      "alt": "Cracking a code"
+    },
+    {
+      "id": "reasoning-with-statements-steps",
+      "full": "images/logical-thinking/reasoning-with-statements-steps.svg",
+      "thumb": "images/logical-thinking/reasoning-with-statements-steps.svg",
+      "alt": "Reasoning step by step"
+    },
+    {
+      "id": "tricky-puzzles-steps",
+      "full": "images/logical-thinking/tricky-puzzles-steps.svg",
+      "thumb": "images/logical-thinking/tricky-puzzles-steps.svg",
+      "alt": "Beating a tricky puzzle"
+    },
+    {
+      "id": "memory-skills-steps",
+      "full": "images/logical-thinking/memory-skills-steps.svg",
+      "thumb": "images/logical-thinking/memory-skills-steps.svg",
+      "alt": "Remembering more"
+    },
+    {
+      "id": "clever-riddles-steps",
+      "full": "images/logical-thinking/clever-riddles-steps.svg",
+      "thumb": "images/logical-thinking/clever-riddles-steps.svg",
+      "alt": "Cracking a riddle"
+    },
+    {
+      "id": "reading-diagrams-steps",
+      "full": "images/logical-thinking/reading-diagrams-steps.svg",
+      "thumb": "images/logical-thinking/reading-diagrams-steps.svg",
+      "alt": "Reading a diagram"
+    },
+    {
+      "id": "planning-a-schedule-steps",
+      "full": "images/logical-thinking/planning-a-schedule-steps.svg",
+      "thumb": "images/logical-thinking/planning-a-schedule-steps.svg",
+      "alt": "Planning a day"
+    },
+    {
+      "id": "number-tricks-steps",
+      "full": "images/logical-thinking/number-tricks-steps.svg",
+      "thumb": "images/logical-thinking/number-tricks-steps.svg",
+      "alt": "Finding a rule"
     }
   ],
   "attributions": {
@@ -343,6 +6243,114 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22A_forest_of_piles%22_Information_Board,_Princes_Pier,_Melbourne_Australia.jpg",
       "attributionRequired": true
+    },
+    "steps-and-order-steps": {
+      "title": "Putting events in order (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "eliminating-choices-steps": {
+      "title": "Narrowing it down (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "working-backwards-steps": {
+      "title": "Working backwards (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "logic-grid-puzzles-steps": {
+      "title": "Using a logic grid (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "breaking-codes-steps": {
+      "title": "Cracking a code (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "reasoning-with-statements-steps": {
+      "title": "Reasoning step by step (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tricky-puzzles-steps": {
+      "title": "Beating a tricky puzzle (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "memory-skills-steps": {
+      "title": "Remembering more (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "clever-riddles-steps": {
+      "title": "Cracking a riddle (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "reading-diagrams-steps": {
+      "title": "Reading a diagram (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "planning-a-schedule-steps": {
+      "title": "Planning a day (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "number-tricks-steps": {
+      "title": "Finding a rule (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

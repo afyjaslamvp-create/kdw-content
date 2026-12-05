@@ -1,6 +1,6 @@
 {
   "packId": "sports-and-games",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Sports and Games",
   "description": "Playing, sharing and having fun.",
@@ -25,7 +25,68 @@
         "sport",
         "team"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "In football, basketball or netball, everybody has a job.",
+        "keyWords": [
+          "sport",
+          "team"
+        ]
+      },
+      "grade2": {
+        "body": "In football, basketball or netball, everybody has a job. Passing the ball and moving your teammates into space is more useful than keeping the ball yourself. A good team listens to each other. Passing helps your whole team. Every player has a role in a team. Listening to your teammates makes you stronger.",
+        "keyWords": [
+          "sport",
+          "team"
+        ]
+      },
+      "sections": [
+        {
+          "id": "team-sports-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "In football, basketball or netball, everybody has a job."
+          ]
+        },
+        {
+          "id": "team-sports-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "In football, basketball or netball, everybody has a job. Passing the ball and moving your teammates into space is more useful than keeping the ball yourself. A good team listens to each other. Passing helps your whole team. Every player has a role in a team. Listening to your teammates makes you stronger."
+          ]
+        },
+        {
+          "id": "team-sports-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Passing helps your whole team."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Every player has a role in a team."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Listening to your teammates makes you stronger."
+            }
+          ]
+        },
+        {
+          "id": "team-sports-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-legacy-team-sports"
+        }
+      ]
     },
     {
       "id": "fair-play",
@@ -44,7 +105,68 @@
         "sport",
         "fair play"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Good players tell the referee when they do something wrong.",
+        "keyWords": [
+          "sport",
+          "fair play"
+        ]
+      },
+      "grade2": {
+        "body": "Good players tell the referee when they do something wrong. They wait for their turn, they do not cheat to win, and they say sorry when they make a mistake. Winning fairly feels better later. Telling the truth about a mistake is the honest thing to do. Everyone gets a turn. A fair win feels better than a cheat.",
+        "keyWords": [
+          "sport",
+          "fair play"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fair-play-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Good players tell the referee when they do something wrong."
+          ]
+        },
+        {
+          "id": "fair-play-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Good players tell the referee when they do something wrong. They wait for their turn, they do not cheat to win, and they say sorry when they make a mistake. Winning fairly feels better later. Telling the truth about a mistake is the honest thing to do. Everyone gets a turn. A fair win feels better than a cheat."
+          ]
+        },
+        {
+          "id": "fair-play-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Telling the truth about a mistake is the honest thing to do."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Everyone gets a turn."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A fair win feels better than a cheat."
+            }
+          ]
+        },
+        {
+          "id": "fair-play-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-legacy-fair-play"
+        }
+      ]
     },
     {
       "id": "swimming",
@@ -63,7 +185,68 @@
         "sport",
         "swimming"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "People float because the water pushes them up.",
+        "keyWords": [
+          "sport",
+          "swimming"
+        ]
+      },
+      "grade2": {
+        "body": "People float because the water pushes them up. Swimming needs confidence, practice and breathing control. Learning in shallow water with an adult nearby is the safest way to start. Your body floats because of buoyancy. Practice and lessons help a lot. Children should learn to swim with an adult nearby.",
+        "keyWords": [
+          "sport",
+          "swimming"
+        ]
+      },
+      "sections": [
+        {
+          "id": "swimming-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "People float because the water pushes them up."
+          ]
+        },
+        {
+          "id": "swimming-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "People float because the water pushes them up. Swimming needs confidence, practice and breathing control. Learning in shallow water with an adult nearby is the safest way to start. Your body floats because of buoyancy. Practice and lessons help a lot. Children should learn to swim with an adult nearby."
+          ]
+        },
+        {
+          "id": "swimming-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Your body floats because of buoyancy."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Practice and lessons help a lot."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Children should learn to swim with an adult nearby."
+            }
+          ]
+        },
+        {
+          "id": "swimming-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sg-q3"
+        }
+      ]
     },
     {
       "id": "cycling",
@@ -82,7 +265,68 @@
         "sport",
         "cycling"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A bike needs three things to be safe: a helmet that fits, a check that the brakes and tyres work, and lights for evenings.",
+        "keyWords": [
+          "sport",
+          "cycling"
+        ]
+      },
+      "grade2": {
+        "body": "A bike needs three things to be safe: a helmet that fits, a check that the brakes and tyres work, and lights for evenings. Learning to ride takes practice, but most children learn in a day or two. A helmet must fit properly to protect you. Check the brakes and tyres before you ride. You need lights when riding in the dark.",
+        "keyWords": [
+          "sport",
+          "cycling"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cycling-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A bike needs three things to be safe: a helmet that fits, a check that the brakes and tyres work, and lights for evenings."
+          ]
+        },
+        {
+          "id": "cycling-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A bike needs three things to be safe: a helmet that fits, a check that the brakes and tyres work, and lights for evenings. Learning to ride takes practice, but most children learn in a day or two. A helmet must fit properly to protect you. Check the brakes and tyres before you ride. You need lights when riding in the dark."
+          ]
+        },
+        {
+          "id": "cycling-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A helmet must fit properly to protect you."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Check the brakes and tyres before you ride."
+            },
+            {
+              "title": "Fact 3",
+              "text": "You need lights when riding in the dark."
+            }
+          ]
+        },
+        {
+          "id": "cycling-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-legacy-cycling"
+        }
+      ]
     },
     {
       "id": "games",
@@ -101,7 +345,68 @@
         "games",
         "games"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "In a board game you follow rules, you take turns and you have to plan ahead.",
+        "keyWords": [
+          "games",
+          "games"
+        ]
+      },
+      "grade2": {
+        "body": "In a board game you follow rules, you take turns and you have to plan ahead. Games like chess teach you to think a few moves ahead, and games like Snakes and Ladders teach patience with good and bad luck. Board games teach planning and taking turns. Chess teaches you to think ahead. Even games with luck teach patience.",
+        "keyWords": [
+          "games",
+          "games"
+        ]
+      },
+      "sections": [
+        {
+          "id": "games-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "In a board game you follow rules, you take turns and you have to plan ahead."
+          ]
+        },
+        {
+          "id": "games-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "In a board game you follow rules, you take turns and you have to plan ahead. Games like chess teach you to think a few moves ahead, and games like Snakes and Ladders teach patience with good and bad luck. Board games teach planning and taking turns. Chess teaches you to think ahead. Even games with luck teach patience."
+          ]
+        },
+        {
+          "id": "games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Board games teach planning and taking turns."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Chess teaches you to think ahead."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Even games with luck teach patience."
+            }
+          ]
+        },
+        {
+          "id": "games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-legacy-games"
+        }
+      ]
     },
     {
       "id": "winning",
@@ -120,7 +425,3080 @@
         "sport",
         "sportmanship"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Everybody loses sometimes. What matters is how you handle it: try again, learn from what went wrong and cheer for your friends.",
+        "keyWords": [
+          "sport",
+          "sportmanship"
+        ]
+      },
+      "grade2": {
+        "body": "Everybody loses sometimes. What matters is how you handle it: try again, learn from what went wrong and cheer for your friends. A good sportsperson is happy for the team, not only for themselves. Losing happens to everybody, even champions. Learning from a loss makes you better. Cheering for friends is part of being a good sportsperson.",
+        "keyWords": [
+          "sport",
+          "sportmanship"
+        ]
+      },
+      "sections": [
+        {
+          "id": "winning-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Everybody loses sometimes. What matters is how you handle it: try again, learn from what went wrong and cheer for your friends."
+          ]
+        },
+        {
+          "id": "winning-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Everybody loses sometimes. What matters is how you handle it: try again, learn from what went wrong and cheer for your friends. A good sportsperson is happy for the team, not only for themselves. Losing happens to everybody, even champions. Learning from a loss makes you better. Cheering for friends is part of being a good sportsperson."
+          ]
+        },
+        {
+          "id": "winning-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Losing happens to everybody, even champions."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Learning from a loss makes you better."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Cheering for friends is part of being a good sportsperson."
+            }
+          ]
+        },
+        {
+          "id": "winning-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-legacy-winning"
+        }
+      ]
+    },
+    {
+      "id": "football-basics",
+      "title": "Football (soccer)",
+      "summary": "Two teams of 11 try to score goals.",
+      "grade1": {
+        "body": "Football is played with a ball - only the goalkeeper may use hands. Score by kicking into the goal!",
+        "keyWords": [
+          "goalkeeper",
+          "offside",
+          "free kick",
+          "penalty"
+        ]
+      },
+      "grade2": {
+        "body": "Football (soccer): two teams of 11, one ball, two goals. Players pass, dribble and shoot with feet (only the goalkeeper uses hands, in their box). A match is 90 minutes (two 45-minute halves). Offside, fouls and free kicks are the main rules. The FIFA World Cup is the biggest tournament.",
+        "keyWords": [
+          "free kick",
+          "penalty"
+        ]
+      },
+      "sections": [
+        {
+          "id": "football-basics-explanation",
+          "title": "How football (soccer) works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Football (soccer): two teams of 11, one ball, two goals. Players pass, dribble and shoot with feet (only the goalkeeper uses hands, in their box). A match is 90 minutes (two 45-minute halves). Offside, fouls and free kicks are the main rules. The FIFA World Cup is the biggest tournament."
+          ]
+        },
+        {
+          "id": "football-basics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "11 per team",
+              "text": "Two teams of 11.",
+              "imageId": "football"
+            },
+            {
+              "title": "Only keeper uses hands",
+              "text": "In their penalty area."
+            }
+          ]
+        },
+        {
+          "id": "football-basics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "goalkeeper",
+              "definition": "The player who guards the goal and may use hands."
+            },
+            {
+              "term": "offside",
+              "definition": "Being too far forward when the ball is played."
+            },
+            {
+              "term": "free kick",
+              "definition": "A restart after a foul."
+            },
+            {
+              "term": "penalty",
+              "definition": "A free shot from the penalty spot."
+            }
+          ]
+        },
+        {
+          "id": "football-basics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gfootball-basics-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "football",
+        "soccer",
+        "team sport"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "basketball",
+      "title": "Basketball",
+      "summary": "Shoot hoops; dribble the ball.",
+      "grade1": {
+        "body": "Basketball: bounce (dribble) the ball and throw it through the opponent's hoop.",
+        "keyWords": [
+          "dribble",
+          "hoop / basket",
+          "free throw"
+        ]
+      },
+      "grade2": {
+        "body": "Basketball: two teams of 5 score by shooting the ball through the raised hoop (3 points from far, 2 inside, 1 from free throws). Players dribble (bounce while moving) and pass; no running with the ball. Games are four quarters; the NBA is the top league.",
+        "keyWords": [
+          "free throw"
+        ]
+      },
+      "sections": [
+        {
+          "id": "basketball-explanation",
+          "title": "How basketball works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Basketball: two teams of 5 score by shooting the ball through the raised hoop (3 points from far, 2 inside, 1 from free throws). Players dribble (bounce while moving) and pass; no running with the ball. Games are four quarters; the NBA is the top league."
+          ]
+        },
+        {
+          "id": "basketball-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "5 per team",
+              "text": "Two teams of 5.",
+              "imageId": "football"
+            },
+            {
+              "title": "Hoop points",
+              "text": "1, 2 or 3 points."
+            }
+          ]
+        },
+        {
+          "id": "basketball-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dribble",
+              "definition": "Bouncing the ball while moving."
+            },
+            {
+              "term": "hoop / basket",
+              "definition": "The ring with a net."
+            },
+            {
+              "term": "free throw",
+              "definition": "An unopposed shot worth 1 point."
+            }
+          ]
+        },
+        {
+          "id": "basketball-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gbasketball-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "basketball",
+        "hoops",
+        "dribbling"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "swimming-sport",
+      "title": "Swimming as a sport",
+      "summary": "Four strokes over set distances.",
+      "grade1": {
+        "body": "Swimming races use strokes like freestyle (front crawl), backstroke, breaststroke and butterfly.",
+        "keyWords": [
+          "freestyle / front crawl",
+          "medley",
+          "goggles"
+        ]
+      },
+      "grade2": {
+        "body": "Competitive swimming: freestyle (front crawl - fastest), backstroke, breaststroke, butterfly, and medley (all four). Races are 50 m to 1,500 m in pools of 25 or 50 m. Swimmers wear goggles and caps. Swimming is full-body exercise and a life skill!",
+        "keyWords": [
+          "goggles"
+        ]
+      },
+      "sections": [
+        {
+          "id": "swimming-sport-explanation",
+          "title": "How swimming as a sport works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Competitive swimming: freestyle (front crawl - fastest), backstroke, breaststroke, butterfly, and medley (all four). Races are 50 m to 1,500 m in pools of 25 or 50 m. Swimmers wear goggles and caps. Swimming is full-body exercise and a life skill!"
+          ]
+        },
+        {
+          "id": "swimming-sport-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four strokes",
+              "text": "Free, back, breast, butterfly.",
+              "imageId": "swimming"
+            },
+            {
+              "title": "Olympic sport",
+              "text": "In the Olympics."
+            }
+          ]
+        },
+        {
+          "id": "swimming-sport-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "freestyle / front crawl",
+              "definition": "The fastest stroke."
+            },
+            {
+              "term": "medley",
+              "definition": "All four strokes in one race."
+            },
+            {
+              "term": "goggles",
+              "definition": "Watertight eye protection."
+            }
+          ]
+        },
+        {
+          "id": "swimming-sport-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gswimming-sport-1"
+        }
+      ],
+      "imageIds": [
+        "swimming"
+      ],
+      "keywords": [
+        "swimming",
+        "strokes",
+        "racing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cycling-sport",
+      "title": "Cycling races",
+      "summary": "Road, track, mountain and BMX.",
+      "grade1": {
+        "body": "Cycling races happen on roads, tracks, mountains and BMX tracks. Always wear a helmet!",
+        "keyWords": [
+          "peloton",
+          "velodrome",
+          "BMX",
+          "gear"
+        ]
+      },
+      "grade2": {
+        "body": "Cycling disciplines: road racing (Tour de France), track (velodrome), mountain biking (off-road) and BMX (jumps and curves). Cyclists wear helmets, ride in a pack (peloton) to save energy, and use gears. The bicycle is also green transport!",
+        "keyWords": [
+          "BMX",
+          "gear"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cycling-sport-explanation",
+          "title": "How cycling races works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Cycling disciplines: road racing (Tour de France), track (velodrome), mountain biking (off-road) and BMX (jumps and curves). Cyclists wear helmets, ride in a pack (peloton) to save energy, and use gears. The bicycle is also green transport!"
+          ]
+        },
+        {
+          "id": "cycling-sport-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Helmet always",
+              "text": "Safety first.",
+              "imageId": "bicycle"
+            },
+            {
+              "title": "Peloton",
+              "text": "The main group of riders."
+            }
+          ]
+        },
+        {
+          "id": "cycling-sport-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "peloton",
+              "definition": "The main pack of cyclists."
+            },
+            {
+              "term": "velodrome",
+              "definition": "An indoor banked track."
+            },
+            {
+              "term": "BMX",
+              "definition": "Small bikes for jumps/racing."
+            },
+            {
+              "term": "gear",
+              "definition": "Changes pedalling resistance."
+            }
+          ]
+        },
+        {
+          "id": "cycling-sport-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gcycling-sport-1"
+        }
+      ],
+      "imageIds": [
+        "bicycle"
+      ],
+      "keywords": [
+        "cycling",
+        "racing",
+        "helmet"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "athletics",
+      "title": "Athletics (track and field)",
+      "summary": "Running, jumping and throwing.",
+      "grade1": {
+        "body": "Athletics includes running races, jumps (long, high) and throws (javelin, shot put).",
+        "keyWords": [
+          "sprint",
+          "relay",
+          "javelin",
+          "decathlon"
+        ]
+      },
+      "grade2": {
+        "body": "Athletics has track events (sprints 100 m, middle/long distance, hurdles, relays), field events (long jump, high jump, shot put, javelin, discus) and combined events (decathlon, heptathlon). The Olympics' oldest events - from ancient Greece!",
+        "keyWords": [
+          "javelin",
+          "decathlon"
+        ]
+      },
+      "sections": [
+        {
+          "id": "athletics-explanation",
+          "title": "How athletics (track and field) works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Athletics has track events (sprints 100 m, middle/long distance, hurdles, relays), field events (long jump, high jump, shot put, javelin, discus) and combined events (decathlon, heptathlon). The Olympics' oldest events - from ancient Greece!"
+          ]
+        },
+        {
+          "id": "athletics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sprints to marathons",
+              "text": "100 m to 42.2 km.",
+              "imageId": "medal"
+            },
+            {
+              "title": "Field events",
+              "text": "Jumps and throws."
+            }
+          ]
+        },
+        {
+          "id": "athletics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sprint",
+              "definition": "A short, fast race."
+            },
+            {
+              "term": "relay",
+              "definition": "A team race passing a baton."
+            },
+            {
+              "term": "javelin",
+              "definition": "A spear thrown for distance."
+            },
+            {
+              "term": "decathlon",
+              "definition": "A 10-event combined competition."
+            }
+          ]
+        },
+        {
+          "id": "athletics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gathletics-1"
+        }
+      ],
+      "imageIds": [
+        "medal"
+      ],
+      "keywords": [
+        "athletics",
+        "running",
+        "Olympics"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tennis",
+      "title": "Tennis",
+      "summary": "Hit the ball over the net into the court.",
+      "grade1": {
+        "body": "Tennis: hit the ball over the net with a racket; land it in the opponent's court.",
+        "keyWords": [
+          "rally",
+          "serve",
+          "Grand Slam"
+        ]
+      },
+      "grade2": {
+        "body": "Tennis is played on a court split by a net, singles (1v1) or doubles (2v2). Points: 15, 30, 40, game; six games win a set. Grand Slams (Wimbledon, US Open, French Open, Australian Open) are the biggest events. Rackets hit the ball over the net into the marked court.",
+        "keyWords": [
+          "Grand Slam"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tennis-explanation",
+          "title": "How tennis works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Tennis is played on a court split by a net, singles (1v1) or doubles (2v2). Points: 15, 30, 40, game; six games win a set. Grand Slams (Wimbledon, US Open, French Open, Australian Open) are the biggest events. Rackets hit the ball over the net into the marked court."
+          ]
+        },
+        {
+          "id": "tennis-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "15-30-40-game",
+              "text": "Scoring sequence.",
+              "imageId": "football"
+            },
+            {
+              "title": "Grand Slams",
+              "text": "The four biggest tournaments."
+            }
+          ]
+        },
+        {
+          "id": "tennis-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rally",
+              "definition": "Hitting the ball back and forth."
+            },
+            {
+              "term": "serve",
+              "definition": "The shot starting each point."
+            },
+            {
+              "term": "Grand Slam",
+              "definition": "Winning all four majors."
+            }
+          ]
+        },
+        {
+          "id": "tennis-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gtennis-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "tennis",
+        "racket",
+        "court"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cricket",
+      "title": "Cricket",
+      "summary": "Bat, ball, wickets and overs.",
+      "grade1": {
+        "body": "Cricket: hit the ball with a bat and run between wickets to score runs.",
+        "keyWords": [
+          "wicket",
+          "over",
+          "bowler",
+          "innings"
+        ]
+      },
+      "grade2": {
+        "body": "Cricket: a batsman hits the bowled ball and runs between two sets of wickets (stumps) to score runs; the fielding team tries to get them 'out'. Matches range from T20 (3 hours) to Test cricket (5 days). Very popular in India, Pakistan, England, Australia and the West Indies.",
+        "keyWords": [
+          "bowler",
+          "innings"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cricket-explanation",
+          "title": "How cricket works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Cricket: a batsman hits the bowled ball and runs between two sets of wickets (stumps) to score runs; the fielding team tries to get them 'out'. Matches range from T20 (3 hours) to Test cricket (5 days). Very popular in India, Pakistan, England, Australia and the West Indies."
+          ]
+        },
+        {
+          "id": "cricket-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Wickets/stumps",
+              "text": "Three stumps the batsman defends.",
+              "imageId": "football"
+            },
+            {
+              "title": "Overs",
+              "text": "A bowler's 6 balls."
+            }
+          ]
+        },
+        {
+          "id": "cricket-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "wicket",
+              "definition": "The three stumps behind the batsman."
+            },
+            {
+              "term": "over",
+              "definition": "Six balls bowled."
+            },
+            {
+              "term": "bowler",
+              "definition": "The player who throws the ball."
+            },
+            {
+              "term": "innings",
+              "definition": "A team's turn to bat."
+            }
+          ]
+        },
+        {
+          "id": "cricket-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gcricket-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "cricket",
+        "bat ball",
+        "wickets"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "table-tennis",
+      "title": "Table tennis (ping pong)",
+      "summary": "Fast rallies on a small table.",
+      "grade1": {
+        "body": "Table tennis: hit a light ball over a small net on a table - very fast rallies!",
+        "keyWords": [
+          "paddle / bat",
+          "rally",
+          "spin"
+        ]
+      },
+      "grade2": {
+        "body": "Table tennis (ping-pong) is tennis on a table: a small net divides it, players use small bats (paddles) to hit a light ball, aiming to land it in the opponent's side. Games go to 11 points. It needs fast reflexes - the ball can spin!",
+        "keyWords": [
+          "spin"
+        ]
+      },
+      "sections": [
+        {
+          "id": "table-tennis-explanation",
+          "title": "How table tennis (ping pong) works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Table tennis (ping-pong) is tennis on a table: a small net divides it, players use small bats (paddles) to hit a light ball, aiming to land it in the opponent's side. Games go to 11 points. It needs fast reflexes - the ball can spin!"
+          ]
+        },
+        {
+          "id": "table-tennis-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "To 11 points",
+              "text": "A game's winning score.",
+              "imageId": "board-game"
+            },
+            {
+              "title": "Spin",
+              "text": "Curve on the ball."
+            }
+          ]
+        },
+        {
+          "id": "table-tennis-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "paddle / bat",
+              "definition": "The small racket."
+            },
+            {
+              "term": "rally",
+              "definition": "Back-and-forth hits."
+            },
+            {
+              "term": "spin",
+              "definition": "Rotation making the ball curve."
+            }
+          ]
+        },
+        {
+          "id": "table-tennis-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gtable-tennis-1"
+        }
+      ],
+      "imageIds": [
+        "board-game"
+      ],
+      "keywords": [
+        "table tennis",
+        "ping pong",
+        "rally"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "chess",
+      "title": "Chess",
+      "summary": "The strategy game of kings.",
+      "grade1": {
+        "body": "Chess: move pieces on a 64-square board to checkmate the enemy king.",
+        "keyWords": [
+          "checkmate",
+          "check",
+          "pawn"
+        ]
+      },
+      "grade2": {
+        "body": "Chess uses 16 pieces per side (king, queen, rooks, bishops, knights, pawns) with unique moves. Goal: checkmate the opponent's king (it's attacked and can't escape). Chess teaches planning, pattern-spotting and patience - the world champion plays millions of games in training!",
+        "keyWords": [
+          "pawn"
+        ]
+      },
+      "sections": [
+        {
+          "id": "chess-explanation",
+          "title": "How chess works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Chess uses 16 pieces per side (king, queen, rooks, bishops, knights, pawns) with unique moves. Goal: checkmate the opponent's king (it's attacked and can't escape). Chess teaches planning, pattern-spotting and patience - the world champion plays millions of games in training!"
+          ]
+        },
+        {
+          "id": "chess-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "64 squares",
+              "text": "8x8 board.",
+              "imageId": "board-game"
+            },
+            {
+              "title": "Checkmate",
+              "text": "King trapped - game over."
+            }
+          ]
+        },
+        {
+          "id": "chess-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "checkmate",
+              "definition": "The king is attacked with no escape - you win."
+            },
+            {
+              "term": "check",
+              "definition": "The king is attacked."
+            },
+            {
+              "term": "pawn",
+              "definition": "Moves forward one square, captures diagonally."
+            }
+          ]
+        },
+        {
+          "id": "chess-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gchess-1"
+        }
+      ],
+      "imageIds": [
+        "board-game"
+      ],
+      "keywords": [
+        "chess",
+        "strategy",
+        "board game"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "badminton",
+      "title": "Badminton",
+      "summary": "Hit a shuttlecock over a high net.",
+      "grade1": {
+        "body": "Badminton: hit the shuttlecock (feathered ball) over the net with a light racket.",
+        "keyWords": [
+          "shuttlecock",
+          "smash"
+        ]
+      },
+      "grade2": {
+        "body": "Badminton is the fastest racket sport - shuttlecocks can fly over 400 km/h! Played singles or doubles on a court with a high net; a point is scored when the shuttle lands in the opponent's court. Games to 21 points. Rackets are very light.",
+        "keyWords": [
+          "shuttlecock",
+          "smash"
+        ]
+      },
+      "sections": [
+        {
+          "id": "badminton-explanation",
+          "title": "How badminton works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Badminton is the fastest racket sport - shuttlecocks can fly over 400 km/h! Played singles or doubles on a court with a high net; a point is scored when the shuttle lands in the opponent's court. Games to 21 points. Rackets are very light."
+          ]
+        },
+        {
+          "id": "badminton-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "400+ km/h",
+              "text": "Shuttle speed record.",
+              "imageId": "football"
+            },
+            {
+              "title": "To 21 points",
+              "text": "Game score."
+            }
+          ]
+        },
+        {
+          "id": "badminton-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "shuttlecock",
+              "definition": "The feathered 'ball'."
+            },
+            {
+              "term": "smash",
+              "definition": "A hard downward shot."
+            }
+          ]
+        },
+        {
+          "id": "badminton-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gbadminton-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "badminton",
+        "shuttlecock",
+        "fast"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "martial-arts",
+      "title": "Martial arts",
+      "summary": "Disciplined fighting sports.",
+      "grade1": {
+        "body": "Martial arts like karate, judo and taekwondo teach discipline, respect and self-defence.",
+        "keyWords": [
+          "dojo",
+          "belt / grade",
+          "discipline"
+        ]
+      },
+      "grade2": {
+        "body": "Martial arts combine fighting techniques with discipline and respect: karate and taekwondo (kicks/strikes, belts progress from white to black), judo (throws and grappling - 'gentle way'), and kung fu. Taekwondo is an Olympic sport. They build fitness, confidence and self-control.",
+        "keyWords": [
+          "discipline"
+        ]
+      },
+      "sections": [
+        {
+          "id": "martial-arts-explanation",
+          "title": "How martial arts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Martial arts combine fighting techniques with discipline and respect: karate and taekwondo (kicks/strikes, belts progress from white to black), judo (throws and grappling - 'gentle way'), and kung fu. Taekwondo is an Olympic sport. They build fitness, confidence and self-control."
+          ]
+        },
+        {
+          "id": "martial-arts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Belts",
+              "text": "White to black ranks.",
+              "imageId": "medal"
+            },
+            {
+              "title": "Taekwondo in Olympics",
+              "text": "Kicking sport."
+            }
+          ]
+        },
+        {
+          "id": "martial-arts-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dojo",
+              "definition": "The training hall."
+            },
+            {
+              "term": "belt / grade",
+              "definition": "Rank showing progress."
+            },
+            {
+              "term": "discipline",
+              "definition": "Self-control and training."
+            }
+          ]
+        },
+        {
+          "id": "martial-arts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gmartial-arts-1"
+        }
+      ],
+      "imageIds": [
+        "medal"
+      ],
+      "keywords": [
+        "martial arts",
+        "karate",
+        "discipline"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fair-play-rules",
+      "title": "Rules of fair play",
+      "summary": "Play by the rules; respect opponents and referees.",
+      "grade1": {
+        "body": "Fair play means following the rules and respecting everyone - win or lose, shake hands!",
+        "keyWords": [
+          "sportsmanship",
+          "referee / umpire",
+          "handshake"
+        ]
+      },
+      "grade2": {
+        "body": "Fair play (sportsmanship): follow the rules, respect the referee's decision, don't cheat or dive, congratulate the winners, and help an injured opponent. 'It's not whether you win or lose, it's how you play the game.' Good sportsmanship makes sport enjoyable for all.",
+        "keyWords": [
+          "handshake"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fair-play-rules-explanation",
+          "title": "How rules of fair play works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Fair play (sportsmanship): follow the rules, respect the referee's decision, don't cheat or dive, congratulate the winners, and help an injured opponent. 'It's not whether you win or lose, it's how you play the game.' Good sportsmanship makes sport enjoyable for all."
+          ]
+        },
+        {
+          "id": "fair-play-rules-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Respect the referee",
+              "text": "Even if you disagree.",
+              "imageId": "sportsmanship"
+            },
+            {
+              "title": "No cheating",
+              "text": "Honesty matters."
+            }
+          ]
+        },
+        {
+          "id": "fair-play-rules-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sportsmanship",
+              "definition": "Fair and respectful behaviour in sport."
+            },
+            {
+              "term": "referee / umpire",
+              "definition": "The official enforcing rules."
+            },
+            {
+              "term": "handshake",
+              "definition": "A friendly greeting after a match."
+            }
+          ]
+        },
+        {
+          "id": "fair-play-rules-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gfair-play-rules-1"
+        }
+      ],
+      "imageIds": [
+        "sportsmanship"
+      ],
+      "keywords": [
+        "fair play",
+        "sportsmanship",
+        "respect"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "teamwork-sports",
+      "title": "Why teams matter",
+      "summary": "Pass, cover, communicate.",
+      "grade1": {
+        "body": "In team sports, passing and covering for each other wins games.",
+        "keyWords": [
+          "tactics",
+          "defender / attacker"
+        ]
+      },
+      "grade2": {
+        "body": "Team sports need communication, trust and roles: the passer, the defender, the scorer. Good teams practise together, encourage each other and adapt tactics. No single star can win alone - teamwork beats individual brilliance.",
+        "keyWords": [
+          "tactics",
+          "defender / attacker"
+        ]
+      },
+      "sections": [
+        {
+          "id": "teamwork-sports-explanation",
+          "title": "How why teams matter works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Team sports need communication, trust and roles: the passer, the defender, the scorer. Good teams practise together, encourage each other and adapt tactics. No single star can win alone - teamwork beats individual brilliance."
+          ]
+        },
+        {
+          "id": "teamwork-sports-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Communicate",
+              "text": "Call for the ball!",
+              "imageId": "football"
+            },
+            {
+              "title": "Cover each other",
+              "text": "Defend together."
+            }
+          ]
+        },
+        {
+          "id": "teamwork-sports-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tactics",
+              "definition": "The team's plan."
+            },
+            {
+              "term": "defender / attacker",
+              "definition": "Roles in a team."
+            }
+          ]
+        },
+        {
+          "id": "teamwork-sports-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gteamwork-sports-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "teamwork",
+        "tactics",
+        "sports"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fitness-training",
+      "title": "Training for fitness",
+      "summary": "Warm up, practise, cool down.",
+      "grade1": {
+        "body": "Athletes warm up before, train hard, and cool down after - this prevents injuries.",
+        "keyWords": [
+          "warm-up",
+          "cool-down",
+          "recovery"
+        ]
+      },
+      "grade2": {
+        "body": "Training: warm-up (raise heart rate gently), the main session (skills + fitness), cool-down (stretch slowly). Rest days let muscles repair and grow stronger. Eat well, hydrate and sleep - recovery is part of training! Overtraining causes injuries.",
+        "keyWords": [
+          "recovery"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fitness-training-explanation",
+          "title": "How training for fitness works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Training: warm-up (raise heart rate gently), the main session (skills + fitness), cool-down (stretch slowly). Rest days let muscles repair and grow stronger. Eat well, hydrate and sleep - recovery is part of training! Overtraining causes injuries."
+          ]
+        },
+        {
+          "id": "fitness-training-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Warm up / cool down",
+              "text": "Before and after.",
+              "imageId": "swimming"
+            },
+            {
+              "title": "Rest days",
+              "text": "Muscles repair then."
+            }
+          ]
+        },
+        {
+          "id": "fitness-training-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "warm-up",
+              "definition": "Gentle exercise preparing the body."
+            },
+            {
+              "term": "cool-down",
+              "definition": "Slow stretching after exercise."
+            },
+            {
+              "term": "recovery",
+              "definition": "Rest that makes you stronger."
+            }
+          ]
+        },
+        {
+          "id": "fitness-training-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gfitness-training-1"
+        }
+      ],
+      "imageIds": [
+        "swimming"
+      ],
+      "keywords": [
+        "training",
+        "fitness",
+        "warm-up"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "olympic-games",
+      "title": "The Olympic Games",
+      "summary": "Athletes from around the world compete every four years.",
+      "grade1": {
+        "body": "The Olympics happen every four years - summer and winter games with athletes from everywhere.",
+        "keyWords": [
+          "Olympic rings",
+          "motto",
+          "ceremony"
+        ]
+      },
+      "grade2": {
+        "body": "The modern Olympics revived in 1896 (ancient games from 776 BC). Summer and winter games alternate every two years, each every four years. Athletes carry their national flag, the Olympic rings symbolise the five continents, and the flame travels from Greece. The motto: 'Faster, Higher, Stronger - Together' (Citius, Altius, Fortius).",
+        "keyWords": [
+          "ceremony"
+        ]
+      },
+      "sections": [
+        {
+          "id": "olympic-games-explanation",
+          "title": "How the olympic games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The modern Olympics revived in 1896 (ancient games from 776 BC). Summer and winter games alternate every two years, each every four years. Athletes carry their national flag, the Olympic rings symbolise the five continents, and the flame travels from Greece. The motto: 'Faster, Higher, Stronger - Together' (Citius, Altius, Fortius)."
+          ]
+        },
+        {
+          "id": "olympic-games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Olympic rings",
+              "text": "Five rings = five continents.",
+              "imageId": "medal"
+            },
+            {
+              "title": "Every 4 years",
+              "text": "Each games type."
+            }
+          ]
+        },
+        {
+          "id": "olympic-games-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Olympic rings",
+              "definition": "Five interlaced rings."
+            },
+            {
+              "term": "motto",
+              "definition": "'Faster, Higher, Stronger - Together'."
+            },
+            {
+              "term": "ceremony",
+              "definition": "Opening/closing rituals."
+            }
+          ]
+        },
+        {
+          "id": "olympic-games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-golympic-games-1"
+        }
+      ],
+      "imageIds": [
+        "medal"
+      ],
+      "keywords": [
+        "Olympics",
+        "rings",
+        "athletes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "board-games-fun",
+      "title": "Fun board games",
+      "summary": "Chess, Monopoly, Snakes and Ladders...",
+      "grade1": {
+        "body": "Board games like chess, Monopoly and Snakes and Ladders teach strategy, counting and patience.",
+        "keyWords": [
+          "board game",
+          "turn",
+          "deduction"
+        ]
+      },
+      "grade2": {
+        "body": "Board games: chess (strategy), Monopoly (money and property), Snakes and Ladders (luck), Cluedo/Clue (deduction), Scrabble (words). They teach taking turns, following rules, planning and handling winning/losing - great for family game nights!",
+        "keyWords": [
+          "deduction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "board-games-fun-explanation",
+          "title": "How fun board games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Board games: chess (strategy), Monopoly (money and property), Snakes and Ladders (luck), Cluedo/Clue (deduction), Scrabble (words). They teach taking turns, following rules, planning and handling winning/losing - great for family game nights!"
+          ]
+        },
+        {
+          "id": "board-games-fun-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Take turns",
+              "text": "Fair play.",
+              "imageId": "board-game"
+            },
+            {
+              "title": "Learn skills",
+              "text": "Strategy, counting, words."
+            }
+          ]
+        },
+        {
+          "id": "board-games-fun-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "board game",
+              "definition": "A game played on a board."
+            },
+            {
+              "term": "turn",
+              "definition": "Your go."
+            },
+            {
+              "term": "deduction",
+              "definition": "Working out the answer from clues."
+            }
+          ]
+        },
+        {
+          "id": "board-games-fun-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gboard-games-fun-1"
+        }
+      ],
+      "imageIds": [
+        "board-game"
+      ],
+      "keywords": [
+        "board games",
+        "family",
+        "strategy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "card-games",
+      "title": "Card games",
+      "summary": "Deck of 52 cards; many games.",
+      "grade1": {
+        "body": "A deck has 52 cards in 4 suits: hearts, diamonds, clubs, spades. Games include matching and trick-taking.",
+        "keyWords": [
+          "suit",
+          "rank",
+          "trick"
+        ]
+      },
+      "grade2": {
+        "body": "A standard deck: 52 cards, 4 suits (♥ ♦ ♣ ♠), 13 ranks (A, 2-10, J, Q, K). Games: matching pairs, snap, go fish, and trick-taking games like bridge. Cards teach number sense, memory and fair play (shuffle and deal properly!).",
+        "keyWords": [
+          "trick"
+        ]
+      },
+      "sections": [
+        {
+          "id": "card-games-explanation",
+          "title": "How card games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A standard deck: 52 cards, 4 suits (♥ ♦ ♣ ♠), 13 ranks (A, 2-10, J, Q, K). Games: matching pairs, snap, go fish, and trick-taking games like bridge. Cards teach number sense, memory and fair play (shuffle and deal properly!)."
+          ]
+        },
+        {
+          "id": "card-games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "52 cards, 4 suits",
+              "text": "Hearts, diamonds, clubs, spades.",
+              "imageId": "board-game"
+            },
+            {
+              "title": "Shuffle well",
+              "text": "Fair dealing."
+            }
+          ]
+        },
+        {
+          "id": "card-games-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "suit",
+              "definition": "One of the four card groups."
+            },
+            {
+              "term": "rank",
+              "definition": "A card's value (A, 2...K)."
+            },
+            {
+              "term": "trick",
+              "definition": "One round of cards played."
+            }
+          ]
+        },
+        {
+          "id": "card-games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gcard-games-1"
+        }
+      ],
+      "imageIds": [
+        "board-game"
+      ],
+      "keywords": [
+        "cards",
+        "deck",
+        "games"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "outdoor-games",
+      "title": "Classic outdoor games",
+      "summary": "Tag, hide and seek, hopscotch...",
+      "grade1": {
+        "body": "Outdoor games like tag, hide-and-seek and hopscotch need little equipment and lots of running!",
+        "keyWords": [
+          "hopscotch",
+          "capture the flag"
+        ]
+      },
+      "grade2": {
+        "body": "Classic outdoor games: tag (chasing), hide-and-seek, hopscotch (chalk squares), British bulldog, capture the flag, kite flying. They build fitness, imagination and friendships - and need only a playground!",
+        "keyWords": [
+          "hopscotch",
+          "capture the flag"
+        ]
+      },
+      "sections": [
+        {
+          "id": "outdoor-games-explanation",
+          "title": "How classic outdoor games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Classic outdoor games: tag (chasing), hide-and-seek, hopscotch (chalk squares), British bulldog, capture the flag, kite flying. They build fitness, imagination and friendships - and need only a playground!"
+          ]
+        },
+        {
+          "id": "outdoor-games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Little equipment",
+              "text": "Just space to play.",
+              "imageId": "swimming"
+            },
+            {
+              "title": "Fitness + fun",
+              "text": "Running and imagination."
+            }
+          ]
+        },
+        {
+          "id": "outdoor-games-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "hopscotch",
+              "definition": "A jumping game on chalk squares."
+            },
+            {
+              "term": "capture the flag",
+              "definition": "A team chase game."
+            }
+          ]
+        },
+        {
+          "id": "outdoor-games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-goutdoor-games-1"
+        }
+      ],
+      "imageIds": [
+        "swimming"
+      ],
+      "keywords": [
+        "outdoor games",
+        "play",
+        "friends"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "video-games",
+      "title": "Video games",
+      "summary": "Games on screens - with time limits.",
+      "grade1": {
+        "body": "Video games are fun - but set time limits, choose age-appropriate games, and take breaks.",
+        "keyWords": [
+          "PEGI",
+          "online gaming"
+        ]
+      },
+      "grade2": {
+        "body": "Video games (on consoles, PCs, phones) can teach problem-solving, teamwork and even history. Play age-rated games (PEGI ratings), take screen breaks (20-20-20 rule), keep passwords private, never share personal info with online players, and balance gaming with sport, friends and sleep.",
+        "keyWords": [
+          "PEGI",
+          "online gaming"
+        ]
+      },
+      "sections": [
+        {
+          "id": "video-games-explanation",
+          "title": "How video games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Video games (on consoles, PCs, phones) can teach problem-solving, teamwork and even history. Play age-rated games (PEGI ratings), take screen breaks (20-20-20 rule), keep passwords private, never share personal info with online players, and balance gaming with sport, friends and sleep."
+          ]
+        },
+        {
+          "id": "video-games-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "PEGI ratings",
+              "text": "Age guidance.",
+              "imageId": "board-game"
+            },
+            {
+              "title": "Balance",
+              "text": "Games + real life."
+            }
+          ]
+        },
+        {
+          "id": "video-games-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "PEGI",
+              "definition": "Pan-European Game Information - age ratings."
+            },
+            {
+              "term": "online gaming",
+              "definition": "Playing with others over the internet."
+            }
+          ]
+        },
+        {
+          "id": "video-games-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gvideo-games-1"
+        }
+      ],
+      "imageIds": [
+        "board-game"
+      ],
+      "keywords": [
+        "video games",
+        "screens",
+        "balance"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sports-nutrition",
+      "title": "Eating for sport",
+      "summary": "Carbs for energy, protein for repair, water always.",
+      "grade1": {
+        "body": "Athletes eat carbohydrates for energy, protein to repair muscles, and drink lots of water.",
+        "keyWords": [
+          "carbohydrates",
+          "protein",
+          "dehydration"
+        ]
+      },
+      "grade2": {
+        "body": "Sports nutrition: carbohydrates (pasta, rice, fruit) fuel activity; protein (fish, chicken, eggs, beans) repairs muscles after; healthy fats and vitamins from fruit/veg support health; water prevents dehydration - drink before, during and after. Avoid too much sugar right before sport.",
+        "keyWords": [
+          "dehydration"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sports-nutrition-explanation",
+          "title": "How eating for sport works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sports nutrition: carbohydrates (pasta, rice, fruit) fuel activity; protein (fish, chicken, eggs, beans) repairs muscles after; healthy fats and vitamins from fruit/veg support health; water prevents dehydration - drink before, during and after. Avoid too much sugar right before sport."
+          ]
+        },
+        {
+          "id": "sports-nutrition-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Carbs = fuel",
+              "text": "Energy foods.",
+              "imageId": "football"
+            },
+            {
+              "title": "Protein = repair",
+              "text": "Muscle recovery."
+            }
+          ]
+        },
+        {
+          "id": "sports-nutrition-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "carbohydrates",
+              "definition": "Energy-giving foods."
+            },
+            {
+              "term": "protein",
+              "definition": "Muscle-building/repairing foods."
+            },
+            {
+              "term": "dehydration",
+              "definition": "Too little water."
+            }
+          ]
+        },
+        {
+          "id": "sports-nutrition-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gsports-nutrition-1"
+        }
+      ],
+      "imageIds": [
+        "football"
+      ],
+      "keywords": [
+        "sports nutrition",
+        "food",
+        "energy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sportsmanship-losing",
+      "title": "Winning and losing well",
+      "summary": "Congratulate the winner; learn from losing.",
+      "grade1": {
+        "body": "Winning is fun, but losing teaches us too. Congratulate the winners and try to improve.",
+        "keyWords": [
+          "grace",
+          "persistence"
+        ]
+      },
+      "grade2": {
+        "body": "Good losers congratulate the winners, shake hands and look for what to improve. Good winners celebrate without boasting. Both show respect. Every champion has lost games - persistence turns losses into lessons. The medal matters less than the effort and respect.",
+        "keyWords": [
+          "grace",
+          "persistence"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sportsmanship-losing-explanation",
+          "title": "How winning and losing well works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Good losers congratulate the winners, shake hands and look for what to improve. Good winners celebrate without boasting. Both show respect. Every champion has lost games - persistence turns losses into lessons. The medal matters less than the effort and respect."
+          ]
+        },
+        {
+          "id": "sportsmanship-losing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Congratulate winners",
+              "text": "Even when you lose.",
+              "imageId": "medal"
+            },
+            {
+              "title": "Learn from losses",
+              "text": "Improve next time."
+            }
+          ]
+        },
+        {
+          "id": "sportsmanship-losing-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "grace",
+              "definition": "Dignity in winning or losing."
+            },
+            {
+              "term": "persistence",
+              "definition": "Trying again after losing."
+            }
+          ]
+        },
+        {
+          "id": "sportsmanship-losing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gsportsmanship-losing-1"
+        }
+      ],
+      "imageIds": [
+        "medal"
+      ],
+      "keywords": [
+        "winning losing",
+        "sportsmanship",
+        "respect"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "new-sports",
+      "title": "New and Paralympic sports",
+      "summary": "Sports keep evolving - and everyone can play.",
+      "grade1": {
+        "body": "New sports like skateboarding joined the Olympics. The Paralympics celebrate athletes with disabilities.",
+        "keyWords": [
+          "Paralympics",
+          "inclusion",
+          "debut"
+        ]
+      },
+      "grade2": {
+        "body": "The Olympics add new sports (skateboarding, sport climbing, surfing debuted in Tokyo 2020). The Paralympic Games, held after each Olympics, showcase incredible athletes with disabilities across 22 sports. Inclusion means sport for everyone, whatever your ability.",
+        "keyWords": [
+          "debut"
+        ]
+      },
+      "sections": [
+        {
+          "id": "new-sports-explanation",
+          "title": "How new and paralympic sports works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Olympics add new sports (skateboarding, sport climbing, surfing debuted in Tokyo 2020). The Paralympic Games, held after each Olympics, showcase incredible athletes with disabilities across 22 sports. Inclusion means sport for everyone, whatever your ability."
+          ]
+        },
+        {
+          "id": "new-sports-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Skateboarding 2020",
+              "text": "New Olympic sport.",
+              "imageId": "medal"
+            },
+            {
+              "title": "Paralympics",
+              "text": "For athletes with disabilities."
+            }
+          ]
+        },
+        {
+          "id": "new-sports-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Paralympics",
+              "definition": "The Games for athletes with disabilities."
+            },
+            {
+              "term": "inclusion",
+              "definition": "Including everyone."
+            },
+            {
+              "term": "debut",
+              "definition": "First appearance."
+            }
+          ]
+        },
+        {
+          "id": "new-sports-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gnew-sports-1"
+        }
+      ],
+      "imageIds": [
+        "medal"
+      ],
+      "keywords": [
+        "Paralympics",
+        "new sports",
+        "inclusion"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "warming-up-and-cooling",
+      "title": "Warming Up and Cooling Down",
+      "summary": "Preparing your body for sport.",
+      "grade1": {
+        "body": "A good warm-up gets your body ready and prevents injuries.",
+        "keyWords": [
+          "warm-up",
+          "cool-down"
+        ]
+      },
+      "grade2": {
+        "body": "A warm-up gently raises your temperature, gets the blood moving and tells your joints and muscles what they are about to do. Light movements such as jogging on the spot, arm circles and dynamic stretches are better than sitting still and stretching hard. After sport, a cool-down slows your heart rate and lets the blood return gradually, which stops you feeling dizzy and helps your muscles recover.",
+        "keyWords": [
+          "warm-up",
+          "cool-down"
+        ]
+      },
+      "sections": [
+        {
+          "id": "warming-up-and-cooling-explanation",
+          "title": "How warming up and cooling down works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A warm-up gently raises your temperature, gets the blood moving and tells your joints and muscles what they are about to do. Light movements such as jogging on the spot, arm circles and dynamic stretches are better than sitting still and stretching hard. After sport, a cool-down slows your heart rate and lets the blood return gradually, which stops you feeling dizzy and helps your muscles recover."
+          ]
+        },
+        {
+          "id": "warming-up-and-cooling-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Warm up first",
+              "text": "Cold muscles are more easily injured."
+            },
+            {
+              "title": "Cool down after",
+              "text": "It helps the blood return to your heart slowly."
+            }
+          ]
+        },
+        {
+          "id": "warming-up-and-cooling-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "warm-up",
+              "definition": "Gentle activity before exercise."
+            },
+            {
+              "term": "cool-down",
+              "definition": "Gentle activity after exercise."
+            }
+          ]
+        },
+        {
+          "id": "warming-up-and-cooling-diagram",
+          "title": "Warming Up and Cooling Down diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "warming-up-and-cooling-diagram",
+              "imageId": "warming-up-and-cooling-steps",
+              "caption": "Diagram of Warming Up and Cooling Down",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "warming-up-and-cooling-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gwarming-up-and-cooling-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "warm up",
+        "exercise",
+        "injury"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "drinking-while-you-play",
+      "title": "Drinking While You Play",
+      "summary": "Keeping topped up during sport.",
+      "grade1": {
+        "body": "You lose water when you sweat, so you need to drink during sport.",
+        "keyWords": [
+          "dehydration",
+          "sweat"
+        ]
+      },
+      "grade2": {
+        "body": "Sweating cools the body down, but it takes water and salt with it. In hot weather or during a long match, the body can lose more water than you realise, and dehydration makes you tired, dizzy and less able to think. Children should drink regularly, before they are thirsty, and water is usually best for sport under an hour. Energy drinks are not a good choice, because the extra sugar and caffeine do not help young bodies.",
+        "keyWords": [
+          "dehydration",
+          "sweat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "drinking-while-you-play-explanation",
+          "title": "How drinking while you play works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sweating cools the body down, but it takes water and salt with it. In hot weather or during a long match, the body can lose more water than you realise, and dehydration makes you tired, dizzy and less able to think. Children should drink regularly, before they are thirsty, and water is usually best for sport under an hour. Energy drinks are not a good choice, because the extra sugar and caffeine do not help young bodies."
+          ]
+        },
+        {
+          "id": "drinking-while-you-play-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sweat takes water and salt",
+              "text": "Both have to be replaced."
+            },
+            {
+              "title": "Drink before thirsty",
+              "text": "Waiting until you are thirsty is already late."
+            }
+          ]
+        },
+        {
+          "id": "drinking-while-you-play-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dehydration",
+              "definition": "Not having enough water in the body."
+            },
+            {
+              "term": "sweat",
+              "definition": "Liquid the body makes to cool itself."
+            }
+          ]
+        },
+        {
+          "id": "drinking-while-you-play-diagram",
+          "title": "Drinking While You Play diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "drinking-while-you-play-diagram",
+              "imageId": "drinking-while-you-play-steps",
+              "caption": "Diagram of Drinking While You Play",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "drinking-while-you-play-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gdrinking-while-you-play-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "hydration",
+        "sport",
+        "water"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "stretching-for-sport",
+      "title": "Stretching for Sport",
+      "summary": "Keeping muscles flexible and safe.",
+      "grade1": {
+        "body": "Stretching keeps your muscles flexible and helps prevent injury.",
+        "keyWords": [
+          "flexible",
+          "dynamic stretch"
+        ]
+      },
+      "grade2": {
+        "body": "Stretching a muscle makes it longer and more flexible, which helps a child run, jump and bend without pulling something. Gentle stretches are best held for around 10 to 30 seconds each, and you should never bounce or force a stretch, because that can cause harm. The best time to stretch thoroughly is after sport, when the muscles are already warm, while before sport light dynamic movements are safer than long still holds.",
+        "keyWords": [
+          "flexible",
+          "dynamic stretch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "stretching-for-sport-explanation",
+          "title": "How stretching for sport works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stretching a muscle makes it longer and more flexible, which helps a child run, jump and bend without pulling something. Gentle stretches are best held for around 10 to 30 seconds each, and you should never bounce or force a stretch, because that can cause harm. The best time to stretch thoroughly is after sport, when the muscles are already warm, while before sport light dynamic movements are safer than long still holds."
+          ]
+        },
+        {
+          "id": "stretching-for-sport-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hold gently",
+              "text": "Ten to thirty seconds without bouncing."
+            },
+            {
+              "title": "After sport is best",
+              "text": "Warm muscles stretch more safely."
+            }
+          ]
+        },
+        {
+          "id": "stretching-for-sport-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "flexible",
+              "definition": "Able to stretch and bend easily."
+            },
+            {
+              "term": "dynamic stretch",
+              "definition": "A stretch that moves, like lunging while walking."
+            }
+          ]
+        },
+        {
+          "id": "stretching-for-sport-diagram",
+          "title": "Stretching for Sport diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "stretching-for-sport-diagram",
+              "imageId": "stretching-for-sport-steps",
+              "caption": "Diagram of Stretching for Sport",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "stretching-for-sport-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gstretching-for-sport-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "stretching",
+        "flexibility",
+        "injury prevention"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "positions-in-a-team",
+      "title": "Positions in a Team",
+      "summary": "Every player has a role.",
+      "grade1": {
+        "body": "In a team sport, every position has its own job.",
+        "keyWords": [
+          "goalkeeper",
+          "midfielder"
+        ]
+      },
+      "grade2": {
+        "body": "Knowing the positions helps you see why the team works. In football a goalkeeper stops shots, defenders protect the goal, midfielders link play and attackers go for goal. In cricket the batter, the wicketkeeper, the bowler and the fielders all have different duties. Positions also decide where a player is allowed to stand, such as the offside rule in football, so learning them makes the rules easier to follow.",
+        "keyWords": [
+          "goalkeeper",
+          "midfielder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "positions-in-a-team-explanation",
+          "title": "How positions in a team works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Knowing the positions helps you see why the team works. In football a goalkeeper stops shots, defenders protect the goal, midfielders link play and attackers go for goal. In cricket the batter, the wicketkeeper, the bowler and the fielders all have different duties. Positions also decide where a player is allowed to stand, such as the offside rule in football, so learning them makes the rules easier to follow."
+          ]
+        },
+        {
+          "id": "positions-in-a-team-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Every role matters",
+              "text": "A team works because the jobs fit together."
+            },
+            {
+              "title": "Rules about places",
+              "text": "Some sports limit where a player can stand."
+            }
+          ]
+        },
+        {
+          "id": "positions-in-a-team-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "goalkeeper",
+              "definition": "The player who protects the goal."
+            },
+            {
+              "term": "midfielder",
+              "definition": "A player who links defence and attack."
+            }
+          ]
+        },
+        {
+          "id": "positions-in-a-team-diagram",
+          "title": "Positions in a Team diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "positions-in-a-team-diagram",
+              "imageId": "positions-in-a-team-parts",
+              "caption": "Diagram of Positions in a Team",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "positions-in-a-team-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gpositions-in-a-team-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "team positions",
+        "football",
+        "roles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "set-pieces-and-offside",
+      "title": "Set Pieces and Offside",
+      "summary": "The special moments in a match.",
+      "grade1": {
+        "body": "Corners, free kicks and penalties are set pieces.",
+        "keyWords": [
+          "set piece",
+          "offside"
+        ]
+      },
+      "grade2": {
+        "body": "A set piece is a restart after the ball goes out or a foul is given. Corners and free kicks are chances to score, so teams practise them carefully with the ball placed, a wall of defenders and runners timing their runs. Offside is the rule that stops a player attacking from too far up the field when the ball is passed to them, and it exists so that defenders have a chance to get back.",
+        "keyWords": [
+          "set piece",
+          "offside"
+        ]
+      },
+      "sections": [
+        {
+          "id": "set-pieces-and-offside-explanation",
+          "title": "How set pieces and offside works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A set piece is a restart after the ball goes out or a foul is given. Corners and free kicks are chances to score, so teams practise them carefully with the ball placed, a wall of defenders and runners timing their runs. Offside is the rule that stops a player attacking from too far up the field when the ball is passed to them, and it exists so that defenders have a chance to get back."
+          ]
+        },
+        {
+          "id": "set-pieces-and-offside-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Corners and free kicks",
+              "text": "Good teams plan these in detail."
+            },
+            {
+              "title": "Why offside exists",
+              "text": "It gives defenders time to get back into position."
+            }
+          ]
+        },
+        {
+          "id": "set-pieces-and-offside-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "set piece",
+              "definition": "A restart of play such as a corner or free kick."
+            },
+            {
+              "term": "offside",
+              "definition": "Being too far forward when the ball is played."
+            }
+          ]
+        },
+        {
+          "id": "set-pieces-and-offside-diagram",
+          "title": "Set Pieces and Offside diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "set-pieces-and-offside-diagram",
+              "imageId": "set-pieces-and-offside-steps",
+              "caption": "Diagram of Set Pieces and Offside",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "set-pieces-and-offside-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gset-pieces-and-offside-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "set pieces",
+        "offside",
+        "football rules"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "choosing-sports-gear",
+      "title": "Choosing Sports Gear",
+      "summary": "Picking kit that fits and works.",
+      "grade1": {
+        "body": "The right gear makes sport safer and more comfortable.",
+        "keyWords": [
+          "gear",
+          "certified"
+        ]
+      },
+      "grade2": {
+        "body": "Shoes are the most important piece of kit, because they need to fit well and suit the surface you play on. Clothes should be comfortable and let you move, and helmets, mouth guards and pads are worth using in contact sports. A helmet must be certified and fitted properly, and worn every single time rather than only for matches. Cheap gear that does not fit or does not fit the sport is not a saving at all.",
+        "keyWords": [
+          "gear",
+          "certified"
+        ]
+      },
+      "sections": [
+        {
+          "id": "choosing-sports-gear-explanation",
+          "title": "How choosing sports gear works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Shoes are the most important piece of kit, because they need to fit well and suit the surface you play on. Clothes should be comfortable and let you move, and helmets, mouth guards and pads are worth using in contact sports. A helmet must be certified and fitted properly, and worn every single time rather than only for matches. Cheap gear that does not fit or does not fit the sport is not a saving at all."
+          ]
+        },
+        {
+          "id": "choosing-sports-gear-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fit matters most",
+              "text": "Ill-fitting shoes cause injuries."
+            },
+            {
+              "title": "Helmet every time",
+              "text": "Protection only works if you always wear it."
+            }
+          ]
+        },
+        {
+          "id": "choosing-sports-gear-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gear",
+              "definition": "The equipment used for a sport."
+            },
+            {
+              "term": "certified",
+              "definition": "Checked and approved as safe."
+            }
+          ]
+        },
+        {
+          "id": "choosing-sports-gear-diagram",
+          "title": "Choosing Sports Gear diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "choosing-sports-gear-diagram",
+              "imageId": "choosing-sports-gear-steps",
+              "caption": "Diagram of Choosing Sports Gear",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "choosing-sports-gear-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gchoosing-sports-gear-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sports gear",
+        "safety",
+        "helmets"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "common-sports-injuries",
+      "title": "Common Sports Injuries",
+      "summary": "Sprains, strains and growing pains.",
+      "grade1": {
+        "body": "Most sports injuries are sprains, strains or bumps.",
+        "keyWords": [
+          "sprain",
+          "strain"
+        ]
+      },
+      "grade2": {
+        "body": "A sprain is a twisted joint where the ligaments are stretched or torn, and a strain is a stretched muscle or tendon. Both are common in running, jumping and sudden changes of direction, and the usual advice is rest, ice, compression and elevation, and then gentle movement as the healing goes on. Pain that lasts more than a few days, or swelling that keeps growing, should be checked by a doctor or physiotherapist.",
+        "keyWords": [
+          "sprain",
+          "strain"
+        ]
+      },
+      "sections": [
+        {
+          "id": "common-sports-injuries-explanation",
+          "title": "How common sports injuries works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A sprain is a twisted joint where the ligaments are stretched or torn, and a strain is a stretched muscle or tendon. Both are common in running, jumping and sudden changes of direction, and the usual advice is rest, ice, compression and elevation, and then gentle movement as the healing goes on. Pain that lasts more than a few days, or swelling that keeps growing, should be checked by a doctor or physiotherapist."
+          ]
+        },
+        {
+          "id": "common-sports-injuries-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sprain or strain",
+              "text": "A sprain is a joint, a strain is a muscle."
+            },
+            {
+              "title": "Rest, ice, compression, elevation",
+              "text": "The first four steps of caring for an injury."
+            }
+          ]
+        },
+        {
+          "id": "common-sports-injuries-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sprain",
+              "definition": "A stretched or torn ligament in a joint."
+            },
+            {
+              "term": "strain",
+              "definition": "A stretched muscle or tendon."
+            }
+          ]
+        },
+        {
+          "id": "common-sports-injuries-diagram",
+          "title": "Common Sports Injuries diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "common-sports-injuries-diagram",
+              "imageId": "common-sports-injuries-steps",
+              "caption": "Diagram of Common Sports Injuries",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "common-sports-injuries-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gcommon-sports-injuries-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "injuries",
+        "sprains",
+        "recovery"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "being-a-good-winner",
+      "title": "Being a Good Winner",
+      "summary": "Grace in victory and in defeat.",
+      "grade1": {
+        "body": "Good sportsmanship means being kind whether you win or lose.",
+        "keyWords": [
+          "sportsmanship",
+          "gloat"
+        ]
+      },
+      "grade2": {
+        "body": "Shaking hands, thanking the referee and congratulating the other team are part of the game, and they matter as much as the score. A good winner does not gloat or rub it in, and a good loser says well played and learns from the result. Sportsmanship also means playing honestly within the rules, and at the end of a match the idea is that everyone has had a good time and improved.",
+        "keyWords": [
+          "sportsmanship",
+          "gloat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "being-a-good-winner-explanation",
+          "title": "How being a good winner works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Shaking hands, thanking the referee and congratulating the other team are part of the game, and they matter as much as the score. A good winner does not gloat or rub it in, and a good loser says well played and learns from the result. Sportsmanship also means playing honestly within the rules, and at the end of a match the idea is that everyone has had a good time and improved."
+          ]
+        },
+        {
+          "id": "being-a-good-winner-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Respect the rules",
+              "text": "Playing honestly matters more than winning."
+            },
+            {
+              "title": "Kindness both ways",
+              "text": "How you win and lose shows your character."
+            }
+          ]
+        },
+        {
+          "id": "being-a-good-winner-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sportsmanship",
+              "definition": "Being fair, polite and honest in sport."
+            },
+            {
+              "term": "gloat",
+              "definition": "To show off a win."
+            }
+          ]
+        },
+        {
+          "id": "being-a-good-winner-diagram",
+          "title": "Being a Good Winner diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "being-a-good-winner-diagram",
+              "imageId": "being-a-good-winner-steps",
+              "caption": "Diagram of Being a Good Winner",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "being-a-good-winner-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gbeing-a-good-winner-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sportsmanship",
+        "winning",
+        "fair play"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "skating-and-scooting",
+      "title": "Skating and Scooting",
+      "summary": "Balance on wheels.",
+      "grade1": {
+        "body": "Skating and scooters need balance, helmets and safe places.",
+        "keyWords": [
+          "balance",
+          "wrist guard"
+        ]
+      },
+      "grade2": {
+        "body": "Skating and scooting are popular because they are fun and good exercise, but they need good balance and safe habits. The helmet should sit level and be fastened every time, and wrist guards and knee pads give extra protection when you are learning. Practice in a flat, traffic-free space away from cars, and check the wheels and brakes before starting. Like any sport, they are best with a friend or an adult nearby.",
+        "keyWords": [
+          "balance",
+          "wrist guard"
+        ]
+      },
+      "sections": [
+        {
+          "id": "skating-and-scooting-explanation",
+          "title": "How skating and scooting works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Skating and scooting are popular because they are fun and good exercise, but they need good balance and safe habits. The helmet should sit level and be fastened every time, and wrist guards and knee pads give extra protection when you are learning. Practice in a flat, traffic-free space away from cars, and check the wheels and brakes before starting. Like any sport, they are best with a friend or an adult nearby."
+          ]
+        },
+        {
+          "id": "skating-and-scooting-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Helmet every time",
+              "text": "Falls are common while learning."
+            },
+            {
+              "title": "Safe practice space",
+              "text": "Stay away from traffic and steep slopes."
+            }
+          ]
+        },
+        {
+          "id": "skating-and-scooting-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "balance",
+              "definition": "Keeping steady while moving."
+            },
+            {
+              "term": "wrist guard",
+              "definition": "Padding that protects the wrists when you fall."
+            }
+          ]
+        },
+        {
+          "id": "skating-and-scooting-diagram",
+          "title": "Skating and Scooting diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "skating-and-scooting-diagram",
+              "imageId": "skating-and-scooting-steps",
+              "caption": "Diagram of Skating and Scooting",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "skating-and-scooting-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gskating-and-scooting-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "skating",
+        "scooters",
+        "safety"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gymnastics",
+      "title": "Gymnastics",
+      "summary": "Strength, balance and control.",
+      "grade1": {
+        "body": "Gymnastics is about strength, balance and control.",
+        "keyWords": [
+          "apparatus",
+          "core strength"
+        ]
+      },
+      "grade2": {
+        "body": "Gymnastics is one of the oldest sports, practised in ancient Greece, and today it has several forms. Artistic gymnastics on the floor, beam, bars and rings rewards power and exactness, while rhythmic gymnastics uses ribbons, hoops and balls to turn the body into part of the dance. Every move is learned step by step on the floor before it is attempted on apparatus, and the training builds amazing core strength and balance.",
+        "keyWords": [
+          "apparatus",
+          "core strength"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gymnastics-explanation",
+          "title": "How gymnastics works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Gymnastics is one of the oldest sports, practised in ancient Greece, and today it has several forms. Artistic gymnastics on the floor, beam, bars and rings rewards power and exactness, while rhythmic gymnastics uses ribbons, hoops and balls to turn the body into part of the dance. Every move is learned step by step on the floor before it is attempted on apparatus, and the training builds amazing core strength and balance."
+          ]
+        },
+        {
+          "id": "gymnastics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Very old sport",
+              "text": "Ancient Greeks practised gymnastics."
+            },
+            {
+              "title": "Learn on the floor first",
+              "text": "New skills are practised before being attempted on apparatus."
+            }
+          ]
+        },
+        {
+          "id": "gymnastics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "apparatus",
+              "definition": "The equipment used in a sport."
+            },
+            {
+              "term": "core strength",
+              "definition": "Strength of the muscles in the middle of the body."
+            }
+          ]
+        },
+        {
+          "id": "gymnastics-diagram",
+          "title": "Gymnastics diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "gymnastics-diagram",
+              "imageId": "gymnastics-steps",
+              "caption": "Diagram of Gymnastics",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "gymnastics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-ggymnastics-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "gymnastics",
+        "balance",
+        "strength"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "archery",
+      "title": "Archery",
+      "summary": "Shooting an arrow at a target.",
+      "grade1": {
+        "body": "Archery is shooting an arrow at a target with a bow.",
+        "keyWords": [
+          "bow",
+          "target"
+        ]
+      },
+      "grade2": {
+        "body": "An archer draws the string back and releases it, and the bow bends and then springs straight, throwing the arrow forward. Modern bows have sights and stabilisers to help with aim, and arrows are made of lightweight carbon. Archery is one of the oldest sports, and in the Olympic Games it is judged on accuracy and on grouping the arrows closely together in the target.",
+        "keyWords": [
+          "bow",
+          "target"
+        ]
+      },
+      "sections": [
+        {
+          "id": "archery-explanation",
+          "title": "How archery works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An archer draws the string back and releases it, and the bow bends and then springs straight, throwing the arrow forward. Modern bows have sights and stabilisers to help with aim, and arrows are made of lightweight carbon. Archery is one of the oldest sports, and in the Olympic Games it is judged on accuracy and on grouping the arrows closely together in the target."
+          ]
+        },
+        {
+          "id": "archery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Springy bow",
+              "text": "The bent bow stores energy and throws the arrow."
+            },
+            {
+              "title": "Grouping counts",
+              "text": "Arrows close together score better."
+            }
+          ]
+        },
+        {
+          "id": "archery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "bow",
+              "definition": "The bent stick used to shoot an arrow."
+            },
+            {
+              "term": "target",
+              "definition": "The object an archer aims at."
+            }
+          ]
+        },
+        {
+          "id": "archery-diagram",
+          "title": "Archery diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "archery-diagram",
+              "imageId": "archery-steps",
+              "caption": "Diagram of Archery",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "archery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-garchery-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "archery",
+        "bow",
+        "aim"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "volleyball",
+      "title": "Volleyball",
+      "summary": "A fast team game over a high net.",
+      "grade1": {
+        "body": "Volleyball is a fast team game played over a high net.",
+        "keyWords": [
+          "spike",
+          "rally"
+        ]
+      },
+      "grade2": {
+        "body": "Two teams of six play on opposite sides of a net, using their hands to send the ball over. Three touches are allowed before the ball is returned, which usually means a pass, a set and a spike, and the rally continues until one side makes a mistake or the ball touches the floor. Volleyball builds quick reactions, jumping power and teamwork, because you cannot control the ball yourself and must read what your team is doing.",
+        "keyWords": [
+          "spike",
+          "rally"
+        ]
+      },
+      "sections": [
+        {
+          "id": "volleyball-explanation",
+          "title": "How volleyball works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Two teams of six play on opposite sides of a net, using their hands to send the ball over. Three touches are allowed before the ball is returned, which usually means a pass, a set and a spike, and the rally continues until one side makes a mistake or the ball touches the floor. Volleyball builds quick reactions, jumping power and teamwork, because you cannot control the ball yourself and must read what your team is doing."
+          ]
+        },
+        {
+          "id": "volleyball-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Three touches",
+              "text": "Usually pass, set and spike."
+            },
+            {
+              "title": "No hands on the ball for a serve",
+              "text": "The serve must be thrown and hit."
+            }
+          ]
+        },
+        {
+          "id": "volleyball-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "spike",
+              "definition": "Hitting the ball hard over the net."
+            },
+            {
+              "term": "rally",
+              "definition": "The sequence of returns while the ball is in play."
+            }
+          ]
+        },
+        {
+          "id": "volleyball-diagram",
+          "title": "Volleyball diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "volleyball-diagram",
+              "imageId": "volleyball-steps",
+              "caption": "Diagram of Volleyball",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "volleyball-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "sports-gvolleyball-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "volleyball",
+        "net",
+        "teamwork"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -266,38 +3644,2626 @@
       "imageId": "medal",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "sports-legacy-team-sports",
+      "type": "fill-blank",
+      "prompt": "A good _____ listens to each other.",
+      "acceptedAnswers": [
+        "team"
+      ],
+      "explanation": "A good team listens to each other.",
+      "difficulty": 1,
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "sports-legacy-fair-play",
+      "type": "true-false",
+      "prompt": "True or false: telling the truth about a mistake is the honest thing to do.",
+      "answer": true,
+      "explanation": "Telling the truth about a mistake is the honest thing to do.",
+      "difficulty": 1,
+      "tags": [
+        "fair-play"
+      ]
+    },
+    {
+      "id": "sports-legacy-cycling",
+      "type": "true-false",
+      "prompt": "True or false: a helmet must fit properly to protect you.",
+      "answer": true,
+      "explanation": "A helmet must fit properly to protect you.",
+      "difficulty": 1,
+      "tags": [
+        "cycling"
+      ]
+    },
+    {
+      "id": "sports-legacy-games",
+      "type": "fill-blank",
+      "prompt": "_____ like chess teach you to think a few moves ahead, and games like Snakes and Ladders teach patience with good and bad luck.",
+      "acceptedAnswers": [
+        "games"
+      ],
+      "explanation": "Games like chess teach you to think a few moves ahead, and games like Snakes and Ladders teach patience with good and bad luck.",
+      "difficulty": 1,
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "sports-legacy-winning",
+      "type": "true-false",
+      "prompt": "True or false: losing happens to everybody, even champions.",
+      "answer": true,
+      "explanation": "Losing happens to everybody, even champions.",
+      "difficulty": 1,
+      "tags": [
+        "winning"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many players are on a football team?",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "11 per side.",
+      "id": "sports-gfootball-basics-1",
+      "difficulty": 1,
+      "tags": [
+        "football-basics"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who is the only player allowed to use hands?",
+      "acceptedAnswers": [
+        "The goalkeeper (in their area)"
+      ],
+      "explanation": "The goalkeeper.",
+      "id": "sports-gfootball-basics-2",
+      "difficulty": 1,
+      "tags": [
+        "football-basics"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 11 per team - Two teams of 11.",
+      "answer": true,
+      "explanation": "Two teams of 11.",
+      "id": "sports-gfootball-basics-3",
+      "difficulty": 1,
+      "tags": [
+        "football-basics"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Players pass, dribble and shoot with feet (only the _____ uses hands, in their box).",
+      "acceptedAnswers": [
+        "goalkeeper"
+      ],
+      "explanation": "goalkeeper: The player who guards the goal and may use hands.",
+      "id": "sports-gfootball-basics-4",
+      "difficulty": 1,
+      "tags": [
+        "football-basics"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each football (soccer) word to its meaning:",
+      "pairs": [
+        {
+          "left": "goalkeeper",
+          "right": "The player who guards the goal and may use hands."
+        },
+        {
+          "left": "offside",
+          "right": "Being too far forward when the ball is played."
+        },
+        {
+          "left": "free kick",
+          "right": "A restart after a foul."
+        },
+        {
+          "left": "penalty",
+          "right": "A free shot from the penalty spot."
+        }
+      ],
+      "explanation": "goalkeeper = The player who guards the goal and may use hands.; offside = Being too far forward when the ball is played.; free kick = A restart after a foul.; penalty = A free shot from the penalty spot.",
+      "id": "sports-gfootball-basics-5",
+      "difficulty": 1,
+      "tags": [
+        "football-basics"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you score in basketball?",
+      "acceptedAnswers": [
+        "Shoot the ball through the hoop"
+      ],
+      "explanation": "Through the hoop.",
+      "id": "sports-gbasketball-1",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is bouncing the ball while moving called?",
+      "acceptedAnswers": [
+        "Dribbling"
+      ],
+      "explanation": "Dribbling.",
+      "id": "sports-gbasketball-2",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 5 per team - Two teams of 5.",
+      "answer": true,
+      "explanation": "Two teams of 5.",
+      "id": "sports-gbasketball-3",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Players _____ (bounce while moving) and pass; no running with the ball.",
+      "acceptedAnswers": [
+        "dribble"
+      ],
+      "explanation": "dribble: Bouncing the ball while moving.",
+      "id": "sports-gbasketball-4",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about basketball is true?",
+      "options": [
+        "5 per team",
+        "Hoop points",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two teams of 5.",
+      "id": "sports-gbasketball-5",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the four swimming strokes?",
+      "acceptedAnswers": [
+        "Freestyle, backstroke, breaststroke, butterfly"
+      ],
+      "explanation": "Those four.",
+      "id": "sports-gswimming-sport-1",
+      "difficulty": 1,
+      "tags": [
+        "swimming-sport"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which stroke is usually fastest?",
+      "acceptedAnswers": [
+        "Freestyle (front crawl)"
+      ],
+      "explanation": "Front crawl.",
+      "id": "sports-gswimming-sport-2",
+      "difficulty": 1,
+      "tags": [
+        "swimming-sport"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four strokes - Free, back, breast, butterfly.",
+      "answer": true,
+      "explanation": "Free, back, breast, butterfly.",
+      "id": "sports-gswimming-sport-3",
+      "difficulty": 1,
+      "tags": [
+        "swimming-sport"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Swimming as a sport is known for: The fastest stroke. The missing word is _____.",
+      "acceptedAnswers": [
+        "freestyle / front crawl",
+        "freestyle-/-front-crawl"
+      ],
+      "explanation": "freestyle / front crawl: The fastest stroke.",
+      "id": "sports-gswimming-sport-4",
+      "difficulty": 1,
+      "tags": [
+        "swimming-sport"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about swimming as a sport is true?",
+      "options": [
+        "Four strokes",
+        "Olympic sport",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Free, back, breast, butterfly.",
+      "id": "sports-gswimming-sport-5",
+      "difficulty": 1,
+      "tags": [
+        "swimming-sport"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What must a cyclist always wear?",
+      "acceptedAnswers": [
+        "A helmet"
+      ],
+      "explanation": "A helmet.",
+      "id": "sports-gcycling-sport-1",
+      "difficulty": 1,
+      "tags": [
+        "cycling-sport"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the main group of riders called?",
+      "acceptedAnswers": [
+        "The peloton"
+      ],
+      "explanation": "The peloton.",
+      "id": "sports-gcycling-sport-2",
+      "difficulty": 1,
+      "tags": [
+        "cycling-sport"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: helmet always - Safety first.",
+      "answer": true,
+      "explanation": "Safety first.",
+      "id": "sports-gcycling-sport-3",
+      "difficulty": 1,
+      "tags": [
+        "cycling-sport"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Cyclists wear helmets, ride in a pack (_____) to save energy, and use gears.",
+      "acceptedAnswers": [
+        "peloton"
+      ],
+      "explanation": "peloton: The main pack of cyclists.",
+      "id": "sports-gcycling-sport-4",
+      "difficulty": 1,
+      "tags": [
+        "cycling-sport"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each cycling races word to its meaning:",
+      "pairs": [
+        {
+          "left": "peloton",
+          "right": "The main pack of cyclists."
+        },
+        {
+          "left": "velodrome",
+          "right": "An indoor banked track."
+        },
+        {
+          "left": "BMX",
+          "right": "Small bikes for jumps/racing."
+        },
+        {
+          "left": "gear",
+          "right": "Changes pedalling resistance."
+        }
+      ],
+      "explanation": "peloton = The main pack of cyclists.; velodrome = An indoor banked track.; BMX = Small bikes for jumps/racing.; gear = Changes pedalling resistance.",
+      "id": "sports-gcycling-sport-5",
+      "difficulty": 1,
+      "tags": [
+        "cycling-sport"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What sport includes running, jumping and throwing?",
+      "acceptedAnswers": [
+        "Athletics (track and field)"
+      ],
+      "explanation": "Athletics.",
+      "id": "sports-gathletics-1",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a team race with a baton called?",
+      "acceptedAnswers": [
+        "A relay"
+      ],
+      "explanation": "A relay.",
+      "id": "sports-gathletics-2",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sprints to marathons - 100 m to 42.2 km.",
+      "answer": true,
+      "explanation": "100 m to 42.2 km.",
+      "id": "sports-gathletics-3",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Athletics has track events (_____s 100 m, middle/long distance, hurdles, relays), field events (long jump, high jump, shot put, javelin, discus) and combined events (decathlon, heptathlon).",
+      "acceptedAnswers": [
+        "sprint"
+      ],
+      "explanation": "sprint: A short, fast race.",
+      "id": "sports-gathletics-4",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each athletics (track and field) word to its meaning:",
+      "pairs": [
+        {
+          "left": "sprint",
+          "right": "A short, fast race."
+        },
+        {
+          "left": "relay",
+          "right": "A team race passing a baton."
+        },
+        {
+          "left": "javelin",
+          "right": "A spear thrown for distance."
+        },
+        {
+          "left": "decathlon",
+          "right": "A 10-event combined competition."
+        }
+      ],
+      "explanation": "sprint = A short, fast race.; relay = A team race passing a baton.; javelin = A spear thrown for distance.; decathlon = A 10-event combined competition.",
+      "id": "sports-gathletics-5",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does a point start in tennis?",
+      "acceptedAnswers": [
+        "With a serve"
+      ],
+      "explanation": "A serve.",
+      "id": "sports-gtennis-1",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the four Grand Slam tournaments?",
+      "acceptedAnswers": [
+        "Wimbledon, US Open, French Open, Australian Open"
+      ],
+      "explanation": "Those four.",
+      "id": "sports-gtennis-2",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 15-30-40-game - Scoring sequence.",
+      "answer": true,
+      "explanation": "Scoring sequence.",
+      "id": "sports-gtennis-3",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Tennis is known for: Hitting the ball back and forth. The missing word is _____.",
+      "acceptedAnswers": [
+        "rally"
+      ],
+      "explanation": "rally: Hitting the ball back and forth.",
+      "id": "sports-gtennis-4",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tennis is true?",
+      "options": [
+        "15-30-40-game",
+        "Grand Slams",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scoring sequence.",
+      "id": "sports-gtennis-5",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the batsman defend in cricket?",
+      "acceptedAnswers": [
+        "The wicket (three stumps)"
+      ],
+      "explanation": "The wicket.",
+      "id": "sports-gcricket-1",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many balls in one over?",
+      "acceptedAnswers": [
+        "Six"
+      ],
+      "explanation": "6 balls.",
+      "id": "sports-gcricket-2",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: wickets/stumps - Three stumps the batsman defends.",
+      "answer": true,
+      "explanation": "Three stumps the batsman defends.",
+      "id": "sports-gcricket-3",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Cricket: a batsman hits the bowled ball and runs between two sets of _____s (stumps) to score runs; the fielding team tries to get them 'out'.",
+      "acceptedAnswers": [
+        "wicket"
+      ],
+      "explanation": "wicket: The three stumps behind the batsman.",
+      "id": "sports-gcricket-4",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each cricket word to its meaning:",
+      "pairs": [
+        {
+          "left": "wicket",
+          "right": "The three stumps behind the batsman."
+        },
+        {
+          "left": "over",
+          "right": "Six balls bowled."
+        },
+        {
+          "left": "bowler",
+          "right": "The player who throws the ball."
+        },
+        {
+          "left": "innings",
+          "right": "A team's turn to bat."
+        }
+      ],
+      "explanation": "wicket = The three stumps behind the batsman.; over = Six balls bowled.; bowler = The player who throws the ball.; innings = A team's turn to bat.",
+      "id": "sports-gcricket-5",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What equipment is used in table tennis?",
+      "acceptedAnswers": [
+        "A small paddle/bat and a light ball"
+      ],
+      "explanation": "Paddle + ball.",
+      "id": "sports-gtable-tennis-1",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many points win a table tennis game?",
+      "acceptedAnswers": [
+        "11 (win by 2)"
+      ],
+      "explanation": "11 points.",
+      "id": "sports-gtable-tennis-2",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: to 11 points - A game's winning score.",
+      "answer": true,
+      "explanation": "A game's winning score.",
+      "id": "sports-gtable-tennis-3",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Table tennis (ping pong) is known for: The small racket. The missing word is _____.",
+      "acceptedAnswers": [
+        "paddle / bat",
+        "paddle-/-bat"
+      ],
+      "explanation": "paddle / bat: The small racket.",
+      "id": "sports-gtable-tennis-4",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about table tennis (ping pong) is true?",
+      "options": [
+        "To 11 points",
+        "Spin",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A game's winning score.",
+      "id": "sports-gtable-tennis-5",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you win at chess?",
+      "acceptedAnswers": [
+        "Checkmate the opponent's king"
+      ],
+      "explanation": "Checkmate.",
+      "id": "sports-gchess-1",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many squares on a chessboard?",
+      "acceptedAnswers": [
+        "64 (8 × 8)"
+      ],
+      "explanation": "64.",
+      "id": "sports-gchess-2",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 64 squares - 8x8 board.",
+      "answer": true,
+      "explanation": "8x8 board.",
+      "id": "sports-gchess-3",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Goal: _____ the opponent's king (it's attacked and can't escape).",
+      "acceptedAnswers": [
+        "checkmate"
+      ],
+      "explanation": "checkmate: The king is attacked with no escape - you win.",
+      "id": "sports-gchess-4",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about chess is true?",
+      "options": [
+        "64 squares",
+        "Checkmate",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "8x8 board.",
+      "id": "sports-gchess-5",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is hit in badminton?",
+      "acceptedAnswers": [
+        "A shuttlecock"
+      ],
+      "explanation": "The shuttlecock.",
+      "id": "sports-gbadminton-1",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How fast can a shuttlecock travel?",
+      "acceptedAnswers": [
+        "Over 400 km/h"
+      ],
+      "explanation": "400+ km/h.",
+      "id": "sports-gbadminton-2",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 400+ km/h - Shuttle speed record.",
+      "answer": true,
+      "explanation": "Shuttle speed record.",
+      "id": "sports-gbadminton-3",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Badminton is the fastest racket sport - _____s can fly over 400 km/h!",
+      "acceptedAnswers": [
+        "shuttlecock"
+      ],
+      "explanation": "shuttlecock: The feathered 'ball'.",
+      "id": "sports-gbadminton-4",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about badminton is true?",
+      "options": [
+        "400+ km/h",
+        "To 21 points",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Shuttle speed record.",
+      "id": "sports-gbadminton-5",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do martial arts teach besides fighting?",
+      "acceptedAnswers": [
+        "Discipline, respect and self-control"
+      ],
+      "explanation": "Discipline and respect.",
+      "id": "sports-gmartial-arts-1",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What ranks do martial arts use?",
+      "acceptedAnswers": [
+        "Coloured belts (white to black)"
+      ],
+      "explanation": "Belts.",
+      "id": "sports-gmartial-arts-2",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: belts - White to black ranks.",
+      "answer": true,
+      "explanation": "White to black ranks.",
+      "id": "sports-gmartial-arts-3",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Martial arts is known for: The training hall. The missing word is _____.",
+      "acceptedAnswers": [
+        "dojo"
+      ],
+      "explanation": "dojo: The training hall.",
+      "id": "sports-gmartial-arts-4",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about martial arts is true?",
+      "options": [
+        "Belts",
+        "Taekwondo in Olympics",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "White to black ranks.",
+      "id": "sports-gmartial-arts-5",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How should you treat the referee's decisions?",
+      "acceptedAnswers": [
+        "Respect them, even if you disagree"
+      ],
+      "explanation": "Respect always.",
+      "id": "sports-gfair-play-rules-1",
+      "difficulty": 1,
+      "tags": [
+        "fair-play-rules"
+      ],
+      "imageId": "sportsmanship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do after a match, win or lose?",
+      "acceptedAnswers": [
+        "Shake hands / congratulate the other team"
+      ],
+      "explanation": "Shake hands.",
+      "id": "sports-gfair-play-rules-2",
+      "difficulty": 1,
+      "tags": [
+        "fair-play-rules"
+      ],
+      "imageId": "sportsmanship"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: respect the referee - Even if you disagree.",
+      "answer": true,
+      "explanation": "Even if you disagree.",
+      "id": "sports-gfair-play-rules-3",
+      "difficulty": 1,
+      "tags": [
+        "fair-play-rules"
+      ],
+      "imageId": "sportsmanship"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Fair play (_____): follow the rules, respect the referee's decision, don't cheat or dive, congratulate the winners, and help an injured opponent.",
+      "acceptedAnswers": [
+        "sportsmanship"
+      ],
+      "explanation": "sportsmanship: Fair and respectful behaviour in sport.",
+      "id": "sports-gfair-play-rules-4",
+      "difficulty": 1,
+      "tags": [
+        "fair-play-rules"
+      ],
+      "imageId": "sportsmanship"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rules of fair play is true?",
+      "options": [
+        "Respect the referee",
+        "No cheating",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Even if you disagree.",
+      "id": "sports-gfair-play-rules-5",
+      "difficulty": 1,
+      "tags": [
+        "fair-play-rules"
+      ],
+      "imageId": "sportsmanship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do good teams do besides playing well?",
+      "acceptedAnswers": [
+        "Communicate and trust each other"
+      ],
+      "explanation": "Communicate + trust.",
+      "id": "sports-gteamwork-sports-1",
+      "difficulty": 1,
+      "tags": [
+        "teamwork-sports"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Can one star win a team sport alone?",
+      "acceptedAnswers": [
+        "No - teamwork matters most"
+      ],
+      "explanation": "No.",
+      "id": "sports-gteamwork-sports-2",
+      "difficulty": 1,
+      "tags": [
+        "teamwork-sports"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: communicate - Call for the ball!",
+      "answer": true,
+      "explanation": "Call for the ball!",
+      "id": "sports-gteamwork-sports-3",
+      "difficulty": 1,
+      "tags": [
+        "teamwork-sports"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Good teams practise together, encourage each other and adapt _____.",
+      "acceptedAnswers": [
+        "tactics"
+      ],
+      "explanation": "tactics: The team's plan.",
+      "id": "sports-gteamwork-sports-4",
+      "difficulty": 1,
+      "tags": [
+        "teamwork-sports"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about why teams matter is true?",
+      "options": [
+        "Communicate",
+        "Cover each other",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Call for the ball!",
+      "id": "sports-gteamwork-sports-5",
+      "difficulty": 1,
+      "tags": [
+        "teamwork-sports"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why warm up before sport?",
+      "acceptedAnswers": [
+        "To prepare the body and prevent injury"
+      ],
+      "explanation": "Prevents injury.",
+      "id": "sports-gfitness-training-1",
+      "difficulty": 1,
+      "tags": [
+        "fitness-training"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens during rest days?",
+      "acceptedAnswers": [
+        "Muscles repair and grow stronger"
+      ],
+      "explanation": "Recovery.",
+      "id": "sports-gfitness-training-2",
+      "difficulty": 1,
+      "tags": [
+        "fitness-training"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: warm up / cool down - Before and after.",
+      "answer": true,
+      "explanation": "Before and after.",
+      "id": "sports-gfitness-training-3",
+      "difficulty": 1,
+      "tags": [
+        "fitness-training"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Training: _____ (raise heart rate gently), the main session (skills + fitness), cool-down (stretch slowly).",
+      "acceptedAnswers": [
+        "warm up",
+        "warm-up"
+      ],
+      "explanation": "warm-up: Gentle exercise preparing the body.",
+      "id": "sports-gfitness-training-4",
+      "difficulty": 1,
+      "tags": [
+        "fitness-training"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about training for fitness is true?",
+      "options": [
+        "Warm up / cool down",
+        "Rest days",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Before and after.",
+      "id": "sports-gfitness-training-5",
+      "difficulty": 1,
+      "tags": [
+        "fitness-training"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do the five Olympic rings represent?",
+      "acceptedAnswers": [
+        "The five continents united by sport"
+      ],
+      "explanation": "Five continents.",
+      "id": "sports-golympic-games-1",
+      "difficulty": 1,
+      "tags": [
+        "olympic-games"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How often are the summer Olympics?",
+      "acceptedAnswers": [
+        "Every four years"
+      ],
+      "explanation": "Every 4 years.",
+      "id": "sports-golympic-games-2",
+      "difficulty": 1,
+      "tags": [
+        "olympic-games"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: olympic rings - Five rings = five continents.",
+      "answer": true,
+      "explanation": "Five rings = five continents.",
+      "id": "sports-golympic-games-3",
+      "difficulty": 1,
+      "tags": [
+        "olympic-games"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Athletes carry their national flag, the _____ symbolise the five continents, and the flame travels from Greece.",
+      "acceptedAnswers": [
+        "olympic rings",
+        "olympic-rings"
+      ],
+      "explanation": "Olympic rings: Five interlaced rings.",
+      "id": "sports-golympic-games-4",
+      "difficulty": 1,
+      "tags": [
+        "olympic-games"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the olympic games is true?",
+      "options": [
+        "Olympic rings",
+        "Every 4 years",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Five rings = five continents.",
+      "id": "sports-golympic-games-5",
+      "difficulty": 1,
+      "tags": [
+        "olympic-games"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do board games teach?",
+      "acceptedAnswers": [
+        "Strategy, patience, taking turns, handling wins/losses"
+      ],
+      "explanation": "Many skills.",
+      "id": "sports-gboard-games-fun-1",
+      "difficulty": 1,
+      "tags": [
+        "board-games-fun"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name a board game about solving a mystery?",
+      "acceptedAnswers": [
+        "Cluedo (Clue)"
+      ],
+      "explanation": "Cluedo/Clue.",
+      "id": "sports-gboard-games-fun-2",
+      "difficulty": 1,
+      "tags": [
+        "board-games-fun"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: take turns - Fair play.",
+      "answer": true,
+      "explanation": "Fair play.",
+      "id": "sports-gboard-games-fun-3",
+      "difficulty": 1,
+      "tags": [
+        "board-games-fun"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s: chess (strategy), Monopoly (money and property), Snakes and Ladders (luck), Cluedo/Clue (deduction), Scrabble (words).",
+      "acceptedAnswers": [
+        "board game",
+        "board-game"
+      ],
+      "explanation": "board game: A game played on a board.",
+      "id": "sports-gboard-games-fun-4",
+      "difficulty": 1,
+      "tags": [
+        "board-games-fun"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fun board games is true?",
+      "options": [
+        "Take turns",
+        "Learn skills",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fair play.",
+      "id": "sports-gboard-games-fun-5",
+      "difficulty": 1,
+      "tags": [
+        "board-games-fun"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many cards in a standard deck?",
+      "acceptedAnswers": [
+        "52"
+      ],
+      "explanation": "52 cards.",
+      "id": "sports-gcard-games-1",
+      "difficulty": 1,
+      "tags": [
+        "card-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the four suits?",
+      "acceptedAnswers": [
+        "Hearts, diamonds, clubs, spades"
+      ],
+      "explanation": "Those four.",
+      "id": "sports-gcard-games-2",
+      "difficulty": 1,
+      "tags": [
+        "card-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 52 cards, 4 suits - Hearts, diamonds, clubs, spades.",
+      "answer": true,
+      "explanation": "Hearts, diamonds, clubs, spades.",
+      "id": "sports-gcard-games-3",
+      "difficulty": 1,
+      "tags": [
+        "card-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A standard deck: 52 cards, 4 _____s (♥ ♦ ♣ ♠), 13 ranks (A, 2-10, J, Q, K).",
+      "acceptedAnswers": [
+        "suit"
+      ],
+      "explanation": "suit: One of the four card groups.",
+      "id": "sports-gcard-games-4",
+      "difficulty": 1,
+      "tags": [
+        "card-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about card games is true?",
+      "options": [
+        "52 cards, 4 suits",
+        "Shuffle well",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hearts, diamonds, clubs, spades.",
+      "id": "sports-gcard-games-5",
+      "difficulty": 1,
+      "tags": [
+        "card-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name two classic outdoor games?",
+      "acceptedAnswers": [
+        "Tag, hide-and-seek, hopscotch..."
+      ],
+      "explanation": "Any two.",
+      "id": "sports-goutdoor-games-1",
+      "difficulty": 1,
+      "tags": [
+        "outdoor-games"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do outdoor games need?",
+      "acceptedAnswers": [
+        "Space to play - little equipment"
+      ],
+      "explanation": "A playground.",
+      "id": "sports-goutdoor-games-2",
+      "difficulty": 1,
+      "tags": [
+        "outdoor-games"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: little equipment - Just space to play.",
+      "answer": true,
+      "explanation": "Just space to play.",
+      "id": "sports-goutdoor-games-3",
+      "difficulty": 1,
+      "tags": [
+        "outdoor-games"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Classic outdoor games: tag (chasing), hide-and-seek, _____ (chalk squares), British bulldog, capture the flag, kite flying.",
+      "acceptedAnswers": [
+        "hopscotch"
+      ],
+      "explanation": "hopscotch: A jumping game on chalk squares.",
+      "id": "sports-goutdoor-games-4",
+      "difficulty": 1,
+      "tags": [
+        "outdoor-games"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about classic outdoor games is true?",
+      "options": [
+        "Little equipment",
+        "Fitness + fun",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Just space to play.",
+      "id": "sports-goutdoor-games-5",
+      "difficulty": 1,
+      "tags": [
+        "outdoor-games"
+      ],
+      "imageId": "swimming"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What rating shows a game's age suitability?",
+      "acceptedAnswers": [
+        "PEGI rating"
+      ],
+      "explanation": "PEGI.",
+      "id": "sports-gvideo-games-1",
+      "difficulty": 1,
+      "tags": [
+        "video-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you balance video games with?",
+      "acceptedAnswers": [
+        "Sport, friends, sleep, outdoor play"
+      ],
+      "explanation": "Real-life activities.",
+      "id": "sports-gvideo-games-2",
+      "difficulty": 1,
+      "tags": [
+        "video-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: pEGI ratings - Age guidance.",
+      "answer": true,
+      "explanation": "Age guidance.",
+      "id": "sports-gvideo-games-3",
+      "difficulty": 1,
+      "tags": [
+        "video-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Play age-rated games (_____ ratings), take screen breaks (20-20-20 rule), keep passwords private, never share personal info with online players, and balance gaming with sport, friends and sleep.",
+      "acceptedAnswers": [
+        "pegi"
+      ],
+      "explanation": "PEGI: Pan-European Game Information - age ratings.",
+      "id": "sports-gvideo-games-4",
+      "difficulty": 1,
+      "tags": [
+        "video-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about video games is true?",
+      "options": [
+        "PEGI ratings",
+        "Balance",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Age guidance.",
+      "id": "sports-gvideo-games-5",
+      "difficulty": 1,
+      "tags": [
+        "video-games"
+      ],
+      "imageId": "board-game"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which foods give energy for sport?",
+      "acceptedAnswers": [
+        "Carbohydrates - rice, pasta, bread, fruit"
+      ],
+      "explanation": "Carbs.",
+      "id": "sports-gsports-nutrition-1",
+      "difficulty": 1,
+      "tags": [
+        "sports-nutrition"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which foods help muscles recover?",
+      "acceptedAnswers": [
+        "Protein - fish, chicken, eggs, beans"
+      ],
+      "explanation": "Protein.",
+      "id": "sports-gsports-nutrition-2",
+      "difficulty": 1,
+      "tags": [
+        "sports-nutrition"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: carbs = fuel - Energy foods.",
+      "answer": true,
+      "explanation": "Energy foods.",
+      "id": "sports-gsports-nutrition-3",
+      "difficulty": 1,
+      "tags": [
+        "sports-nutrition"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sports nutrition: _____ (pasta, rice, fruit) fuel activity; protein (fish, chicken, eggs, beans) repairs muscles after; healthy fats and vitamins from fruit/veg support health; water prevents dehydration - drink before, during and after.",
+      "acceptedAnswers": [
+        "carbohydrates"
+      ],
+      "explanation": "carbohydrates: Energy-giving foods.",
+      "id": "sports-gsports-nutrition-4",
+      "difficulty": 1,
+      "tags": [
+        "sports-nutrition"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eating for sport is true?",
+      "options": [
+        "Carbs = fuel",
+        "Protein = repair",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Energy foods.",
+      "id": "sports-gsports-nutrition-5",
+      "difficulty": 1,
+      "tags": [
+        "sports-nutrition"
+      ],
+      "imageId": "football"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do when you lose a game?",
+      "acceptedAnswers": [
+        "Congratulate the winners and look for lessons"
+      ],
+      "explanation": "Be gracious, learn.",
+      "id": "sports-gsportsmanship-losing-1",
+      "difficulty": 1,
+      "tags": [
+        "sportsmanship-losing"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What matters more than the medal?",
+      "acceptedAnswers": [
+        "Effort, respect and learning"
+      ],
+      "explanation": "Effort and respect.",
+      "id": "sports-gsportsmanship-losing-2",
+      "difficulty": 1,
+      "tags": [
+        "sportsmanship-losing"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: congratulate winners - Even when you lose.",
+      "answer": true,
+      "explanation": "Even when you lose.",
+      "id": "sports-gsportsmanship-losing-3",
+      "difficulty": 1,
+      "tags": [
+        "sportsmanship-losing"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Winning and losing well is known for: Dignity in winning or losing. The missing word is _____.",
+      "acceptedAnswers": [
+        "grace"
+      ],
+      "explanation": "grace: Dignity in winning or losing.",
+      "id": "sports-gsportsmanship-losing-4",
+      "difficulty": 1,
+      "tags": [
+        "sportsmanship-losing"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about winning and losing well is true?",
+      "options": [
+        "Congratulate winners",
+        "Learn from losses",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Even when you lose.",
+      "id": "sports-gsportsmanship-losing-5",
+      "difficulty": 1,
+      "tags": [
+        "sportsmanship-losing"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which Games celebrate athletes with disabilities?",
+      "acceptedAnswers": [
+        "The Paralympics"
+      ],
+      "explanation": "The Paralympics.",
+      "id": "sports-gnew-sports-1",
+      "difficulty": 1,
+      "tags": [
+        "new-sports"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When did skateboarding debut at the Olympics?",
+      "acceptedAnswers": [
+        "Tokyo 2020"
+      ],
+      "explanation": "2020.",
+      "id": "sports-gnew-sports-2",
+      "difficulty": 1,
+      "tags": [
+        "new-sports"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: skateboarding 2020 - New Olympic sport.",
+      "answer": true,
+      "explanation": "New Olympic sport.",
+      "id": "sports-gnew-sports-3",
+      "difficulty": 1,
+      "tags": [
+        "new-sports"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "New and Paralympic sports is known for: The Games for athletes with disabilities. The missing word is _____.",
+      "acceptedAnswers": [
+        "paralympics"
+      ],
+      "explanation": "Paralympics: The Games for athletes with disabilities.",
+      "id": "sports-gnew-sports-4",
+      "difficulty": 1,
+      "tags": [
+        "new-sports"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about new and paralympic sports is true?",
+      "options": [
+        "Skateboarding 2020",
+        "Paralympics",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "New Olympic sport.",
+      "id": "sports-gnew-sports-5",
+      "difficulty": 1,
+      "tags": [
+        "new-sports"
+      ],
+      "imageId": "medal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is a warm-up important?",
+      "acceptedAnswers": [
+        "It prepares the muscles and joints and reduces injury risk"
+      ],
+      "explanation": "Cold muscles are stiff and easily hurt.",
+      "id": "sports-gwarming-up-and-cooling-1",
+      "difficulty": 1,
+      "tags": [
+        "warming-up-and-cooling"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: warm up first - Cold muscles are more easily injured.",
+      "answer": true,
+      "explanation": "Cold muscles are more easily injured.",
+      "id": "sports-gwarming-up-and-cooling-2",
+      "difficulty": 1,
+      "tags": [
+        "warming-up-and-cooling"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ gently raises your temperature, gets the blood moving and tells your joints and muscles what they are about to do.",
+      "acceptedAnswers": [
+        "warm up",
+        "warm-up"
+      ],
+      "explanation": "warm-up: Gentle activity before exercise.",
+      "id": "sports-gwarming-up-and-cooling-3",
+      "difficulty": 1,
+      "tags": [
+        "warming-up-and-cooling"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about warming up and cooling down is true?",
+      "options": [
+        "Warm up first",
+        "Cool down after",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cold muscles are more easily injured.",
+      "id": "sports-gwarming-up-and-cooling-4",
+      "difficulty": 1,
+      "tags": [
+        "warming-up-and-cooling"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about warming up and cooling down is correct?",
+      "options": [
+        "Cool down after",
+        "Warm up first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It helps the blood return to your heart slowly.",
+      "id": "sports-gwarming-up-and-cooling-5",
+      "difficulty": 1,
+      "tags": [
+        "warming-up-and-cooling"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you drink during most sport?",
+      "acceptedAnswers": [
+        "Water"
+      ],
+      "explanation": "Water is best for activity under an hour.",
+      "id": "sports-gdrinking-while-you-play-1",
+      "difficulty": 1,
+      "tags": [
+        "drinking-while-you-play"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sweat takes water and salt - Both have to be replaced.",
+      "answer": true,
+      "explanation": "Both have to be replaced.",
+      "id": "sports-gdrinking-while-you-play-2",
+      "difficulty": 1,
+      "tags": [
+        "drinking-while-you-play"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In hot weather or during a long match, the body can lose more water than you realise, and _____ makes you tired, dizzy and less able to think.",
+      "acceptedAnswers": [
+        "dehydration"
+      ],
+      "explanation": "dehydration: Not having enough water in the body.",
+      "id": "sports-gdrinking-while-you-play-3",
+      "difficulty": 1,
+      "tags": [
+        "drinking-while-you-play"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about drinking while you play is true?",
+      "options": [
+        "Sweat takes water and salt",
+        "Drink before thirsty",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both have to be replaced.",
+      "id": "sports-gdrinking-while-you-play-4",
+      "difficulty": 1,
+      "tags": [
+        "drinking-while-you-play"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about drinking while you play is correct?",
+      "options": [
+        "Drink before thirsty",
+        "Sweat takes water and salt",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Waiting until you are thirsty is already late.",
+      "id": "sports-gdrinking-while-you-play-5",
+      "difficulty": 1,
+      "tags": [
+        "drinking-while-you-play"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why should you never bounce when stretching?",
+      "acceptedAnswers": [
+        "It can cause injury"
+      ],
+      "explanation": "Slow steady holds are safer.",
+      "id": "sports-gstretching-for-sport-1",
+      "difficulty": 1,
+      "tags": [
+        "stretching-for-sport"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hold gently - Ten to thirty seconds without bouncing.",
+      "answer": true,
+      "explanation": "Ten to thirty seconds without bouncing.",
+      "id": "sports-gstretching-for-sport-2",
+      "difficulty": 1,
+      "tags": [
+        "stretching-for-sport"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Stretching a muscle makes it longer and more _____, which helps a child run, jump and bend without pulling something.",
+      "acceptedAnswers": [
+        "flexible"
+      ],
+      "explanation": "flexible: Able to stretch and bend easily.",
+      "id": "sports-gstretching-for-sport-3",
+      "difficulty": 1,
+      "tags": [
+        "stretching-for-sport"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about stretching for sport is true?",
+      "options": [
+        "Hold gently",
+        "After sport is best",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ten to thirty seconds without bouncing.",
+      "id": "sports-gstretching-for-sport-4",
+      "difficulty": 1,
+      "tags": [
+        "stretching-for-sport"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about stretching for sport is correct?",
+      "options": [
+        "After sport is best",
+        "Hold gently",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Warm muscles stretch more safely.",
+      "id": "sports-gstretching-for-sport-5",
+      "difficulty": 1,
+      "tags": [
+        "stretching-for-sport"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the job of a goalkeeper?",
+      "acceptedAnswers": [
+        "To stop the ball going into the goal"
+      ],
+      "explanation": "The goalkeeper protects the goal for the team.",
+      "id": "sports-gpositions-in-a-team-1",
+      "difficulty": 1,
+      "tags": [
+        "positions-in-a-team"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: every role matters - A team works because the jobs fit together.",
+      "answer": true,
+      "explanation": "A team works because the jobs fit together.",
+      "id": "sports-gpositions-in-a-team-2",
+      "difficulty": 1,
+      "tags": [
+        "positions-in-a-team"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In football a _____ stops shots, defenders protect the goal, midfielders link play and attackers go for goal.",
+      "acceptedAnswers": [
+        "goalkeeper"
+      ],
+      "explanation": "goalkeeper: The player who protects the goal.",
+      "id": "sports-gpositions-in-a-team-3",
+      "difficulty": 1,
+      "tags": [
+        "positions-in-a-team"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about positions in a team is true?",
+      "options": [
+        "Every role matters",
+        "Rules about places",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A team works because the jobs fit together.",
+      "id": "sports-gpositions-in-a-team-4",
+      "difficulty": 1,
+      "tags": [
+        "positions-in-a-team"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about positions in a team is correct?",
+      "options": [
+        "Rules about places",
+        "Every role matters",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Some sports limit where a player can stand.",
+      "id": "sports-gpositions-in-a-team-5",
+      "difficulty": 1,
+      "tags": [
+        "positions-in-a-team"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is the offside rule there?",
+      "acceptedAnswers": [
+        "To give defenders a chance to get back"
+      ],
+      "explanation": "Without it, attackers would camp in front of the goal.",
+      "id": "sports-gset-pieces-and-offside-1",
+      "difficulty": 1,
+      "tags": [
+        "set-pieces-and-offside"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: corners and free kicks - Good teams plan these in detail.",
+      "answer": true,
+      "explanation": "Good teams plan these in detail.",
+      "id": "sports-gset-pieces-and-offside-2",
+      "difficulty": 1,
+      "tags": [
+        "set-pieces-and-offside"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a restart after the ball goes out or a foul is given.",
+      "acceptedAnswers": [
+        "set piece",
+        "set-piece"
+      ],
+      "explanation": "set piece: A restart of play such as a corner or free kick.",
+      "id": "sports-gset-pieces-and-offside-3",
+      "difficulty": 1,
+      "tags": [
+        "set-pieces-and-offside"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about set pieces and offside is true?",
+      "options": [
+        "Corners and free kicks",
+        "Why offside exists",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Good teams plan these in detail.",
+      "id": "sports-gset-pieces-and-offside-4",
+      "difficulty": 1,
+      "tags": [
+        "set-pieces-and-offside"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about set pieces and offside is correct?",
+      "options": [
+        "Why offside exists",
+        "Corners and free kicks",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It gives defenders time to get back into position.",
+      "id": "sports-gset-pieces-and-offside-5",
+      "difficulty": 1,
+      "tags": [
+        "set-pieces-and-offside"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why should you wear a helmet every time you play?",
+      "acceptedAnswers": [
+        "Protection only helps if you always wear it"
+      ],
+      "explanation": "Most head injuries happen in training too.",
+      "id": "sports-gchoosing-sports-gear-1",
+      "difficulty": 1,
+      "tags": [
+        "choosing-sports-gear"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fit matters most - Ill-fitting shoes cause injuries.",
+      "answer": true,
+      "explanation": "Ill-fitting shoes cause injuries.",
+      "id": "sports-gchoosing-sports-gear-2",
+      "difficulty": 1,
+      "tags": [
+        "choosing-sports-gear"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Cheap _____ that does not fit or does not fit the sport is not a saving at all.",
+      "acceptedAnswers": [
+        "gear"
+      ],
+      "explanation": "gear: The equipment used for a sport.",
+      "id": "sports-gchoosing-sports-gear-3",
+      "difficulty": 1,
+      "tags": [
+        "choosing-sports-gear"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about choosing sports gear is true?",
+      "options": [
+        "Fit matters most",
+        "Helmet every time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ill-fitting shoes cause injuries.",
+      "id": "sports-gchoosing-sports-gear-4",
+      "difficulty": 1,
+      "tags": [
+        "choosing-sports-gear"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about choosing sports gear is correct?",
+      "options": [
+        "Helmet every time",
+        "Fit matters most",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Protection only works if you always wear it.",
+      "id": "sports-gchoosing-sports-gear-5",
+      "difficulty": 1,
+      "tags": [
+        "choosing-sports-gear"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the difference between a sprain and a strain?",
+      "acceptedAnswers": [
+        "A sprain is in a joint and a strain is in a muscle"
+      ],
+      "explanation": "Both are caused by overstretching.",
+      "id": "sports-gcommon-sports-injuries-1",
+      "difficulty": 1,
+      "tags": [
+        "common-sports-injuries"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sprain or strain - A sprain is a joint, a strain is a muscle.",
+      "answer": true,
+      "explanation": "A sprain is a joint, a strain is a muscle.",
+      "id": "sports-gcommon-sports-injuries-2",
+      "difficulty": 1,
+      "tags": [
+        "common-sports-injuries"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a twisted joint where the ligaments are stretched or torn, and a strain is a stretched muscle or tendon.",
+      "acceptedAnswers": [
+        "sprain"
+      ],
+      "explanation": "sprain: A stretched or torn ligament in a joint.",
+      "id": "sports-gcommon-sports-injuries-3",
+      "difficulty": 1,
+      "tags": [
+        "common-sports-injuries"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about common sports injuries is true?",
+      "options": [
+        "Sprain or strain",
+        "Rest, ice, compression, elevation",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A sprain is a joint, a strain is a muscle.",
+      "id": "sports-gcommon-sports-injuries-4",
+      "difficulty": 1,
+      "tags": [
+        "common-sports-injuries"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about common sports injuries is correct?",
+      "options": [
+        "Rest, ice, compression, elevation",
+        "Sprain or strain",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first four steps of caring for an injury.",
+      "id": "sports-gcommon-sports-injuries-5",
+      "difficulty": 1,
+      "tags": [
+        "common-sports-injuries"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How can you show good sportsmanship after a game?",
+      "acceptedAnswers": [
+        "Being fair, polite and honest, win or lose"
+      ],
+      "explanation": "It includes respecting the rules, the referee and the other team.",
+      "id": "sports-gbeing-a-good-winner-1",
+      "difficulty": 1,
+      "tags": [
+        "being-a-good-winner"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: respect the rules - Playing honestly matters more than winning.",
+      "answer": true,
+      "explanation": "Playing honestly matters more than winning.",
+      "id": "sports-gbeing-a-good-winner-2",
+      "difficulty": 1,
+      "tags": [
+        "being-a-good-winner"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ also means playing honestly within the rules, and at the end of a match the idea is that everyone has had a good time and improved.",
+      "acceptedAnswers": [
+        "sportsmanship"
+      ],
+      "explanation": "sportsmanship: Being fair, polite and honest in sport.",
+      "id": "sports-gbeing-a-good-winner-3",
+      "difficulty": 1,
+      "tags": [
+        "being-a-good-winner"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about being a good winner is true?",
+      "options": [
+        "Respect the rules",
+        "Kindness both ways",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Playing honestly matters more than winning.",
+      "id": "sports-gbeing-a-good-winner-4",
+      "difficulty": 1,
+      "tags": [
+        "being-a-good-winner"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about being a good winner is correct?",
+      "options": [
+        "Kindness both ways",
+        "Respect the rules",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "How you win and lose shows your character.",
+      "id": "sports-gbeing-a-good-winner-5",
+      "difficulty": 1,
+      "tags": [
+        "being-a-good-winner"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where should you practise skating?",
+      "acceptedAnswers": [
+        "In a flat area away from traffic"
+      ],
+      "explanation": "Cars and slopes are the biggest dangers.",
+      "id": "sports-gskating-and-scooting-1",
+      "difficulty": 1,
+      "tags": [
+        "skating-and-scooting"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: helmet every time - Falls are common while learning.",
+      "answer": true,
+      "explanation": "Falls are common while learning.",
+      "id": "sports-gskating-and-scooting-2",
+      "difficulty": 1,
+      "tags": [
+        "skating-and-scooting"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Skating and scooting are popular because they are fun and good exercise, but they need good _____ and safe habits.",
+      "acceptedAnswers": [
+        "balance"
+      ],
+      "explanation": "balance: Keeping steady while moving.",
+      "id": "sports-gskating-and-scooting-3",
+      "difficulty": 1,
+      "tags": [
+        "skating-and-scooting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about skating and scooting is true?",
+      "options": [
+        "Helmet every time",
+        "Safe practice space",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Falls are common while learning.",
+      "id": "sports-gskating-and-scooting-4",
+      "difficulty": 1,
+      "tags": [
+        "skating-and-scooting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about skating and scooting is correct?",
+      "options": [
+        "Safe practice space",
+        "Helmet every time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stay away from traffic and steep slopes.",
+      "id": "sports-gskating-and-scooting-5",
+      "difficulty": 1,
+      "tags": [
+        "skating-and-scooting"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do gymnasts learn moves on the floor first?",
+      "acceptedAnswers": [
+        "To master the skill safely"
+      ],
+      "explanation": "It is safer before using the apparatus.",
+      "id": "sports-ggymnastics-1",
+      "difficulty": 1,
+      "tags": [
+        "gymnastics"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: very old sport - Ancient Greeks practised gymnastics.",
+      "answer": true,
+      "explanation": "Ancient Greeks practised gymnastics.",
+      "id": "sports-ggymnastics-2",
+      "difficulty": 1,
+      "tags": [
+        "gymnastics"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Every move is learned step by step on the floor before it is attempted on _____, and the training builds amazing core strength and balance.",
+      "acceptedAnswers": [
+        "apparatus"
+      ],
+      "explanation": "apparatus: The equipment used in a sport.",
+      "id": "sports-ggymnastics-3",
+      "difficulty": 1,
+      "tags": [
+        "gymnastics"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gymnastics is true?",
+      "options": [
+        "Very old sport",
+        "Learn on the floor first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ancient Greeks practised gymnastics.",
+      "id": "sports-ggymnastics-4",
+      "difficulty": 1,
+      "tags": [
+        "gymnastics"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about gymnastics is correct?",
+      "options": [
+        "Learn on the floor first",
+        "Very old sport",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "New skills are practised before being attempted on apparatus.",
+      "id": "sports-ggymnastics-5",
+      "difficulty": 1,
+      "tags": [
+        "gymnastics"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes the arrow fly forward?",
+      "acceptedAnswers": [
+        "The bent bow springs back when the string is released"
+      ],
+      "explanation": "The stored energy pushes the arrow along.",
+      "id": "sports-garchery-1",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: springy bow - The bent bow stores energy and throws the arrow.",
+      "answer": true,
+      "explanation": "The bent bow stores energy and throws the arrow.",
+      "id": "sports-garchery-2",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An archer draws the string back and releases it, and the _____ bends and then springs straight, throwing the arrow forward.",
+      "acceptedAnswers": [
+        "bow"
+      ],
+      "explanation": "bow: The bent stick used to shoot an arrow.",
+      "id": "sports-garchery-3",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about archery is true?",
+      "options": [
+        "Springy bow",
+        "Grouping counts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The bent bow stores energy and throws the arrow.",
+      "id": "sports-garchery-4",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about archery is correct?",
+      "options": [
+        "Grouping counts",
+        "Springy bow",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arrows close together score better.",
+      "id": "sports-garchery-5",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many touches does a team have to return the ball?",
+      "acceptedAnswers": [
+        "Three"
+      ],
+      "explanation": "Usually a pass, a set and a spike.",
+      "id": "sports-gvolleyball-1",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: three touches - Usually pass, set and spike.",
+      "answer": true,
+      "explanation": "Usually pass, set and spike.",
+      "id": "sports-gvolleyball-2",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Three touches are allowed before the ball is returned, which usually means a pass, a set and a _____, and the rally continues until one side makes a mistake or the ball touches the floor.",
+      "acceptedAnswers": [
+        "spike"
+      ],
+      "explanation": "spike: Hitting the ball hard over the net.",
+      "id": "sports-gvolleyball-3",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about volleyball is true?",
+      "options": [
+        "Three touches",
+        "No hands on the ball for a serve",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Usually pass, set and spike.",
+      "id": "sports-gvolleyball-4",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about volleyball is correct?",
+      "options": [
+        "No hands on the ball for a serve",
+        "Three touches",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The serve must be thrown and hit.",
+      "id": "sports-gvolleyball-5",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ]
     }
   ],
   "assets": [
     {
       "id": "football",
-      "full": "images/football.webp",
-      "thumb": "images/football.thumb.webp"
+      "full": "images/standardized/football.webp",
+      "thumb": "images/standardized/football.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "sportsmanship",
-      "full": "images/sportsmanship.webp",
-      "thumb": "images/sportsmanship.thumb.webp"
+      "full": "images/standardized/sportsmanship.webp",
+      "thumb": "images/standardized/sportsmanship.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "swimming",
-      "full": "images/swimming.webp",
-      "thumb": "images/swimming.thumb.webp"
+      "full": "images/standardized/swimming.webp",
+      "thumb": "images/standardized/swimming.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "bicycle",
-      "full": "images/bicycle.webp",
-      "thumb": "images/bicycle.thumb.webp"
+      "full": "images/standardized/bicycle.webp",
+      "thumb": "images/standardized/bicycle.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "board-game",
-      "full": "images/board-game.webp",
-      "thumb": "images/board-game.thumb.webp"
+      "full": "images/standardized/board-game.webp",
+      "thumb": "images/standardized/board-game.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "medal",
-      "full": "images/medal.webp",
-      "thumb": "images/medal.thumb.webp"
+      "full": "images/standardized/medal.webp",
+      "thumb": "images/standardized/medal.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "warming-up-and-cooling-steps",
+      "full": "images/sports-and-games/warming-up-and-cooling-steps.svg",
+      "thumb": "images/sports-and-games/warming-up-and-cooling-steps.svg",
+      "alt": "Before and after sport"
+    },
+    {
+      "id": "drinking-while-you-play-steps",
+      "full": "images/sports-and-games/drinking-while-you-play-steps.svg",
+      "thumb": "images/sports-and-games/drinking-while-you-play-steps.svg",
+      "alt": "Drinking during sport"
+    },
+    {
+      "id": "stretching-for-sport-steps",
+      "full": "images/sports-and-games/stretching-for-sport-steps.svg",
+      "thumb": "images/sports-and-games/stretching-for-sport-steps.svg",
+      "alt": "Stretching well"
+    },
+    {
+      "id": "positions-in-a-team-parts",
+      "full": "images/sports-and-games/positions-in-a-team-parts.svg",
+      "thumb": "images/sports-and-games/positions-in-a-team-parts.svg",
+      "alt": "Football positions"
+    },
+    {
+      "id": "set-pieces-and-offside-steps",
+      "full": "images/sports-and-games/set-pieces-and-offside-steps.svg",
+      "thumb": "images/sports-and-games/set-pieces-and-offside-steps.svg",
+      "alt": "A set piece"
+    },
+    {
+      "id": "choosing-sports-gear-steps",
+      "full": "images/sports-and-games/choosing-sports-gear-steps.svg",
+      "thumb": "images/sports-and-games/choosing-sports-gear-steps.svg",
+      "alt": "Picking the right kit"
+    },
+    {
+      "id": "common-sports-injuries-steps",
+      "full": "images/sports-and-games/common-sports-injuries-steps.svg",
+      "thumb": "images/sports-and-games/common-sports-injuries-steps.svg",
+      "alt": "Caring for an injury"
+    },
+    {
+      "id": "being-a-good-winner-steps",
+      "full": "images/sports-and-games/being-a-good-winner-steps.svg",
+      "thumb": "images/sports-and-games/being-a-good-winner-steps.svg",
+      "alt": "After the match"
+    },
+    {
+      "id": "skating-and-scooting-steps",
+      "full": "images/sports-and-games/skating-and-scooting-steps.svg",
+      "thumb": "images/sports-and-games/skating-and-scooting-steps.svg",
+      "alt": "Safe skating"
+    },
+    {
+      "id": "gymnastics-steps",
+      "full": "images/sports-and-games/gymnastics-steps.svg",
+      "thumb": "images/sports-and-games/gymnastics-steps.svg",
+      "alt": "Learning a gymnastics skill"
+    },
+    {
+      "id": "archery-steps",
+      "full": "images/sports-and-games/archery-steps.svg",
+      "thumb": "images/sports-and-games/archery-steps.svg",
+      "alt": "Shooting an arrow"
+    },
+    {
+      "id": "volleyball-steps",
+      "full": "images/sports-and-games/volleyball-steps.svg",
+      "thumb": "images/sports-and-games/volleyball-steps.svg",
+      "alt": "A volleyball rally"
     }
   ],
   "attributions": {
@@ -342,6 +6308,114 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1912_Stockholm_Olympoic_games_England_polo_team,_gold_medal_winners.jpg",
       "attributionRequired": true
+    },
+    "warming-up-and-cooling-steps": {
+      "title": "Before and after sport (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "drinking-while-you-play-steps": {
+      "title": "Drinking during sport (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "stretching-for-sport-steps": {
+      "title": "Stretching well (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "positions-in-a-team-parts": {
+      "title": "Football positions (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "set-pieces-and-offside-steps": {
+      "title": "A set piece (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "choosing-sports-gear-steps": {
+      "title": "Picking the right kit (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "common-sports-injuries-steps": {
+      "title": "Caring for an injury (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "being-a-good-winner-steps": {
+      "title": "After the match (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "skating-and-scooting-steps": {
+      "title": "Safe skating (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "gymnastics-steps": {
+      "title": "Learning a gymnastics skill (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "archery-steps": {
+      "title": "Shooting an arrow (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "volleyball-steps": {
+      "title": "A volleyball rally (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

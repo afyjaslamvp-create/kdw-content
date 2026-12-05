@@ -30,18 +30,37 @@ tools/
 ## Everyday commands
 
 ```bash
-python tools/validate_content.py          # check the content
+python tools/validate_content.py          # check the content (publish gate)
 python tools/build_content.py             # build dist/ and manifest.json
+python tools/generate_library.py          # (re)generate topics for all packs
+python tools/generate_library.py <pack>   # ...or one pack
 python tools/fetch_images.py --all        # fetch the pictures
 python -m http.server 8080                # look at dist/ locally
 ```
 
 `fetch_images.py` needs Pillow: `pip install Pillow`.
 
+## Generated topics (`tools/gen/`)
+
+Each pack can have one or more `tools/gen/topics_<pack-id>_*.py` files with
+compact topic records (`T(...)` from `gen_common.py`). `generate_library.py`
+turns every record into a full entry (Grade 1 + Grade 2, sections, keywords,
+readMinutes) plus five questions (short-answer, true/false, fill-blank,
+matching/ordering, multiple-choice), and labelled SVG diagrams declared in a
+file's `DIAGRAMS` dict.
+
+The generator is idempotent and safe to re-run: entries it created earlier are
+recognised by their question ids (`<short>-g<slug>-N`) and upserted; legacy
+(hand-authored) entries are never modified — a colliding generated topic is
+renamed to `<slug>-2` instead. `validate_content.py` additionally rejects
+duplicate question prompts library-wide, duplicate titles per pack, identical
+Grade 1/Grade 2 texts, and questions without explanations.
+
 ## The seed content
 
-25 subject packs with 150 topics and 250 questions, written for a seven year
-old: General Knowledge, Animal Kingdom, Birds and Insects, Marine Life, Space
+25 subject packs (150 hand-authored seed topics plus generated topics from
+`tools/gen/`, currently 988 topics and 4,521 questions in total), written for
+a seven year old: General Knowledge, Animal Kingdom, Birds and Insects, Marine Life, Space
 and Astronomy, Geography, Countries Flags and Capitals, UAE Discovery, Science
 and Nature, Human Body, Plants and Environment, Mathematics, English Language,
 History and Civilisations, Machines and Technology, Vehicles and Transport,
@@ -68,3 +87,35 @@ picture used by two subjects is stored and downloaded once.
 Push to `main`. The workflow validates, builds and publishes to GitHub Pages.
 See [../../docs/publishing.md](../../docs/publishing.md) for the details and
 [../../docs/setup.md](../../docs/setup.md) for the first time setup.
+
+## Uniform pictures and new discoveries
+
+`python tools/enrich_discoveries.py` adds or refreshes eight source-linked
+mini-lessons and two credited NASA photos without regenerating other topics.
+`python tools/standardize_images.py` creates 1280×960 full frames and 320×240
+thumbnails, keeps originals, and updates pack paths and versions. Run validation
+and the content build afterwards. SVG diagrams remain vector-based.
+
+NASA photographs are used alongside the Wikimedia Commons library; see each
+asset’s stored source and usage terms. The new full-frame derivatives live in
+`content/images/standardized/`. Images are fitted proportionally and padded so
+faces, flags, and educational details stay visible.
+
+`python tools/refresh_animal_images.py` maintains six reviewed Commons
+photographs for wolf, zebra, horse, kangaroo, panda, and crocodile topics.
+It also updates the compact authoring records, quiz pictures, licence metadata,
+and image-source list, so later topic generation keeps the correct species.
+## Offline curriculum and APK update feeds
+
+The build also publishes `content/curriculum.json` through the separate
+`curriculum-manifest.json` endpoint and a checksummed content-addressed JSON
+file. Keep every existing lesson ID and its topic membership stable, append
+new lessons for new core topics, and increase the curriculum's numeric
+`revision` for a release. Validation requires every core topic exactly once;
+Wow Facts remain separate. Old APK pack manifests stay unchanged.
+
+An optional reviewed `content/app-release.json` is copied to the published
+root. Publish it only after the matching signed APK is available on GitHub
+Releases. It contains public version/download/checksum metadata, never keys.
+See the application repository's `docs/cloud-and-updates.md` for the release
+procedure. User accounts and private progress are stored in Firebase, not here.

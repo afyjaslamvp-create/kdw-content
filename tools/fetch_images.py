@@ -28,7 +28,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content_lib import read_json, write_json  # noqa: E402
 
 try:
-    from PIL import Image
+    from PIL import Image, ImageOps
 except ImportError:  # pragma: no cover - Pillow is required for image work
     print("Pillow is required: pip install Pillow", file=sys.stderr)
     raise
@@ -224,12 +224,13 @@ def download(url: str) -> bytes:
 
 
 def to_webp(raw: bytes, width: int, quality: int) -> bytes:
-    image = Image.open(io.BytesIO(raw)).convert("RGB")
-    if image.width > width:
-        height = round(image.height * width / image.width)
-        image = image.resize((width, height), Image.LANCZOS)
+    image = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
+    size = (width, round(width * 3 / 4))
+    image.thumbnail(size, Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB", size, "#f0f4ed")
+    canvas.paste(image, ((size[0] - image.width) // 2, (size[1] - image.height) // 2))
     buffer = io.BytesIO()
-    image.save(buffer, format="WEBP", quality=quality, method=6)
+    canvas.save(buffer, format="WEBP", quality=quality, method=6)
     return buffer.getvalue()
 
 

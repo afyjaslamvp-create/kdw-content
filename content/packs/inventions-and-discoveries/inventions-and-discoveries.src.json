@@ -1,6 +1,6 @@
 {
   "packId": "inventions-and-discoveries",
-  "packVersion": "1.0.0",
+  "packVersion": "1.12.1",
   "schemaVersion": 1,
   "title": "Inventions and Discoveries",
   "description": "Big ideas that changed daily life.",
@@ -24,7 +24,66 @@
       "keywords": [
         "inventions"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Nobody knows exactly who invented the wheel, but it appeared about 5,500 years ago.",
+        "keyWords": [
+          "inventions"
+        ]
+      },
+      "grade2": {
+        "body": "Nobody knows exactly who invented the wheel, but it appeared about 5,500 years ago. The wheel made carts, carts made trade easier, and trade changed how people lived. The earliest wheels were probably made of wood. The wheel is one of the oldest inventions we know. Wheels made heavy things much easier to move.",
+        "keyWords": [
+          "inventions"
+        ]
+      },
+      "sections": [
+        {
+          "id": "wheel-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Nobody knows exactly who invented the wheel, but it appeared about 5,500 years ago."
+          ]
+        },
+        {
+          "id": "wheel-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Nobody knows exactly who invented the wheel, but it appeared about 5,500 years ago. The wheel made carts, carts made trade easier, and trade changed how people lived. The earliest wheels were probably made of wood. The wheel is one of the oldest inventions we know. Wheels made heavy things much easier to move."
+          ]
+        },
+        {
+          "id": "wheel-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The earliest wheels were probably made of wood."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The wheel is one of the oldest inventions we know."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Wheels made heavy things much easier to move."
+            }
+          ]
+        },
+        {
+          "id": "wheel-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "id-q1"
+        }
+      ]
     },
     {
       "id": "paper",
@@ -43,7 +102,68 @@
         "inventions",
         "writing"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Paper was invented in China about 2,000 years ago.",
+        "keyWords": [
+          "inventions",
+          "writing"
+        ]
+      },
+      "grade2": {
+        "body": "Paper was invented in China about 2,000 years ago. Before paper, people wrote on bamboo strips or animal skin, which were heavy and expensive. Paper made books possible for many more people. Paper was invented in China. Before paper, books were written on heavy materials. Paper made knowledge much cheaper to spread.",
+        "keyWords": [
+          "inventions",
+          "writing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "paper-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Paper was invented in China about 2,000 years ago."
+          ]
+        },
+        {
+          "id": "paper-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Paper was invented in China about 2,000 years ago. Before paper, people wrote on bamboo strips or animal skin, which were heavy and expensive. Paper made books possible for many more people. Paper was invented in China. Before paper, books were written on heavy materials. Paper made knowledge much cheaper to spread."
+          ]
+        },
+        {
+          "id": "paper-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Paper was invented in China."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Before paper, books were written on heavy materials."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Paper made knowledge much cheaper to spread."
+            }
+          ]
+        },
+        {
+          "id": "paper-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-legacy-paper"
+        }
+      ]
     },
     {
       "id": "steam",
@@ -62,7 +182,68 @@
         "inventions",
         "machines"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A steam engine burns fuel to make steam, and the steam pushes a piston.",
+        "keyWords": [
+          "inventions",
+          "machines"
+        ]
+      },
+      "grade2": {
+        "body": "A steam engine burns fuel to make steam, and the steam pushes a piston. James Watt made it much more efficient in the 1700s. Soon trains and steamships could drive anywhere. The steam engine was made much better by James Watt. Steam engines powered the first trains and steamships. Steam power made factories work without wind or water.",
+        "keyWords": [
+          "inventions",
+          "machines"
+        ]
+      },
+      "sections": [
+        {
+          "id": "steam-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A steam engine burns fuel to make steam, and the steam pushes a piston."
+          ]
+        },
+        {
+          "id": "steam-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A steam engine burns fuel to make steam, and the steam pushes a piston. James Watt made it much more efficient in the 1700s. Soon trains and steamships could drive anywhere. The steam engine was made much better by James Watt. Steam engines powered the first trains and steamships. Steam power made factories work without wind or water."
+          ]
+        },
+        {
+          "id": "steam-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The steam engine was made much better by James Watt."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Steam engines powered the first trains and steamships."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Steam power made factories work without wind or water."
+            }
+          ]
+        },
+        {
+          "id": "steam-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-legacy-steam"
+        }
+      ]
     },
     {
       "id": "lightbulb",
@@ -81,7 +262,68 @@
         "inventions",
         "electricity"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Early electric lights were tried in the 1800s, but they burned out quickly.",
+        "keyWords": [
+          "inventions",
+          "electricity"
+        ]
+      },
+      "grade2": {
+        "body": "Early electric lights were tried in the 1800s, but they burned out quickly. Thomas Edison made a bulb that lasted much longer, and in 1879 he demonstrated it. Soon homes and streets could be lit up. Edison's bulb lasted far longer than the first attempts. It was demonstrated in 1879. Electric light changed how people worked in the evening.",
+        "keyWords": [
+          "inventions",
+          "electricity"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lightbulb-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Early electric lights were tried in the 1800s, but they burned out quickly."
+          ]
+        },
+        {
+          "id": "lightbulb-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Early electric lights were tried in the 1800s, but they burned out quickly. Thomas Edison made a bulb that lasted much longer, and in 1879 he demonstrated it. Soon homes and streets could be lit up. Edison's bulb lasted far longer than the first attempts. It was demonstrated in 1879. Electric light changed how people worked in the evening."
+          ]
+        },
+        {
+          "id": "lightbulb-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Edison's bulb lasted far longer than the first attempts."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It was demonstrated in 1879."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Electric light changed how people worked in the evening."
+            }
+          ]
+        },
+        {
+          "id": "lightbulb-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "id-q4"
+        }
+      ]
     },
     {
       "id": "telephone",
@@ -100,7 +342,68 @@
         "inventions",
         "communication"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Alexander Graham Bell made the first working telephone in 1876.",
+        "keyWords": [
+          "inventions",
+          "communication"
+        ]
+      },
+      "grade2": {
+        "body": "Alexander Graham Bell made the first working telephone in 1876. People could talk to each other over wires. Today phones send pictures, messages and video all around the world in a second. Bell made the first working telephone in 1876. Modern phones use radio waves and satellites, not only wires. The telephone changed how people kept in touch.",
+        "keyWords": [
+          "inventions",
+          "communication"
+        ]
+      },
+      "sections": [
+        {
+          "id": "telephone-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Alexander Graham Bell made the first working telephone in 1876."
+          ]
+        },
+        {
+          "id": "telephone-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Alexander Graham Bell made the first working telephone in 1876. People could talk to each other over wires. Today phones send pictures, messages and video all around the world in a second. Bell made the first working telephone in 1876. Modern phones use radio waves and satellites, not only wires. The telephone changed how people kept in touch."
+          ]
+        },
+        {
+          "id": "telephone-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Bell made the first working telephone in 1876."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Modern phones use radio waves and satellites, not only wires."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The telephone changed how people kept in touch."
+            }
+          ]
+        },
+        {
+          "id": "telephone-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "id-q6"
+        }
+      ]
     },
     {
       "id": "penicillin",
@@ -119,7 +422,2864 @@
         "inventions",
         "medicine"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "In 1928 Alexander Fleming noticed that a mould killed the bacteria in his dish.",
+        "keyWords": [
+          "inventions",
+          "medicine"
+        ]
+      },
+      "grade2": {
+        "body": "In 1928 Alexander Fleming noticed that a mould killed the bacteria in his dish. Scientists turned it into medicine, and during the Second World War it saved countless lives. Antibiotics are still one of the greatest medical discoveries. Alexander Fleming discovered penicillin in 1928. It was the first antibiotic medicine. Antibiotics fight bacteria that make us ill.",
+        "keyWords": [
+          "inventions",
+          "medicine"
+        ]
+      },
+      "sections": [
+        {
+          "id": "penicillin-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "In 1928 Alexander Fleming noticed that a mould killed the bacteria in his dish."
+          ]
+        },
+        {
+          "id": "penicillin-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "In 1928 Alexander Fleming noticed that a mould killed the bacteria in his dish. Scientists turned it into medicine, and during the Second World War it saved countless lives. Antibiotics are still one of the greatest medical discoveries. Alexander Fleming discovered penicillin in 1928. It was the first antibiotic medicine. Antibiotics fight bacteria that make us ill."
+          ]
+        },
+        {
+          "id": "penicillin-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Alexander Fleming discovered penicillin in 1928."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It was the first antibiotic medicine."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Antibiotics fight bacteria that make us ill."
+            }
+          ]
+        },
+        {
+          "id": "penicillin-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-legacy-penicillin"
+        }
+      ]
+    },
+    {
+      "id": "wheel-invention",
+      "title": "The wheel and axle",
+      "summary": "One of humanity's greatest inventions.",
+      "grade1": {
+        "body": "The wheel lets things roll instead of slide - carts, cars and bikes all use wheels.",
+        "keyWords": [
+          "axle",
+          "friction"
+        ]
+      },
+      "grade2": {
+        "body": "The wheel was invented around 3500 BC in Mesopotamia, first for pottery, then for carts. A wheel and axle reduces friction, letting heavy loads move easily. Wheels are in gears, pulleys, clocks and engines - one of the most important inventions ever.",
+        "keyWords": [
+          "axle",
+          "friction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "wheel-invention-explanation",
+          "title": "How the wheel and axle works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The wheel was invented around 3500 BC in Mesopotamia, first for pottery, then for carts. A wheel and axle reduces friction, letting heavy loads move easily. Wheels are in gears, pulleys, clocks and engines - one of the most important inventions ever."
+          ]
+        },
+        {
+          "id": "wheel-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "~3500 BC",
+              "text": "The wheel appeared around 3500 BC.",
+              "imageId": "wheel"
+            },
+            {
+              "title": "Less friction",
+              "text": "Rolling beats dragging."
+            }
+          ]
+        },
+        {
+          "id": "wheel-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "axle",
+              "definition": "The rod a wheel turns on."
+            },
+            {
+              "term": "friction",
+              "definition": "The rubbing force that slows things."
+            }
+          ]
+        },
+        {
+          "id": "wheel-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gwheel-invention-1"
+        }
+      ],
+      "imageIds": [
+        "wheel"
+      ],
+      "keywords": [
+        "wheel",
+        "invention",
+        "transport"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "paper-invention",
+      "title": "Paper and papyrus",
+      "summary": "From Egyptian papyrus to modern paper.",
+      "grade1": {
+        "body": "Paper lets us write, draw and share ideas. It was invented in China about 2,000 years ago.",
+        "keyWords": [
+          "pulp",
+          "invent"
+        ]
+      },
+      "grade2": {
+        "body": "Paper was invented in China around 105 AD by Cai Lun, using mulberry bark, rags and hemp. It spread along the Silk Road to the Islamic world and Europe. Before paper, people wrote on clay, papyrus, parchment and silk. Paper made books, printing and record-keeping cheap and widespread.",
+        "keyWords": [
+          "pulp",
+          "invent"
+        ]
+      },
+      "sections": [
+        {
+          "id": "paper-invention-explanation",
+          "title": "How paper and papyrus works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Paper was invented in China around 105 AD by Cai Lun, using mulberry bark, rags and hemp. It spread along the Silk Road to the Islamic world and Europe. Before paper, people wrote on clay, papyrus, parchment and silk. Paper made books, printing and record-keeping cheap and widespread."
+          ]
+        },
+        {
+          "id": "paper-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "105 AD China",
+              "text": "Paper was invented in China around 105 AD.",
+              "imageId": "paper-scroll"
+            },
+            {
+              "title": "Spread via Silk Road",
+              "text": "Paper travelled west along trade routes."
+            }
+          ]
+        },
+        {
+          "id": "paper-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pulp",
+              "definition": "Mashed plant fibres used to make paper."
+            },
+            {
+              "term": "invent",
+              "definition": "To create something new."
+            }
+          ]
+        },
+        {
+          "id": "paper-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gpaper-invention-1"
+        }
+      ],
+      "imageIds": [
+        "paper-scroll"
+      ],
+      "keywords": [
+        "paper",
+        "China",
+        "invention"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "steam-engine",
+      "title": "Steam power",
+      "summary": "Boiling water powering machines.",
+      "grade1": {
+        "body": "The steam engine uses boiling water to push a piston and make machines move.",
+        "keyWords": [
+          "piston",
+          "Industrial Revolution"
+        ]
+      },
+      "grade2": {
+        "body": "James Watt improved the steam engine in the 1760s-70s, making it efficient enough to power factories, trains and ships. Water boils into steam, expands hugely, and pushes a piston; the piston's motion turns wheels via a crankshaft. Steam power started the Industrial Revolution.",
+        "keyWords": [
+          "piston",
+          "Industrial Revolution"
+        ]
+      },
+      "sections": [
+        {
+          "id": "steam-engine-explanation",
+          "title": "How steam power works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "James Watt improved the steam engine in the 1760s-70s, making it efficient enough to power factories, trains and ships. Water boils into steam, expands hugely, and pushes a piston; the piston's motion turns wheels via a crankshaft. Steam power started the Industrial Revolution."
+          ]
+        },
+        {
+          "id": "steam-engine-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "James Watt 1760s",
+              "text": "Watt's improvements launched steam power.",
+              "imageId": "steam-engine"
+            },
+            {
+              "title": "Steam expands",
+              "text": "Boiling water expands about 1,600 times."
+            }
+          ]
+        },
+        {
+          "id": "steam-engine-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "piston",
+              "definition": "A sliding part pushed by steam."
+            },
+            {
+              "term": "Industrial Revolution",
+              "definition": "The shift to machine-made goods."
+            }
+          ]
+        },
+        {
+          "id": "steam-engine-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gsteam-engine-1"
+        }
+      ],
+      "imageIds": [
+        "steam-engine"
+      ],
+      "keywords": [
+        "steam engine",
+        "James Watt",
+        "industrial"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "telephone-invention",
+      "title": "The telephone and voices",
+      "summary": "Hearing voices from far away.",
+      "grade1": {
+        "body": "Alexander Graham Bell invented the telephone in 1876 - 'Mr Watson, come here'!",
+        "keyWords": [
+          "patent",
+          "switchboard"
+        ]
+      },
+      "grade2": {
+        "body": "Alexander Graham Bell patented the telephone in 1876, converting sound into electrical signals and back. Early phones had a mouthpiece and earpiece connected by wires; switchboards connected calls. Telephones transformed communication, business and emergencies - today smartphones carry the internet in our pockets.",
+        "keyWords": [
+          "patent",
+          "switchboard"
+        ]
+      },
+      "sections": [
+        {
+          "id": "telephone-invention-explanation",
+          "title": "How the telephone and voices works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Alexander Graham Bell patented the telephone in 1876, converting sound into electrical signals and back. Early phones had a mouthpiece and earpiece connected by wires; switchboards connected calls. Telephones transformed communication, business and emergencies - today smartphones carry the internet in our pockets."
+          ]
+        },
+        {
+          "id": "telephone-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1876 Bell",
+              "text": "Bell patented the telephone in 1876.",
+              "imageId": "telephone"
+            },
+            {
+              "title": "Sound to signals",
+              "text": "Voice becomes electrical signals."
+            }
+          ]
+        },
+        {
+          "id": "telephone-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "patent",
+              "definition": "Legal protection for an invention."
+            },
+            {
+              "term": "switchboard",
+              "definition": "An early system connecting phone calls."
+            }
+          ]
+        },
+        {
+          "id": "telephone-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gtelephone-invention-1"
+        }
+      ],
+      "imageIds": [
+        "telephone"
+      ],
+      "keywords": [
+        "telephone",
+        "Bell",
+        "communication"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "microscope",
+      "title": "The microscope",
+      "summary": "Seeing the tiny world.",
+      "grade1": {
+        "body": "A microscope magnifies tiny things so we can see germs, cells and insects' parts.",
+        "keyWords": [
+          "lens",
+          "microbe",
+          "magnify"
+        ]
+      },
+      "grade2": {
+        "body": "Microscopes use lenses to magnify objects hundreds or thousands of times. Antonie van Leeuwenhoek (1670s) first saw microbes with simple lenses; Robert Hooke coined 'cell' in 1665. Today electron microscopes can see viruses and atoms. Microscopes transformed medicine and biology.",
+        "keyWords": [
+          "magnify"
+        ]
+      },
+      "sections": [
+        {
+          "id": "microscope-explanation",
+          "title": "How the microscope works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Microscopes use lenses to magnify objects hundreds or thousands of times. Antonie van Leeuwenhoek (1670s) first saw microbes with simple lenses; Robert Hooke coined 'cell' in 1665. Today electron microscopes can see viruses and atoms. Microscopes transformed medicine and biology."
+          ]
+        },
+        {
+          "id": "microscope-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Leeuwenhoek 1670s",
+              "text": "He first saw microbes.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Hooke 1665 'cell'",
+              "text": "Hooke named the cell."
+            }
+          ]
+        },
+        {
+          "id": "microscope-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lens",
+              "definition": "Curved glass that magnifies."
+            },
+            {
+              "term": "microbe",
+              "definition": "A tiny organism, like bacteria."
+            },
+            {
+              "term": "magnify",
+              "definition": "To make look bigger."
+            }
+          ]
+        },
+        {
+          "id": "microscope-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gmicroscope-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "microscope",
+        "cells",
+        "microbes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "printing-press",
+      "title": "The printing press",
+      "summary": "Gutenberg's machine that spread books.",
+      "grade1": {
+        "body": "The printing press prints many copies of a book quickly - invented by Gutenberg around 1440.",
+        "keyWords": [
+          "movable type",
+          "press"
+        ]
+      },
+      "grade2": {
+        "body": "Johannes Gutenberg's printing press (about 1440, Mainz, Germany) used movable metal type, ink and a screw press. Books became far cheaper and faster to produce; literacy and new ideas spread across Europe, helping the Renaissance and Reformation. Before this, books were copied by hand - a single Bible took years.",
+        "keyWords": [
+          "movable type",
+          "press"
+        ]
+      },
+      "sections": [
+        {
+          "id": "printing-press-explanation",
+          "title": "How the printing press works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Johannes Gutenberg's printing press (about 1440, Mainz, Germany) used movable metal type, ink and a screw press. Books became far cheaper and faster to produce; literacy and new ideas spread across Europe, helping the Renaissance and Reformation. Before this, books were copied by hand - a single Bible took years."
+          ]
+        },
+        {
+          "id": "printing-press-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "~1440 Gutenberg",
+              "text": "The press appeared around 1440.",
+              "imageId": "paper-scroll"
+            },
+            {
+              "title": "Movable type",
+              "text": "Individual metal letters were reused."
+            }
+          ]
+        },
+        {
+          "id": "printing-press-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "movable type",
+              "definition": "Reusable metal letters for printing."
+            },
+            {
+              "term": "press",
+              "definition": "A machine applying pressure."
+            }
+          ]
+        },
+        {
+          "id": "printing-press-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gprinting-press-1"
+        }
+      ],
+      "imageIds": [
+        "paper-scroll"
+      ],
+      "keywords": [
+        "printing press",
+        "Gutenberg",
+        "books"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "compass-invention",
+      "title": "The compass",
+      "summary": "A needle that always points north.",
+      "grade1": {
+        "body": "The magnetic compass points north, helping travellers find their way at sea.",
+        "keyWords": [
+          "magnetised",
+          "navigate"
+        ]
+      },
+      "grade2": {
+        "body": "The compass was invented in China (Han dynasty, around 200 BC) - a magnetised needle floating on water or pivoting. It reached Europe by the 12th century and transformed navigation: sailors could cross oceans without hugging the coast. Combined with maps and the astrolabe, it enabled the Age of Exploration.",
+        "keyWords": [
+          "magnetised",
+          "navigate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "compass-invention-explanation",
+          "title": "How the compass works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The compass was invented in China (Han dynasty, around 200 BC) - a magnetised needle floating on water or pivoting. It reached Europe by the 12th century and transformed navigation: sailors could cross oceans without hugging the coast. Combined with maps and the astrolabe, it enabled the Age of Exploration."
+          ]
+        },
+        {
+          "id": "compass-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "~200 BC China",
+              "text": "The compass began in China around 200 BC.",
+              "imageId": "wheel"
+            },
+            {
+              "title": "Age of Exploration",
+              "text": "It enabled sea voyages of discovery."
+            }
+          ]
+        },
+        {
+          "id": "compass-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "magnetised",
+              "definition": "Made magnetic."
+            },
+            {
+              "term": "navigate",
+              "definition": "To find your way."
+            }
+          ]
+        },
+        {
+          "id": "compass-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gcompass-invention-1"
+        }
+      ],
+      "imageIds": [
+        "wheel"
+      ],
+      "keywords": [
+        "compass",
+        "navigation",
+        "China"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "electricity-discovery",
+      "title": "Discovering electricity",
+      "summary": "From static sparks to power grids.",
+      "grade1": {
+        "body": "Electricity was discovered as a natural force - lightning and static - and then harnessed.",
+        "keyWords": [
+          "static electricity",
+          "battery",
+          "generator"
+        ]
+      },
+      "grade2": {
+        "body": "People noticed static electricity (amber rubbed on fur, 600 BC) and lightning for millennia. In the 1700s-1800s, scientists like Franklin (lightning is electricity, 1752), Volta (first battery, 1800), Faraday (electromagnetic induction, 1831) and Edison (power stations) developed it. Today generators at power stations produce the electricity that runs the world.",
+        "keyWords": [
+          "generator"
+        ]
+      },
+      "sections": [
+        {
+          "id": "electricity-discovery-explanation",
+          "title": "How discovering electricity works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "People noticed static electricity (amber rubbed on fur, 600 BC) and lightning for millennia. In the 1700s-1800s, scientists like Franklin (lightning is electricity, 1752), Volta (first battery, 1800), Faraday (electromagnetic induction, 1831) and Edison (power stations) developed it. Today generators at power stations produce the electricity that runs the world."
+          ]
+        },
+        {
+          "id": "electricity-discovery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1752 Franklin",
+              "text": "Franklin showed lightning is electricity.",
+              "imageId": "lightbulb"
+            },
+            {
+              "title": "1831 Faraday",
+              "text": "Faraday discovered induction - generators."
+            }
+          ]
+        },
+        {
+          "id": "electricity-discovery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "static electricity",
+              "definition": "Charge building up on surfaces."
+            },
+            {
+              "term": "battery",
+              "definition": "Stores chemical energy as electricity."
+            },
+            {
+              "term": "generator",
+              "definition": "Turns motion into electricity."
+            }
+          ]
+        },
+        {
+          "id": "electricity-discovery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gelectricity-discovery-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb"
+      ],
+      "keywords": [
+        "electricity",
+        "Faraday",
+        "discovery"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "aeroplane-invention",
+      "title": "The aeroplane",
+      "summary": "Powered flight, first achieved in 1903.",
+      "grade1": {
+        "body": "The Wright brothers flew the first powered aeroplane at Kitty Hawk in 1903.",
+        "keyWords": [
+          "propeller",
+          "sustained flight"
+        ]
+      },
+      "grade2": {
+        "body": "On 17 December 1903, Orville and Wilbur Wright made the first sustained powered flight at Kitty Hawk, North Carolina - 12 seconds, 37 metres. Their Wright Flyer used wings with controlled warping, a petrol engine and propellers. Aviation developed rapidly: first airline flight 1914, first transatlantic flight 1919, jets after WWII.",
+        "keyWords": [
+          "propeller",
+          "sustained flight"
+        ]
+      },
+      "sections": [
+        {
+          "id": "aeroplane-invention-explanation",
+          "title": "How the aeroplane works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "On 17 December 1903, Orville and Wilbur Wright made the first sustained powered flight at Kitty Hawk, North Carolina - 12 seconds, 37 metres. Their Wright Flyer used wings with controlled warping, a petrol engine and propellers. Aviation developed rapidly: first airline flight 1914, first transatlantic flight 1919, jets after WWII."
+          ]
+        },
+        {
+          "id": "aeroplane-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1903 Kitty Hawk",
+              "text": "First powered flight, 17 December 1903.",
+              "imageId": "steam-engine"
+            },
+            {
+              "title": "12 seconds",
+              "text": "The first flight lasted 12 seconds."
+            }
+          ]
+        },
+        {
+          "id": "aeroplane-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "propeller",
+              "definition": "Spinning blades pushing air to create thrust."
+            },
+            {
+              "term": "sustained flight",
+              "definition": "Controlled, powered flying - not just gliding."
+            }
+          ]
+        },
+        {
+          "id": "aeroplane-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gaeroplane-invention-1"
+        }
+      ],
+      "imageIds": [
+        "steam-engine"
+      ],
+      "keywords": [
+        "aeroplane",
+        "Wright brothers",
+        "flight"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "radio-invention",
+      "title": "Radio",
+      "summary": "Sending voices through the air.",
+      "grade1": {
+        "body": "Radio sends sound through invisible waves - no wires needed. Marconi pioneered it.",
+        "keyWords": [
+          "radio waves",
+          "broadcast"
+        ]
+      },
+      "grade2": {
+        "body": "Guglielmo Marconi sent the first radio signals across the Atlantic in 1901. Radio waves carry sound encoded as amplitude (AM) or frequency (FM) modulation. Radio brought news, music and entertainment into homes, and is still used for broadcasting, aviation and emergency communications.",
+        "keyWords": [
+          "radio waves",
+          "broadcast"
+        ]
+      },
+      "sections": [
+        {
+          "id": "radio-invention-explanation",
+          "title": "How radio works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Guglielmo Marconi sent the first radio signals across the Atlantic in 1901. Radio waves carry sound encoded as amplitude (AM) or frequency (FM) modulation. Radio brought news, music and entertainment into homes, and is still used for broadcasting, aviation and emergency communications."
+          ]
+        },
+        {
+          "id": "radio-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1901 Atlantic",
+              "text": "Marconi's transatlantic signal was 1901.",
+              "imageId": "telephone"
+            },
+            {
+              "title": "No wires",
+              "text": "Radio uses electromagnetic waves."
+            }
+          ]
+        },
+        {
+          "id": "radio-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "radio waves",
+              "definition": "Invisible electromagnetic waves carrying signals."
+            },
+            {
+              "term": "broadcast",
+              "definition": "Sending a signal to many receivers at once."
+            }
+          ]
+        },
+        {
+          "id": "radio-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gradio-invention-1"
+        }
+      ],
+      "imageIds": [
+        "telephone"
+      ],
+      "keywords": [
+        "radio",
+        "Marconi",
+        "waves"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "computer-invention",
+      "title": "The first computers",
+      "summary": "From room-sized calculators to chips.",
+      "grade1": {
+        "body": "Early computers filled whole rooms; now a tiny chip is more powerful than they were.",
+        "keyWords": [
+          "vacuum tube",
+          "transistor",
+          "chip (integrated circuit)"
+        ]
+      },
+      "grade2": {
+        "body": "Early computers like ENIAC (1945, 30 tonnes, using vacuum tubes) calculated artillery tables. Transistors (1947) and then integrated circuits (chips, 1958) shrank computers dramatically - leading to personal computers in the 1970s-80s and smartphones today. Moore's law: chip power roughly doubles every two years.",
+        "keyWords": [
+          "chip (integrated circuit)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "computer-invention-explanation",
+          "title": "How the first computers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Early computers like ENIAC (1945, 30 tonnes, using vacuum tubes) calculated artillery tables. Transistors (1947) and then integrated circuits (chips, 1958) shrank computers dramatically - leading to personal computers in the 1970s-80s and smartphones today. Moore's law: chip power roughly doubles every two years."
+          ]
+        },
+        {
+          "id": "computer-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "ENIAC 1945",
+              "text": "The first big electronic computer.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Transistors 1947",
+              "text": "Transistors replaced bulky vacuum tubes."
+            }
+          ]
+        },
+        {
+          "id": "computer-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vacuum tube",
+              "definition": "An early electronic switch - big and hot."
+            },
+            {
+              "term": "transistor",
+              "definition": "A tiny electronic switch on a chip."
+            },
+            {
+              "term": "chip (integrated circuit)",
+              "definition": "Many transistors on one small silicon slice."
+            }
+          ]
+        },
+        {
+          "id": "computer-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gcomputer-invention-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "computer",
+        "ENIAC",
+        "transistor"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "xray-discovery",
+      "title": "X-rays",
+      "summary": "Seeing inside the body.",
+      "grade1": {
+        "body": "X-rays are special rays that pass through skin but not bone, showing pictures of the inside of the body.",
+        "keyWords": [
+          "X-ray",
+          "radiograph"
+        ]
+      },
+      "grade2": {
+        "body": "Wilhelm Röntgen discovered X-rays in 1895 while experimenting with cathode rays - he saw a glowing screen across the room and realised a new 'X' ray passed through materials. The first X-ray image was of his wife's hand, showing her bones and ring. X-rays transformed medicine and security scanning.",
+        "keyWords": [
+          "X-ray",
+          "radiograph"
+        ]
+      },
+      "sections": [
+        {
+          "id": "xray-discovery-explanation",
+          "title": "How x-rays works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Wilhelm Röntgen discovered X-rays in 1895 while experimenting with cathode rays - he saw a glowing screen across the room and realised a new 'X' ray passed through materials. The first X-ray image was of his wife's hand, showing her bones and ring. X-rays transformed medicine and security scanning."
+          ]
+        },
+        {
+          "id": "xray-discovery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1895 Röntgen",
+              "text": "Discovered in 1895.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "First image: a hand",
+              "text": "Röntgen imaged his wife's hand."
+            }
+          ]
+        },
+        {
+          "id": "xray-discovery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "X-ray",
+              "definition": "High-energy rays that pass through soft tissue."
+            },
+            {
+              "term": "radiograph",
+              "definition": "An X-ray image."
+            }
+          ]
+        },
+        {
+          "id": "xray-discovery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gxray-discovery-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "X-rays",
+        "Röntgen",
+        "medicine"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gravity-discovery",
+      "title": "Gravity and Newton",
+      "summary": "The force that pulls things down - discovered by Newton.",
+      "grade1": {
+        "body": "Gravity is the invisible force pulling everything toward Earth - it keeps us on the ground and the Moon in orbit.",
+        "keyWords": [
+          "force",
+          "orbit",
+          "mass"
+        ]
+      },
+      "grade2": {
+        "body": "Isaac Newton described gravity in 1687: every mass attracts every other mass; the force grows with mass and weakens with distance (inverse-square law). The apple story illustrates his insight. Einstein later refined it: gravity is the curving of spacetime by mass. Gravity holds planets in orbit and makes things fall.",
+        "keyWords": [
+          "mass"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gravity-discovery-explanation",
+          "title": "How gravity and newton works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Isaac Newton described gravity in 1687: every mass attracts every other mass; the force grows with mass and weakens with distance (inverse-square law). The apple story illustrates his insight. Einstein later refined it: gravity is the curving of spacetime by mass. Gravity holds planets in orbit and makes things fall."
+          ]
+        },
+        {
+          "id": "gravity-discovery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Newton 1687",
+              "text": "Newton's law of gravitation, 1687.",
+              "imageId": "wheel"
+            },
+            {
+              "title": "Moon stays up",
+              "text": "Gravity keeps the Moon orbiting Earth."
+            }
+          ]
+        },
+        {
+          "id": "gravity-discovery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "force",
+              "definition": "A push or pull."
+            },
+            {
+              "term": "orbit",
+              "definition": "The curved path of one object around another."
+            },
+            {
+              "term": "mass",
+              "definition": "The amount of matter in something."
+            }
+          ]
+        },
+        {
+          "id": "gravity-discovery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-ggravity-discovery-1"
+        }
+      ],
+      "imageIds": [
+        "wheel"
+      ],
+      "keywords": [
+        "gravity",
+        "Newton",
+        "force"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "evolution-discovery",
+      "title": "Evolution by natural selection",
+      "summary": "How species change over generations.",
+      "grade1": {
+        "body": "Charles Darwin explained that animals and plants change slowly over many generations - evolution.",
+        "keyWords": [
+          "species",
+          "natural selection",
+          "fossil"
+        ]
+      },
+      "grade2": {
+        "body": "Charles Darwin's 'On the Origin of Species' (1859) proposed evolution by natural selection: individuals with traits better suited to their environment survive and reproduce more, so those traits spread. Over millions of years this produces new species - explaining the diversity of life, from finches' beaks to whales. Fossils and DNA support the theory.",
+        "keyWords": [
+          "fossil"
+        ]
+      },
+      "sections": [
+        {
+          "id": "evolution-discovery-explanation",
+          "title": "How evolution by natural selection works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Charles Darwin's 'On the Origin of Species' (1859) proposed evolution by natural selection: individuals with traits better suited to their environment survive and reproduce more, so those traits spread. Over millions of years this produces new species - explaining the diversity of life, from finches' beaks to whales. Fossils and DNA support the theory."
+          ]
+        },
+        {
+          "id": "evolution-discovery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1859 Darwin",
+              "text": "Darwin published in 1859.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Natural selection",
+              "text": "Better-adapted individuals survive and reproduce."
+            }
+          ]
+        },
+        {
+          "id": "evolution-discovery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "species",
+              "definition": "A group of organisms that can breed together."
+            },
+            {
+              "term": "natural selection",
+              "definition": "Survival of the better-adapted."
+            },
+            {
+              "term": "fossil",
+              "definition": "Preserved remains showing past life."
+            }
+          ]
+        },
+        {
+          "id": "evolution-discovery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gevolution-discovery-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "evolution",
+        "Darwin",
+        "species"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "dna-discovery",
+      "title": "DNA",
+      "summary": "The instruction book of life.",
+      "grade1": {
+        "body": "DNA is a molecule inside cells that carries the instructions for making a living thing.",
+        "keyWords": [
+          "DNA",
+          "gene",
+          "double helix"
+        ]
+      },
+      "grade2": {
+        "body": "DNA (deoxyribonucleic acid) is a double-helix molecule - like a twisted ladder - discovered in structure by Watson and Crick in 1953 (building on Franklin's X-ray images). Its 'letters' (A, T, G, C) spell out genes, which instruct cells to build proteins. DNA is copied when cells divide, passing traits to offspring.",
+        "keyWords": [
+          "double helix"
+        ]
+      },
+      "sections": [
+        {
+          "id": "dna-discovery-explanation",
+          "title": "How dna works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "DNA (deoxyribonucleic acid) is a double-helix molecule - like a twisted ladder - discovered in structure by Watson and Crick in 1953 (building on Franklin's X-ray images). Its 'letters' (A, T, G, C) spell out genes, which instruct cells to build proteins. DNA is copied when cells divide, passing traits to offspring."
+          ]
+        },
+        {
+          "id": "dna-discovery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1953 Watson & Crick",
+              "text": "The double-helix structure, 1953.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Double helix",
+              "text": "DNA looks like a twisted ladder."
+            }
+          ]
+        },
+        {
+          "id": "dna-discovery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "DNA",
+              "definition": "The molecule carrying genetic instructions."
+            },
+            {
+              "term": "gene",
+              "definition": "A section of DNA with one instruction."
+            },
+            {
+              "term": "double helix",
+              "definition": "DNA's twisted-ladder shape."
+            }
+          ]
+        },
+        {
+          "id": "dna-discovery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gdna-discovery-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "DNA",
+        "genes",
+        "1953"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "germ-theory",
+      "title": "Germ theory of disease",
+      "summary": "Tiny microbes cause many illnesses.",
+      "grade1": {
+        "body": "Scientists discovered that tiny germs (microbes) cause diseases - washing hands stops them spreading.",
+        "keyWords": [
+          "germ / microbe",
+          "vaccine",
+          "pasteurisation"
+        ]
+      },
+      "grade2": {
+        "body": "Louis Pasteur and Robert Koch developed germ theory in the 1800s: specific microbes cause specific diseases. Pasteur also invented pasteurisation (heating to kill germs) and vaccines for rabies and anthrax. This led to antiseptics in surgery (Lister), handwashing in medicine (Semmelweis), and vaccines - saving billions of lives.",
+        "keyWords": [
+          "pasteurisation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "germ-theory-explanation",
+          "title": "How germ theory of disease works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Louis Pasteur and Robert Koch developed germ theory in the 1800s: specific microbes cause specific diseases. Pasteur also invented pasteurisation (heating to kill germs) and vaccines for rabies and anthrax. This led to antiseptics in surgery (Lister), handwashing in medicine (Semmelweis), and vaccines - saving billions of lives."
+          ]
+        },
+        {
+          "id": "germ-theory-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Pasteur & Koch 1800s",
+              "text": "They proved germs cause disease.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Vaccines",
+              "text": "Pasteur developed early vaccines."
+            }
+          ]
+        },
+        {
+          "id": "germ-theory-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "germ / microbe",
+              "definition": "A tiny organism, many of which cause disease."
+            },
+            {
+              "term": "vaccine",
+              "definition": "A treatment training the body to fight a disease."
+            },
+            {
+              "term": "pasteurisation",
+              "definition": "Heating food/drink to kill germs."
+            }
+          ]
+        },
+        {
+          "id": "germ-theory-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-ggerm-theory-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "germ theory",
+        "Pasteur",
+        "vaccines"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "periodic-table",
+      "title": "The periodic table",
+      "summary": "All the elements arranged by their properties.",
+      "grade1": {
+        "body": "The periodic table arranges all known elements - like a family tree of matter.",
+        "keyWords": [
+          "element",
+          "atom",
+          "periodic table"
+        ]
+      },
+      "grade2": {
+        "body": "Dmitri Mendeleev published the periodic table in 1869, arranging the 63 known elements by atomic weight and leaving gaps for undiscovered ones - which were later found, proving his table. Elements in the same column behave similarly. Today there are 118 elements; the table is the chemist's map, predicting how elements combine.",
+        "keyWords": [
+          "periodic table"
+        ]
+      },
+      "sections": [
+        {
+          "id": "periodic-table-explanation",
+          "title": "How the periodic table works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Dmitri Mendeleev published the periodic table in 1869, arranging the 63 known elements by atomic weight and leaving gaps for undiscovered ones - which were later found, proving his table. Elements in the same column behave similarly. Today there are 118 elements; the table is the chemist's map, predicting how elements combine."
+          ]
+        },
+        {
+          "id": "periodic-table-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1869 Mendeleev",
+              "text": "Mendeleev published the table in 1869.",
+              "imageId": "wheel"
+            },
+            {
+              "title": "118 elements today",
+              "text": "There are 118 known elements."
+            }
+          ]
+        },
+        {
+          "id": "periodic-table-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "element",
+              "definition": "A pure substance made of one kind of atom."
+            },
+            {
+              "term": "atom",
+              "definition": "The smallest particle of an element."
+            },
+            {
+              "term": "periodic table",
+              "definition": "The chart organising all elements."
+            }
+          ]
+        },
+        {
+          "id": "periodic-table-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gperiodic-table-1"
+        }
+      ],
+      "imageIds": [
+        "wheel"
+      ],
+      "keywords": [
+        "periodic table",
+        "Mendeleev",
+        "elements"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "recycling-invention",
+      "title": "Modern recycling",
+      "summary": "Systems to reuse materials.",
+      "grade1": {
+        "body": "Recycling systems turn old bottles, paper and cans into new products.",
+        "keyWords": [
+          "recycling symbol",
+          "remanufacture"
+        ]
+      },
+      "grade2": {
+        "body": "Modern recycling began growing in the 1970s with the recycling symbol (three arrows, designed 1970). Materials are collected, sorted at facilities (using magnets for metals, air for plastics), cleaned, shredded and remanufactured. Recycling aluminium saves 95% of the energy of making new metal. E-waste recycling recovers gold and copper from old electronics.",
+        "keyWords": [
+          "recycling symbol",
+          "remanufacture"
+        ]
+      },
+      "sections": [
+        {
+          "id": "recycling-invention-explanation",
+          "title": "How modern recycling works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Modern recycling began growing in the 1970s with the recycling symbol (three arrows, designed 1970). Materials are collected, sorted at facilities (using magnets for metals, air for plastics), cleaned, shredded and remanufactured. Recycling aluminium saves 95% of the energy of making new metal. E-waste recycling recovers gold and copper from old electronics."
+          ]
+        },
+        {
+          "id": "recycling-invention-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1970 symbol",
+              "text": "The recycling symbol was designed in 1970.",
+              "imageId": "paper-scroll"
+            },
+            {
+              "title": "95% energy saved",
+              "text": "Recycled aluminium saves 95% energy."
+            }
+          ]
+        },
+        {
+          "id": "recycling-invention-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "recycling symbol",
+              "definition": "The three-arrow triangle."
+            },
+            {
+              "term": "remanufacture",
+              "definition": "To make into a new product again."
+            }
+          ]
+        },
+        {
+          "id": "recycling-invention-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-grecycling-invention-1"
+        }
+      ],
+      "imageIds": [
+        "paper-scroll"
+      ],
+      "keywords": [
+        "recycling",
+        "symbol",
+        "environment"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lightbulb-2",
+      "title": "Electric light",
+      "summary": "Light from electricity instead of fire.",
+      "grade1": {
+        "body": "The light bulb makes light when electricity passes through a thin wire that glows hot.",
+        "keyWords": [
+          "filament",
+          "incandescent",
+          "LED"
+        ]
+      },
+      "grade2": {
+        "body": "Thomas Edison's team developed a practical incandescent bulb in 1879: electricity heats a carbon filament until it glows, inside a glass bulb with the air removed. Later tungsten filaments and LED bulbs (using semiconductors) became more efficient. Electric light changed daily life - work and play after dark.",
+        "keyWords": [
+          "LED"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lightbulb-2-explanation",
+          "title": "How electric light works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Thomas Edison's team developed a practical incandescent bulb in 1879: electricity heats a carbon filament until it glows, inside a glass bulb with the air removed. Later tungsten filaments and LED bulbs (using semiconductors) became more efficient. Electric light changed daily life - work and play after dark."
+          ]
+        },
+        {
+          "id": "lightbulb-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1879 Edison",
+              "text": "Edison's practical bulb was 1879.",
+              "imageId": "lightbulb"
+            },
+            {
+              "title": "LEDs",
+              "text": "Modern LED bulbs use far less energy."
+            }
+          ]
+        },
+        {
+          "id": "lightbulb-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "filament",
+              "definition": "The thin wire that glows."
+            },
+            {
+              "term": "incandescent",
+              "definition": "Glowing hot from electricity."
+            },
+            {
+              "term": "LED",
+              "definition": "Light-emitting diode - a very efficient bulb."
+            }
+          ]
+        },
+        {
+          "id": "lightbulb-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-glightbulb-2-1"
+        }
+      ],
+      "imageIds": [
+        "lightbulb"
+      ],
+      "keywords": [
+        "light bulb",
+        "Edison",
+        "electricity"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "penicillin-2",
+      "title": "Penicillin, the first antibiotic",
+      "summary": "The first antibiotic - it fights bacterial infections.",
+      "grade1": {
+        "body": "Penicillin is a medicine that kills germs and saves millions of lives. Fleming found it in 1928.",
+        "keyWords": [
+          "antibiotic",
+          "bacteria",
+          "mould"
+        ]
+      },
+      "grade2": {
+        "body": "Alexander Fleming discovered penicillin in 1928 when he noticed mould (Penicillium) killing bacteria in a dish. Florey and Chain developed it into a drug in the 1940s, saving countless soldiers in WWII and countless lives since. Antibiotics like penicillin revolutionised medicine - but overuse causes resistant 'superbugs'.",
+        "keyWords": [
+          "mould"
+        ]
+      },
+      "sections": [
+        {
+          "id": "penicillin-2-explanation",
+          "title": "How penicillin, the first antibiotic works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Alexander Fleming discovered penicillin in 1928 when he noticed mould (Penicillium) killing bacteria in a dish. Florey and Chain developed it into a drug in the 1940s, saving countless soldiers in WWII and countless lives since. Antibiotics like penicillin revolutionised medicine - but overuse causes resistant 'superbugs'."
+          ]
+        },
+        {
+          "id": "penicillin-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1928 Fleming",
+              "text": "Fleming discovered it in 1928.",
+              "imageId": "microscope"
+            },
+            {
+              "title": "Saved millions",
+              "text": "Antibiotics revolutionised medicine."
+            }
+          ]
+        },
+        {
+          "id": "penicillin-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "antibiotic",
+              "definition": "A medicine that kills bacteria."
+            },
+            {
+              "term": "bacteria",
+              "definition": "Tiny germs - some cause disease."
+            },
+            {
+              "term": "mould",
+              "definition": "A fungus, like on old bread."
+            }
+          ]
+        },
+        {
+          "id": "penicillin-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gpenicillin-2-1"
+        }
+      ],
+      "imageIds": [
+        "microscope"
+      ],
+      "keywords": [
+        "penicillin",
+        "antibiotic",
+        "medicine"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "first-vaccine",
+      "title": "The First Vaccine",
+      "summary": "The cowpox trick that started protection.",
+      "grade1": {
+        "body": "A vaccine trains your body to fight a germ before you meet it.",
+        "keyWords": [
+          "vaccine",
+          "inoculate"
+        ]
+      },
+      "grade2": {
+        "body": "In 1796 Edward Jenner noticed that milkmaids who had caught cowpox seemed to be spared smallpox. He tested it by inoculating a boy with cowpox and then exposing him to smallpox, and the boy stayed well. The idea spread worldwide and led to vaccines for many diseases, saving millions of lives, although it took time for people to accept the new idea.",
+        "keyWords": [
+          "vaccine",
+          "inoculate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "first-vaccine-explanation",
+          "title": "How the first vaccine works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In 1796 Edward Jenner noticed that milkmaids who had caught cowpox seemed to be spared smallpox. He tested it by inoculating a boy with cowpox and then exposing him to smallpox, and the boy stayed well. The idea spread worldwide and led to vaccines for many diseases, saving millions of lives, although it took time for people to accept the new idea."
+          ]
+        },
+        {
+          "id": "first-vaccine-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Milkmaids and cowpox",
+              "text": "Jenner noticed that cowpox seemed to protect against smallpox."
+            },
+            {
+              "title": "Millions saved",
+              "text": "Vaccines are now given against many diseases."
+            }
+          ]
+        },
+        {
+          "id": "first-vaccine-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vaccine",
+              "definition": "Something given to train the body against a disease."
+            },
+            {
+              "term": "inoculate",
+              "definition": "To give a germ in a safe way to build protection."
+            }
+          ]
+        },
+        {
+          "id": "first-vaccine-diagram",
+          "title": "The First Vaccine diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "first-vaccine-diagram",
+              "imageId": "first-vaccine-steps",
+              "caption": "Diagram of The First Vaccine",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "first-vaccine-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gfirst-vaccine-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "vaccine",
+        "smallpox",
+        "jenner"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sewing-machine",
+      "title": "The Sewing Machine",
+      "summary": "Stitching cloth quickly and evenly.",
+      "grade1": {
+        "body": "A sewing machine joins pieces of cloth with thread.",
+        "keyWords": [
+          "stitch",
+          "patent"
+        ]
+      },
+      "grade2": {
+        "body": "Sewing by hand takes a long time, so the sewing machine changed how clothes were made. Thomas Saint, an English tailor, patented a design in 1790, and in 1851 Isaac Singer built a machine that could stitch leather as well as cloth and sold it in large numbers. Modern machines can sew hundreds of stitches a minute and can even be programmed with patterns.",
+        "keyWords": [
+          "stitch",
+          "patent"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sewing-machine-explanation",
+          "title": "How the sewing machine works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sewing by hand takes a long time, so the sewing machine changed how clothes were made. Thomas Saint, an English tailor, patented a design in 1790, and in 1851 Isaac Singer built a machine that could stitch leather as well as cloth and sold it in large numbers. Modern machines can sew hundreds of stitches a minute and can even be programmed with patterns."
+          ]
+        },
+        {
+          "id": "sewing-machine-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hundreds a minute",
+              "text": "A modern sewing machine can stitch very fast."
+            },
+            {
+              "title": "Singer's success",
+              "text": "Singer sold sewing machines by the hundred thousand."
+            }
+          ]
+        },
+        {
+          "id": "sewing-machine-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "stitch",
+              "definition": "A single loop of thread through cloth."
+            },
+            {
+              "term": "patent",
+              "definition": "A legal right to be the only one to make something."
+            }
+          ]
+        },
+        {
+          "id": "sewing-machine-diagram",
+          "title": "The Sewing Machine diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "sewing-machine-diagram",
+              "imageId": "sewing-machine-steps",
+              "caption": "Diagram of The Sewing Machine",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "sewing-machine-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gsewing-machine-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sewing machine",
+        "clothes",
+        "stitching"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "refrigeration",
+      "title": "Refrigeration",
+      "summary": "Keeping food cold for longer.",
+      "grade1": {
+        "body": "Refrigeration keeps food from going bad quickly.",
+        "keyWords": [
+          "preserve",
+          "vapour"
+        ]
+      },
+      "grade2": {
+        "body": "Cold slows down the tiny living things that spoil food and make us ill. Ice and snow were used to keep food cool for centuries, and in 1834 Jacob Perkins built the first working vapour-compression refrigerator. Later, electric fridges and freezers made cold storage ordinary in homes, and chilled shipping now moves food safely right around the world.",
+        "keyWords": [
+          "preserve",
+          "vapour"
+        ]
+      },
+      "sections": [
+        {
+          "id": "refrigeration-explanation",
+          "title": "How refrigeration works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Cold slows down the tiny living things that spoil food and make us ill. Ice and snow were used to keep food cool for centuries, and in 1834 Jacob Perkins built the first working vapour-compression refrigerator. Later, electric fridges and freezers made cold storage ordinary in homes, and chilled shipping now moves food safely right around the world."
+          ]
+        },
+        {
+          "id": "refrigeration-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Cold slows spoilage",
+              "text": "Germs that spoil food multiply slowly in the cold."
+            },
+            {
+              "title": "First vapour fridge",
+              "text": "Jacob Perkins built one in 1834."
+            }
+          ]
+        },
+        {
+          "id": "refrigeration-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "preserve",
+              "definition": "To keep something from spoiling."
+            },
+            {
+              "term": "vapour",
+              "definition": "A gas made from a liquid."
+            }
+          ]
+        },
+        {
+          "id": "refrigeration-diagram",
+          "title": "Refrigeration diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "refrigeration-diagram",
+              "imageId": "refrigeration-steps",
+              "caption": "Diagram of Refrigeration",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "refrigeration-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-grefrigeration-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "refrigeration",
+        "food",
+        "cold"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pneumatic-tyre",
+      "title": "The Pneumatic Tyre",
+      "summary": "A tyre filled with air that made cycling easier.",
+      "grade1": {
+        "body": "A pneumatic tyre is filled with air, so bikes roll more easily.",
+        "keyWords": [
+          "pneumatic",
+          "tyre"
+        ]
+      },
+      "grade2": {
+        "body": "Before 1888 bicycle tyres were solid rubber, which was heavy and very bumpy to ride. John Boyd Dunlop invented a flexible tyre filled with air, and his son ran it in a race and won. Soon motor cars had pneumatic tyres too, and the comfortable ride that followed helped make both cycling and driving practical for ordinary people.",
+        "keyWords": [
+          "pneumatic",
+          "tyre"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pneumatic-tyre-explanation",
+          "title": "How the pneumatic tyre works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Before 1888 bicycle tyres were solid rubber, which was heavy and very bumpy to ride. John Boyd Dunlop invented a flexible tyre filled with air, and his son ran it in a race and won. Soon motor cars had pneumatic tyres too, and the comfortable ride that followed helped make both cycling and driving practical for ordinary people."
+          ]
+        },
+        {
+          "id": "pneumatic-tyre-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Solid before",
+              "text": "Old tyres were solid and very uncomfortable."
+            },
+            {
+              "title": "Racing win",
+              "text": "Dunlop's son won a race on the new tyre."
+            }
+          ]
+        },
+        {
+          "id": "pneumatic-tyre-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pneumatic",
+              "definition": "Filled with air or gas."
+            },
+            {
+              "term": "tyre",
+              "definition": "The rubber ring around a wheel."
+            }
+          ]
+        },
+        {
+          "id": "pneumatic-tyre-diagram",
+          "title": "The Pneumatic Tyre diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pneumatic-tyre-diagram",
+              "imageId": "pneumatic-tyre-steps",
+              "caption": "Diagram of The Pneumatic Tyre",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pneumatic-tyre-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gpneumatic-tyre-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pneumatic tyre",
+        "bicycle",
+        "invention"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "the-lift",
+      "title": "The Lift",
+      "summary": "Carrying people safely up and down.",
+      "grade1": {
+        "body": "A lift carries people up and down tall buildings.",
+        "keyWords": [
+          "elevator",
+          "counterweight"
+        ]
+      },
+      "grade2": {
+        "body": "Before lifts, tall buildings were rare because stairs were hard work and dangerous. In 1854 the American Otis demonstrated a safety brake that stopped an elevator if its rope broke, and the first passenger lifts soon followed. Lifts changed the shape of cities, because buildings could now be built much taller, and today they carry millions of people every day.",
+        "keyWords": [
+          "elevator",
+          "counterweight"
+        ]
+      },
+      "sections": [
+        {
+          "id": "the-lift-explanation",
+          "title": "How the lift works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Before lifts, tall buildings were rare because stairs were hard work and dangerous. In 1854 the American Otis demonstrated a safety brake that stopped an elevator if its rope broke, and the first passenger lifts soon followed. Lifts changed the shape of cities, because buildings could now be built much taller, and today they carry millions of people every day."
+          ]
+        },
+        {
+          "id": "the-lift-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Safety brake",
+              "text": "Otis showed a brake that stopped a lift if the rope broke."
+            },
+            {
+              "title": "Taller buildings",
+              "text": "Lifts made tall buildings practical."
+            }
+          ]
+        },
+        {
+          "id": "the-lift-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "elevator",
+              "definition": "Another word for a lift."
+            },
+            {
+              "term": "counterweight",
+              "definition": "A heavy weight that helps balance a lift."
+            }
+          ]
+        },
+        {
+          "id": "the-lift-diagram",
+          "title": "The Lift diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "the-lift-diagram",
+              "imageId": "the-lift-steps",
+              "caption": "Diagram of The Lift",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "the-lift-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gthe-lift-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "lift",
+        "elevator",
+        "buildings"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "the-telegraph",
+      "title": "The Telegraph",
+      "summary": "Messages that travelled as electric pulses.",
+      "grade1": {
+        "body": "A telegraph sent messages along wires using electric pulses.",
+        "keyWords": [
+          "telegraph",
+          "dot and dash"
+        ]
+      },
+      "grade2": {
+        "body": "In the 1830s William Cooke and Charles Wheatstone built the first working telegraph, and in 1844 Samuel Morse sent the famous message What hath God wrought. Before this, a letter across the ocean took weeks. Telegraphs turned long distance into something that could be instant, and the lines they used became the first cables under the sea.",
+        "keyWords": [
+          "telegraph",
+          "dot and dash"
+        ]
+      },
+      "sections": [
+        {
+          "id": "the-telegraph-explanation",
+          "title": "How the telegraph works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In the 1830s William Cooke and Charles Wheatstone built the first working telegraph, and in 1844 Samuel Morse sent the famous message What hath God wrought. Before this, a letter across the ocean took weeks. Telegraphs turned long distance into something that could be instant, and the lines they used became the first cables under the sea."
+          ]
+        },
+        {
+          "id": "the-telegraph-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Instant messages",
+              "text": "Telegraphs replaced weeks of waiting with minutes."
+            },
+            {
+              "title": "Samuel Morse",
+              "text": "He sent the famous first telegraph message in 1844."
+            }
+          ]
+        },
+        {
+          "id": "the-telegraph-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "telegraph",
+              "definition": "A system for sending messages along wires."
+            },
+            {
+              "term": "dot and dash",
+              "definition": "The code of short and long signals used by Morse."
+            }
+          ]
+        },
+        {
+          "id": "the-telegraph-diagram",
+          "title": "The Telegraph diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "the-telegraph-diagram",
+              "imageId": "the-telegraph-steps",
+              "caption": "Diagram of The Telegraph",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "the-telegraph-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gthe-telegraph-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "telegraph",
+        "morse",
+        "messages"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "the-battery",
+      "title": "The Battery",
+      "summary": "Storing energy so it can be used later.",
+      "grade1": {
+        "body": "A battery stores electrical energy ready to use.",
+        "keyWords": [
+          "battery",
+          "charge"
+        ]
+      },
+      "grade2": {
+        "body": "A battery makes a flow of electricity by pushing charges apart inside itself. In 1800 Alessandro Volta built the first electric battery, a stack of metal discs in salty water, and he announced it to the world as the Voltaic pile. Batteries are still the heart of phones, torches and cars, and today's rechargeable ones use lithium, a light metal that stores a lot of energy.",
+        "keyWords": [
+          "battery",
+          "charge"
+        ]
+      },
+      "sections": [
+        {
+          "id": "the-battery-explanation",
+          "title": "How the battery works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A battery makes a flow of electricity by pushing charges apart inside itself. In 1800 Alessandro Volta built the first electric battery, a stack of metal discs in salty water, and he announced it to the world as the Voltaic pile. Batteries are still the heart of phones, torches and cars, and today's rechargeable ones use lithium, a light metal that stores a lot of energy."
+          ]
+        },
+        {
+          "id": "the-battery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Volta's pile",
+              "text": "The first battery was a stack of metal discs."
+            },
+            {
+              "title": "Lithium today",
+              "text": "Rechargeable batteries use lithium, which is light and powerful."
+            }
+          ]
+        },
+        {
+          "id": "the-battery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "battery",
+              "definition": "A device that stores electrical energy."
+            },
+            {
+              "term": "charge",
+              "definition": "The electrical energy that moves in a wire."
+            }
+          ]
+        },
+        {
+          "id": "the-battery-diagram",
+          "title": "The Battery diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "the-battery-diagram",
+              "imageId": "the-battery-steps",
+              "caption": "Diagram of The Battery",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "the-battery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gthe-battery-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "battery",
+        "electricity",
+        "volta"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "diesel-engine",
+      "title": "The Diesel Engine",
+      "summary": "A strong engine that runs on oil.",
+      "grade1": {
+        "body": "A diesel engine burns oil to push a piston down.",
+        "keyWords": [
+          "piston",
+          "compress"
+        ]
+      },
+      "grade2": {
+        "body": "A diesel engine compresses air so hard that it gets hot enough to burn fuel oil without a spark, which makes it more efficient and durable than a petrol engine. Rudolf Diesel patented his design in 1892 and the first working engine ran in 1893. Diesel engines now power ships, trains, generators and many lorries and cars.",
+        "keyWords": [
+          "piston",
+          "compress"
+        ]
+      },
+      "sections": [
+        {
+          "id": "diesel-engine-explanation",
+          "title": "How the diesel engine works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A diesel engine compresses air so hard that it gets hot enough to burn fuel oil without a spark, which makes it more efficient and durable than a petrol engine. Rudolf Diesel patented his design in 1892 and the first working engine ran in 1893. Diesel engines now power ships, trains, generators and many lorries and cars."
+          ]
+        },
+        {
+          "id": "diesel-engine-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "No spark needed",
+              "text": "The air gets so hot that the fuel ignites by itself."
+            },
+            {
+              "title": "Used worldwide",
+              "text": "Diesel engines power ships, trains and lorries."
+            }
+          ]
+        },
+        {
+          "id": "diesel-engine-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "piston",
+              "definition": "A moving part that slides up and down in a cylinder."
+            },
+            {
+              "term": "compress",
+              "definition": "To squeeze something into a smaller space."
+            }
+          ]
+        },
+        {
+          "id": "diesel-engine-diagram",
+          "title": "The Diesel Engine diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "diesel-engine-diagram",
+              "imageId": "diesel-engine-steps",
+              "caption": "Diagram of The Diesel Engine",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "diesel-engine-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gdiesel-engine-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "diesel engine",
+        "piston",
+        "fuel"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "the-typewriter",
+      "title": "The Typewriter",
+      "summary": "Typing letters without a pen.",
+      "grade1": {
+        "body": "A typewriter prints letters by striking keys with letters on them.",
+        "keyWords": [
+          "typewriter",
+          "keyboard"
+        ]
+      },
+      "grade2": {
+        "body": "Shaking hands were tiring and hard to read, so the typewriter was a big improvement for office work. The first working machine was patented in 1868, and by the 1900s typewriters were in almost every office, where they trained a generation of skilled typists, many of them women. Computers later took over the work, but typewriter typing is still taught in some schools.",
+        "keyWords": [
+          "typewriter",
+          "keyboard"
+        ]
+      },
+      "sections": [
+        {
+          "id": "the-typewriter-explanation",
+          "title": "How the typewriter works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Shaking hands were tiring and hard to read, so the typewriter was a big improvement for office work. The first working machine was patented in 1868, and by the 1900s typewriters were in almost every office, where they trained a generation of skilled typists, many of them women. Computers later took over the work, but typewriter typing is still taught in some schools."
+          ]
+        },
+        {
+          "id": "the-typewriter-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Faster and neater",
+              "text": "Typed letters were clearer than handwriting."
+            },
+            {
+              "title": "Famous typists",
+              "text": "Many offices employed women as typists in the early 1900s."
+            }
+          ]
+        },
+        {
+          "id": "the-typewriter-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "typewriter",
+              "definition": "A machine that prints letters with keys."
+            },
+            {
+              "term": "keyboard",
+              "definition": "The set of keys you press."
+            }
+          ]
+        },
+        {
+          "id": "the-typewriter-diagram",
+          "title": "The Typewriter diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "the-typewriter-diagram",
+              "imageId": "the-typewriter-steps",
+              "caption": "Diagram of The Typewriter",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "the-typewriter-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gthe-typewriter-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "typewriter",
+        "typing",
+        "office"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "colour-photography",
+      "title": "Colour Photography",
+      "summary": "Photographs that show the colour of life.",
+      "grade1": {
+        "body": "Colour photography captures the colours of the real world.",
+        "keyWords": [
+          "film",
+          "filter"
+        ]
+      },
+      "grade2": {
+        "body": "The first colour photographs were made in the 1860s by projecting three black and white images through red, green and blue filters, and the method stayed expensive until colour film was made in the 1930s. Colour photography changed how families and newspapers shared pictures, and today most cameras use red, green and blue light to build every colour you see in a digital photo.",
+        "keyWords": [
+          "film",
+          "filter"
+        ]
+      },
+      "sections": [
+        {
+          "id": "colour-photography-explanation",
+          "title": "How colour photography works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The first colour photographs were made in the 1860s by projecting three black and white images through red, green and blue filters, and the method stayed expensive until colour film was made in the 1930s. Colour photography changed how families and newspapers shared pictures, and today most cameras use red, green and blue light to build every colour you see in a digital photo."
+          ]
+        },
+        {
+          "id": "colour-photography-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Three colour filters",
+              "text": "Old colour photos combined red, green and blue images."
+            },
+            {
+              "title": "Colour film",
+              "text": "Colour film in the 1930s made colour photos ordinary."
+            }
+          ]
+        },
+        {
+          "id": "colour-photography-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "film",
+              "definition": "The light-sensitive strip in an old camera."
+            },
+            {
+              "term": "filter",
+              "definition": "A clear sheet that lets only some light through."
+            }
+          ]
+        },
+        {
+          "id": "colour-photography-diagram",
+          "title": "Colour Photography diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "colour-photography-diagram",
+              "imageId": "colour-photography-steps",
+              "caption": "Diagram of Colour Photography",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "colour-photography-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gcolour-photography-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "colour photography",
+        "camera",
+        "film"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sonar",
+      "title": "Sonar",
+      "summary": "Finding things by listening to sound.",
+      "grade1": {
+        "body": "Sonar uses sound to find objects under water.",
+        "keyWords": [
+          "echo",
+          "sonar"
+        ]
+      },
+      "grade2": {
+        "body": "Sound travels through water much faster and further than through air, and that is the trick behind sonar. A sound pulse is sent out, bounces off an object and comes back, and the time it takes shows how far away the object is. The idea was worked out by naval scientists before the First World War, and today sonar is used to map the sea floor, find fish and to keep ships safe.",
+        "keyWords": [
+          "echo",
+          "sonar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sonar-explanation",
+          "title": "How sonar works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sound travels through water much faster and further than through air, and that is the trick behind sonar. A sound pulse is sent out, bounces off an object and comes back, and the time it takes shows how far away the object is. The idea was worked out by naval scientists before the First World War, and today sonar is used to map the sea floor, find fish and to keep ships safe."
+          ]
+        },
+        {
+          "id": "sonar-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sound bounces",
+              "text": "The echo tells you how far away something is."
+            },
+            {
+              "title": "Mapping the sea floor",
+              "text": "Ships use sonar to chart what is below them."
+            }
+          ]
+        },
+        {
+          "id": "sonar-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "echo",
+              "definition": "A sound that comes back after hitting something."
+            },
+            {
+              "term": "sonar",
+              "definition": "A system that uses sound to find objects."
+            }
+          ]
+        },
+        {
+          "id": "sonar-diagram",
+          "title": "Sonar diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "sonar-diagram",
+              "imageId": "sonar-steps",
+              "caption": "Diagram of Sonar",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "sonar-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gsonar-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sonar",
+        "echo",
+        "underwater"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "clean-surgery",
+      "title": "Clean Surgery",
+      "summary": "Antiseptic surgery that saved millions of lives.",
+      "grade1": {
+        "body": "Joseph Lister proved that clean wounds heal better.",
+        "keyWords": [
+          "antiseptic",
+          "infection"
+        ]
+      },
+      "grade2": {
+        "body": "In the 1860s, while most wounds went bad and patients died of infection, the surgeon Joseph Lister began washing his hands and tools in carbolic acid before operating. His patients healed far better, and his idea spread to hospitals around the world. Clean water, sterilised tools and careful hand washing became a normal part of medicine, saving countless lives.",
+        "keyWords": [
+          "antiseptic",
+          "infection"
+        ]
+      },
+      "sections": [
+        {
+          "id": "clean-surgery-explanation",
+          "title": "How clean surgery works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In the 1860s, while most wounds went bad and patients died of infection, the surgeon Joseph Lister began washing his hands and tools in carbolic acid before operating. His patients healed far better, and his idea spread to hospitals around the world. Clean water, sterilised tools and careful hand washing became a normal part of medicine, saving countless lives."
+          ]
+        },
+        {
+          "id": "clean-surgery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Carbolic acid",
+              "text": "Lister used it to clean skin, tools and wounds."
+            },
+            {
+              "title": "Routine today",
+              "text": "Hand washing before surgery is now standard."
+            }
+          ]
+        },
+        {
+          "id": "clean-surgery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "antiseptic",
+              "definition": "Something that stops germs growing."
+            },
+            {
+              "term": "infection",
+              "definition": "When germs get into a wound and make it ill."
+            }
+          ]
+        },
+        {
+          "id": "clean-surgery-diagram",
+          "title": "Clean Surgery diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "clean-surgery-diagram",
+              "imageId": "clean-surgery-steps",
+              "caption": "Diagram of Clean Surgery",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "clean-surgery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "inventions-gclean-surgery-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "clean surgery",
+        "lister",
+        "infection"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -266,38 +3426,2412 @@
       "imageId": "telephone",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "inventions-legacy-paper",
+      "type": "true-false",
+      "prompt": "True or false: paper was invented in China.",
+      "answer": true,
+      "explanation": "Paper was invented in China.",
+      "difficulty": 1,
+      "tags": [
+        "paper"
+      ]
+    },
+    {
+      "id": "inventions-legacy-steam",
+      "type": "true-false",
+      "prompt": "True or false: the steam engine was made much better by James Watt.",
+      "answer": true,
+      "explanation": "The steam engine was made much better by James Watt.",
+      "difficulty": 1,
+      "tags": [
+        "steam"
+      ]
+    },
+    {
+      "id": "inventions-legacy-penicillin",
+      "type": "fill-blank",
+      "prompt": "Scientists turned it into _____, and during the Second World War it saved countless lives.",
+      "acceptedAnswers": [
+        "medicine"
+      ],
+      "explanation": "Scientists turned it into medicine, and during the Second World War it saved countless lives.",
+      "difficulty": 1,
+      "tags": [
+        "penicillin"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About when was the wheel invented?",
+      "acceptedAnswers": [
+        "Around 3500 BC"
+      ],
+      "explanation": "The wheel dates to about 3500 BC in Mesopotamia.",
+      "id": "inventions-gwheel-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "wheel-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is a wheel useful?",
+      "acceptedAnswers": [
+        "It reduces friction - things roll"
+      ],
+      "explanation": "Wheels make moving heavy things easier.",
+      "id": "inventions-gwheel-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "wheel-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ~3500 BC - The wheel appeared around 3500 BC.",
+      "answer": true,
+      "explanation": "The wheel appeared around 3500 BC.",
+      "id": "inventions-gwheel-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "wheel-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A wheel and _____ reduces friction, letting heavy loads move easily.",
+      "acceptedAnswers": [
+        "axle"
+      ],
+      "explanation": "axle: The rod a wheel turns on.",
+      "id": "inventions-gwheel-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "wheel-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the wheel and axle is true?",
+      "options": [
+        "~3500 BC",
+        "Less friction",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The wheel appeared around 3500 BC.",
+      "id": "inventions-gwheel-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "wheel-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country was paper invented?",
+      "acceptedAnswers": [
+        "China"
+      ],
+      "explanation": "Paper was invented in China around 105 AD.",
+      "id": "inventions-gpaper-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "paper-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What plant fibre did Cai Lun use for paper?",
+      "acceptedAnswers": [
+        "Mulberry bark, rags and hemp"
+      ],
+      "explanation": "He used plant fibres like mulberry bark.",
+      "id": "inventions-gpaper-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "paper-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 105 AD China - Paper was invented in China around 105 AD.",
+      "answer": true,
+      "explanation": "Paper was invented in China around 105 AD.",
+      "id": "inventions-gpaper-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "paper-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Paper and papyrus is known for: Mashed plant fibres used to make paper. The missing word is _____.",
+      "acceptedAnswers": [
+        "pulp"
+      ],
+      "explanation": "pulp: Mashed plant fibres used to make paper.",
+      "id": "inventions-gpaper-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "paper-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about paper and papyrus is true?",
+      "options": [
+        "105 AD China",
+        "Spread via Silk Road",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Paper was invented in China around 105 AD.",
+      "id": "inventions-gpaper-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "paper-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who improved the steam engine in the 1760s?",
+      "acceptedAnswers": [
+        "James Watt"
+      ],
+      "explanation": "James Watt made the steam engine practical.",
+      "id": "inventions-gsteam-engine-1",
+      "difficulty": 1,
+      "tags": [
+        "steam-engine"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What pushes the piston in a steam engine?",
+      "acceptedAnswers": [
+        "Expanding steam"
+      ],
+      "explanation": "Boiling water's steam pushes it.",
+      "id": "inventions-gsteam-engine-2",
+      "difficulty": 1,
+      "tags": [
+        "steam-engine"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: james Watt 1760s - Watt's improvements launched steam power.",
+      "answer": true,
+      "explanation": "Watt's improvements launched steam power.",
+      "id": "inventions-gsteam-engine-3",
+      "difficulty": 1,
+      "tags": [
+        "steam-engine"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Water boils into steam, expands hugely, and pushes a _____; the piston's motion turns wheels via a crankshaft.",
+      "acceptedAnswers": [
+        "piston"
+      ],
+      "explanation": "piston: A sliding part pushed by steam.",
+      "id": "inventions-gsteam-engine-4",
+      "difficulty": 1,
+      "tags": [
+        "steam-engine"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about steam power is true?",
+      "options": [
+        "James Watt 1760s",
+        "Steam expands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Watt's improvements launched steam power.",
+      "id": "inventions-gsteam-engine-5",
+      "difficulty": 1,
+      "tags": [
+        "steam-engine"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who developed the practical light bulb in 1879?",
+      "acceptedAnswers": [
+        "Thomas Edison (and his team)"
+      ],
+      "explanation": "Edison's team made the practical bulb.",
+      "id": "inventions-glightbulb-2-1",
+      "difficulty": 1,
+      "tags": [
+        "lightbulb-2"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What modern bulb type is very energy-efficient?",
+      "acceptedAnswers": [
+        "LED"
+      ],
+      "explanation": "LED bulbs are most efficient.",
+      "id": "inventions-glightbulb-2-2",
+      "difficulty": 1,
+      "tags": [
+        "lightbulb-2"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1879 Edison - Edison's practical bulb was 1879.",
+      "answer": true,
+      "explanation": "Edison's practical bulb was 1879.",
+      "id": "inventions-glightbulb-2-3",
+      "difficulty": 1,
+      "tags": [
+        "lightbulb-2"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Thomas Edison's team developed a practical incandescent bulb in 1879: electricity heats a carbon _____ until it glows, inside a glass bulb with the air removed.",
+      "acceptedAnswers": [
+        "filament"
+      ],
+      "explanation": "filament: The thin wire that glows.",
+      "id": "inventions-glightbulb-2-4",
+      "difficulty": 1,
+      "tags": [
+        "lightbulb-2"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about electric light is true?",
+      "options": [
+        "1879 Edison",
+        "LEDs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Edison's practical bulb was 1879.",
+      "id": "inventions-glightbulb-2-5",
+      "difficulty": 1,
+      "tags": [
+        "lightbulb-2"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who patented the telephone in 1876?",
+      "acceptedAnswers": [
+        "Alexander Graham Bell"
+      ],
+      "explanation": "Bell patented it in 1876.",
+      "id": "inventions-gtelephone-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "telephone-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a telephone convert into electrical signals?",
+      "acceptedAnswers": [
+        "Sound (your voice)"
+      ],
+      "explanation": "Voice becomes signals.",
+      "id": "inventions-gtelephone-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "telephone-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1876 Bell - Bell patented the telephone in 1876.",
+      "answer": true,
+      "explanation": "Bell patented the telephone in 1876.",
+      "id": "inventions-gtelephone-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "telephone-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Alexander Graham Bell _____ed the telephone in 1876, converting sound into electrical signals and back.",
+      "acceptedAnswers": [
+        "patent"
+      ],
+      "explanation": "patent: Legal protection for an invention.",
+      "id": "inventions-gtelephone-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "telephone-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the telephone and voices is true?",
+      "options": [
+        "1876 Bell",
+        "Sound to signals",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bell patented the telephone in 1876.",
+      "id": "inventions-gtelephone-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "telephone-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What instrument lets us see germs and cells?",
+      "acceptedAnswers": [
+        "A microscope"
+      ],
+      "explanation": "The microscope magnifies tiny things.",
+      "id": "inventions-gmicroscope-1",
+      "difficulty": 1,
+      "tags": [
+        "microscope"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who coined the word 'cell' in 1665?",
+      "acceptedAnswers": [
+        "Robert Hooke"
+      ],
+      "explanation": "Robert Hooke named the cell.",
+      "id": "inventions-gmicroscope-2",
+      "difficulty": 1,
+      "tags": [
+        "microscope"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: leeuwenhoek 1670s - He first saw microbes.",
+      "answer": true,
+      "explanation": "He first saw microbes.",
+      "id": "inventions-gmicroscope-3",
+      "difficulty": 1,
+      "tags": [
+        "microscope"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Microscopes use _____es to magnify objects hundreds or thousands of times.",
+      "acceptedAnswers": [
+        "lens"
+      ],
+      "explanation": "lens: Curved glass that magnifies.",
+      "id": "inventions-gmicroscope-4",
+      "difficulty": 1,
+      "tags": [
+        "microscope"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the microscope is true?",
+      "options": [
+        "Leeuwenhoek 1670s",
+        "Hooke 1665 'cell'",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He first saw microbes.",
+      "id": "inventions-gmicroscope-5",
+      "difficulty": 1,
+      "tags": [
+        "microscope"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who discovered penicillin in 1928?",
+      "acceptedAnswers": [
+        "Alexander Fleming"
+      ],
+      "explanation": "Fleming found penicillin.",
+      "id": "inventions-gpenicillin-2-1",
+      "difficulty": 1,
+      "tags": [
+        "penicillin-2"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of medicine kills bacteria?",
+      "acceptedAnswers": [
+        "An antibiotic"
+      ],
+      "explanation": "Antibiotics kill bacteria.",
+      "id": "inventions-gpenicillin-2-2",
+      "difficulty": 1,
+      "tags": [
+        "penicillin-2"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1928 Fleming - Fleming discovered it in 1928.",
+      "answer": true,
+      "explanation": "Fleming discovered it in 1928.",
+      "id": "inventions-gpenicillin-2-3",
+      "difficulty": 1,
+      "tags": [
+        "penicillin-2"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s like penicillin revolutionised medicine - but overuse causes resistant 'superbugs'.",
+      "acceptedAnswers": [
+        "antibiotic"
+      ],
+      "explanation": "antibiotic: A medicine that kills bacteria.",
+      "id": "inventions-gpenicillin-2-4",
+      "difficulty": 1,
+      "tags": [
+        "penicillin-2"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about penicillin, the first antibiotic is true?",
+      "options": [
+        "1928 Fleming",
+        "Saved millions",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fleming discovered it in 1928.",
+      "id": "inventions-gpenicillin-2-5",
+      "difficulty": 1,
+      "tags": [
+        "penicillin-2"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who invented the printing press around 1440?",
+      "acceptedAnswers": [
+        "Johannes Gutenberg"
+      ],
+      "explanation": "Gutenberg invented it.",
+      "id": "inventions-gprinting-press-1",
+      "difficulty": 1,
+      "tags": [
+        "printing-press"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did the printing press use to print pages?",
+      "acceptedAnswers": [
+        "Movable metal type"
+      ],
+      "explanation": "Movable type letters.",
+      "id": "inventions-gprinting-press-2",
+      "difficulty": 1,
+      "tags": [
+        "printing-press"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ~1440 Gutenberg - The press appeared around 1440.",
+      "answer": true,
+      "explanation": "The press appeared around 1440.",
+      "id": "inventions-gprinting-press-3",
+      "difficulty": 1,
+      "tags": [
+        "printing-press"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The printing press is known for: Reusable metal letters for printing. The missing word is _____.",
+      "acceptedAnswers": [
+        "movable type",
+        "movable-type"
+      ],
+      "explanation": "movable type: Reusable metal letters for printing.",
+      "id": "inventions-gprinting-press-4",
+      "difficulty": 1,
+      "tags": [
+        "printing-press"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the printing press is true?",
+      "options": [
+        "~1440 Gutenberg",
+        "Movable type",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The press appeared around 1440.",
+      "id": "inventions-gprinting-press-5",
+      "difficulty": 1,
+      "tags": [
+        "printing-press"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country was the compass invented?",
+      "acceptedAnswers": [
+        "China"
+      ],
+      "explanation": "The compass was invented in China.",
+      "id": "inventions-gcompass-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "compass-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which way does a compass needle always point?",
+      "acceptedAnswers": [
+        "North"
+      ],
+      "explanation": "Compass needles point north.",
+      "id": "inventions-gcompass-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "compass-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ~200 BC China - The compass began in China around 200 BC.",
+      "answer": true,
+      "explanation": "The compass began in China around 200 BC.",
+      "id": "inventions-gcompass-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "compass-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The compass was invented in China (Han dynasty, around 200 BC) - a _____ needle floating on water or pivoting.",
+      "acceptedAnswers": [
+        "magnetised"
+      ],
+      "explanation": "magnetised: Made magnetic.",
+      "id": "inventions-gcompass-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "compass-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the compass is true?",
+      "options": [
+        "~200 BC China",
+        "Age of Exploration",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The compass began in China around 200 BC.",
+      "id": "inventions-gcompass-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "compass-invention"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who showed lightning is electricity in 1752?",
+      "acceptedAnswers": [
+        "Benjamin Franklin"
+      ],
+      "explanation": "Franklin's kite experiment showed it.",
+      "id": "inventions-gelectricity-discovery-1",
+      "difficulty": 1,
+      "tags": [
+        "electricity-discovery"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who discovered electromagnetic induction in 1831?",
+      "acceptedAnswers": [
+        "Michael Faraday"
+      ],
+      "explanation": "Faraday found induction.",
+      "id": "inventions-gelectricity-discovery-2",
+      "difficulty": 1,
+      "tags": [
+        "electricity-discovery"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1752 Franklin - Franklin showed lightning is electricity.",
+      "answer": true,
+      "explanation": "Franklin showed lightning is electricity.",
+      "id": "inventions-gelectricity-discovery-3",
+      "difficulty": 1,
+      "tags": [
+        "electricity-discovery"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "People noticed _____ (amber rubbed on fur, 600 BC) and lightning for millennia.",
+      "acceptedAnswers": [
+        "static electricity",
+        "static-electricity"
+      ],
+      "explanation": "static electricity: Charge building up on surfaces.",
+      "id": "inventions-gelectricity-discovery-4",
+      "difficulty": 1,
+      "tags": [
+        "electricity-discovery"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about discovering electricity is true?",
+      "options": [
+        "1752 Franklin",
+        "1831 Faraday",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Franklin showed lightning is electricity.",
+      "id": "inventions-gelectricity-discovery-5",
+      "difficulty": 1,
+      "tags": [
+        "electricity-discovery"
+      ],
+      "imageId": "lightbulb"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who flew the first powered aeroplane in 1903?",
+      "acceptedAnswers": [
+        "The Wright brothers (Orville and Wilbur)"
+      ],
+      "explanation": "The Wright brothers, at Kitty Hawk, 1903.",
+      "id": "inventions-gaeroplane-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "aeroplane-invention"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long was the first powered flight?",
+      "acceptedAnswers": [
+        "12 seconds"
+      ],
+      "explanation": "The first flight lasted 12 seconds.",
+      "id": "inventions-gaeroplane-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "aeroplane-invention"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1903 Kitty Hawk - First powered flight, 17 December 1903.",
+      "answer": true,
+      "explanation": "First powered flight, 17 December 1903.",
+      "id": "inventions-gaeroplane-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "aeroplane-invention"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Their Wright Flyer used wings with controlled warping, a petrol engine and _____s.",
+      "acceptedAnswers": [
+        "propeller"
+      ],
+      "explanation": "propeller: Spinning blades pushing air to create thrust.",
+      "id": "inventions-gaeroplane-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "aeroplane-invention"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the aeroplane is true?",
+      "options": [
+        "1903 Kitty Hawk",
+        "12 seconds",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "First powered flight, 17 December 1903.",
+      "id": "inventions-gaeroplane-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "aeroplane-invention"
+      ],
+      "imageId": "steam-engine"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who sent the first radio signal across the Atlantic in 1901?",
+      "acceptedAnswers": [
+        "Guglielmo Marconi"
+      ],
+      "explanation": "Marconi did in 1901.",
+      "id": "inventions-gradio-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "radio-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Do radio signals need wires?",
+      "acceptedAnswers": [
+        "No - they travel as waves"
+      ],
+      "explanation": "Radio uses invisible waves.",
+      "id": "inventions-gradio-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "radio-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1901 Atlantic - Marconi's transatlantic signal was 1901.",
+      "answer": true,
+      "explanation": "Marconi's transatlantic signal was 1901.",
+      "id": "inventions-gradio-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "radio-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ carry sound encoded as amplitude (AM) or frequency (FM) modulation.",
+      "acceptedAnswers": [
+        "radio waves",
+        "radio-waves"
+      ],
+      "explanation": "radio waves: Invisible electromagnetic waves carrying signals.",
+      "id": "inventions-gradio-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "radio-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about radio is true?",
+      "options": [
+        "1901 Atlantic",
+        "No wires",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Marconi's transatlantic signal was 1901.",
+      "id": "inventions-gradio-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "radio-invention"
+      ],
+      "imageId": "telephone"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the name of the 1945 room-sized computer?",
+      "acceptedAnswers": [
+        "ENIAC"
+      ],
+      "explanation": "ENIAC, 1945.",
+      "id": "inventions-gcomputer-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "computer-invention"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tiny invention replaced vacuum tubes in 1947?",
+      "acceptedAnswers": [
+        "The transistor"
+      ],
+      "explanation": "The transistor replaced them.",
+      "id": "inventions-gcomputer-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "computer-invention"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eNIAC 1945 - The first big electronic computer.",
+      "answer": true,
+      "explanation": "The first big electronic computer.",
+      "id": "inventions-gcomputer-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "computer-invention"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Early computers like ENIAC (1945, 30 tonnes, using _____s) calculated artillery tables.",
+      "acceptedAnswers": [
+        "vacuum tube",
+        "vacuum-tube"
+      ],
+      "explanation": "vacuum tube: An early electronic switch - big and hot.",
+      "id": "inventions-gcomputer-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "computer-invention"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the first computers is true?",
+      "options": [
+        "ENIAC 1945",
+        "Transistors 1947",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first big electronic computer.",
+      "id": "inventions-gcomputer-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "computer-invention"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who discovered X-rays in 1895?",
+      "acceptedAnswers": [
+        "Wilhelm Röntgen"
+      ],
+      "explanation": "Röntgen discovered X-rays.",
+      "id": "inventions-gxray-discovery-1",
+      "difficulty": 1,
+      "tags": [
+        "xray-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the first X-ray image of?",
+      "acceptedAnswers": [
+        "A hand (his wife's), showing bones"
+      ],
+      "explanation": "The first image showed a hand and ring.",
+      "id": "inventions-gxray-discovery-2",
+      "difficulty": 1,
+      "tags": [
+        "xray-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1895 Röntgen - Discovered in 1895.",
+      "answer": true,
+      "explanation": "Discovered in 1895.",
+      "id": "inventions-gxray-discovery-3",
+      "difficulty": 1,
+      "tags": [
+        "xray-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wilhelm Röntgen discovered _____s in 1895 while experimenting with cathode rays - he saw a glowing screen across the room and realised a new 'X' ray passed through materials.",
+      "acceptedAnswers": [
+        "x ray",
+        "x-ray"
+      ],
+      "explanation": "X-ray: High-energy rays that pass through soft tissue.",
+      "id": "inventions-gxray-discovery-4",
+      "difficulty": 1,
+      "tags": [
+        "xray-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about x-rays is true?",
+      "options": [
+        "1895 Röntgen",
+        "First image: a hand",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Discovered in 1895.",
+      "id": "inventions-gxray-discovery-5",
+      "difficulty": 1,
+      "tags": [
+        "xray-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who described the law of gravity in 1687?",
+      "acceptedAnswers": [
+        "Isaac Newton"
+      ],
+      "explanation": "Newton described gravity.",
+      "id": "inventions-ggravity-discovery-1",
+      "difficulty": 1,
+      "tags": [
+        "gravity-discovery"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What force keeps the Moon orbiting Earth?",
+      "acceptedAnswers": [
+        "Gravity"
+      ],
+      "explanation": "Gravity holds it in orbit.",
+      "id": "inventions-ggravity-discovery-2",
+      "difficulty": 1,
+      "tags": [
+        "gravity-discovery"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: newton 1687 - Newton's law of gravitation, 1687.",
+      "answer": true,
+      "explanation": "Newton's law of gravitation, 1687.",
+      "id": "inventions-ggravity-discovery-3",
+      "difficulty": 1,
+      "tags": [
+        "gravity-discovery"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Isaac Newton described gravity in 1687: every mass attracts every other mass; the _____ grows with mass and weakens with distance (inverse-square law).",
+      "acceptedAnswers": [
+        "force"
+      ],
+      "explanation": "force: A push or pull.",
+      "id": "inventions-ggravity-discovery-4",
+      "difficulty": 1,
+      "tags": [
+        "gravity-discovery"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gravity and newton is true?",
+      "options": [
+        "Newton 1687",
+        "Moon stays up",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Newton's law of gravitation, 1687.",
+      "id": "inventions-ggravity-discovery-5",
+      "difficulty": 1,
+      "tags": [
+        "gravity-discovery"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who proposed evolution by natural selection in 1859?",
+      "acceptedAnswers": [
+        "Charles Darwin"
+      ],
+      "explanation": "Darwin, in 'On the Origin of Species'.",
+      "id": "inventions-gevolution-discovery-1",
+      "difficulty": 1,
+      "tags": [
+        "evolution-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is it called when better-adapted individuals survive and reproduce?",
+      "acceptedAnswers": [
+        "Natural selection"
+      ],
+      "explanation": "Natural selection.",
+      "id": "inventions-gevolution-discovery-2",
+      "difficulty": 1,
+      "tags": [
+        "evolution-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1859 Darwin - Darwin published in 1859.",
+      "answer": true,
+      "explanation": "Darwin published in 1859.",
+      "id": "inventions-gevolution-discovery-3",
+      "difficulty": 1,
+      "tags": [
+        "evolution-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Charles Darwin's 'On the Origin of _____' (1859) proposed evolution by natural selection: individuals with traits better suited to their environment survive and reproduce more, so those traits spread.",
+      "acceptedAnswers": [
+        "species"
+      ],
+      "explanation": "species: A group of organisms that can breed together.",
+      "id": "inventions-gevolution-discovery-4",
+      "difficulty": 1,
+      "tags": [
+        "evolution-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about evolution by natural selection is true?",
+      "options": [
+        "1859 Darwin",
+        "Natural selection",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Darwin published in 1859.",
+      "id": "inventions-gevolution-discovery-5",
+      "difficulty": 1,
+      "tags": [
+        "evolution-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who described the double-helix structure of DNA in 1953?",
+      "acceptedAnswers": [
+        "Watson and Crick"
+      ],
+      "explanation": "Watson and Crick, 1953.",
+      "id": "inventions-gdna-discovery-1",
+      "difficulty": 1,
+      "tags": [
+        "dna-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What molecule carries the instructions for life?",
+      "acceptedAnswers": [
+        "DNA"
+      ],
+      "explanation": "DNA carries genetic instructions.",
+      "id": "inventions-gdna-discovery-2",
+      "difficulty": 1,
+      "tags": [
+        "dna-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1953 Watson & Crick - The double-helix structure, 1953.",
+      "answer": true,
+      "explanation": "The double-helix structure, 1953.",
+      "id": "inventions-gdna-discovery-3",
+      "difficulty": 1,
+      "tags": [
+        "dna-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ (deoxyribonucleic acid) is a double-helix molecule - like a twisted ladder - discovered in structure by Watson and Crick in 1953 (building on Franklin's X-ray images).",
+      "acceptedAnswers": [
+        "dna"
+      ],
+      "explanation": "DNA: The molecule carrying genetic instructions.",
+      "id": "inventions-gdna-discovery-4",
+      "difficulty": 1,
+      "tags": [
+        "dna-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about dna is true?",
+      "options": [
+        "1953 Watson & Crick",
+        "Double helix",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The double-helix structure, 1953.",
+      "id": "inventions-gdna-discovery-5",
+      "difficulty": 1,
+      "tags": [
+        "dna-discovery"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which scientists proved germs cause disease in the 1800s?",
+      "acceptedAnswers": [
+        "Louis Pasteur and Robert Koch"
+      ],
+      "explanation": "Pasteur and Koch developed germ theory.",
+      "id": "inventions-ggerm-theory-1",
+      "difficulty": 1,
+      "tags": [
+        "germ-theory"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What treatment trains the body to fight a disease?",
+      "acceptedAnswers": [
+        "A vaccine"
+      ],
+      "explanation": "Vaccines do that.",
+      "id": "inventions-ggerm-theory-2",
+      "difficulty": 1,
+      "tags": [
+        "germ-theory"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: pasteur & Koch 1800s - They proved germs cause disease.",
+      "answer": true,
+      "explanation": "They proved germs cause disease.",
+      "id": "inventions-ggerm-theory-3",
+      "difficulty": 1,
+      "tags": [
+        "germ-theory"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Germ theory of disease is known for: A tiny organism, many of which cause disease. The missing word is _____.",
+      "acceptedAnswers": [
+        "germ / microbe",
+        "germ-/-microbe"
+      ],
+      "explanation": "germ / microbe: A tiny organism, many of which cause disease.",
+      "id": "inventions-ggerm-theory-4",
+      "difficulty": 1,
+      "tags": [
+        "germ-theory"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about germ theory of disease is true?",
+      "options": [
+        "Pasteur & Koch 1800s",
+        "Vaccines",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "They proved germs cause disease.",
+      "id": "inventions-ggerm-theory-5",
+      "difficulty": 1,
+      "tags": [
+        "germ-theory"
+      ],
+      "imageId": "microscope"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who published the periodic table in 1869?",
+      "acceptedAnswers": [
+        "Dmitri Mendeleev"
+      ],
+      "explanation": "Mendeleev created it.",
+      "id": "inventions-gperiodic-table-1",
+      "difficulty": 1,
+      "tags": [
+        "periodic-table"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many elements are known today?",
+      "acceptedAnswers": [
+        "118"
+      ],
+      "explanation": "There are 118 elements.",
+      "id": "inventions-gperiodic-table-2",
+      "difficulty": 1,
+      "tags": [
+        "periodic-table"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1869 Mendeleev - Mendeleev published the table in 1869.",
+      "answer": true,
+      "explanation": "Mendeleev published the table in 1869.",
+      "id": "inventions-gperiodic-table-3",
+      "difficulty": 1,
+      "tags": [
+        "periodic-table"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Dmitri Mendeleev published the periodic table in 1869, arranging the 63 known _____s by atomic weight and leaving gaps for undiscovered ones - which were later found, proving his table.",
+      "acceptedAnswers": [
+        "element"
+      ],
+      "explanation": "element: A pure substance made of one kind of atom.",
+      "id": "inventions-gperiodic-table-4",
+      "difficulty": 1,
+      "tags": [
+        "periodic-table"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the periodic table is true?",
+      "options": [
+        "1869 Mendeleev",
+        "118 elements today",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mendeleev published the table in 1869.",
+      "id": "inventions-gperiodic-table-5",
+      "difficulty": 1,
+      "tags": [
+        "periodic-table"
+      ],
+      "imageId": "wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What symbol shows something is recyclable?",
+      "acceptedAnswers": [
+        "The three-arrow recycling triangle"
+      ],
+      "explanation": "The Möbius loop of three arrows.",
+      "id": "inventions-grecycling-invention-1",
+      "difficulty": 1,
+      "tags": [
+        "recycling-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Recycling which metal saves 95% of the energy of new metal?",
+      "acceptedAnswers": [
+        "Aluminium"
+      ],
+      "explanation": "Recycled aluminium saves 95% energy.",
+      "id": "inventions-grecycling-invention-2",
+      "difficulty": 1,
+      "tags": [
+        "recycling-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1970 symbol - The recycling symbol was designed in 1970.",
+      "answer": true,
+      "explanation": "The recycling symbol was designed in 1970.",
+      "id": "inventions-grecycling-invention-3",
+      "difficulty": 1,
+      "tags": [
+        "recycling-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Modern recycling began growing in the 1970s with the _____ (three arrows, designed 1970).",
+      "acceptedAnswers": [
+        "recycling symbol",
+        "recycling-symbol"
+      ],
+      "explanation": "recycling symbol: The three-arrow triangle.",
+      "id": "inventions-grecycling-invention-4",
+      "difficulty": 1,
+      "tags": [
+        "recycling-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about modern recycling is true?",
+      "options": [
+        "1970 symbol",
+        "95% energy saved",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The recycling symbol was designed in 1970.",
+      "id": "inventions-grecycling-invention-5",
+      "difficulty": 1,
+      "tags": [
+        "recycling-invention"
+      ],
+      "imageId": "paper-scroll"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Jenner notice about milkmaids?",
+      "acceptedAnswers": [
+        "They caught cowpox and did not get smallpox"
+      ],
+      "explanation": "That observation led to the first vaccine.",
+      "id": "inventions-gfirst-vaccine-1",
+      "difficulty": 1,
+      "tags": [
+        "first-vaccine"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: milkmaids and cowpox - Jenner noticed that cowpox seemed to protect against smallpox.",
+      "answer": true,
+      "explanation": "Jenner noticed that cowpox seemed to protect against smallpox.",
+      "id": "inventions-gfirst-vaccine-2",
+      "difficulty": 1,
+      "tags": [
+        "first-vaccine"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The idea spread worldwide and led to _____s for many diseases, saving millions of lives, although it took time for people to accept the new idea.",
+      "acceptedAnswers": [
+        "vaccine"
+      ],
+      "explanation": "vaccine: Something given to train the body against a disease.",
+      "id": "inventions-gfirst-vaccine-3",
+      "difficulty": 1,
+      "tags": [
+        "first-vaccine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the first vaccine is true?",
+      "options": [
+        "Milkmaids and cowpox",
+        "Millions saved",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jenner noticed that cowpox seemed to protect against smallpox.",
+      "id": "inventions-gfirst-vaccine-4",
+      "difficulty": 1,
+      "tags": [
+        "first-vaccine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the first vaccine is correct?",
+      "options": [
+        "Millions saved",
+        "Milkmaids and cowpox",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vaccines are now given against many diseases.",
+      "id": "inventions-gfirst-vaccine-5",
+      "difficulty": 1,
+      "tags": [
+        "first-vaccine"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why was the sewing machine important?",
+      "acceptedAnswers": [
+        "It made sewing clothes much faster"
+      ],
+      "explanation": "Clothes could be made in far less time than by hand.",
+      "id": "inventions-gsewing-machine-1",
+      "difficulty": 1,
+      "tags": [
+        "sewing-machine"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hundreds a minute - A modern sewing machine can stitch very fast.",
+      "answer": true,
+      "explanation": "A modern sewing machine can stitch very fast.",
+      "id": "inventions-gsewing-machine-2",
+      "difficulty": 1,
+      "tags": [
+        "sewing-machine"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Thomas Saint, an English tailor, patented a design in 1790, and in 1851 Isaac Singer built a machine that could _____ leather as well as cloth and sold it in large numbers.",
+      "acceptedAnswers": [
+        "stitch"
+      ],
+      "explanation": "stitch: A single loop of thread through cloth.",
+      "id": "inventions-gsewing-machine-3",
+      "difficulty": 1,
+      "tags": [
+        "sewing-machine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the sewing machine is true?",
+      "options": [
+        "Hundreds a minute",
+        "Singer's success",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A modern sewing machine can stitch very fast.",
+      "id": "inventions-gsewing-machine-4",
+      "difficulty": 1,
+      "tags": [
+        "sewing-machine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the sewing machine is correct?",
+      "options": [
+        "Singer's success",
+        "Hundreds a minute",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Singer sold sewing machines by the hundred thousand.",
+      "id": "inventions-gsewing-machine-5",
+      "difficulty": 1,
+      "tags": [
+        "sewing-machine"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why does refrigeration keep food safe?",
+      "acceptedAnswers": [
+        "Cold slows the germs that spoil food"
+      ],
+      "explanation": "Germs multiply quickly in warm food but slowly in the cold.",
+      "id": "inventions-grefrigeration-1",
+      "difficulty": 1,
+      "tags": [
+        "refrigeration"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cold slows spoilage - Germs that spoil food multiply slowly in the cold.",
+      "answer": true,
+      "explanation": "Germs that spoil food multiply slowly in the cold.",
+      "id": "inventions-grefrigeration-2",
+      "difficulty": 1,
+      "tags": [
+        "refrigeration"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Refrigeration is known for: To keep something from spoiling. The missing word is _____.",
+      "acceptedAnswers": [
+        "preserve"
+      ],
+      "explanation": "preserve: To keep something from spoiling.",
+      "id": "inventions-grefrigeration-3",
+      "difficulty": 1,
+      "tags": [
+        "refrigeration"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about refrigeration is true?",
+      "options": [
+        "Cold slows spoilage",
+        "First vapour fridge",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Germs that spoil food multiply slowly in the cold.",
+      "id": "inventions-grefrigeration-4",
+      "difficulty": 1,
+      "tags": [
+        "refrigeration"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about refrigeration is correct?",
+      "options": [
+        "First vapour fridge",
+        "Cold slows spoilage",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jacob Perkins built one in 1834.",
+      "id": "inventions-grefrigeration-5",
+      "difficulty": 1,
+      "tags": [
+        "refrigeration"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why was the pneumatic tyre such an improvement?",
+      "acceptedAnswers": [
+        "Air-filled tyres rolled smoothly instead of bouncing"
+      ],
+      "explanation": "Riding became faster and far more comfortable.",
+      "id": "inventions-gpneumatic-tyre-1",
+      "difficulty": 1,
+      "tags": [
+        "pneumatic-tyre"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: solid before - Old tyres were solid and very uncomfortable.",
+      "answer": true,
+      "explanation": "Old tyres were solid and very uncomfortable.",
+      "id": "inventions-gpneumatic-tyre-2",
+      "difficulty": 1,
+      "tags": [
+        "pneumatic-tyre"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Soon motor cars had _____ tyres too, and the comfortable ride that followed helped make both cycling and driving practical for ordinary people.",
+      "acceptedAnswers": [
+        "pneumatic"
+      ],
+      "explanation": "pneumatic: Filled with air or gas.",
+      "id": "inventions-gpneumatic-tyre-3",
+      "difficulty": 1,
+      "tags": [
+        "pneumatic-tyre"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the pneumatic tyre is true?",
+      "options": [
+        "Solid before",
+        "Racing win",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Old tyres were solid and very uncomfortable.",
+      "id": "inventions-gpneumatic-tyre-4",
+      "difficulty": 1,
+      "tags": [
+        "pneumatic-tyre"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the pneumatic tyre is correct?",
+      "options": [
+        "Racing win",
+        "Solid before",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dunlop's son won a race on the new tyre.",
+      "id": "inventions-gpneumatic-tyre-5",
+      "difficulty": 1,
+      "tags": [
+        "pneumatic-tyre"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What made lifts safe enough to use in buildings?",
+      "acceptedAnswers": [
+        "A safety brake that stopped them if the rope broke"
+      ],
+      "explanation": "Otis demonstrated the brake in 1854.",
+      "id": "inventions-gthe-lift-1",
+      "difficulty": 1,
+      "tags": [
+        "the-lift"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: safety brake - Otis showed a brake that stopped a lift if the rope broke.",
+      "answer": true,
+      "explanation": "Otis showed a brake that stopped a lift if the rope broke.",
+      "id": "inventions-gthe-lift-2",
+      "difficulty": 1,
+      "tags": [
+        "the-lift"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In 1854 the American Otis demonstrated a safety brake that stopped an _____ if its rope broke, and the first passenger lifts soon followed.",
+      "acceptedAnswers": [
+        "elevator"
+      ],
+      "explanation": "elevator: Another word for a lift.",
+      "id": "inventions-gthe-lift-3",
+      "difficulty": 1,
+      "tags": [
+        "the-lift"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the lift is true?",
+      "options": [
+        "Safety brake",
+        "Taller buildings",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Otis showed a brake that stopped a lift if the rope broke.",
+      "id": "inventions-gthe-lift-4",
+      "difficulty": 1,
+      "tags": [
+        "the-lift"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the lift is correct?",
+      "options": [
+        "Taller buildings",
+        "Safety brake",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lifts made tall buildings practical.",
+      "id": "inventions-gthe-lift-5",
+      "difficulty": 1,
+      "tags": [
+        "the-lift"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How did a telegraph send a message?",
+      "acceptedAnswers": [
+        "As electric pulses along a wire"
+      ],
+      "explanation": "Short and long pulses stood for letters.",
+      "id": "inventions-gthe-telegraph-1",
+      "difficulty": 1,
+      "tags": [
+        "the-telegraph"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: instant messages - Telegraphs replaced weeks of waiting with minutes.",
+      "answer": true,
+      "explanation": "Telegraphs replaced weeks of waiting with minutes.",
+      "id": "inventions-gthe-telegraph-2",
+      "difficulty": 1,
+      "tags": [
+        "the-telegraph"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In the 1830s William Cooke and Charles Wheatstone built the first working _____, and in 1844 Samuel Morse sent the famous message What hath God wrought.",
+      "acceptedAnswers": [
+        "telegraph"
+      ],
+      "explanation": "telegraph: A system for sending messages along wires.",
+      "id": "inventions-gthe-telegraph-3",
+      "difficulty": 1,
+      "tags": [
+        "the-telegraph"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the telegraph is true?",
+      "options": [
+        "Instant messages",
+        "Samuel Morse",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Telegraphs replaced weeks of waiting with minutes.",
+      "id": "inventions-gthe-telegraph-4",
+      "difficulty": 1,
+      "tags": [
+        "the-telegraph"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the telegraph is correct?",
+      "options": [
+        "Samuel Morse",
+        "Instant messages",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He sent the famous first telegraph message in 1844.",
+      "id": "inventions-gthe-telegraph-5",
+      "difficulty": 1,
+      "tags": [
+        "the-telegraph"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who built the first electric battery?",
+      "acceptedAnswers": [
+        "Alessandro Volta"
+      ],
+      "explanation": "Volta's pile of 1800 was the first one.",
+      "id": "inventions-gthe-battery-1",
+      "difficulty": 1,
+      "tags": [
+        "the-battery"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: volta's pile - The first battery was a stack of metal discs.",
+      "answer": true,
+      "explanation": "The first battery was a stack of metal discs.",
+      "id": "inventions-gthe-battery-2",
+      "difficulty": 1,
+      "tags": [
+        "the-battery"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ makes a flow of electricity by pushing charges apart inside itself.",
+      "acceptedAnswers": [
+        "battery"
+      ],
+      "explanation": "battery: A device that stores electrical energy.",
+      "id": "inventions-gthe-battery-3",
+      "difficulty": 1,
+      "tags": [
+        "the-battery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the battery is true?",
+      "options": [
+        "Volta's pile",
+        "Lithium today",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first battery was a stack of metal discs.",
+      "id": "inventions-gthe-battery-4",
+      "difficulty": 1,
+      "tags": [
+        "the-battery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the battery is correct?",
+      "options": [
+        "Lithium today",
+        "Volta's pile",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rechargeable batteries use lithium, which is light and powerful.",
+      "id": "inventions-gthe-battery-5",
+      "difficulty": 1,
+      "tags": [
+        "the-battery"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why does a diesel engine not need a spark plug?",
+      "acceptedAnswers": [
+        "The compressed air becomes hot enough to ignite the fuel"
+      ],
+      "explanation": "Squeezing the air makes it very hot inside.",
+      "id": "inventions-gdiesel-engine-1",
+      "difficulty": 1,
+      "tags": [
+        "diesel-engine"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: no spark needed - The air gets so hot that the fuel ignites by itself.",
+      "answer": true,
+      "explanation": "The air gets so hot that the fuel ignites by itself.",
+      "id": "inventions-gdiesel-engine-2",
+      "difficulty": 1,
+      "tags": [
+        "diesel-engine"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Diesel Engine is known for: A moving part that slides up and down in a cylinder. The missing word is _____.",
+      "acceptedAnswers": [
+        "piston"
+      ],
+      "explanation": "piston: A moving part that slides up and down in a cylinder.",
+      "id": "inventions-gdiesel-engine-3",
+      "difficulty": 1,
+      "tags": [
+        "diesel-engine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the diesel engine is true?",
+      "options": [
+        "No spark needed",
+        "Used worldwide",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The air gets so hot that the fuel ignites by itself.",
+      "id": "inventions-gdiesel-engine-4",
+      "difficulty": 1,
+      "tags": [
+        "diesel-engine"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the diesel engine is correct?",
+      "options": [
+        "Used worldwide",
+        "No spark needed",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diesel engines power ships, trains and lorries.",
+      "id": "inventions-gdiesel-engine-5",
+      "difficulty": 1,
+      "tags": [
+        "diesel-engine"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why was the typewriter such a big change?",
+      "acceptedAnswers": [
+        "Typed writing was faster and easier to read"
+      ],
+      "explanation": "Letters no longer had to be handwritten one by one.",
+      "id": "inventions-gthe-typewriter-1",
+      "difficulty": 1,
+      "tags": [
+        "the-typewriter"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: faster and neater - Typed letters were clearer than handwriting.",
+      "answer": true,
+      "explanation": "Typed letters were clearer than handwriting.",
+      "id": "inventions-gthe-typewriter-2",
+      "difficulty": 1,
+      "tags": [
+        "the-typewriter"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Shaking hands were tiring and hard to read, so the _____ was a big improvement for office work.",
+      "acceptedAnswers": [
+        "typewriter"
+      ],
+      "explanation": "typewriter: A machine that prints letters with keys.",
+      "id": "inventions-gthe-typewriter-3",
+      "difficulty": 1,
+      "tags": [
+        "the-typewriter"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the typewriter is true?",
+      "options": [
+        "Faster and neater",
+        "Famous typists",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Typed letters were clearer than handwriting.",
+      "id": "inventions-gthe-typewriter-4",
+      "difficulty": 1,
+      "tags": [
+        "the-typewriter"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the typewriter is correct?",
+      "options": [
+        "Famous typists",
+        "Faster and neater",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many offices employed women as typists in the early 1900s.",
+      "id": "inventions-gthe-typewriter-5",
+      "difficulty": 1,
+      "tags": [
+        "the-typewriter"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do digital cameras make colours?",
+      "acceptedAnswers": [
+        "By mixing red, green and blue light"
+      ],
+      "explanation": "Every colour is built from those three.",
+      "id": "inventions-gcolour-photography-1",
+      "difficulty": 1,
+      "tags": [
+        "colour-photography"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: three colour filters - Old colour photos combined red, green and blue images.",
+      "answer": true,
+      "explanation": "Old colour photos combined red, green and blue images.",
+      "id": "inventions-gcolour-photography-2",
+      "difficulty": 1,
+      "tags": [
+        "colour-photography"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The first colour photographs were made in the 1860s by projecting three black and white images through red, green and blue filters, and the method stayed expensive until colour _____ was made in the 1930s.",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "explanation": "film: The light-sensitive strip in an old camera.",
+      "id": "inventions-gcolour-photography-3",
+      "difficulty": 1,
+      "tags": [
+        "colour-photography"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about colour photography is true?",
+      "options": [
+        "Three colour filters",
+        "Colour film",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Old colour photos combined red, green and blue images.",
+      "id": "inventions-gcolour-photography-4",
+      "difficulty": 1,
+      "tags": [
+        "colour-photography"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about colour photography is correct?",
+      "options": [
+        "Colour film",
+        "Three colour filters",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Colour film in the 1930s made colour photos ordinary.",
+      "id": "inventions-gcolour-photography-5",
+      "difficulty": 1,
+      "tags": [
+        "colour-photography"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does sonar find an object?",
+      "acceptedAnswers": [
+        "By timing the echo of a sound pulse"
+      ],
+      "explanation": "The longer the echo takes, the further away the object is.",
+      "id": "inventions-gsonar-1",
+      "difficulty": 1,
+      "tags": [
+        "sonar"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sound bounces - The echo tells you how far away something is.",
+      "answer": true,
+      "explanation": "The echo tells you how far away something is.",
+      "id": "inventions-gsonar-2",
+      "difficulty": 1,
+      "tags": [
+        "sonar"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sonar is known for: A sound that comes back after hitting something. The missing word is _____.",
+      "acceptedAnswers": [
+        "echo"
+      ],
+      "explanation": "echo: A sound that comes back after hitting something.",
+      "id": "inventions-gsonar-3",
+      "difficulty": 1,
+      "tags": [
+        "sonar"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sonar is true?",
+      "options": [
+        "Sound bounces",
+        "Mapping the sea floor",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The echo tells you how far away something is.",
+      "id": "inventions-gsonar-4",
+      "difficulty": 1,
+      "tags": [
+        "sonar"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about sonar is correct?",
+      "options": [
+        "Mapping the sea floor",
+        "Sound bounces",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ships use sonar to chart what is below them.",
+      "id": "inventions-gsonar-5",
+      "difficulty": 1,
+      "tags": [
+        "sonar"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Lister do before operating?",
+      "acceptedAnswers": [
+        "He washed his hands and tools in carbolic acid"
+      ],
+      "explanation": "That killed germs and his patients' wounds healed better.",
+      "id": "inventions-gclean-surgery-1",
+      "difficulty": 1,
+      "tags": [
+        "clean-surgery"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: carbolic acid - Lister used it to clean skin, tools and wounds.",
+      "answer": true,
+      "explanation": "Lister used it to clean skin, tools and wounds.",
+      "id": "inventions-gclean-surgery-2",
+      "difficulty": 1,
+      "tags": [
+        "clean-surgery"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Clean Surgery is known for: Something that stops germs growing. The missing word is _____.",
+      "acceptedAnswers": [
+        "antiseptic"
+      ],
+      "explanation": "antiseptic: Something that stops germs growing.",
+      "id": "inventions-gclean-surgery-3",
+      "difficulty": 1,
+      "tags": [
+        "clean-surgery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about clean surgery is true?",
+      "options": [
+        "Carbolic acid",
+        "Routine today",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lister used it to clean skin, tools and wounds.",
+      "id": "inventions-gclean-surgery-4",
+      "difficulty": 1,
+      "tags": [
+        "clean-surgery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about clean surgery is correct?",
+      "options": [
+        "Routine today",
+        "Carbolic acid",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hand washing before surgery is now standard.",
+      "id": "inventions-gclean-surgery-5",
+      "difficulty": 1,
+      "tags": [
+        "clean-surgery"
+      ]
     }
   ],
   "assets": [
     {
       "id": "wheel",
-      "full": "images/wheel.webp",
-      "thumb": "images/wheel.thumb.webp"
+      "full": "images/standardized/wheel.webp",
+      "thumb": "images/standardized/wheel.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "paper-scroll",
-      "full": "images/paper-scroll.webp",
-      "thumb": "images/paper-scroll.thumb.webp"
+      "full": "images/standardized/paper-scroll.webp",
+      "thumb": "images/standardized/paper-scroll.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "steam-engine",
-      "full": "images/steam-engine.webp",
-      "thumb": "images/steam-engine.thumb.webp"
+      "full": "images/standardized/steam-engine.webp",
+      "thumb": "images/standardized/steam-engine.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "lightbulb",
-      "full": "images/lightbulb.webp",
-      "thumb": "images/lightbulb.thumb.webp"
+      "full": "images/standardized/lightbulb.webp",
+      "thumb": "images/standardized/lightbulb.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "telephone",
-      "full": "images/telephone.webp",
-      "thumb": "images/telephone.thumb.webp"
+      "full": "images/standardized/telephone.webp",
+      "thumb": "images/standardized/telephone.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "microscope",
-      "full": "images/microscope.webp",
-      "thumb": "images/microscope.thumb.webp"
+      "full": "images/standardized/microscope.webp",
+      "thumb": "images/standardized/microscope.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "first-vaccine-steps",
+      "full": "images/inventions-and-discoveries/first-vaccine-steps.svg",
+      "thumb": "images/inventions-and-discoveries/first-vaccine-steps.svg",
+      "alt": "How a vaccine works"
+    },
+    {
+      "id": "sewing-machine-steps",
+      "full": "images/inventions-and-discoveries/sewing-machine-steps.svg",
+      "thumb": "images/inventions-and-discoveries/sewing-machine-steps.svg",
+      "alt": "Using a sewing machine"
+    },
+    {
+      "id": "refrigeration-steps",
+      "full": "images/inventions-and-discoveries/refrigeration-steps.svg",
+      "thumb": "images/inventions-and-discoveries/refrigeration-steps.svg",
+      "alt": "Keeping food cold"
+    },
+    {
+      "id": "pneumatic-tyre-steps",
+      "full": "images/inventions-and-discoveries/pneumatic-tyre-steps.svg",
+      "thumb": "images/inventions-and-discoveries/pneumatic-tyre-steps.svg",
+      "alt": "Why air tyres help"
+    },
+    {
+      "id": "the-lift-steps",
+      "full": "images/inventions-and-discoveries/the-lift-steps.svg",
+      "thumb": "images/inventions-and-discoveries/the-lift-steps.svg",
+      "alt": "A lift ride"
+    },
+    {
+      "id": "the-telegraph-steps",
+      "full": "images/inventions-and-discoveries/the-telegraph-steps.svg",
+      "thumb": "images/inventions-and-discoveries/the-telegraph-steps.svg",
+      "alt": "Sending a telegram"
+    },
+    {
+      "id": "the-battery-steps",
+      "full": "images/inventions-and-discoveries/the-battery-steps.svg",
+      "thumb": "images/inventions-and-discoveries/the-battery-steps.svg",
+      "alt": "Inside a battery"
+    },
+    {
+      "id": "diesel-engine-steps",
+      "full": "images/inventions-and-discoveries/diesel-engine-steps.svg",
+      "thumb": "images/inventions-and-discoveries/diesel-engine-steps.svg",
+      "alt": "A diesel cycle"
+    },
+    {
+      "id": "the-typewriter-steps",
+      "full": "images/inventions-and-discoveries/the-typewriter-steps.svg",
+      "thumb": "images/inventions-and-discoveries/the-typewriter-steps.svg",
+      "alt": "Typing a letter"
+    },
+    {
+      "id": "colour-photography-steps",
+      "full": "images/inventions-and-discoveries/colour-photography-steps.svg",
+      "thumb": "images/inventions-and-discoveries/colour-photography-steps.svg",
+      "alt": "Making a colour photo"
+    },
+    {
+      "id": "sonar-steps",
+      "full": "images/inventions-and-discoveries/sonar-steps.svg",
+      "thumb": "images/inventions-and-discoveries/sonar-steps.svg",
+      "alt": "Using sonar"
+    },
+    {
+      "id": "clean-surgery-steps",
+      "full": "images/inventions-and-discoveries/clean-surgery-steps.svg",
+      "thumb": "images/inventions-and-discoveries/clean-surgery-steps.svg",
+      "alt": "Clean surgery"
     }
   ],
   "attributions": {
@@ -342,6 +5876,114 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
       "attributionRequired": true
+    },
+    "first-vaccine-steps": {
+      "title": "How a vaccine works (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "sewing-machine-steps": {
+      "title": "Using a sewing machine (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "refrigeration-steps": {
+      "title": "Keeping food cold (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pneumatic-tyre-steps": {
+      "title": "Why air tyres help (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "the-lift-steps": {
+      "title": "A lift ride (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "the-telegraph-steps": {
+      "title": "Sending a telegram (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "the-battery-steps": {
+      "title": "Inside a battery (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "diesel-engine-steps": {
+      "title": "A diesel cycle (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "the-typewriter-steps": {
+      "title": "Typing a letter (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "colour-photography-steps": {
+      "title": "Making a colour photo (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "sonar-steps": {
+      "title": "Using sonar (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "clean-surgery-steps": {
+      "title": "Clean surgery (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

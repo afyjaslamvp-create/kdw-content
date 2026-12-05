@@ -1,6 +1,6 @@
 {
   "packId": "cultures-and-festivals",
-  "packVersion": "1.0.0",
+  "packVersion": "1.12.1",
   "schemaVersion": 1,
   "title": "Cultures and Festivals",
   "description": "Celebrations and traditions around the world.",
@@ -25,7 +25,68 @@
         "culture",
         "festivals"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Eid al-Fitr marks the end of the month of Ramadan, when people fast from dawn to sunset.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "grade2": {
+        "body": "Eid al-Fitr marks the end of the month of Ramadan, when people fast from dawn to sunset. Families come together, new clothes are worn, and food is shared. Eid al-Adha is the Festival of Sacrifice. Eid al-Fitr comes after Ramadan. Families visit each other and give gifts. Eid al-Adha is also called the Festival of Sacrifice.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eid-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Eid al-Fitr marks the end of the month of Ramadan, when people fast from dawn to sunset."
+          ]
+        },
+        {
+          "id": "eid-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Eid al-Fitr marks the end of the month of Ramadan, when people fast from dawn to sunset. Families come together, new clothes are worn, and food is shared. Eid al-Adha is the Festival of Sacrifice. Eid al-Fitr comes after Ramadan. Families visit each other and give gifts. Eid al-Adha is also called the Festival of Sacrifice."
+          ]
+        },
+        {
+          "id": "eid-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Eid al-Fitr comes after Ramadan."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Families visit each other and give gifts."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Eid al-Adha is also called the Festival of Sacrifice."
+            }
+          ]
+        },
+        {
+          "id": "eid-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-legacy-eid"
+        }
+      ]
     },
     {
       "id": "christmas",
@@ -44,7 +105,68 @@
         "culture",
         "festivals"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Many families in Christian countries celebrate Christmas with a decorated tree, gifts and a special meal.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "grade2": {
+        "body": "Many families in Christian countries celebrate Christmas with a decorated tree, gifts and a special meal. For Christians, Christmas celebrates the birth of Jesus. In some countries Santa Claus brings the presents. Christmas Day is the 25th of December. The Christmas tree is a tradition from Germany. Christmas is a religious and also a family celebration.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "sections": [
+        {
+          "id": "christmas-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Many families in Christian countries celebrate Christmas with a decorated tree, gifts and a special meal."
+          ]
+        },
+        {
+          "id": "christmas-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Many families in Christian countries celebrate Christmas with a decorated tree, gifts and a special meal. For Christians, Christmas celebrates the birth of Jesus. In some countries Santa Claus brings the presents. Christmas Day is the 25th of December. The Christmas tree is a tradition from Germany. Christmas is a religious and also a family celebration."
+          ]
+        },
+        {
+          "id": "christmas-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Christmas Day is the 25th of December."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The Christmas tree is a tradition from Germany."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Christmas is a religious and also a family celebration."
+            }
+          ]
+        },
+        {
+          "id": "christmas-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cf-q4"
+        }
+      ]
     },
     {
       "id": "diwali",
@@ -63,7 +185,68 @@
         "culture",
         "festivals"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Diwali is celebrated by Hindus around the world.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "grade2": {
+        "body": "Diwali is celebrated by Hindus around the world. Houses are cleaned and decorated with lamps, and fireworks are lit. The festival celebrates good winning over evil, and light winning over darkness. Diwali means a row of lamps. It is celebrated in the autumn, often in October or November. People wear new clothes and share sweets.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "sections": [
+        {
+          "id": "diwali-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Diwali is celebrated by Hindus around the world."
+          ]
+        },
+        {
+          "id": "diwali-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Diwali is celebrated by Hindus around the world. Houses are cleaned and decorated with lamps, and fireworks are lit. The festival celebrates good winning over evil, and light winning over darkness. Diwali means a row of lamps. It is celebrated in the autumn, often in October or November. People wear new clothes and share sweets."
+          ]
+        },
+        {
+          "id": "diwali-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Diwali means a row of lamps."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It is celebrated in the autumn, often in October or November."
+            },
+            {
+              "title": "Fact 3",
+              "text": "People wear new clothes and share sweets."
+            }
+          ]
+        },
+        {
+          "id": "diwali-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-legacy-diwali"
+        }
+      ]
     },
     {
       "id": "new-year",
@@ -82,7 +265,68 @@
         "culture",
         "festivals"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When the clock strikes midnight on the last night of the year, people often shout 'Happy New Year'.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "grade2": {
+        "body": "When the clock strikes midnight on the last night of the year, people often shout 'Happy New Year'. In Japan people clean their houses and visit the temple at the start of the year. In many places fireworks are set off. The count down happens at midnight on 31 December. In Japan, people visit a temple at the start of the year. Fireworks are a traditional part of New Year celebrations.",
+        "keyWords": [
+          "culture",
+          "festivals"
+        ]
+      },
+      "sections": [
+        {
+          "id": "new-year-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When the clock strikes midnight on the last night of the year, people often shout 'Happy New Year'."
+          ]
+        },
+        {
+          "id": "new-year-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When the clock strikes midnight on the last night of the year, people often shout 'Happy New Year'. In Japan people clean their houses and visit the temple at the start of the year. In many places fireworks are set off. The count down happens at midnight on 31 December. In Japan, people visit a temple at the start of the year. Fireworks are a traditional part of New Year celebrations."
+          ]
+        },
+        {
+          "id": "new-year-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The count down happens at midnight on 31 December."
+            },
+            {
+              "title": "Fact 2",
+              "text": "In Japan, people visit a temple at the start of the year."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Fireworks are a traditional part of New Year celebrations."
+            }
+          ]
+        },
+        {
+          "id": "new-year-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-legacy-new-year"
+        }
+      ]
     },
     {
       "id": "uae-national-day",
@@ -101,7 +345,68 @@
         "culture",
         "uae"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "On 2 December the UAE remembers the day the seven emirates joined together in 1971.",
+        "keyWords": [
+          "culture",
+          "uae"
+        ]
+      },
+      "grade2": {
+        "body": "On 2 December the UAE remembers the day the seven emirates joined together in 1971. People decorate their cars and homes with flags, and there are parades, music and food. National Day is on the 2nd of December. It marks the union of the seven emirates in 1971. Cars and homes are decorated with flags.",
+        "keyWords": [
+          "culture",
+          "uae"
+        ]
+      },
+      "sections": [
+        {
+          "id": "uae-national-day-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "On 2 December the UAE remembers the day the seven emirates joined together in 1971."
+          ]
+        },
+        {
+          "id": "uae-national-day-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "On 2 December the UAE remembers the day the seven emirates joined together in 1971. People decorate their cars and homes with flags, and there are parades, music and food. National Day is on the 2nd of December. It marks the union of the seven emirates in 1971. Cars and homes are decorated with flags."
+          ]
+        },
+        {
+          "id": "uae-national-day-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "National Day is on the 2nd of December."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It marks the union of the seven emirates in 1971."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Cars and homes are decorated with flags."
+            }
+          ]
+        },
+        {
+          "id": "uae-national-day-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-legacy-uae-national-day"
+        }
+      ]
     },
     {
       "id": "traditions",
@@ -120,7 +425,3024 @@
         "culture",
         "traditions"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A tradition is something a family or community does again and again, like welcoming guests with tea or dressing up for a festival.",
+        "keyWords": [
+          "culture",
+          "traditions"
+        ]
+      },
+      "grade2": {
+        "body": "A tradition is something a family or community does again and again, like welcoming guests with tea or dressing up for a festival. Traditions change a little over time, and they can be different in every country. Traditions are customs passed down through generations. Food, clothes and greetings are all part of traditions. Every country and family has its own traditions.",
+        "keyWords": [
+          "culture",
+          "traditions"
+        ]
+      },
+      "sections": [
+        {
+          "id": "traditions-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A tradition is something a family or community does again and again, like welcoming guests with tea or dressing up for a festival."
+          ]
+        },
+        {
+          "id": "traditions-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A tradition is something a family or community does again and again, like welcoming guests with tea or dressing up for a festival. Traditions change a little over time, and they can be different in every country. Traditions are customs passed down through generations. Food, clothes and greetings are all part of traditions. Every country and family has its own traditions."
+          ]
+        },
+        {
+          "id": "traditions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Traditions are customs passed down through generations."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Food, clothes and greetings are all part of traditions."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Every country and family has its own traditions."
+            }
+          ]
+        },
+        {
+          "id": "traditions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-legacy-traditions"
+        }
+      ]
+    },
+    {
+      "id": "eid-al-fitr",
+      "title": "Eid al-Fitr",
+      "summary": "The celebration at the end of Ramadan.",
+      "grade1": {
+        "body": "Eid al-Fitr is a happy celebration after the month of fasting, Ramadan. Families eat sweets and give gifts.",
+        "keyWords": [
+          "Ramadan",
+          "zakat al-fitr",
+          "eidiya"
+        ]
+      },
+      "grade2": {
+        "body": "Eid al-Fitr marks the end of Ramadan, the month of fasting. Muslims pray together, wear new clothes, give zakat al-fitr (charity) so everyone can celebrate, and share sweet dishes and gifts with family and neighbours. Children often receive Eid money (eidiya). The greeting is 'Eid Mubarak!'",
+        "keyWords": [
+          "eidiya"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eid-al-fitr-explanation",
+          "title": "How eid al-fitr works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Eid al-Fitr marks the end of Ramadan, the month of fasting. Muslims pray together, wear new clothes, give zakat al-fitr (charity) so everyone can celebrate, and share sweet dishes and gifts with family and neighbours. Children often receive Eid money (eidiya). The greeting is 'Eid Mubarak!'"
+          ]
+        },
+        {
+          "id": "eid-al-fitr-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "After Ramadan",
+              "text": "It ends the fasting month.",
+              "imageId": "eid-celebration"
+            },
+            {
+              "title": "Eid Mubarak",
+              "text": "The greeting means 'blessed Eid'."
+            }
+          ]
+        },
+        {
+          "id": "eid-al-fitr-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Ramadan",
+              "definition": "The ninth month of the Islamic calendar, a month of fasting."
+            },
+            {
+              "term": "zakat al-fitr",
+              "definition": "Charity given before Eid so all can celebrate."
+            },
+            {
+              "term": "eidiya",
+              "definition": "Money gifts for children."
+            }
+          ]
+        },
+        {
+          "id": "eid-al-fitr-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-geid-al-fitr-1"
+        }
+      ],
+      "imageIds": [
+        "eid-celebration"
+      ],
+      "keywords": [
+        "Eid",
+        "Ramadan",
+        "celebration"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "eid-al-adha",
+      "title": "Eid al-Adha",
+      "summary": "The festival of sacrifice.",
+      "grade1": {
+        "body": "Eid al-Adha remembers Prophet Ibrahim's willingness to sacrifice. Families share meat with others.",
+        "keyWords": [
+          "Hajj",
+          "sacrifice",
+          "Dhu al-Hijjah"
+        ]
+      },
+      "grade2": {
+        "body": "Eid al-Adha ('Festival of Sacrifice') is celebrated on the 10th of Dhu al-Hijjah, at the end of the Hajj pilgrimage to Mecca. It honours Prophet Ibrahim's obedience to God. Families who can afford it sacrifice an animal (sheep/goat), and the meat is shared: one-third family, one-third friends, one-third the poor.",
+        "keyWords": [
+          "Dhu al-Hijjah"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eid-al-adha-explanation",
+          "title": "How eid al-adha works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Eid al-Adha ('Festival of Sacrifice') is celebrated on the 10th of Dhu al-Hijjah, at the end of the Hajj pilgrimage to Mecca. It honours Prophet Ibrahim's obedience to God. Families who can afford it sacrifice an animal (sheep/goat), and the meat is shared: one-third family, one-third friends, one-third the poor."
+          ]
+        },
+        {
+          "id": "eid-al-adha-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hajj season",
+              "text": "It coincides with the Hajj pilgrimage.",
+              "imageId": "eid-celebration"
+            },
+            {
+              "title": "Sharing meat",
+              "text": "Meat is divided three ways."
+            }
+          ]
+        },
+        {
+          "id": "eid-al-adha-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Hajj",
+              "definition": "The pilgrimage to Mecca."
+            },
+            {
+              "term": "sacrifice",
+              "definition": "Giving something precious."
+            },
+            {
+              "term": "Dhu al-Hijjah",
+              "definition": "The twelfth Islamic month."
+            }
+          ]
+        },
+        {
+          "id": "eid-al-adha-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-geid-al-adha-1"
+        }
+      ],
+      "imageIds": [
+        "eid-celebration"
+      ],
+      "keywords": [
+        "Eid al-Adha",
+        "sacrifice",
+        "Hajj"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "christmas-customs",
+      "title": "Christmas around the world",
+      "summary": "Celebrating Jesus's birth on 25 December.",
+      "grade1": {
+        "body": "Christmas on 25 December celebrates the birth of Jesus. People decorate trees and exchange gifts.",
+        "keyWords": [
+          "carol",
+          "nativity"
+        ]
+      },
+      "grade2": {
+        "body": "Christmas celebrates the birth of Jesus Christ. Traditions include decorating a Christmas tree with lights, singing carols, exchanging gifts, and special meals. Father Christmas (Santa Claus) is said to bring presents. In hot countries like the UAE, families still celebrate with decorated trees and gatherings.",
+        "keyWords": [
+          "carol",
+          "nativity"
+        ]
+      },
+      "sections": [
+        {
+          "id": "christmas-customs-explanation",
+          "title": "How christmas around the world works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Christmas celebrates the birth of Jesus Christ. Traditions include decorating a Christmas tree with lights, singing carols, exchanging gifts, and special meals. Father Christmas (Santa Claus) is said to bring presents. In hot countries like the UAE, families still celebrate with decorated trees and gatherings."
+          ]
+        },
+        {
+          "id": "christmas-customs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "25 December",
+              "text": "Christmas Day.",
+              "imageId": "christmas"
+            },
+            {
+              "title": "Trees and gifts",
+              "text": "Common traditions."
+            }
+          ]
+        },
+        {
+          "id": "christmas-customs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "carol",
+              "definition": "A Christmas song."
+            },
+            {
+              "term": "nativity",
+              "definition": "The story of Jesus's birth."
+            }
+          ]
+        },
+        {
+          "id": "christmas-customs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gchristmas-customs-1"
+        }
+      ],
+      "imageIds": [
+        "christmas"
+      ],
+      "keywords": [
+        "Christmas",
+        "December",
+        "celebration"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "diwali-festival",
+      "title": "Diwali, festival of lights",
+      "summary": "The Hindu festival of lights.",
+      "grade1": {
+        "body": "Diwali is the festival of lights - millions of lamps are lit to welcome light over darkness.",
+        "keyWords": [
+          "diya",
+          "rangoli"
+        ]
+      },
+      "grade2": {
+        "body": "Diwali (Deepavali) is a major Hindu, Sikh and Jain festival, usually in October/November. It celebrates light winning over darkness and good over evil - Rama's return home in the Ramayana. Homes are lit with diyas (oil lamps), rangoli patterns are drawn at doors, sweets are shared and fireworks light the sky.",
+        "keyWords": [
+          "diya",
+          "rangoli"
+        ]
+      },
+      "sections": [
+        {
+          "id": "diwali-festival-explanation",
+          "title": "How diwali, festival of lights works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Diwali (Deepavali) is a major Hindu, Sikh and Jain festival, usually in October/November. It celebrates light winning over darkness and good over evil - Rama's return home in the Ramayana. Homes are lit with diyas (oil lamps), rangoli patterns are drawn at doors, sweets are shared and fireworks light the sky."
+          ]
+        },
+        {
+          "id": "diwali-festival-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Festival of lights",
+              "text": "Diyas and lights everywhere.",
+              "imageId": "diwali-lamps"
+            },
+            {
+              "title": "Rangoli",
+              "text": "Colourful patterns at doorways."
+            }
+          ]
+        },
+        {
+          "id": "diwali-festival-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "diya",
+              "definition": "A small oil lamp."
+            },
+            {
+              "term": "rangoli",
+              "definition": "A colourful floor pattern."
+            }
+          ]
+        },
+        {
+          "id": "diwali-festival-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gdiwali-festival-1"
+        }
+      ],
+      "imageIds": [
+        "diwali-lamps"
+      ],
+      "keywords": [
+        "Diwali",
+        "lights",
+        "festival"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "new-year-celebrations",
+      "title": "New Year around the world",
+      "summary": "Welcoming the new year at midnight.",
+      "grade1": {
+        "body": "At midnight on 31 December, people welcome the new year with fireworks and parties.",
+        "keyWords": [
+          "resolution",
+          "fireworks",
+          "lunar calendar"
+        ]
+      },
+      "grade2": {
+        "body": "New Year's Eve (31 December) is celebrated worldwide as the old year ends at midnight. Traditions include fireworks, countdowns, parties, resolutions (promises to improve) and special foods. Different cultures celebrate at different times - Chinese New Year follows the lunar calendar (January/February).",
+        "keyWords": [
+          "lunar calendar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "new-year-celebrations-explanation",
+          "title": "How new year around the world works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "New Year's Eve (31 December) is celebrated worldwide as the old year ends at midnight. Traditions include fireworks, countdowns, parties, resolutions (promises to improve) and special foods. Different cultures celebrate at different times - Chinese New Year follows the lunar calendar (January/February)."
+          ]
+        },
+        {
+          "id": "new-year-celebrations-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Midnight countdown",
+              "text": "The new year starts at midnight.",
+              "imageId": "fireworks"
+            },
+            {
+              "title": "Resolutions",
+              "text": "Promises for the new year."
+            }
+          ]
+        },
+        {
+          "id": "new-year-celebrations-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "resolution",
+              "definition": "A promise to do better in the new year."
+            },
+            {
+              "term": "fireworks",
+              "definition": "Exploding colourful lights in the sky."
+            },
+            {
+              "term": "lunar calendar",
+              "definition": "A calendar based on the Moon."
+            }
+          ]
+        },
+        {
+          "id": "new-year-celebrations-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gnew-year-celebrations-1"
+        }
+      ],
+      "imageIds": [
+        "fireworks"
+      ],
+      "keywords": [
+        "New Year",
+        "fireworks",
+        "celebration"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "national-day-uae",
+      "title": "Celebrating UAE National Day",
+      "summary": "Celebrating the UAE's formation on 2 December.",
+      "grade1": {
+        "body": "On 2 December, the UAE celebrates its National Day with flags, fireworks and parades.",
+        "keyWords": [
+          "parade",
+          "henna"
+        ]
+      },
+      "grade2": {
+        "body": "UAE National Day on 2 December marks the 1971 union of the seven emirates. Celebrations include flag decorations, fireworks, parades, henna, traditional dances and family gatherings. Buildings glow in the flag colours - red, green, white and black.",
+        "keyWords": [
+          "parade",
+          "henna"
+        ]
+      },
+      "sections": [
+        {
+          "id": "national-day-uae-explanation",
+          "title": "How celebrating uae national day works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "UAE National Day on 2 December marks the 1971 union of the seven emirates. Celebrations include flag decorations, fireworks, parades, henna, traditional dances and family gatherings. Buildings glow in the flag colours - red, green, white and black."
+          ]
+        },
+        {
+          "id": "national-day-uae-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2 December",
+              "text": "National Day.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Flag colours",
+              "text": "Red, green, white, black."
+            }
+          ]
+        },
+        {
+          "id": "national-day-uae-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "parade",
+              "definition": "An organised march/procession."
+            },
+            {
+              "term": "henna",
+              "definition": "Traditional hand painting."
+            }
+          ]
+        },
+        {
+          "id": "national-day-uae-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gnational-day-uae-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "National Day",
+        "UAE",
+        "2 December"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "weddings",
+      "title": "Weddings",
+      "summary": "Celebrating marriage with family and friends.",
+      "grade1": {
+        "body": "A wedding is a celebration when two people marry. Families gather to celebrate together.",
+        "keyWords": [
+          "nikah",
+          "walima",
+          "vows"
+        ]
+      },
+      "grade2": {
+        "body": "Weddings celebrate marriage and differ by culture: in Muslim weddings, the nikah (marriage contract) is signed with witnesses, followed by a walima feast; in Western weddings, vows are exchanged and rings swapped. Music, dancing, special clothes and big meals bring families together.",
+        "keyWords": [
+          "vows"
+        ]
+      },
+      "sections": [
+        {
+          "id": "weddings-explanation",
+          "title": "How weddings works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Weddings celebrate marriage and differ by culture: in Muslim weddings, the nikah (marriage contract) is signed with witnesses, followed by a walima feast; in Western weddings, vows are exchanged and rings swapped. Music, dancing, special clothes and big meals bring families together."
+          ]
+        },
+        {
+          "id": "weddings-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Nikah",
+              "text": "The Islamic marriage contract.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Walima",
+              "text": "The wedding feast."
+            }
+          ]
+        },
+        {
+          "id": "weddings-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "nikah",
+              "definition": "The marriage ceremony/contract in Islam."
+            },
+            {
+              "term": "walima",
+              "definition": "The celebration feast after marriage."
+            },
+            {
+              "term": "vows",
+              "definition": "Promises made at a wedding."
+            }
+          ]
+        },
+        {
+          "id": "weddings-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gweddings-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "wedding",
+        "marriage",
+        "celebration"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "birthdays",
+      "title": "Birthdays",
+      "summary": "Celebrating the day you were born.",
+      "grade1": {
+        "body": "A birthday celebrates the day you were born each year - cake and candles!",
+        "keyWords": [
+          "candle",
+          "present / gift"
+        ]
+      },
+      "grade2": {
+        "body": "Birthdays mark the anniversary of a person's birth. Traditions include a cake with candles (make a wish and blow them out), presents, singing 'Happy Birthday', and parties with friends. Some cultures have special birthday customs, like eating noodles for long life.",
+        "keyWords": [
+          "candle",
+          "present / gift"
+        ]
+      },
+      "sections": [
+        {
+          "id": "birthdays-explanation",
+          "title": "How birthdays works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Birthdays mark the anniversary of a person's birth. Traditions include a cake with candles (make a wish and blow them out), presents, singing 'Happy Birthday', and parties with friends. Some cultures have special birthday customs, like eating noodles for long life."
+          ]
+        },
+        {
+          "id": "birthdays-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Cake and candles",
+              "text": "Make a wish, blow out candles.",
+              "imageId": "fireworks"
+            },
+            {
+              "title": "Happy Birthday song",
+              "text": "Sung at parties."
+            }
+          ]
+        },
+        {
+          "id": "birthdays-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "candle",
+              "definition": "A stick of wax that burns."
+            },
+            {
+              "term": "present / gift",
+              "definition": "Something given to celebrate."
+            }
+          ]
+        },
+        {
+          "id": "birthdays-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gbirthdays-1"
+        }
+      ],
+      "imageIds": [
+        "fireworks"
+      ],
+      "keywords": [
+        "birthday",
+        "cake",
+        "celebration"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "food-customs",
+      "title": "Food traditions",
+      "summary": "Special dishes for special days.",
+      "grade1": {
+        "body": "Every culture has special foods - dates and sweets at Eid, cake at birthdays.",
+        "keyWords": [
+          "hospitality",
+          "maamoul"
+        ]
+      },
+      "grade2": {
+        "body": "Food customs mark celebrations: dates and maamoul (date cookies) at Eid, biryani and sweets at South Asian festivals, turkey at Thanksgiving, mooncakes at Chinese Mid-Autumn Festival. Sharing food brings people together and shows hospitality - a big value in Arab culture.",
+        "keyWords": [
+          "hospitality",
+          "maamoul"
+        ]
+      },
+      "sections": [
+        {
+          "id": "food-customs-explanation",
+          "title": "How food traditions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Food customs mark celebrations: dates and maamoul (date cookies) at Eid, biryani and sweets at South Asian festivals, turkey at Thanksgiving, mooncakes at Chinese Mid-Autumn Festival. Sharing food brings people together and shows hospitality - a big value in Arab culture."
+          ]
+        },
+        {
+          "id": "food-customs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sharing food",
+              "text": "Hospitality through food.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Special dishes",
+              "text": "Each celebration has its foods."
+            }
+          ]
+        },
+        {
+          "id": "food-customs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "hospitality",
+              "definition": "Warmly welcoming guests."
+            },
+            {
+              "term": "maamoul",
+              "definition": "Date-filled cookies eaten at Eid."
+            }
+          ]
+        },
+        {
+          "id": "food-customs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gfood-customs-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "food",
+        "traditions",
+        "hospitality"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "greetings",
+      "title": "Greetings in different languages",
+      "summary": "How people say hello around the world.",
+      "grade1": {
+        "body": "People say hello in many languages - 'Marhaba' in Arabic, 'Bonjour' in French!",
+        "keyWords": [
+          "greeting",
+          "culture"
+        ]
+      },
+      "grade2": {
+        "body": "Greetings vary by culture: 'As-salamu alaykum' (peace be upon you) in Arabic, 'Bonjour' in French, 'Hola' in Spanish, 'Ni hao' in Chinese, 'Konnichiwa' in Japanese, 'Hello' in English. Learning greetings shows respect when visiting other cultures.",
+        "keyWords": [
+          "greeting",
+          "culture"
+        ]
+      },
+      "sections": [
+        {
+          "id": "greetings-explanation",
+          "title": "How greetings in different languages works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Greetings vary by culture: 'As-salamu alaykum' (peace be upon you) in Arabic, 'Bonjour' in French, 'Hola' in Spanish, 'Ni hao' in Chinese, 'Konnichiwa' in Japanese, 'Hello' in English. Learning greetings shows respect when visiting other cultures."
+          ]
+        },
+        {
+          "id": "greetings-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Many languages",
+              "text": "Each culture has its greeting.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "As-salamu alaykum",
+              "text": "The Arabic greeting of peace."
+            }
+          ]
+        },
+        {
+          "id": "greetings-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "greeting",
+              "definition": "Words said when meeting someone."
+            },
+            {
+              "term": "culture",
+              "definition": "A group's way of life, language and customs."
+            }
+          ]
+        },
+        {
+          "id": "greetings-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ggreetings-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "greetings",
+        "languages",
+        "cultures"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "respect-and-manners",
+      "title": "Respect and good manners",
+      "summary": "Being polite and kind to others.",
+      "grade1": {
+        "body": "Good manners mean saying please and thank you, and respecting elders and guests.",
+        "keyWords": [
+          "manners",
+          "respect",
+          "elder"
+        ]
+      },
+      "grade2": {
+        "body": "Manners differ but all show respect: greeting elders first, using both hands to give/receive in many Asian and Arab cultures, saying please/thank you, not interrupting, and offering guests food and drink. In Islam, respecting parents and elders is very important. Good manners make communities kind and safe.",
+        "keyWords": [
+          "elder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "respect-and-manners-explanation",
+          "title": "How respect and good manners works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Manners differ but all show respect: greeting elders first, using both hands to give/receive in many Asian and Arab cultures, saying please/thank you, not interrupting, and offering guests food and drink. In Islam, respecting parents and elders is very important. Good manners make communities kind and safe."
+          ]
+        },
+        {
+          "id": "respect-and-manners-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Please and thank you",
+              "text": "Polite words.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Respect elders",
+              "text": "Important in many cultures."
+            }
+          ]
+        },
+        {
+          "id": "respect-and-manners-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "manners",
+              "definition": "Polite behaviour."
+            },
+            {
+              "term": "respect",
+              "definition": "Treating others with honour."
+            },
+            {
+              "term": "elder",
+              "definition": "An older person."
+            }
+          ]
+        },
+        {
+          "id": "respect-and-manners-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-grespect-and-manners-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "manners",
+        "respect",
+        "politeness"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ramadan",
+      "title": "Ramadan",
+      "summary": "The holy month of fasting.",
+      "grade1": {
+        "body": "Ramadan is the holy month when Muslims fast from sunrise to sunset.",
+        "keyWords": [
+          "fasting",
+          "iftar",
+          "suhur"
+        ]
+      },
+      "grade2": {
+        "body": "Ramadan is the ninth month of the Islamic lunar calendar. Muslims who are able fast from dawn (fajr) to sunset (maghrib) - no food or drink - to focus on prayer, reading the Qur'an, charity and self-control. The fast is broken at iftar with dates and water, often together with family. The month ends with Eid al-Fitr.",
+        "keyWords": [
+          "suhur"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ramadan-explanation",
+          "title": "How ramadan works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ramadan is the ninth month of the Islamic lunar calendar. Muslims who are able fast from dawn (fajr) to sunset (maghrib) - no food or drink - to focus on prayer, reading the Qur'an, charity and self-control. The fast is broken at iftar with dates and water, often together with family. The month ends with Eid al-Fitr."
+          ]
+        },
+        {
+          "id": "ramadan-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Dawn to sunset",
+              "text": "No food or drink in daylight.",
+              "imageId": "eid-celebration"
+            },
+            {
+              "title": "Iftar",
+              "text": "The sunset meal that breaks the fast."
+            }
+          ]
+        },
+        {
+          "id": "ramadan-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fasting",
+              "definition": "Not eating or drinking for a period."
+            },
+            {
+              "term": "iftar",
+              "definition": "The meal breaking the fast at sunset."
+            },
+            {
+              "term": "suhur",
+              "definition": "The pre-dawn meal."
+            }
+          ]
+        },
+        {
+          "id": "ramadan-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gramadan-1"
+        }
+      ],
+      "imageIds": [
+        "eid-celebration"
+      ],
+      "keywords": [
+        "Ramadan",
+        "fasting",
+        "Islam"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "holi",
+      "title": "Holi",
+      "summary": "The colourful Hindu spring festival.",
+      "grade1": {
+        "body": "Holi is a joyful festival where people throw coloured powders at each other.",
+        "keyWords": [
+          "gulal",
+          "gujiya"
+        ]
+      },
+      "grade2": {
+        "body": "Holi, the 'festival of colours', celebrates spring and the victory of good over evil (Prahlad's story). People throw coloured powder (gulal) and water at friends and family, dance, and eat sweets like gujiya. It is celebrated mainly in India and Nepal in March.",
+        "keyWords": [
+          "gulal",
+          "gujiya"
+        ]
+      },
+      "sections": [
+        {
+          "id": "holi-explanation",
+          "title": "How holi works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Holi, the 'festival of colours', celebrates spring and the victory of good over evil (Prahlad's story). People throw coloured powder (gulal) and water at friends and family, dance, and eat sweets like gujiya. It is celebrated mainly in India and Nepal in March."
+          ]
+        },
+        {
+          "id": "holi-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Coloured powder",
+              "text": "Gulal is thrown playfully.",
+              "imageId": "diwali-lamps"
+            },
+            {
+              "title": "Spring",
+              "text": "It welcomes spring."
+            }
+          ]
+        },
+        {
+          "id": "holi-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gulal",
+              "definition": "Coloured powder used at Holi."
+            },
+            {
+              "term": "gujiya",
+              "definition": "A sweet Holi treat."
+            }
+          ]
+        },
+        {
+          "id": "holi-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gholi-1"
+        }
+      ],
+      "imageIds": [
+        "diwali-lamps"
+      ],
+      "keywords": [
+        "Holi",
+        "colours",
+        "spring"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "chinese-new-year",
+      "title": "Chinese New Year",
+      "summary": "The lunar new year with red lanterns and dragons.",
+      "grade1": {
+        "body": "Chinese New Year welcomes the lunar new year - red decorations, lion dances and family meals.",
+        "keyWords": [
+          "zodiac",
+          "hongbao",
+          "lion dance"
+        ]
+      },
+      "grade2": {
+        "body": "Chinese New Year (Spring Festival) falls in January or February by the lunar calendar. Each year is named after an animal of the zodiac (Dragon, Tiger...). Traditions: red lanterns and envelopes with money (hongbao), lion dances, fireworks, and a big family reunion dinner with fish (for abundance).",
+        "keyWords": [
+          "lion dance"
+        ]
+      },
+      "sections": [
+        {
+          "id": "chinese-new-year-explanation",
+          "title": "How chinese new year works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Chinese New Year (Spring Festival) falls in January or February by the lunar calendar. Each year is named after an animal of the zodiac (Dragon, Tiger...). Traditions: red lanterns and envelopes with money (hongbao), lion dances, fireworks, and a big family reunion dinner with fish (for abundance)."
+          ]
+        },
+        {
+          "id": "chinese-new-year-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Zodiac animals",
+              "text": "Each year has an animal sign.",
+              "imageId": "christmas"
+            },
+            {
+              "title": "Hongbao",
+              "text": "Red envelopes with money."
+            }
+          ]
+        },
+        {
+          "id": "chinese-new-year-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "zodiac",
+              "definition": "The 12 animal signs of the lunar calendar."
+            },
+            {
+              "term": "hongbao",
+              "definition": "Red money envelopes."
+            },
+            {
+              "term": "lion dance",
+              "definition": "A traditional dance for luck."
+            }
+          ]
+        },
+        {
+          "id": "chinese-new-year-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gchinese-new-year-1"
+        }
+      ],
+      "imageIds": [
+        "christmas"
+      ],
+      "keywords": [
+        "Chinese New Year",
+        "lunar",
+        "red"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "harvest-festivals",
+      "title": "Harvest festivals",
+      "summary": "Thanking nature for the crops.",
+      "grade1": {
+        "body": "Harvest festivals thank nature for a good crop - people eat and celebrate together.",
+        "keyWords": [
+          "harvest",
+          "gratitude"
+        ]
+      },
+      "grade2": {
+        "body": "Harvest festivals celebrate gathered crops: Thanksgiving in the USA/Canada (turkey, gratitude), Mid-Autumn Festival in China (mooncakes, family), Pongal in South India (rice dishes), and many local festivals. They feature special foods, decorations and gratitude for farmers' work.",
+        "keyWords": [
+          "harvest",
+          "gratitude"
+        ]
+      },
+      "sections": [
+        {
+          "id": "harvest-festivals-explanation",
+          "title": "How harvest festivals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Harvest festivals celebrate gathered crops: Thanksgiving in the USA/Canada (turkey, gratitude), Mid-Autumn Festival in China (mooncakes, family), Pongal in South India (rice dishes), and many local festivals. They feature special foods, decorations and gratitude for farmers' work."
+          ]
+        },
+        {
+          "id": "harvest-festivals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Thanksgiving",
+              "text": "USA/Canada harvest festival.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Gratitude",
+              "text": "Thanking for the harvest."
+            }
+          ]
+        },
+        {
+          "id": "harvest-festivals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "harvest",
+              "definition": "Gathering ripe crops."
+            },
+            {
+              "term": "gratitude",
+              "definition": "Thankfulness."
+            }
+          ]
+        },
+        {
+          "id": "harvest-festivals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gharvest-festivals-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "harvest",
+        "festivals",
+        "gratitude"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "independence-days",
+      "title": "Independence days",
+      "summary": "Celebrating a country becoming free.",
+      "grade1": {
+        "body": "Independence Day celebrates the day a country became free and independent.",
+        "keyWords": [
+          "independence",
+          "colony"
+        ]
+      },
+      "grade2": {
+        "body": "Many countries celebrate independence days marking freedom from colonial rule - e.g. India's 15 August 1947, the USA's 4 July 1776. Celebrations include parades, flag-waving, speeches, fireworks and remembering national heroes. The UAE celebrates its union on 2 December instead.",
+        "keyWords": [
+          "independence",
+          "colony"
+        ]
+      },
+      "sections": [
+        {
+          "id": "independence-days-explanation",
+          "title": "How independence days works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Many countries celebrate independence days marking freedom from colonial rule - e.g. India's 15 August 1947, the USA's 4 July 1776. Celebrations include parades, flag-waving, speeches, fireworks and remembering national heroes. The UAE celebrates its union on 2 December instead."
+          ]
+        },
+        {
+          "id": "independence-days-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "India 1947",
+              "text": "India became independent 15 August 1947.",
+              "imageId": "fireworks"
+            },
+            {
+              "title": "USA 1776",
+              "text": "US independence declared 4 July 1776."
+            }
+          ]
+        },
+        {
+          "id": "independence-days-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "independence",
+              "definition": "Freedom to govern oneself."
+            },
+            {
+              "term": "colony",
+              "definition": "A land ruled by another country."
+            }
+          ]
+        },
+        {
+          "id": "independence-days-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gindependence-days-1"
+        }
+      ],
+      "imageIds": [
+        "fireworks"
+      ],
+      "keywords": [
+        "independence",
+        "freedom",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sporting-events",
+      "title": "World sporting events",
+      "summary": "Olympics, World Cup and global games.",
+      "grade1": {
+        "body": "The Olympics and World Cup bring countries together to compete in sports.",
+        "keyWords": [
+          "Olympics",
+          "tournament"
+        ]
+      },
+      "grade2": {
+        "body": "The Olympic Games (summer and winter) happen every four years, starting in ancient Greece (776 BC) and revived in 1896. The FIFA World Cup is football's biggest tournament every four years. Athletes carry their national flags, and the opening ceremony celebrates all nations. Sports unite people across cultures.",
+        "keyWords": [
+          "Olympics",
+          "tournament"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sporting-events-explanation",
+          "title": "How world sporting events works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Olympic Games (summer and winter) happen every four years, starting in ancient Greece (776 BC) and revived in 1896. The FIFA World Cup is football's biggest tournament every four years. Athletes carry their national flags, and the opening ceremony celebrates all nations. Sports unite people across cultures."
+          ]
+        },
+        {
+          "id": "sporting-events-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Olympics every 4 years",
+              "text": "Summer and winter games.",
+              "imageId": "fireworks"
+            },
+            {
+              "title": "World Cup",
+              "text": "Football's world tournament."
+            }
+          ]
+        },
+        {
+          "id": "sporting-events-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Olympics",
+              "definition": "The world's greatest multi-sport games."
+            },
+            {
+              "term": "tournament",
+              "definition": "A competition with many teams."
+            }
+          ]
+        },
+        {
+          "id": "sporting-events-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gsporting-events-1"
+        }
+      ],
+      "imageIds": [
+        "fireworks"
+      ],
+      "keywords": [
+        "Olympics",
+        "World Cup",
+        "sports"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "traditional-clothes",
+      "title": "Traditional clothing",
+      "summary": "Special clothes worn for celebrations.",
+      "grade1": {
+        "body": "Many cultures wear special clothes for festivals - like the Emirati kandura and abaya.",
+        "keyWords": [
+          "kandura",
+          "abaya",
+          "heritage"
+        ]
+      },
+      "grade2": {
+        "body": "Traditional clothing varies by culture: the Emirati kandura (white robe for men) and abaya (black robe for women), the Indian sari, the Japanese kimono, the Scottish kilt. Special clothes are worn at weddings, Eid and national days, showing pride in heritage.",
+        "keyWords": [
+          "heritage"
+        ]
+      },
+      "sections": [
+        {
+          "id": "traditional-clothes-explanation",
+          "title": "How traditional clothing works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Traditional clothing varies by culture: the Emirati kandura (white robe for men) and abaya (black robe for women), the Indian sari, the Japanese kimono, the Scottish kilt. Special clothes are worn at weddings, Eid and national days, showing pride in heritage."
+          ]
+        },
+        {
+          "id": "traditional-clothes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Kandura and abaya",
+              "text": "UAE traditional dress.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Kimono, sari, kilt",
+              "text": "Other cultures' clothes."
+            }
+          ]
+        },
+        {
+          "id": "traditional-clothes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "kandura",
+              "definition": "The white robe worn by Emirati men."
+            },
+            {
+              "term": "abaya",
+              "definition": "The black robe worn by Emirati women."
+            },
+            {
+              "term": "heritage",
+              "definition": "Cultural traditions passed down."
+            }
+          ]
+        },
+        {
+          "id": "traditional-clothes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gtraditional-clothes-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "clothes",
+        "tradition",
+        "culture"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "storytelling",
+      "title": "Oral storytelling",
+      "summary": "Passing down stories by speaking.",
+      "grade1": {
+        "body": "Before books, people told stories out loud - and many cultures still do!",
+        "keyWords": [
+          "oral tradition",
+          "legend",
+          "folk tale"
+        ]
+      },
+      "grade2": {
+        "body": "Oral storytelling passes history, morals and legends through spoken tales. Famous examples: One Thousand and One Nights (Arabian tales like Aladdin and Sinbad), Aesop's fables, and every culture's folk tales. Storytellers use voice, gestures and rhythm to captivate listeners - a tradition kept alive at gatherings and on TV today.",
+        "keyWords": [
+          "folk tale"
+        ]
+      },
+      "sections": [
+        {
+          "id": "storytelling-explanation",
+          "title": "How oral storytelling works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Oral storytelling passes history, morals and legends through spoken tales. Famous examples: One Thousand and One Nights (Arabian tales like Aladdin and Sinbad), Aesop's fables, and every culture's folk tales. Storytellers use voice, gestures and rhythm to captivate listeners - a tradition kept alive at gatherings and on TV today."
+          ]
+        },
+        {
+          "id": "storytelling-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One Thousand and One Nights",
+              "text": "Famous Arabian stories.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Folk tales",
+              "text": "Every culture has them."
+            }
+          ]
+        },
+        {
+          "id": "storytelling-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "oral tradition",
+              "definition": "Stories passed down by speaking."
+            },
+            {
+              "term": "legend",
+              "definition": "A famous old story."
+            },
+            {
+              "term": "folk tale",
+              "definition": "A traditional story of a people."
+            }
+          ]
+        },
+        {
+          "id": "storytelling-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gstorytelling-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "storytelling",
+        "tales",
+        "tradition"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "games-traditions",
+      "title": "Traditional games",
+      "summary": "Games played for generations.",
+      "grade1": {
+        "body": "Traditional games like mancala and hopscotch have been played for hundreds of years.",
+        "keyWords": [
+          "mancala",
+          "tradition"
+        ]
+      },
+      "grade2": {
+        "body": "Traditional games need little equipment: mancala (counting stones in wooden cups - one of the world's oldest games), hopscotch, marbles, kite flying, and in the Gulf, games like gheer (a chase game). These games teach strategy, counting and teamwork - and are still fun today!",
+        "keyWords": [
+          "mancala",
+          "tradition"
+        ]
+      },
+      "sections": [
+        {
+          "id": "games-traditions-explanation",
+          "title": "How traditional games works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Traditional games need little equipment: mancala (counting stones in wooden cups - one of the world's oldest games), hopscotch, marbles, kite flying, and in the Gulf, games like gheer (a chase game). These games teach strategy, counting and teamwork - and are still fun today!"
+          ]
+        },
+        {
+          "id": "games-traditions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Mancala",
+              "text": "An ancient counting game.",
+              "imageId": "fireworks"
+            },
+            {
+              "title": "Kite flying",
+              "text": "Popular in the Gulf."
+            }
+          ]
+        },
+        {
+          "id": "games-traditions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mancala",
+              "definition": "A game moving seeds/stones in cups."
+            },
+            {
+              "term": "tradition",
+              "definition": "Customs passed down through generations."
+            }
+          ]
+        },
+        {
+          "id": "games-traditions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ggames-traditions-1"
+        }
+      ],
+      "imageIds": [
+        "fireworks"
+      ],
+      "keywords": [
+        "games",
+        "traditions",
+        "play"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "music-and-dance-traditions",
+      "title": "Music and dance traditions",
+      "summary": "Each culture has its own music.",
+      "grade1": {
+        "body": "Every culture has its own music and dances - like the UAE's Al-Ayyala dance.",
+        "keyWords": [
+          "oud",
+          "Al-Ayyala"
+        ]
+      },
+      "grade2": {
+        "body": "Traditional music uses local instruments: the oud and tabla in Arab music, the sitar in India, bagpipes in Scotland. Traditional dances tell stories: Al-Ayyala in the Gulf (men with sticks in rows), hula in Hawaii, flamenco in Spain. They are performed at weddings and national celebrations.",
+        "keyWords": [
+          "oud",
+          "Al-Ayyala"
+        ]
+      },
+      "sections": [
+        {
+          "id": "music-and-dance-traditions-explanation",
+          "title": "How music and dance traditions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Traditional music uses local instruments: the oud and tabla in Arab music, the sitar in India, bagpipes in Scotland. Traditional dances tell stories: Al-Ayyala in the Gulf (men with sticks in rows), hula in Hawaii, flamenco in Spain. They are performed at weddings and national celebrations."
+          ]
+        },
+        {
+          "id": "music-and-dance-traditions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Oud and tabla",
+              "text": "Arab instruments.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Al-Ayyala",
+              "text": "A Gulf dance with sticks."
+            }
+          ]
+        },
+        {
+          "id": "music-and-dance-traditions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "oud",
+              "definition": "A pear-shaped string instrument."
+            },
+            {
+              "term": "Al-Ayyala",
+              "definition": "A traditional Gulf group dance."
+            }
+          ]
+        },
+        {
+          "id": "music-and-dance-traditions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gmusic-and-dance-traditions-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "music",
+        "dance",
+        "tradition"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "hospitality-customs",
+      "title": "Hospitality",
+      "summary": "Welcoming guests warmly.",
+      "grade1": {
+        "body": "Hospitality means welcoming guests with food, drink and kindness.",
+        "keyWords": [
+          "dallah",
+          "hospitality"
+        ]
+      },
+      "grade2": {
+        "body": "In Arab culture, hospitality (diyafa) is a great honour: guests are offered Arabic coffee (served in a dallah, held in the left hand, cup in the right), dates, and a meal. The host pours coffee and refills cups until the guest shakes the cup to say 'no more'. Being a good host and guest builds friendship.",
+        "keyWords": [
+          "dallah",
+          "hospitality"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hospitality-customs-explanation",
+          "title": "How hospitality works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In Arab culture, hospitality (diyafa) is a great honour: guests are offered Arabic coffee (served in a dallah, held in the left hand, cup in the right), dates, and a meal. The host pours coffee and refills cups until the guest shakes the cup to say 'no more'. Being a good host and guest builds friendship."
+          ]
+        },
+        {
+          "id": "hospitality-customs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Arabic coffee",
+              "text": "Served in a dallah pot.",
+              "imageId": "traditional-market"
+            },
+            {
+              "title": "Dates",
+              "text": "Offered first to guests."
+            }
+          ]
+        },
+        {
+          "id": "hospitality-customs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dallah",
+              "definition": "The traditional long-spouted coffee pot."
+            },
+            {
+              "term": "hospitality",
+              "definition": "Warm welcome for guests."
+            }
+          ]
+        },
+        {
+          "id": "hospitality-customs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ghospitality-customs-1"
+        }
+      ],
+      "imageIds": [
+        "traditional-market"
+      ],
+      "keywords": [
+        "hospitality",
+        "coffee",
+        "guests"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "carnival",
+      "title": "Carnival",
+      "summary": "A big street festival of colour and music.",
+      "grade1": {
+        "body": "Carnival is a street party with music, masks and colourful costumes.",
+        "keyWords": [
+          "carnival",
+          "float"
+        ]
+      },
+      "grade2": {
+        "body": "Carnival happens in many countries, but Brazil's is the most famous, with huge floats and dancers in bright feathers in Rio de Janeiro. Carnival comes from the Christian calendar and used to begin the days before Lent. Today it is about music, dance and letting go before a season of quiet.",
+        "keyWords": [
+          "carnival",
+          "float"
+        ]
+      },
+      "sections": [
+        {
+          "id": "carnival-explanation",
+          "title": "How carnival works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Carnival happens in many countries, but Brazil's is the most famous, with huge floats and dancers in bright feathers in Rio de Janeiro. Carnival comes from the Christian calendar and used to begin the days before Lent. Today it is about music, dance and letting go before a season of quiet."
+          ]
+        },
+        {
+          "id": "carnival-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Brazil's Carnival",
+              "text": "Rio's Carnival is one of the world's biggest parties."
+            },
+            {
+              "title": "Before Lent",
+              "text": "Carnival grew from the days before Lent in the Christian calendar."
+            }
+          ]
+        },
+        {
+          "id": "carnival-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "carnival",
+              "definition": "A festival of celebration with parades and music."
+            },
+            {
+              "term": "float",
+              "definition": "A large decorated vehicle in a parade."
+            }
+          ]
+        },
+        {
+          "id": "carnival-diagram",
+          "title": "Carnival diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "carnival-diagram",
+              "imageId": "carnival-cycle",
+              "caption": "Diagram of Carnival",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "carnival-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gcarnival-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "carnival",
+        "parade",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "easter",
+      "title": "Easter",
+      "summary": "A spring festival of eggs, bunnies and new life.",
+      "grade1": {
+        "body": "Easter is a spring festival celebrated with eggs and family gatherings.",
+        "keyWords": [
+          "Easter eggs",
+          "spring equinox"
+        ]
+      },
+      "grade2": {
+        "body": "Easter is a Christian festival that celebrates the day Jesus was said to have come back to life. It is also a spring festival: eggs, new life and flowers are its symbols, and in some countries children hunt for hidden eggs. The date changes each year so that it always falls after the spring equinox.",
+        "keyWords": [
+          "Easter eggs",
+          "spring equinox"
+        ]
+      },
+      "sections": [
+        {
+          "id": "easter-explanation",
+          "title": "How easter works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Easter is a Christian festival that celebrates the day Jesus was said to have come back to life. It is also a spring festival: eggs, new life and flowers are its symbols, and in some countries children hunt for hidden eggs. The date changes each year so that it always falls after the spring equinox."
+          ]
+        },
+        {
+          "id": "easter-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Eggs and new life",
+              "text": "Easter eggs symbolise new life and spring."
+            },
+            {
+              "title": "Changing date",
+              "text": "Easter is always celebrated in spring, on a different date each year."
+            }
+          ]
+        },
+        {
+          "id": "easter-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Easter eggs",
+              "definition": "Decorated eggs hidden and found at Easter."
+            },
+            {
+              "term": "spring equinox",
+              "definition": "The day when day and night are about the same length."
+            }
+          ]
+        },
+        {
+          "id": "easter-diagram",
+          "title": "Easter diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "easter-diagram",
+              "imageId": "easter-steps",
+              "caption": "Diagram of Easter",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "easter-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-geaster-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "easter",
+        "spring",
+        "eggs"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "hanukkah",
+      "title": "Hanukkah",
+      "summary": "A festival of lights that lasts eight nights.",
+      "grade1": {
+        "body": "Hanukkah is a festival where eight candles are lit one by one.",
+        "keyWords": [
+          "menorah",
+          "dreidel"
+        ]
+      },
+      "grade2": {
+        "body": "Hanukkah is a Jewish festival of lights lasting eight nights. Each night another candle is lit on a special lamp called a menorah, until all eight shine together. The festival remembers the Maccabees, who fought to keep their temple, and it is celebrated with dreidel games and fried foods like latkes and sufganiot.",
+        "keyWords": [
+          "menorah",
+          "dreidel"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hanukkah-explanation",
+          "title": "How hanukkah works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Hanukkah is a Jewish festival of lights lasting eight nights. Each night another candle is lit on a special lamp called a menorah, until all eight shine together. The festival remembers the Maccabees, who fought to keep their temple, and it is celebrated with dreidel games and fried foods like latkes and sufganiot."
+          ]
+        },
+        {
+          "id": "hanukkah-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Eight nights",
+              "text": "Hanukkah lasts eight nights, one more candle each night."
+            },
+            {
+              "title": "Dreidel game",
+              "text": "Children play with a spinning top called a dreidel."
+            }
+          ]
+        },
+        {
+          "id": "hanukkah-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "menorah",
+              "definition": "The lamp that holds the Hanukkah candles."
+            },
+            {
+              "term": "dreidel",
+              "definition": "A spinning top played on Hanukkah."
+            }
+          ]
+        },
+        {
+          "id": "hanukkah-diagram",
+          "title": "Hanukkah diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "hanukkah-diagram",
+              "imageId": "hanukkah-steps",
+              "caption": "Diagram of Hanukkah",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "hanukkah-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ghanukkah-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "hanukkah",
+        "candles",
+        "festival"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "thanksgiving",
+      "title": "Thanksgiving",
+      "summary": "A holiday of thanks, food and family.",
+      "grade1": {
+        "body": "Thanksgiving is a holiday when families eat a big meal and say thank you.",
+        "keyWords": [
+          "harvest",
+          "grateful"
+        ]
+      },
+      "grade2": {
+        "body": "Thanksgiving is celebrated in the United States and Canada in the autumn. Families gather for a large meal, traditionally including turkey, pumpkin pie and seasonal vegetables, and they take time to say what they are grateful for. The meal comes from old harvest festivals, when farmers gave thanks for a good crop.",
+        "keyWords": [
+          "harvest",
+          "grateful"
+        ]
+      },
+      "sections": [
+        {
+          "id": "thanksgiving-explanation",
+          "title": "How thanksgiving works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Thanksgiving is celebrated in the United States and Canada in the autumn. Families gather for a large meal, traditionally including turkey, pumpkin pie and seasonal vegetables, and they take time to say what they are grateful for. The meal comes from old harvest festivals, when farmers gave thanks for a good crop."
+          ]
+        },
+        {
+          "id": "thanksgiving-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Harvest origin",
+              "text": "Thanksgiving grew from harvest festivals of earlier times."
+            },
+            {
+              "title": "Gratitude",
+              "text": "People share what they are thankful for."
+            }
+          ]
+        },
+        {
+          "id": "thanksgiving-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "harvest",
+              "definition": "Collecting crops that are ready to pick."
+            },
+            {
+              "term": "grateful",
+              "definition": "Feeling thankful for something."
+            }
+          ]
+        },
+        {
+          "id": "thanksgiving-diagram",
+          "title": "Thanksgiving diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "thanksgiving-diagram",
+              "imageId": "thanksgiving-steps",
+              "caption": "Diagram of Thanksgiving",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "thanksgiving-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gthanksgiving-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "thanksgiving",
+        "turkey",
+        "family"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "halloween",
+      "title": "Halloween",
+      "summary": "A night of costumes, sweets and spooky stories.",
+      "grade1": {
+        "body": "Halloween is on 31 October, when children dress up and get sweets.",
+        "keyWords": [
+          "costume",
+          "lantern"
+        ]
+      },
+      "grade2": {
+        "body": "Halloween comes from an old festival called Samhain in Ireland, when people lit fires to welcome the new year and remembered the dead. Children now wear costumes, carve pumpkins and go trick or treating. The pumpkins were carved in Ireland as turnip lanterns long before pumpkins were used.",
+        "keyWords": [
+          "costume",
+          "lantern"
+        ]
+      },
+      "sections": [
+        {
+          "id": "halloween-explanation",
+          "title": "How halloween works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Halloween comes from an old festival called Samhain in Ireland, when people lit fires to welcome the new year and remembered the dead. Children now wear costumes, carve pumpkins and go trick or treating. The pumpkins were carved in Ireland as turnip lanterns long before pumpkins were used."
+          ]
+        },
+        {
+          "id": "halloween-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Pumpkin origins",
+              "text": "People first carved turnips before pumpkins became common."
+            },
+            {
+              "title": "Trick or treat",
+              "text": "Families give sweets to children in costumes."
+            }
+          ]
+        },
+        {
+          "id": "halloween-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "costume",
+              "definition": "Special clothes you dress up in."
+            },
+            {
+              "term": "lantern",
+              "definition": "A light carried in a carved shape."
+            }
+          ]
+        },
+        {
+          "id": "halloween-diagram",
+          "title": "Halloween diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "halloween-diagram",
+              "imageId": "halloween-steps",
+              "caption": "Diagram of Halloween",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "halloween-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ghalloween-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "halloween",
+        "pumpkin",
+        "costumes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lantern-festival",
+      "title": "Lantern Festival",
+      "summary": "A Chinese celebration full of glowing lights.",
+      "grade1": {
+        "body": "The Lantern Festival is celebrated with hundreds of glowing lanterns.",
+        "keyWords": [
+          "lantern",
+          "riddle"
+        ]
+      },
+      "grade2": {
+        "body": "The Lantern Festival in China closes the Chinese New Year celebrations on the fifteenth day of the first lunar month. People hang red lanterns, guess lantern riddles, eat tangyuan sweet rice balls and watch lion dances. The lanterns are often painted with pictures of dragons, flowers and stories.",
+        "keyWords": [
+          "lantern",
+          "riddle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lantern-festival-explanation",
+          "title": "How lantern festival works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Lantern Festival in China closes the Chinese New Year celebrations on the fifteenth day of the first lunar month. People hang red lanterns, guess lantern riddles, eat tangyuan sweet rice balls and watch lion dances. The lanterns are often painted with pictures of dragons, flowers and stories."
+          ]
+        },
+        {
+          "id": "lantern-festival-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Lantern riddles",
+              "text": "People guess answers to riddles written on lanterns."
+            },
+            {
+              "title": "Tangyuan",
+              "text": "Families eat sweet rice balls for good luck."
+            }
+          ]
+        },
+        {
+          "id": "lantern-festival-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lantern",
+              "definition": "A light that glows, often with paper or silk."
+            },
+            {
+              "term": "riddle",
+              "definition": "A question with a clever answer."
+            }
+          ]
+        },
+        {
+          "id": "lantern-festival-diagram",
+          "title": "Lantern Festival diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "lantern-festival-diagram",
+              "imageId": "lantern-festival-steps",
+              "caption": "Diagram of Lantern Festival",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "lantern-festival-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-glantern-festival-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "lantern festival",
+        "china",
+        "lanterns"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "nowruz",
+      "title": "Nowruz",
+      "summary": "The Persian New Year that welcomes spring.",
+      "grade1": {
+        "body": "Nowruz is a New Year festival that starts in spring.",
+        "keyWords": [
+          "Nowruz",
+          "haft-sin"
+        ]
+      },
+      "grade2": {
+        "body": "Nowruz marks the first day of spring and the Persian New Year, and it is celebrated by millions of people in Iran, Afghanistan and Central Asia. The festival lasts about two weeks and ends with the day called Chaharshanbe Suri, when people jump over small fires to wash away the old year. Families also paint eggs, grow wheatgrass and visit relatives.",
+        "keyWords": [
+          "Nowruz",
+          "haft-sin"
+        ]
+      },
+      "sections": [
+        {
+          "id": "nowruz-explanation",
+          "title": "How nowruz works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Nowruz marks the first day of spring and the Persian New Year, and it is celebrated by millions of people in Iran, Afghanistan and Central Asia. The festival lasts about two weeks and ends with the day called Chaharshanbe Suri, when people jump over small fires to wash away the old year. Families also paint eggs, grow wheatgrass and visit relatives."
+          ]
+        },
+        {
+          "id": "nowruz-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Spring start",
+              "text": "Nowruz begins on the first day of spring."
+            },
+            {
+              "title": "Jumping the fire",
+              "text": "On the last night people jump over small fires."
+            }
+          ]
+        },
+        {
+          "id": "nowruz-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Nowruz",
+              "definition": "The Persian New Year festival of spring."
+            },
+            {
+              "term": "haft-sin",
+              "definition": "The spread of seven symbolic items shared at Nowruz."
+            }
+          ]
+        },
+        {
+          "id": "nowruz-diagram",
+          "title": "Nowruz diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "nowruz-diagram",
+              "imageId": "nowruz-steps",
+              "caption": "Diagram of Nowruz",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "nowruz-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gnowruz-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "nowruz",
+        "new year",
+        "spring"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tea-ceremony",
+      "title": "Tea Ceremony",
+      "summary": "A calm Japanese ritual for making tea.",
+      "grade1": {
+        "body": "A tea ceremony is a calm way of preparing and sharing tea.",
+        "keyWords": [
+          "ceremony",
+          "bowl"
+        ]
+      },
+      "grade2": {
+        "body": "The Japanese tea ceremony, called chanoyu, is about welcome, respect and calm. The host cleans the tools, heats the kettle, whisks the tea powder and serves each guest in turn. Every movement is practised until it is graceful, and the simple room and the small bowl of tea are designed to help guests slow down and be present.",
+        "keyWords": [
+          "ceremony",
+          "bowl"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tea-ceremony-explanation",
+          "title": "How tea ceremony works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Japanese tea ceremony, called chanoyu, is about welcome, respect and calm. The host cleans the tools, heats the kettle, whisks the tea powder and serves each guest in turn. Every movement is practised until it is graceful, and the simple room and the small bowl of tea are designed to help guests slow down and be present."
+          ]
+        },
+        {
+          "id": "tea-ceremony-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Whisked tea",
+              "text": "The host whisks green tea powder with a bamboo whisk."
+            },
+            {
+              "title": "Calm and respect",
+              "text": "The ceremony is about welcome and slowing down."
+            }
+          ]
+        },
+        {
+          "id": "tea-ceremony-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "ceremony",
+              "definition": "A set of special actions done in the right way."
+            },
+            {
+              "term": "bowl",
+              "definition": "The small cup the tea is served in."
+            }
+          ]
+        },
+        {
+          "id": "tea-ceremony-diagram",
+          "title": "Tea Ceremony diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tea-ceremony-diagram",
+              "imageId": "tea-ceremony-steps",
+              "caption": "Diagram of Tea Ceremony",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tea-ceremony-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gtea-ceremony-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "tea ceremony",
+        "japan",
+        "calm"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gift-giving",
+      "title": "Gift Giving",
+      "summary": "How people share gifts around the world.",
+      "grade1": {
+        "body": "Giving gifts is a way of showing love and respect.",
+        "keyWords": [
+          "gift",
+          "custom"
+        ]
+      },
+      "grade2": {
+        "body": "Almost every culture gives gifts at special times, but the gift and the way it is given differ. In Japan you unwrap gifts carefully and do not open them in front of the giver, in many Arab countries gifts are given with both hands, and in Denmark the number of flowers tells the number of people to invite. Gifts for weddings, births and holidays often carry meaning as well as joy.",
+        "keyWords": [
+          "gift",
+          "custom"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gift-giving-explanation",
+          "title": "How gift giving works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Almost every culture gives gifts at special times, but the gift and the way it is given differ. In Japan you unwrap gifts carefully and do not open them in front of the giver, in many Arab countries gifts are given with both hands, and in Denmark the number of flowers tells the number of people to invite. Gifts for weddings, births and holidays often carry meaning as well as joy."
+          ]
+        },
+        {
+          "id": "gift-giving-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Careful unwrapping",
+              "text": "In Japan a gift is usually opened later, not in front of the giver."
+            },
+            {
+              "title": "Open hands",
+              "text": "In many Arab cultures gifts are offered with both hands."
+            }
+          ]
+        },
+        {
+          "id": "gift-giving-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gift",
+              "definition": "Something given to someone to show kindness."
+            },
+            {
+              "term": "custom",
+              "definition": "A habit that a group keeps."
+            }
+          ]
+        },
+        {
+          "id": "gift-giving-diagram",
+          "title": "Gift Giving diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "gift-giving-diagram",
+              "imageId": "gift-giving-steps",
+              "caption": "Diagram of Gift Giving",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "gift-giving-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-ggift-giving-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "gift giving",
+        "customs",
+        "kindness"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "masks-and-costumes",
+      "title": "Masks and Costumes",
+      "summary": "Dressing up to become someone else.",
+      "grade1": {
+        "body": "People wear masks and costumes for festivals, plays and celebrations.",
+        "keyWords": [
+          "costume",
+          "disguise"
+        ]
+      },
+      "grade2": {
+        "body": "Masks and costumes help people step out of themselves for a while. At Venice Carnival, people wear beautiful masks to hide who they are, and in Japan the Noh theatre uses masks to show a character's feelings. Dancers, actors and festival-goers all use costume and colour to tell the audience what is happening.",
+        "keyWords": [
+          "costume",
+          "disguise"
+        ]
+      },
+      "sections": [
+        {
+          "id": "masks-and-costumes-explanation",
+          "title": "How masks and costumes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Masks and costumes help people step out of themselves for a while. At Venice Carnival, people wear beautiful masks to hide who they are, and in Japan the Noh theatre uses masks to show a character's feelings. Dancers, actors and festival-goers all use costume and colour to tell the audience what is happening."
+          ]
+        },
+        {
+          "id": "masks-and-costumes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hidden faces",
+              "text": "Venice Carnival masks let people enjoy being someone else."
+            },
+            {
+              "title": "Faces with feelings",
+              "text": "Noh theatre masks show a character's emotions."
+            }
+          ]
+        },
+        {
+          "id": "masks-and-costumes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "costume",
+              "definition": "Clothes worn for a show or event."
+            },
+            {
+              "term": "disguise",
+              "definition": "A way of hiding who you are."
+            }
+          ]
+        },
+        {
+          "id": "masks-and-costumes-diagram",
+          "title": "Masks and Costumes diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "masks-and-costumes-diagram",
+              "imageId": "masks-costumes-steps",
+              "caption": "Diagram of Masks and Costumes",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "masks-and-costumes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gmasks-and-costumes-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "masks",
+        "costumes",
+        "carnival"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cooking-together",
+      "title": "Cooking Together",
+      "summary": "Sharing food and cooking as a community.",
+      "grade1": {
+        "body": "Cooking with other people is a way to share food and have fun.",
+        "keyWords": [
+          "feast",
+          "community"
+        ]
+      },
+      "grade2": {
+        "body": "In many communities people cook big meals together for weddings, festivals and family gatherings, and everybody brings one dish. In the UAE, a bedouin wedding feast can feed hundreds of people from pots of rice, lamb and bread cooked over a fire. Sharing a meal that you made together is one of the oldest ways of bringing a community together.",
+        "keyWords": [
+          "feast",
+          "community"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cooking-together-explanation",
+          "title": "How cooking together works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In many communities people cook big meals together for weddings, festivals and family gatherings, and everybody brings one dish. In the UAE, a bedouin wedding feast can feed hundreds of people from pots of rice, lamb and bread cooked over a fire. Sharing a meal that you made together is one of the oldest ways of bringing a community together."
+          ]
+        },
+        {
+          "id": "cooking-together-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Everyone brings a dish",
+              "text": "Community meals are made by adding many dishes together."
+            },
+            {
+              "title": "Bedouin feasts",
+              "text": "Bedouin wedding feasts can feed hundreds of guests."
+            }
+          ]
+        },
+        {
+          "id": "cooking-together-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "feast",
+              "definition": "A very large meal for many people."
+            },
+            {
+              "term": "community",
+              "definition": "A group of people who live or work together."
+            }
+          ]
+        },
+        {
+          "id": "cooking-together-diagram",
+          "title": "Cooking Together diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "cooking-together-diagram",
+              "imageId": "cooking-together-steps",
+              "caption": "Diagram of Cooking Together",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "cooking-together-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gcooking-together-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "cooking together",
+        "community",
+        "feast"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "songkran",
+      "title": "Songkran",
+      "summary": "Thailand's new year festival where everyone gets wet.",
+      "grade1": {
+        "body": "Songkran is a Thai festival in April where people splash water at each other.",
+        "keyWords": [
+          "festival",
+          "blessing"
+        ]
+      },
+      "grade2": {
+        "body": "Songkran is the Thai new year, held in the middle of April, which is the hottest time of the year in Thailand. People splash water on each other to wash away the bad luck of the old year and welcome a fresh one. Elders gently pour water over the hands of younger family members as a sign of respect and blessing, and everyone shares sticky rice and mango for dessert.",
+        "keyWords": [
+          "festival",
+          "blessing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "songkran-explanation",
+          "title": "How songkran works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Songkran is the Thai new year, held in the middle of April, which is the hottest time of the year in Thailand. People splash water on each other to wash away the bad luck of the old year and welcome a fresh one. Elders gently pour water over the hands of younger family members as a sign of respect and blessing, and everyone shares sticky rice and mango for dessert."
+          ]
+        },
+        {
+          "id": "songkran-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Water means a fresh start",
+              "text": "Splashing water washes away the old year."
+            },
+            {
+              "title": "Respect for elders",
+              "text": "Older people pour water over younger hands as a blessing."
+            }
+          ]
+        },
+        {
+          "id": "songkran-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "festival",
+              "definition": "A special celebration with food, music and fun."
+            },
+            {
+              "term": "blessing",
+              "definition": "A wish of goodness for someone."
+            }
+          ]
+        },
+        {
+          "id": "songkran-diagram",
+          "title": "Songkran diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "songkran-diagram",
+              "imageId": "songkran-steps",
+              "caption": "Diagram of Songkran",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "songkran-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cultures-gsongkran-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "songkran",
+        "thailand",
+        "new year"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -262,38 +3584,2577 @@
       "imageId": "eid-celebration",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "cultures-legacy-eid",
+      "type": "true-false",
+      "prompt": "True or false: eid al-Fitr comes after Ramadan.",
+      "answer": true,
+      "explanation": "Eid al-Fitr comes after Ramadan.",
+      "difficulty": 1,
+      "tags": [
+        "eid"
+      ]
+    },
+    {
+      "id": "cultures-legacy-diwali",
+      "type": "true-false",
+      "prompt": "True or false: diwali means a row of lamps.",
+      "answer": true,
+      "explanation": "Diwali means a row of lamps.",
+      "difficulty": 1,
+      "tags": [
+        "diwali"
+      ]
+    },
+    {
+      "id": "cultures-legacy-new-year",
+      "type": "true-false",
+      "prompt": "True or false: the count down happens at midnight on 31 December.",
+      "answer": true,
+      "explanation": "The count down happens at midnight on 31 December.",
+      "difficulty": 1,
+      "tags": [
+        "new-year"
+      ]
+    },
+    {
+      "id": "cultures-legacy-uae-national-day",
+      "type": "true-false",
+      "prompt": "True or false: national Day is on the 2nd of December.",
+      "answer": true,
+      "explanation": "National Day is on the 2nd of December.",
+      "difficulty": 1,
+      "tags": [
+        "uae-national-day"
+      ]
+    },
+    {
+      "id": "cultures-legacy-traditions",
+      "type": "fill-blank",
+      "prompt": "_____ change a little over time, and they can be different in every country.",
+      "acceptedAnswers": [
+        "traditions"
+      ],
+      "explanation": "Traditions change a little over time, and they can be different in every country.",
+      "difficulty": 1,
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which month's end does Eid al-Fitr celebrate?",
+      "acceptedAnswers": [
+        "Ramadan"
+      ],
+      "explanation": "Eid al-Fitr follows Ramadan.",
+      "id": "cultures-geid-al-fitr-1",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-fitr"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What greeting do people say at Eid?",
+      "acceptedAnswers": [
+        "Eid Mubarak"
+      ],
+      "explanation": "'Eid Mubarak' - blessed Eid.",
+      "id": "cultures-geid-al-fitr-2",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-fitr"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: after Ramadan - It ends the fasting month.",
+      "answer": true,
+      "explanation": "It ends the fasting month.",
+      "id": "cultures-geid-al-fitr-3",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-fitr"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Eid al-Fitr marks the end of _____, the month of fasting.",
+      "acceptedAnswers": [
+        "ramadan"
+      ],
+      "explanation": "Ramadan: The ninth month of the Islamic calendar, a month of fasting.",
+      "id": "cultures-geid-al-fitr-4",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-fitr"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eid al-fitr is true?",
+      "options": [
+        "After Ramadan",
+        "Eid Mubarak",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It ends the fasting month.",
+      "id": "cultures-geid-al-fitr-5",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-fitr"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which prophet's obedience does Eid al-Adha remember?",
+      "acceptedAnswers": [
+        "Prophet Ibrahim (Abraham)"
+      ],
+      "explanation": "Ibrahim's willingness to sacrifice.",
+      "id": "cultures-geid-al-adha-1",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-adha"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How is the sacrificed meat shared?",
+      "acceptedAnswers": [
+        "In thirds - family, friends, poor"
+      ],
+      "explanation": "One-third each.",
+      "id": "cultures-geid-al-adha-2",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-adha"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hajj season - It coincides with the Hajj pilgrimage.",
+      "answer": true,
+      "explanation": "It coincides with the Hajj pilgrimage.",
+      "id": "cultures-geid-al-adha-3",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-adha"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Eid al-Adha ('Festival of Sacrifice') is celebrated on the 10th of Dhu al-Hijjah, at the end of the _____ pilgrimage to Mecca.",
+      "acceptedAnswers": [
+        "hajj"
+      ],
+      "explanation": "Hajj: The pilgrimage to Mecca.",
+      "id": "cultures-geid-al-adha-4",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-adha"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eid al-adha is true?",
+      "options": [
+        "Hajj season",
+        "Sharing meat",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It coincides with the Hajj pilgrimage.",
+      "id": "cultures-geid-al-adha-5",
+      "difficulty": 1,
+      "tags": [
+        "eid-al-adha"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On what date is Christmas celebrated?",
+      "acceptedAnswers": [
+        "25 December"
+      ],
+      "explanation": "Christmas Day is 25 December.",
+      "id": "cultures-gchristmas-customs-1",
+      "difficulty": 1,
+      "tags": [
+        "christmas-customs"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do people decorate at Christmas?",
+      "acceptedAnswers": [
+        "A Christmas tree"
+      ],
+      "explanation": "The tree with lights.",
+      "id": "cultures-gchristmas-customs-2",
+      "difficulty": 1,
+      "tags": [
+        "christmas-customs"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 25 December - Christmas Day.",
+      "answer": true,
+      "explanation": "Christmas Day.",
+      "id": "cultures-gchristmas-customs-3",
+      "difficulty": 1,
+      "tags": [
+        "christmas-customs"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditions include decorating a Christmas tree with lights, singing _____s, exchanging gifts, and special meals.",
+      "acceptedAnswers": [
+        "carol"
+      ],
+      "explanation": "carol: A Christmas song.",
+      "id": "cultures-gchristmas-customs-4",
+      "difficulty": 1,
+      "tags": [
+        "christmas-customs"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about christmas around the world is true?",
+      "options": [
+        "25 December",
+        "Trees and gifts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Christmas Day.",
+      "id": "cultures-gchristmas-customs-5",
+      "difficulty": 1,
+      "tags": [
+        "christmas-customs"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is Diwali known as?",
+      "acceptedAnswers": [
+        "The festival of lights"
+      ],
+      "explanation": "Diwali = festival of lights.",
+      "id": "cultures-gdiwali-festival-1",
+      "difficulty": 1,
+      "tags": [
+        "diwali-festival"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What colourful patterns are drawn at doors during Diwali?",
+      "acceptedAnswers": [
+        "Rangoli"
+      ],
+      "explanation": "Rangoli patterns.",
+      "id": "cultures-gdiwali-festival-2",
+      "difficulty": 1,
+      "tags": [
+        "diwali-festival"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: festival of lights - Diyas and lights everywhere.",
+      "answer": true,
+      "explanation": "Diyas and lights everywhere.",
+      "id": "cultures-gdiwali-festival-3",
+      "difficulty": 1,
+      "tags": [
+        "diwali-festival"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Homes are lit with _____s (oil lamps), rangoli patterns are drawn at doors, sweets are shared and fireworks light the sky.",
+      "acceptedAnswers": [
+        "diya"
+      ],
+      "explanation": "diya: A small oil lamp.",
+      "id": "cultures-gdiwali-festival-4",
+      "difficulty": 1,
+      "tags": [
+        "diwali-festival"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about diwali, festival of lights is true?",
+      "options": [
+        "Festival of lights",
+        "Rangoli",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diyas and lights everywhere.",
+      "id": "cultures-gdiwali-festival-5",
+      "difficulty": 1,
+      "tags": [
+        "diwali-festival"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When does the new year begin?",
+      "acceptedAnswers": [
+        "At midnight on 31 December / 1 January"
+      ],
+      "explanation": "Midnight, 1 January.",
+      "id": "cultures-gnew-year-celebrations-1",
+      "difficulty": 1,
+      "tags": [
+        "new-year-celebrations"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What promises do people make for the new year?",
+      "acceptedAnswers": [
+        "New Year resolutions"
+      ],
+      "explanation": "Resolutions.",
+      "id": "cultures-gnew-year-celebrations-2",
+      "difficulty": 1,
+      "tags": [
+        "new-year-celebrations"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: midnight countdown - The new year starts at midnight.",
+      "answer": true,
+      "explanation": "The new year starts at midnight.",
+      "id": "cultures-gnew-year-celebrations-3",
+      "difficulty": 1,
+      "tags": [
+        "new-year-celebrations"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditions include fireworks, countdowns, parties, _____s (promises to improve) and special foods.",
+      "acceptedAnswers": [
+        "resolution"
+      ],
+      "explanation": "resolution: A promise to do better in the new year.",
+      "id": "cultures-gnew-year-celebrations-4",
+      "difficulty": 1,
+      "tags": [
+        "new-year-celebrations"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about new year around the world is true?",
+      "options": [
+        "Midnight countdown",
+        "Resolutions",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The new year starts at midnight.",
+      "id": "cultures-gnew-year-celebrations-5",
+      "difficulty": 1,
+      "tags": [
+        "new-year-celebrations"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On what date is UAE National Day?",
+      "acceptedAnswers": [
+        "2 December"
+      ],
+      "explanation": "2 December each year.",
+      "id": "cultures-gnational-day-uae-1",
+      "difficulty": 1,
+      "tags": [
+        "national-day-uae"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which four colours glow on buildings for UAE National Day?",
+      "acceptedAnswers": [
+        "Red, green, white and black"
+      ],
+      "explanation": "The flag colours.",
+      "id": "cultures-gnational-day-uae-2",
+      "difficulty": 1,
+      "tags": [
+        "national-day-uae"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2 December - National Day.",
+      "answer": true,
+      "explanation": "National Day.",
+      "id": "cultures-gnational-day-uae-3",
+      "difficulty": 1,
+      "tags": [
+        "national-day-uae"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Celebrations include flag decorations, fireworks, _____s, henna, traditional dances and family gatherings.",
+      "acceptedAnswers": [
+        "parade"
+      ],
+      "explanation": "parade: An organised march/procession.",
+      "id": "cultures-gnational-day-uae-4",
+      "difficulty": 1,
+      "tags": [
+        "national-day-uae"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about celebrating uae national day is true?",
+      "options": [
+        "2 December",
+        "Flag colours",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "National Day.",
+      "id": "cultures-gnational-day-uae-5",
+      "difficulty": 1,
+      "tags": [
+        "national-day-uae"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the Islamic marriage contract called?",
+      "acceptedAnswers": [
+        "The nikah"
+      ],
+      "explanation": "The nikah.",
+      "id": "cultures-gweddings-1",
+      "difficulty": 1,
+      "tags": [
+        "weddings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What feast follows a Muslim wedding?",
+      "acceptedAnswers": [
+        "The walima"
+      ],
+      "explanation": "The walima.",
+      "id": "cultures-gweddings-2",
+      "difficulty": 1,
+      "tags": [
+        "weddings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: nikah - The Islamic marriage contract.",
+      "answer": true,
+      "explanation": "The Islamic marriage contract.",
+      "id": "cultures-gweddings-3",
+      "difficulty": 1,
+      "tags": [
+        "weddings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Weddings celebrate marriage and differ by culture: in Muslim weddings, the _____ (marriage contract) is signed with witnesses, followed by a walima feast; in Western weddings, vows are exchanged and rings swapped.",
+      "acceptedAnswers": [
+        "nikah"
+      ],
+      "explanation": "nikah: The marriage ceremony/contract in Islam.",
+      "id": "cultures-gweddings-4",
+      "difficulty": 1,
+      "tags": [
+        "weddings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about weddings is true?",
+      "options": [
+        "Nikah",
+        "Walima",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Islamic marriage contract.",
+      "id": "cultures-gweddings-5",
+      "difficulty": 1,
+      "tags": [
+        "weddings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do we celebrate each year on our birth date?",
+      "acceptedAnswers": [
+        "Our birthday"
+      ],
+      "explanation": "A birthday.",
+      "id": "cultures-gbirthdays-1",
+      "difficulty": 1,
+      "tags": [
+        "birthdays"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do you blow out on a birthday cake?",
+      "acceptedAnswers": [
+        "Candles"
+      ],
+      "explanation": "The candles.",
+      "id": "cultures-gbirthdays-2",
+      "difficulty": 1,
+      "tags": [
+        "birthdays"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cake and candles - Make a wish, blow out candles.",
+      "answer": true,
+      "explanation": "Make a wish, blow out candles.",
+      "id": "cultures-gbirthdays-3",
+      "difficulty": 1,
+      "tags": [
+        "birthdays"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditions include a cake with _____s (make a wish and blow them out), presents, singing 'Happy Birthday', and parties with friends.",
+      "acceptedAnswers": [
+        "candle"
+      ],
+      "explanation": "candle: A stick of wax that burns.",
+      "id": "cultures-gbirthdays-4",
+      "difficulty": 1,
+      "tags": [
+        "birthdays"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about birthdays is true?",
+      "options": [
+        "Cake and candles",
+        "Happy Birthday song",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Make a wish, blow out candles.",
+      "id": "cultures-gbirthdays-5",
+      "difficulty": 1,
+      "tags": [
+        "birthdays"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What sweet cookies do people eat at Eid?",
+      "acceptedAnswers": [
+        "Maamoul (date cookies)"
+      ],
+      "explanation": "Maamoul with dates.",
+      "id": "cultures-gfood-customs-1",
+      "difficulty": 1,
+      "tags": [
+        "food-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is warmly welcoming guests called?",
+      "acceptedAnswers": [
+        "Hospitality"
+      ],
+      "explanation": "Hospitality.",
+      "id": "cultures-gfood-customs-2",
+      "difficulty": 1,
+      "tags": [
+        "food-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sharing food - Hospitality through food.",
+      "answer": true,
+      "explanation": "Hospitality through food.",
+      "id": "cultures-gfood-customs-3",
+      "difficulty": 1,
+      "tags": [
+        "food-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sharing food brings people together and shows _____ - a big value in Arab culture.",
+      "acceptedAnswers": [
+        "hospitality"
+      ],
+      "explanation": "hospitality: Warmly welcoming guests.",
+      "id": "cultures-gfood-customs-4",
+      "difficulty": 1,
+      "tags": [
+        "food-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about food traditions is true?",
+      "options": [
+        "Sharing food",
+        "Special dishes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hospitality through food.",
+      "id": "cultures-gfood-customs-5",
+      "difficulty": 1,
+      "tags": [
+        "food-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you say hello in Arabic?",
+      "acceptedAnswers": [
+        "As-salamu alaykum or Marhaba"
+      ],
+      "explanation": "As-salamu alaykum (peace be upon you).",
+      "id": "cultures-ggreetings-1",
+      "difficulty": 1,
+      "tags": [
+        "greetings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you say hello in French?",
+      "acceptedAnswers": [
+        "Bonjour"
+      ],
+      "explanation": "Bonjour.",
+      "id": "cultures-ggreetings-2",
+      "difficulty": 1,
+      "tags": [
+        "greetings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: many languages - Each culture has its greeting.",
+      "answer": true,
+      "explanation": "Each culture has its greeting.",
+      "id": "cultures-ggreetings-3",
+      "difficulty": 1,
+      "tags": [
+        "greetings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s vary by culture: 'As-salamu alaykum' (peace be upon you) in Arabic, 'Bonjour' in French, 'Hola' in Spanish, 'Ni hao' in Chinese, 'Konnichiwa' in Japanese, 'Hello' in English.",
+      "acceptedAnswers": [
+        "greeting"
+      ],
+      "explanation": "greeting: Words said when meeting someone.",
+      "id": "cultures-ggreetings-4",
+      "difficulty": 1,
+      "tags": [
+        "greetings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about greetings in different languages is true?",
+      "options": [
+        "Many languages",
+        "As-salamu alaykum",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each culture has its greeting.",
+      "id": "cultures-ggreetings-5",
+      "difficulty": 1,
+      "tags": [
+        "greetings"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What polite words should we always use?",
+      "acceptedAnswers": [
+        "Please and thank you"
+      ],
+      "explanation": "Please and thank you.",
+      "id": "cultures-grespect-and-manners-1",
+      "difficulty": 1,
+      "tags": [
+        "respect-and-manners"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who should we especially respect?",
+      "acceptedAnswers": [
+        "Elders and parents"
+      ],
+      "explanation": "Elders, especially parents.",
+      "id": "cultures-grespect-and-manners-2",
+      "difficulty": 1,
+      "tags": [
+        "respect-and-manners"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: please and thank you - Polite words.",
+      "answer": true,
+      "explanation": "Polite words.",
+      "id": "cultures-grespect-and-manners-3",
+      "difficulty": 1,
+      "tags": [
+        "respect-and-manners"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ differ but all show respect: greeting elders first, using both hands to give/receive in many Asian and Arab cultures, saying please/thank you, not interrupting, and offering guests food and drink.",
+      "acceptedAnswers": [
+        "manners"
+      ],
+      "explanation": "manners: Polite behaviour.",
+      "id": "cultures-grespect-and-manners-4",
+      "difficulty": 1,
+      "tags": [
+        "respect-and-manners"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about respect and good manners is true?",
+      "options": [
+        "Please and thank you",
+        "Respect elders",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Polite words.",
+      "id": "cultures-grespect-and-manners-5",
+      "difficulty": 1,
+      "tags": [
+        "respect-and-manners"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "During which month do Muslims fast from dawn to sunset?",
+      "acceptedAnswers": [
+        "Ramadan"
+      ],
+      "explanation": "Ramadan.",
+      "id": "cultures-gramadan-1",
+      "difficulty": 1,
+      "tags": [
+        "ramadan"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the sunset meal that breaks the fast called?",
+      "acceptedAnswers": [
+        "Iftar"
+      ],
+      "explanation": "Iftar.",
+      "id": "cultures-gramadan-2",
+      "difficulty": 1,
+      "tags": [
+        "ramadan"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: dawn to sunset - No food or drink in daylight.",
+      "answer": true,
+      "explanation": "No food or drink in daylight.",
+      "id": "cultures-gramadan-3",
+      "difficulty": 1,
+      "tags": [
+        "ramadan"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ramadan is known for: Not eating or drinking for a period. The missing word is _____.",
+      "acceptedAnswers": [
+        "fasting"
+      ],
+      "explanation": "fasting: Not eating or drinking for a period.",
+      "id": "cultures-gramadan-4",
+      "difficulty": 1,
+      "tags": [
+        "ramadan"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ramadan is true?",
+      "options": [
+        "Dawn to sunset",
+        "Iftar",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "No food or drink in daylight.",
+      "id": "cultures-gramadan-5",
+      "difficulty": 1,
+      "tags": [
+        "ramadan"
+      ],
+      "imageId": "eid-celebration"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What festival involves throwing coloured powder?",
+      "acceptedAnswers": [
+        "Holi"
+      ],
+      "explanation": "Holi.",
+      "id": "cultures-gholi-1",
+      "difficulty": 1,
+      "tags": [
+        "holi"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What coloured powder is used at Holi?",
+      "acceptedAnswers": [
+        "Gulal"
+      ],
+      "explanation": "Gulal.",
+      "id": "cultures-gholi-2",
+      "difficulty": 1,
+      "tags": [
+        "holi"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: coloured powder - Gulal is thrown playfully.",
+      "answer": true,
+      "explanation": "Gulal is thrown playfully.",
+      "id": "cultures-gholi-3",
+      "difficulty": 1,
+      "tags": [
+        "holi"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "People throw coloured powder (_____) and water at friends and family, dance, and eat sweets like gujiya.",
+      "acceptedAnswers": [
+        "gulal"
+      ],
+      "explanation": "gulal: Coloured powder used at Holi.",
+      "id": "cultures-gholi-4",
+      "difficulty": 1,
+      "tags": [
+        "holi"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about holi is true?",
+      "options": [
+        "Coloured powder",
+        "Spring",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gulal is thrown playfully.",
+      "id": "cultures-gholi-5",
+      "difficulty": 1,
+      "tags": [
+        "holi"
+      ],
+      "imageId": "diwali-lamps"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What calendar sets the date of Chinese New Year?",
+      "acceptedAnswers": [
+        "The lunar calendar"
+      ],
+      "explanation": "The lunar calendar.",
+      "id": "cultures-gchinese-new-year-1",
+      "difficulty": 1,
+      "tags": [
+        "chinese-new-year"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What red envelopes with money are given at Chinese New Year?",
+      "acceptedAnswers": [
+        "Hongbao"
+      ],
+      "explanation": "Hongbao.",
+      "id": "cultures-gchinese-new-year-2",
+      "difficulty": 1,
+      "tags": [
+        "chinese-new-year"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: zodiac animals - Each year has an animal sign.",
+      "answer": true,
+      "explanation": "Each year has an animal sign.",
+      "id": "cultures-gchinese-new-year-3",
+      "difficulty": 1,
+      "tags": [
+        "chinese-new-year"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Each year is named after an animal of the _____ (Dragon, Tiger...).",
+      "acceptedAnswers": [
+        "zodiac"
+      ],
+      "explanation": "zodiac: The 12 animal signs of the lunar calendar.",
+      "id": "cultures-gchinese-new-year-4",
+      "difficulty": 1,
+      "tags": [
+        "chinese-new-year"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about chinese new year is true?",
+      "options": [
+        "Zodiac animals",
+        "Hongbao",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each year has an animal sign.",
+      "id": "cultures-gchinese-new-year-5",
+      "difficulty": 1,
+      "tags": [
+        "chinese-new-year"
+      ],
+      "imageId": "christmas"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is gathering ripe crops called?",
+      "acceptedAnswers": [
+        "The harvest"
+      ],
+      "explanation": "Harvest.",
+      "id": "cultures-gharvest-festivals-1",
+      "difficulty": 1,
+      "tags": [
+        "harvest-festivals"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which North American festival celebrates the harvest with turkey?",
+      "acceptedAnswers": [
+        "Thanksgiving"
+      ],
+      "explanation": "Thanksgiving.",
+      "id": "cultures-gharvest-festivals-2",
+      "difficulty": 1,
+      "tags": [
+        "harvest-festivals"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: thanksgiving - USA/Canada harvest festival.",
+      "answer": true,
+      "explanation": "USA/Canada harvest festival.",
+      "id": "cultures-gharvest-festivals-3",
+      "difficulty": 1,
+      "tags": [
+        "harvest-festivals"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ festivals celebrate gathered crops: Thanksgiving in the USA/Canada (turkey, gratitude), Mid-Autumn Festival in China (mooncakes, family), Pongal in South India (rice dishes), and many local festivals.",
+      "acceptedAnswers": [
+        "harvest"
+      ],
+      "explanation": "harvest: Gathering ripe crops.",
+      "id": "cultures-gharvest-festivals-4",
+      "difficulty": 1,
+      "tags": [
+        "harvest-festivals"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about harvest festivals is true?",
+      "options": [
+        "Thanksgiving",
+        "Gratitude",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "USA/Canada harvest festival.",
+      "id": "cultures-gharvest-festivals-5",
+      "difficulty": 1,
+      "tags": [
+        "harvest-festivals"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On what date did India become independent?",
+      "acceptedAnswers": [
+        "15 August 1947"
+      ],
+      "explanation": "India's Independence Day, 1947.",
+      "id": "cultures-gindependence-days-1",
+      "difficulty": 1,
+      "tags": [
+        "independence-days"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does an independence day celebrate?",
+      "acceptedAnswers": [
+        "A country becoming free"
+      ],
+      "explanation": "Independence from foreign rule.",
+      "id": "cultures-gindependence-days-2",
+      "difficulty": 1,
+      "tags": [
+        "independence-days"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: india 1947 - India became independent 15 August 1947.",
+      "answer": true,
+      "explanation": "India became independent 15 August 1947.",
+      "id": "cultures-gindependence-days-3",
+      "difficulty": 1,
+      "tags": [
+        "independence-days"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Many countries celebrate _____ days marking freedom from colonial rule - e.g.",
+      "acceptedAnswers": [
+        "independence"
+      ],
+      "explanation": "independence: Freedom to govern oneself.",
+      "id": "cultures-gindependence-days-4",
+      "difficulty": 1,
+      "tags": [
+        "independence-days"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about independence days is true?",
+      "options": [
+        "India 1947",
+        "USA 1776",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "India became independent 15 August 1947.",
+      "id": "cultures-gindependence-days-5",
+      "difficulty": 1,
+      "tags": [
+        "independence-days"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How often are the Olympic Games held?",
+      "acceptedAnswers": [
+        "Every four years"
+      ],
+      "explanation": "Every 4 years.",
+      "id": "cultures-gsporting-events-1",
+      "difficulty": 1,
+      "tags": [
+        "sporting-events"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is football's biggest world tournament?",
+      "acceptedAnswers": [
+        "The FIFA World Cup"
+      ],
+      "explanation": "The World Cup.",
+      "id": "cultures-gsporting-events-2",
+      "difficulty": 1,
+      "tags": [
+        "sporting-events"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: olympics every 4 years - Summer and winter games.",
+      "answer": true,
+      "explanation": "Summer and winter games.",
+      "id": "cultures-gsporting-events-3",
+      "difficulty": 1,
+      "tags": [
+        "sporting-events"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "World sporting events is known for: The world's greatest multi-sport games. The missing word is _____.",
+      "acceptedAnswers": [
+        "olympics"
+      ],
+      "explanation": "Olympics: The world's greatest multi-sport games.",
+      "id": "cultures-gsporting-events-4",
+      "difficulty": 1,
+      "tags": [
+        "sporting-events"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about world sporting events is true?",
+      "options": [
+        "Olympics every 4 years",
+        "World Cup",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Summer and winter games.",
+      "id": "cultures-gsporting-events-5",
+      "difficulty": 1,
+      "tags": [
+        "sporting-events"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the traditional white robe for Emirati men called?",
+      "acceptedAnswers": [
+        "The kandura"
+      ],
+      "explanation": "The kandura.",
+      "id": "cultures-gtraditional-clothes-1",
+      "difficulty": 1,
+      "tags": [
+        "traditional-clothes"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the black robe worn by Emirati women called?",
+      "acceptedAnswers": [
+        "The abaya"
+      ],
+      "explanation": "The abaya.",
+      "id": "cultures-gtraditional-clothes-2",
+      "difficulty": 1,
+      "tags": [
+        "traditional-clothes"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: kandura and abaya - UAE traditional dress.",
+      "answer": true,
+      "explanation": "UAE traditional dress.",
+      "id": "cultures-gtraditional-clothes-3",
+      "difficulty": 1,
+      "tags": [
+        "traditional-clothes"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditional clothing varies by culture: the Emirati _____ (white robe for men) and abaya (black robe for women), the Indian sari, the Japanese kimono, the Scottish kilt.",
+      "acceptedAnswers": [
+        "kandura"
+      ],
+      "explanation": "kandura: The white robe worn by Emirati men.",
+      "id": "cultures-gtraditional-clothes-4",
+      "difficulty": 1,
+      "tags": [
+        "traditional-clothes"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about traditional clothing is true?",
+      "options": [
+        "Kandura and abaya",
+        "Kimono, sari, kilt",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "UAE traditional dress.",
+      "id": "cultures-gtraditional-clothes-5",
+      "difficulty": 1,
+      "tags": [
+        "traditional-clothes"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous collection of Arabian stories includes Aladdin?",
+      "acceptedAnswers": [
+        "One Thousand and One Nights"
+      ],
+      "explanation": "One Thousand and One Nights (Arabian Nights).",
+      "id": "cultures-gstorytelling-1",
+      "difficulty": 1,
+      "tags": [
+        "storytelling"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are traditional stories of a people called?",
+      "acceptedAnswers": [
+        "Folk tales"
+      ],
+      "explanation": "Folk tales.",
+      "id": "cultures-gstorytelling-2",
+      "difficulty": 1,
+      "tags": [
+        "storytelling"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one Thousand and One Nights - Famous Arabian stories.",
+      "answer": true,
+      "explanation": "Famous Arabian stories.",
+      "id": "cultures-gstorytelling-3",
+      "difficulty": 1,
+      "tags": [
+        "storytelling"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Oral storytelling is known for: Stories passed down by speaking. The missing word is _____.",
+      "acceptedAnswers": [
+        "oral tradition",
+        "oral-tradition"
+      ],
+      "explanation": "oral tradition: Stories passed down by speaking.",
+      "id": "cultures-gstorytelling-4",
+      "difficulty": 1,
+      "tags": [
+        "storytelling"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about oral storytelling is true?",
+      "options": [
+        "One Thousand and One Nights",
+        "Folk tales",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Famous Arabian stories.",
+      "id": "cultures-gstorytelling-5",
+      "difficulty": 1,
+      "tags": [
+        "storytelling"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What ancient counting game uses cups and seeds?",
+      "acceptedAnswers": [
+        "Mancala"
+      ],
+      "explanation": "Mancala.",
+      "id": "cultures-ggames-traditions-1",
+      "difficulty": 1,
+      "tags": [
+        "games-traditions"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What customs are passed down through generations?",
+      "acceptedAnswers": [
+        "Traditions"
+      ],
+      "explanation": "Traditions.",
+      "id": "cultures-ggames-traditions-2",
+      "difficulty": 1,
+      "tags": [
+        "games-traditions"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: mancala - An ancient counting game.",
+      "answer": true,
+      "explanation": "An ancient counting game.",
+      "id": "cultures-ggames-traditions-3",
+      "difficulty": 1,
+      "tags": [
+        "games-traditions"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditional games need little equipment: _____ (counting stones in wooden cups - one of the world's oldest games), hopscotch, marbles, kite flying, and in the Gulf, games like gheer (a chase game).",
+      "acceptedAnswers": [
+        "mancala"
+      ],
+      "explanation": "mancala: A game moving seeds/stones in cups.",
+      "id": "cultures-ggames-traditions-4",
+      "difficulty": 1,
+      "tags": [
+        "games-traditions"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about traditional games is true?",
+      "options": [
+        "Mancala",
+        "Kite flying",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "An ancient counting game.",
+      "id": "cultures-ggames-traditions-5",
+      "difficulty": 1,
+      "tags": [
+        "games-traditions"
+      ],
+      "imageId": "fireworks"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What pear-shaped string instrument is used in Arab music?",
+      "acceptedAnswers": [
+        "The oud"
+      ],
+      "explanation": "The oud.",
+      "id": "cultures-gmusic-and-dance-traditions-1",
+      "difficulty": 1,
+      "tags": [
+        "music-and-dance-traditions"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What Gulf dance uses rows of men with sticks?",
+      "acceptedAnswers": [
+        "Al-Ayyala"
+      ],
+      "explanation": "Al-Ayyala.",
+      "id": "cultures-gmusic-and-dance-traditions-2",
+      "difficulty": 1,
+      "tags": [
+        "music-and-dance-traditions"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: oud and tabla - Arab instruments.",
+      "answer": true,
+      "explanation": "Arab instruments.",
+      "id": "cultures-gmusic-and-dance-traditions-3",
+      "difficulty": 1,
+      "tags": [
+        "music-and-dance-traditions"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Traditional music uses local instruments: the _____ and tabla in Arab music, the sitar in India, bagpipes in Scotland.",
+      "acceptedAnswers": [
+        "oud"
+      ],
+      "explanation": "oud: A pear-shaped string instrument.",
+      "id": "cultures-gmusic-and-dance-traditions-4",
+      "difficulty": 1,
+      "tags": [
+        "music-and-dance-traditions"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about music and dance traditions is true?",
+      "options": [
+        "Oud and tabla",
+        "Al-Ayyala",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arab instruments.",
+      "id": "cultures-gmusic-and-dance-traditions-5",
+      "difficulty": 1,
+      "tags": [
+        "music-and-dance-traditions"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What traditional pot is Arabic coffee served in?",
+      "acceptedAnswers": [
+        "A dallah"
+      ],
+      "explanation": "The dallah.",
+      "id": "cultures-ghospitality-customs-1",
+      "difficulty": 1,
+      "tags": [
+        "hospitality-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is offered to guests along with coffee?",
+      "acceptedAnswers": [
+        "Dates"
+      ],
+      "explanation": "Dates.",
+      "id": "cultures-ghospitality-customs-2",
+      "difficulty": 1,
+      "tags": [
+        "hospitality-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: arabic coffee - Served in a dallah pot.",
+      "answer": true,
+      "explanation": "Served in a dallah pot.",
+      "id": "cultures-ghospitality-customs-3",
+      "difficulty": 1,
+      "tags": [
+        "hospitality-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In Arab culture, hospitality (diyafa) is a great honour: guests are offered Arabic coffee (served in a _____, held in the left hand, cup in the right), dates, and a meal.",
+      "acceptedAnswers": [
+        "dallah"
+      ],
+      "explanation": "dallah: The traditional long-spouted coffee pot.",
+      "id": "cultures-ghospitality-customs-4",
+      "difficulty": 1,
+      "tags": [
+        "hospitality-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about hospitality is true?",
+      "options": [
+        "Arabic coffee",
+        "Dates",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Served in a dallah pot.",
+      "id": "cultures-ghospitality-customs-5",
+      "difficulty": 1,
+      "tags": [
+        "hospitality-customs"
+      ],
+      "imageId": "traditional-market"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When is Carnival held?",
+      "acceptedAnswers": [
+        "In the days before Lent"
+      ],
+      "explanation": "Carnival traditionally takes place before the season of Lent.",
+      "id": "cultures-gcarnival-1",
+      "difficulty": 1,
+      "tags": [
+        "carnival"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: brazil's Carnival - Rio's Carnival is one of the world's biggest parties.",
+      "answer": true,
+      "explanation": "Rio's Carnival is one of the world's biggest parties.",
+      "id": "cultures-gcarnival-2",
+      "difficulty": 1,
+      "tags": [
+        "carnival"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ happens in many countries, but Brazil's is the most famous, with huge floats and dancers in bright feathers in Rio de Janeiro.",
+      "acceptedAnswers": [
+        "carnival"
+      ],
+      "explanation": "carnival: A festival of celebration with parades and music.",
+      "id": "cultures-gcarnival-3",
+      "difficulty": 1,
+      "tags": [
+        "carnival"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about carnival is true?",
+      "options": [
+        "Brazil's Carnival",
+        "Before Lent",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rio's Carnival is one of the world's biggest parties.",
+      "id": "cultures-gcarnival-4",
+      "difficulty": 1,
+      "tags": [
+        "carnival"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about carnival is correct?",
+      "options": [
+        "Before Lent",
+        "Brazil's Carnival",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Carnival grew from the days before Lent in the Christian calendar.",
+      "id": "cultures-gcarnival-5",
+      "difficulty": 1,
+      "tags": [
+        "carnival"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do people give Easter eggs?",
+      "acceptedAnswers": [
+        "They symbolise new life"
+      ],
+      "explanation": "Easter eggs are a symbol of new life, which fits the spring season.",
+      "id": "cultures-geaster-1",
+      "difficulty": 1,
+      "tags": [
+        "easter"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eggs and new life - Easter eggs symbolise new life and spring.",
+      "answer": true,
+      "explanation": "Easter eggs symbolise new life and spring.",
+      "id": "cultures-geaster-2",
+      "difficulty": 1,
+      "tags": [
+        "easter"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Easter is known for: Decorated eggs hidden and found at Easter. The missing word is _____.",
+      "acceptedAnswers": [
+        "easter eggs",
+        "easter-eggs"
+      ],
+      "explanation": "Easter eggs: Decorated eggs hidden and found at Easter.",
+      "id": "cultures-geaster-3",
+      "difficulty": 1,
+      "tags": [
+        "easter"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about easter is true?",
+      "options": [
+        "Eggs and new life",
+        "Changing date",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Easter eggs symbolise new life and spring.",
+      "id": "cultures-geaster-4",
+      "difficulty": 1,
+      "tags": [
+        "easter"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about easter is correct?",
+      "options": [
+        "Changing date",
+        "Eggs and new life",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Easter is always celebrated in spring, on a different date each year.",
+      "id": "cultures-geaster-5",
+      "difficulty": 1,
+      "tags": [
+        "easter"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many nights does Hanukkah last?",
+      "acceptedAnswers": [
+        "Eight"
+      ],
+      "explanation": "Hanukkah lasts eight nights, adding one candle each evening.",
+      "id": "cultures-ghanukkah-1",
+      "difficulty": 1,
+      "tags": [
+        "hanukkah"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eight nights - Hanukkah lasts eight nights, one more candle each night.",
+      "answer": true,
+      "explanation": "Hanukkah lasts eight nights, one more candle each night.",
+      "id": "cultures-ghanukkah-2",
+      "difficulty": 1,
+      "tags": [
+        "hanukkah"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Each night another candle is lit on a special lamp called a _____, until all eight shine together.",
+      "acceptedAnswers": [
+        "menorah"
+      ],
+      "explanation": "menorah: The lamp that holds the Hanukkah candles.",
+      "id": "cultures-ghanukkah-3",
+      "difficulty": 1,
+      "tags": [
+        "hanukkah"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about hanukkah is true?",
+      "options": [
+        "Eight nights",
+        "Dreidel game",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hanukkah lasts eight nights, one more candle each night.",
+      "id": "cultures-ghanukkah-4",
+      "difficulty": 1,
+      "tags": [
+        "hanukkah"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about hanukkah is correct?",
+      "options": [
+        "Dreidel game",
+        "Eight nights",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Children play with a spinning top called a dreidel.",
+      "id": "cultures-ghanukkah-5",
+      "difficulty": 1,
+      "tags": [
+        "hanukkah"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is Thanksgiving originally connected to?",
+      "acceptedAnswers": [
+        "Harvest festivals"
+      ],
+      "explanation": "Thanksgiving grew from old harvest festivals where people thanked for their crops.",
+      "id": "cultures-gthanksgiving-1",
+      "difficulty": 1,
+      "tags": [
+        "thanksgiving"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: harvest origin - Thanksgiving grew from harvest festivals of earlier times.",
+      "answer": true,
+      "explanation": "Thanksgiving grew from harvest festivals of earlier times.",
+      "id": "cultures-gthanksgiving-2",
+      "difficulty": 1,
+      "tags": [
+        "thanksgiving"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The meal comes from old _____ festivals, when farmers gave thanks for a good crop.",
+      "acceptedAnswers": [
+        "harvest"
+      ],
+      "explanation": "harvest: Collecting crops that are ready to pick.",
+      "id": "cultures-gthanksgiving-3",
+      "difficulty": 1,
+      "tags": [
+        "thanksgiving"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about thanksgiving is true?",
+      "options": [
+        "Harvest origin",
+        "Gratitude",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thanksgiving grew from harvest festivals of earlier times.",
+      "id": "cultures-gthanksgiving-4",
+      "difficulty": 1,
+      "tags": [
+        "thanksgiving"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about thanksgiving is correct?",
+      "options": [
+        "Gratitude",
+        "Harvest origin",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "People share what they are thankful for.",
+      "id": "cultures-gthanksgiving-5",
+      "difficulty": 1,
+      "tags": [
+        "thanksgiving"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did people carve for old Halloween lanterns?",
+      "acceptedAnswers": [
+        "Turnips"
+      ],
+      "explanation": "Halloween lanterns were first carved from turnips in Ireland.",
+      "id": "cultures-ghalloween-1",
+      "difficulty": 1,
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: pumpkin origins - People first carved turnips before pumpkins became common.",
+      "answer": true,
+      "explanation": "People first carved turnips before pumpkins became common.",
+      "id": "cultures-ghalloween-2",
+      "difficulty": 1,
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Children now wear _____s, carve pumpkins and go trick or treating.",
+      "acceptedAnswers": [
+        "costume"
+      ],
+      "explanation": "costume: Special clothes you dress up in.",
+      "id": "cultures-ghalloween-3",
+      "difficulty": 1,
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about halloween is true?",
+      "options": [
+        "Pumpkin origins",
+        "Trick or treat",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "People first carved turnips before pumpkins became common.",
+      "id": "cultures-ghalloween-4",
+      "difficulty": 1,
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about halloween is correct?",
+      "options": [
+        "Trick or treat",
+        "Pumpkin origins",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Families give sweets to children in costumes.",
+      "id": "cultures-ghalloween-5",
+      "difficulty": 1,
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When is the Lantern Festival held?",
+      "acceptedAnswers": [
+        "On the fifteenth day of the first lunar month"
+      ],
+      "explanation": "It marks the end of the Chinese New Year celebrations.",
+      "id": "cultures-glantern-festival-1",
+      "difficulty": 1,
+      "tags": [
+        "lantern-festival"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: lantern riddles - People guess answers to riddles written on lanterns.",
+      "answer": true,
+      "explanation": "People guess answers to riddles written on lanterns.",
+      "id": "cultures-glantern-festival-2",
+      "difficulty": 1,
+      "tags": [
+        "lantern-festival"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____ Festival in China closes the Chinese New Year celebrations on the fifteenth day of the first lunar month.",
+      "acceptedAnswers": [
+        "lantern"
+      ],
+      "explanation": "lantern: A light that glows, often with paper or silk.",
+      "id": "cultures-glantern-festival-3",
+      "difficulty": 1,
+      "tags": [
+        "lantern-festival"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about lantern festival is true?",
+      "options": [
+        "Lantern riddles",
+        "Tangyuan",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "People guess answers to riddles written on lanterns.",
+      "id": "cultures-glantern-festival-4",
+      "difficulty": 1,
+      "tags": [
+        "lantern-festival"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about lantern festival is correct?",
+      "options": [
+        "Tangyuan",
+        "Lantern riddles",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Families eat sweet rice balls for good luck.",
+      "id": "cultures-glantern-festival-5",
+      "difficulty": 1,
+      "tags": [
+        "lantern-festival"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do people do on the last night of Nowruz?",
+      "acceptedAnswers": [
+        "They jump over small fires"
+      ],
+      "explanation": "Jumping over fire is a Nowruz custom for a fresh start.",
+      "id": "cultures-gnowruz-1",
+      "difficulty": 1,
+      "tags": [
+        "nowruz"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: spring start - Nowruz begins on the first day of spring.",
+      "answer": true,
+      "explanation": "Nowruz begins on the first day of spring.",
+      "id": "cultures-gnowruz-2",
+      "difficulty": 1,
+      "tags": [
+        "nowruz"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ marks the first day of spring and the Persian New Year, and it is celebrated by millions of people in Iran, Afghanistan and Central Asia.",
+      "acceptedAnswers": [
+        "nowruz"
+      ],
+      "explanation": "Nowruz: The Persian New Year festival of spring.",
+      "id": "cultures-gnowruz-3",
+      "difficulty": 1,
+      "tags": [
+        "nowruz"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nowruz is true?",
+      "options": [
+        "Spring start",
+        "Jumping the fire",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nowruz begins on the first day of spring.",
+      "id": "cultures-gnowruz-4",
+      "difficulty": 1,
+      "tags": [
+        "nowruz"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about nowruz is correct?",
+      "options": [
+        "Jumping the fire",
+        "Spring start",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "On the last night people jump over small fires.",
+      "id": "cultures-gnowruz-5",
+      "difficulty": 1,
+      "tags": [
+        "nowruz"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the Japanese tea ceremony about?",
+      "acceptedAnswers": [
+        "Welcome, respect and calm"
+      ],
+      "explanation": "Chanoyu is a careful ritual for welcoming guests in a peaceful way.",
+      "id": "cultures-gtea-ceremony-1",
+      "difficulty": 1,
+      "tags": [
+        "tea-ceremony"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: whisked tea - The host whisks green tea powder with a bamboo whisk.",
+      "answer": true,
+      "explanation": "The host whisks green tea powder with a bamboo whisk.",
+      "id": "cultures-gtea-ceremony-2",
+      "difficulty": 1,
+      "tags": [
+        "tea-ceremony"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Japanese tea _____, called chanoyu, is about welcome, respect and calm.",
+      "acceptedAnswers": [
+        "ceremony"
+      ],
+      "explanation": "ceremony: A set of special actions done in the right way.",
+      "id": "cultures-gtea-ceremony-3",
+      "difficulty": 1,
+      "tags": [
+        "tea-ceremony"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tea ceremony is true?",
+      "options": [
+        "Whisked tea",
+        "Calm and respect",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The host whisks green tea powder with a bamboo whisk.",
+      "id": "cultures-gtea-ceremony-4",
+      "difficulty": 1,
+      "tags": [
+        "tea-ceremony"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about tea ceremony is correct?",
+      "options": [
+        "Calm and respect",
+        "Whisked tea",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The ceremony is about welcome and slowing down.",
+      "id": "cultures-gtea-ceremony-5",
+      "difficulty": 1,
+      "tags": [
+        "tea-ceremony"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In many Arab cultures, how are gifts given?",
+      "acceptedAnswers": [
+        "With both hands"
+      ],
+      "explanation": "Offering a gift with both hands shows respect.",
+      "id": "cultures-ggift-giving-1",
+      "difficulty": 1,
+      "tags": [
+        "gift-giving"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: careful unwrapping - In Japan a gift is usually opened later, not in front of the giver.",
+      "answer": true,
+      "explanation": "In Japan a gift is usually opened later, not in front of the giver.",
+      "id": "cultures-ggift-giving-2",
+      "difficulty": 1,
+      "tags": [
+        "gift-giving"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Almost every culture gives _____s at special times, but the gift and the way it is given differ.",
+      "acceptedAnswers": [
+        "gift"
+      ],
+      "explanation": "gift: Something given to someone to show kindness.",
+      "id": "cultures-ggift-giving-3",
+      "difficulty": 1,
+      "tags": [
+        "gift-giving"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gift giving is true?",
+      "options": [
+        "Careful unwrapping",
+        "Open hands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In Japan a gift is usually opened later, not in front of the giver.",
+      "id": "cultures-ggift-giving-4",
+      "difficulty": 1,
+      "tags": [
+        "gift-giving"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about gift giving is correct?",
+      "options": [
+        "Open hands",
+        "Careful unwrapping",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In many Arab cultures gifts are offered with both hands.",
+      "id": "cultures-ggift-giving-5",
+      "difficulty": 1,
+      "tags": [
+        "gift-giving"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do people wear masks at Venice Carnival?",
+      "acceptedAnswers": [
+        "To hide who they are and enjoy the party"
+      ],
+      "explanation": "Masks let people dress up and celebrate freely.",
+      "id": "cultures-gmasks-and-costumes-1",
+      "difficulty": 1,
+      "tags": [
+        "masks-and-costumes"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hidden faces - Venice Carnival masks let people enjoy being someone else.",
+      "answer": true,
+      "explanation": "Venice Carnival masks let people enjoy being someone else.",
+      "id": "cultures-gmasks-and-costumes-2",
+      "difficulty": 1,
+      "tags": [
+        "masks-and-costumes"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Masks and _____s help people step out of themselves for a while.",
+      "acceptedAnswers": [
+        "costume"
+      ],
+      "explanation": "costume: Clothes worn for a show or event.",
+      "id": "cultures-gmasks-and-costumes-3",
+      "difficulty": 1,
+      "tags": [
+        "masks-and-costumes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about masks and costumes is true?",
+      "options": [
+        "Hidden faces",
+        "Faces with feelings",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Venice Carnival masks let people enjoy being someone else.",
+      "id": "cultures-gmasks-and-costumes-4",
+      "difficulty": 1,
+      "tags": [
+        "masks-and-costumes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about masks and costumes is correct?",
+      "options": [
+        "Faces with feelings",
+        "Hidden faces",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Noh theatre masks show a character's emotions.",
+      "id": "cultures-gmasks-and-costumes-5",
+      "difficulty": 1,
+      "tags": [
+        "masks-and-costumes"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do people splash water at Songkran?",
+      "acceptedAnswers": [
+        "To wash away the old year and welcome a new one"
+      ],
+      "explanation": "Water is part of the Songkran custom for a fresh start.",
+      "id": "cultures-gsongkran-1",
+      "difficulty": 1,
+      "tags": [
+        "songkran"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: water means a fresh start - Splashing water washes away the old year.",
+      "answer": true,
+      "explanation": "Splashing water washes away the old year.",
+      "id": "cultures-gsongkran-2",
+      "difficulty": 1,
+      "tags": [
+        "songkran"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Songkran is known for: A special celebration with food, music and fun. The missing word is _____.",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "explanation": "festival: A special celebration with food, music and fun.",
+      "id": "cultures-gsongkran-3",
+      "difficulty": 1,
+      "tags": [
+        "songkran"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about songkran is true?",
+      "options": [
+        "Water means a fresh start",
+        "Respect for elders",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Splashing water washes away the old year.",
+      "id": "cultures-gsongkran-4",
+      "difficulty": 1,
+      "tags": [
+        "songkran"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about songkran is correct?",
+      "options": [
+        "Respect for elders",
+        "Water means a fresh start",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Older people pour water over younger hands as a blessing.",
+      "id": "cultures-gsongkran-5",
+      "difficulty": 1,
+      "tags": [
+        "songkran"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a tradition when cooking a community feast?",
+      "acceptedAnswers": [
+        "Everybody brings one dish"
+      ],
+      "explanation": "Sharing many dishes makes a bigger, friendlier meal.",
+      "id": "cultures-gcooking-together-1",
+      "difficulty": 1,
+      "tags": [
+        "cooking-together"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: everyone brings a dish - Community meals are made by adding many dishes together.",
+      "answer": true,
+      "explanation": "Community meals are made by adding many dishes together.",
+      "id": "cultures-gcooking-together-2",
+      "difficulty": 1,
+      "tags": [
+        "cooking-together"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In the UAE, a bedouin wedding _____ can feed hundreds of people from pots of rice, lamb and bread cooked over a fire.",
+      "acceptedAnswers": [
+        "feast"
+      ],
+      "explanation": "feast: A very large meal for many people.",
+      "id": "cultures-gcooking-together-3",
+      "difficulty": 1,
+      "tags": [
+        "cooking-together"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about cooking together is true?",
+      "options": [
+        "Everyone brings a dish",
+        "Bedouin feasts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Community meals are made by adding many dishes together.",
+      "id": "cultures-gcooking-together-4",
+      "difficulty": 1,
+      "tags": [
+        "cooking-together"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about cooking together is correct?",
+      "options": [
+        "Bedouin feasts",
+        "Everyone brings a dish",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bedouin wedding feasts can feed hundreds of guests.",
+      "id": "cultures-gcooking-together-5",
+      "difficulty": 1,
+      "tags": [
+        "cooking-together"
+      ]
     }
   ],
   "assets": [
     {
       "id": "eid-celebration",
-      "full": "images/eid-celebration.webp",
-      "thumb": "images/eid-celebration.thumb.webp"
+      "full": "images/standardized/eid-celebration.webp",
+      "thumb": "images/standardized/eid-celebration.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "christmas",
-      "full": "images/christmas.webp",
-      "thumb": "images/christmas.thumb.webp"
+      "full": "images/standardized/christmas.webp",
+      "thumb": "images/standardized/christmas.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "diwali-lamps",
-      "full": "images/diwali-lamps.webp",
-      "thumb": "images/diwali-lamps.thumb.webp"
+      "full": "images/standardized/diwali-lamps.webp",
+      "thumb": "images/standardized/diwali-lamps.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "fireworks",
-      "full": "images/fireworks.webp",
-      "thumb": "images/fireworks.thumb.webp"
+      "full": "images/standardized/fireworks.webp",
+      "thumb": "images/standardized/fireworks.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "uae-flag",
-      "full": "images/uae-flag.webp",
-      "thumb": "images/uae-flag.thumb.webp"
+      "full": "images/standardized/uae-flag.webp",
+      "thumb": "images/standardized/uae-flag.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "traditional-market",
-      "full": "images/traditional-market.webp",
-      "thumb": "images/traditional-market.thumb.webp"
+      "full": "images/standardized/traditional-market.webp",
+      "thumb": "images/standardized/traditional-market.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "carnival-cycle",
+      "full": "images/cultures-and-festivals/carnival-cycle.svg",
+      "thumb": "images/cultures-and-festivals/carnival-cycle.svg",
+      "alt": "Carnival week"
+    },
+    {
+      "id": "easter-steps",
+      "full": "images/cultures-and-festivals/easter-steps.svg",
+      "thumb": "images/cultures-and-festivals/easter-steps.svg",
+      "alt": "Easter days"
+    },
+    {
+      "id": "hanukkah-steps",
+      "full": "images/cultures-and-festivals/hanukkah-steps.svg",
+      "thumb": "images/cultures-and-festivals/hanukkah-steps.svg",
+      "alt": "Hanukkah nights"
+    },
+    {
+      "id": "thanksgiving-steps",
+      "full": "images/cultures-and-festivals/thanksgiving-steps.svg",
+      "thumb": "images/cultures-and-festivals/thanksgiving-steps.svg",
+      "alt": "Thanksgiving day"
+    },
+    {
+      "id": "halloween-steps",
+      "full": "images/cultures-and-festivals/halloween-steps.svg",
+      "thumb": "images/cultures-and-festivals/halloween-steps.svg",
+      "alt": "Halloween night"
+    },
+    {
+      "id": "lantern-festival-steps",
+      "full": "images/cultures-and-festivals/lantern-festival-steps.svg",
+      "thumb": "images/cultures-and-festivals/lantern-festival-steps.svg",
+      "alt": "Lantern festival"
+    },
+    {
+      "id": "nowruz-steps",
+      "full": "images/cultures-and-festivals/nowruz-steps.svg",
+      "thumb": "images/cultures-and-festivals/nowruz-steps.svg",
+      "alt": "Nowruz days"
+    },
+    {
+      "id": "tea-ceremony-steps",
+      "full": "images/cultures-and-festivals/tea-ceremony-steps.svg",
+      "thumb": "images/cultures-and-festivals/tea-ceremony-steps.svg",
+      "alt": "Tea ceremony"
+    },
+    {
+      "id": "gift-giving-steps",
+      "full": "images/cultures-and-festivals/gift-giving-steps.svg",
+      "thumb": "images/cultures-and-festivals/gift-giving-steps.svg",
+      "alt": "Giving a gift"
+    },
+    {
+      "id": "masks-costumes-steps",
+      "full": "images/cultures-and-festivals/masks-costumes-steps.svg",
+      "thumb": "images/cultures-and-festivals/masks-costumes-steps.svg",
+      "alt": "Making a costume"
+    },
+    {
+      "id": "world-new-year-steps",
+      "full": "images/cultures-and-festivals/world-new-year-steps.svg",
+      "thumb": "images/cultures-and-festivals/world-new-year-steps.svg",
+      "alt": "New year customs"
+    },
+    {
+      "id": "cooking-together-steps",
+      "full": "images/cultures-and-festivals/cooking-together-steps.svg",
+      "thumb": "images/cultures-and-festivals/cooking-together-steps.svg",
+      "alt": "Cooking together"
+    },
+    {
+      "id": "songkran-steps",
+      "full": "images/cultures-and-festivals/songkran-steps.svg",
+      "thumb": "images/cultures-and-festivals/songkran-steps.svg",
+      "alt": "Songkran days"
     }
   ],
   "attributions": {
@@ -338,6 +6199,123 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abkhazian_Market_(228825695).jpeg",
       "attributionRequired": true
+    },
+    "carnival-cycle": {
+      "title": "Carnival week (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "easter-steps": {
+      "title": "Easter days (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "hanukkah-steps": {
+      "title": "Hanukkah nights (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "thanksgiving-steps": {
+      "title": "Thanksgiving day (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "halloween-steps": {
+      "title": "Halloween night (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "lantern-festival-steps": {
+      "title": "Lantern festival (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "nowruz-steps": {
+      "title": "Nowruz days (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tea-ceremony-steps": {
+      "title": "Tea ceremony (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "gift-giving-steps": {
+      "title": "Giving a gift (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "masks-costumes-steps": {
+      "title": "Making a costume (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "world-new-year-steps": {
+      "title": "New year customs (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "cooking-together-steps": {
+      "title": "Cooking together (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "songkran-steps": {
+      "title": "Songkran days (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

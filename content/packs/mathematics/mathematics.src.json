@@ -1,6 +1,6 @@
 {
   "packId": "mathematics",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Mathematics",
   "description": "Numbers, shapes and fun problems to solve.",
@@ -25,7 +25,68 @@
         "maths",
         "numbers"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When we count we say one number for each thing.",
+        "keyWords": [
+          "maths",
+          "numbers"
+        ]
+      },
+      "grade2": {
+        "body": "When we count we say one number for each thing. Numbers help us know how many, in what order and how much more or less. Numbers are used everywhere - from counting sheep to telling the time. The number after 9 is 10. We can count forwards or backwards. Even numbers end in 0, 2, 4, 6 or 8.",
+        "keyWords": [
+          "maths",
+          "numbers"
+        ]
+      },
+      "sections": [
+        {
+          "id": "counting-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When we count we say one number for each thing."
+          ]
+        },
+        {
+          "id": "counting-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When we count we say one number for each thing. Numbers help us know how many, in what order and how much more or less. Numbers are used everywhere - from counting sheep to telling the time. The number after 9 is 10. We can count forwards or backwards. Even numbers end in 0, 2, 4, 6 or 8."
+          ]
+        },
+        {
+          "id": "counting-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The number after 9 is 10."
+            },
+            {
+              "title": "Fact 2",
+              "text": "We can count forwards or backwards."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Even numbers end in 0, 2, 4, 6 or 8."
+            }
+          ]
+        },
+        {
+          "id": "counting-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-legacy-counting"
+        }
+      ]
     },
     {
       "id": "addition",
@@ -44,7 +105,68 @@
         "maths",
         "adding"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When we add we put two numbers together to find the total.",
+        "keyWords": [
+          "maths",
+          "adding"
+        ]
+      },
+      "grade2": {
+        "body": "When we add we put two numbers together to find the total. If you have 3 apples and I give you 2 more, you have 5 apples. Adding is one of the four things we do with numbers. 2 + 3 = 5. Addition helps us work out totals. You can add numbers in any order: 2 + 3 is the same as 3 + 2.",
+        "keyWords": [
+          "maths",
+          "adding"
+        ]
+      },
+      "sections": [
+        {
+          "id": "addition-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When we add we put two numbers together to find the total."
+          ]
+        },
+        {
+          "id": "addition-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When we add we put two numbers together to find the total. If you have 3 apples and I give you 2 more, you have 5 apples. Adding is one of the four things we do with numbers. 2 + 3 = 5. Addition helps us work out totals. You can add numbers in any order: 2 + 3 is the same as 3 + 2."
+          ]
+        },
+        {
+          "id": "addition-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "2 + 3 = 5"
+            },
+            {
+              "title": "Fact 2",
+              "text": "Addition helps us work out totals."
+            },
+            {
+              "title": "Fact 3",
+              "text": "You can add numbers in any order: 2 + 3 is the same as 3 + 2."
+            }
+          ]
+        },
+        {
+          "id": "addition-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-legacy-addition"
+        }
+      ]
     },
     {
       "id": "shapes",
@@ -63,7 +185,68 @@
         "maths",
         "shapes"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A circle is round and has no corners. A square has four equal sides.",
+        "keyWords": [
+          "maths",
+          "shapes"
+        ]
+      },
+      "grade2": {
+        "body": "A circle is round and has no corners. A square has four equal sides. A triangle has three sides. A rectangle has four sides but they are not all the same length. Shapes can be 2D like a drawing or 3D like a box. A cube has 6 square faces. A cone has a point and a round base. A sphere is a perfectly round 3D shape.",
+        "keyWords": [
+          "maths",
+          "shapes"
+        ]
+      },
+      "sections": [
+        {
+          "id": "shapes-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A circle is round and has no corners. A square has four equal sides."
+          ]
+        },
+        {
+          "id": "shapes-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A circle is round and has no corners. A square has four equal sides. A triangle has three sides. A rectangle has four sides but they are not all the same length. Shapes can be 2D like a drawing or 3D like a box. A cube has 6 square faces. A cone has a point and a round base. A sphere is a perfectly round 3D shape."
+          ]
+        },
+        {
+          "id": "shapes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A cube has 6 square faces."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A cone has a point and a round base."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A sphere is a perfectly round 3D shape."
+            }
+          ]
+        },
+        {
+          "id": "shapes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "ma-q2"
+        }
+      ]
     },
     {
       "id": "time",
@@ -82,7 +265,68 @@
         "maths",
         "time"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "There are 60 seconds in a minute and 60 minutes in an hour.",
+        "keyWords": [
+          "maths",
+          "time"
+        ]
+      },
+      "grade2": {
+        "body": "There are 60 seconds in a minute and 60 minutes in an hour. The short hand points to the hour and the long hand points to the minutes. There are 24 hours in a day. Half past seven means 30 minutes past seven. A day has 24 hours and a year has 12 months. The minute hand is the long one.",
+        "keyWords": [
+          "maths",
+          "time"
+        ]
+      },
+      "sections": [
+        {
+          "id": "time-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "There are 60 seconds in a minute and 60 minutes in an hour."
+          ]
+        },
+        {
+          "id": "time-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "There are 60 seconds in a minute and 60 minutes in an hour. The short hand points to the hour and the long hand points to the minutes. There are 24 hours in a day. Half past seven means 30 minutes past seven. A day has 24 hours and a year has 12 months. The minute hand is the long one."
+          ]
+        },
+        {
+          "id": "time-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Half past seven means 30 minutes past seven."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A day has 24 hours and a year has 12 months."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The minute hand is the long one."
+            }
+          ]
+        },
+        {
+          "id": "time-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-legacy-time"
+        }
+      ]
     },
     {
       "id": "patterns",
@@ -101,7 +345,68 @@
         "maths",
         "patterns"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A pattern is something that repeats in an order.",
+        "keyWords": [
+          "maths",
+          "patterns"
+        ]
+      },
+      "grade2": {
+        "body": "A pattern is something that repeats in an order. Red, blue, red, blue is a pattern. Patterns help us work out what comes next, and you can find them in floor tiles, music, animals and the stars. ABAB is an alternating pattern. You can find patterns in the spirals of shells. Patterns help your brain to learn new things faster.",
+        "keyWords": [
+          "maths",
+          "patterns"
+        ]
+      },
+      "sections": [
+        {
+          "id": "patterns-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A pattern is something that repeats in an order."
+          ]
+        },
+        {
+          "id": "patterns-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A pattern is something that repeats in an order. Red, blue, red, blue is a pattern. Patterns help us work out what comes next, and you can find them in floor tiles, music, animals and the stars. ABAB is an alternating pattern. You can find patterns in the spirals of shells. Patterns help your brain to learn new things faster."
+          ]
+        },
+        {
+          "id": "patterns-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "ABAB is an alternating pattern."
+            },
+            {
+              "title": "Fact 2",
+              "text": "You can find patterns in the spirals of shells."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Patterns help your brain to learn new things faster."
+            }
+          ]
+        },
+        {
+          "id": "patterns-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-legacy-patterns"
+        }
+      ]
     },
     {
       "id": "measuring",
@@ -120,7 +425,2922 @@
         "maths",
         "measuring"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "We measure with rulers, scales, tape measures and clocks.",
+        "keyWords": [
+          "maths",
+          "measuring"
+        ]
+      },
+      "grade2": {
+        "body": "We measure with rulers, scales, tape measures and clocks. In the old days people measured with their hands, feet and body parts, which is why an inch was once called a thumb. A metre is 100 centimetres. A kilogram is 1000 grams. You need a scale to measure weight and a ruler for length.",
+        "keyWords": [
+          "maths",
+          "measuring"
+        ]
+      },
+      "sections": [
+        {
+          "id": "measuring-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "We measure with rulers, scales, tape measures and clocks."
+          ]
+        },
+        {
+          "id": "measuring-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "We measure with rulers, scales, tape measures and clocks. In the old days people measured with their hands, feet and body parts, which is why an inch was once called a thumb. A metre is 100 centimetres. A kilogram is 1000 grams. You need a scale to measure weight and a ruler for length."
+          ]
+        },
+        {
+          "id": "measuring-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A metre is 100 centimetres."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A kilogram is 1000 grams."
+            },
+            {
+              "title": "Fact 3",
+              "text": "You need a scale to measure weight and a ruler for length."
+            }
+          ]
+        },
+        {
+          "id": "measuring-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-legacy-measuring"
+        }
+      ]
+    },
+    {
+      "id": "place-value",
+      "title": "Place value",
+      "summary": "In 345, the 3 means 300, the 4 means 40, the 5 means 5.",
+      "grade1": {
+        "body": "In a number like 345, each digit has a value depending on its place. The 3 is worth 300!",
+        "keyWords": [
+          "digit",
+          "place value",
+          "hundreds"
+        ]
+      },
+      "grade2": {
+        "body": "Place value means the value of a digit depends on its position: ones, tens, hundreds, thousands. In 4,372 the 4 is 4,000, the 3 is 300, the 7 is 70 and the 2 is 2. We can expand numbers: 4,372 = 4,000 + 300 + 70 + 2, and compare them by their highest place.",
+        "keyWords": [
+          "hundreds"
+        ]
+      },
+      "sections": [
+        {
+          "id": "place-value-explanation",
+          "title": "How place value works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Place value means the value of a digit depends on its position: ones, tens, hundreds, thousands. In 4,372 the 4 is 4,000, the 3 is 300, the 7 is 70 and the 2 is 2. We can expand numbers: 4,372 = 4,000 + 300 + 70 + 2, and compare them by their highest place."
+          ]
+        },
+        {
+          "id": "place-value-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hundreds place",
+              "text": "In 345, the 3 is in the hundreds place = 300.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Expanding",
+              "text": "4,372 = 4,000 + 300 + 70 + 2."
+            }
+          ]
+        },
+        {
+          "id": "place-value-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "digit",
+              "definition": "A single symbol 0-9."
+            },
+            {
+              "term": "place value",
+              "definition": "The value of a digit based on its position."
+            },
+            {
+              "term": "hundreds",
+              "definition": "The third place from the right."
+            }
+          ]
+        },
+        {
+          "id": "place-value-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gplace-value-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "place value",
+        "digits",
+        "hundreds"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "subtraction",
+      "title": "Subtraction",
+      "summary": "Taking away - finding the difference.",
+      "grade1": {
+        "body": "Subtraction means taking one number away from another. 8 minus 3 equals 5.",
+        "keyWords": [
+          "difference",
+          "regroup (borrow)",
+          "inverse"
+        ]
+      },
+      "grade2": {
+        "body": "Subtraction finds the difference: 15 - 6 = 9. With larger numbers, regroup (borrow): 42 - 17 - subtract ones (2-7 needs borrowing): 12 - 7 = 5, then tens 3 - 1 = 2, so 25. Subtraction is the inverse of addition.",
+        "keyWords": [
+          "inverse"
+        ]
+      },
+      "sections": [
+        {
+          "id": "subtraction-explanation",
+          "title": "How subtraction works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Subtraction finds the difference: 15 - 6 = 9. With larger numbers, regroup (borrow): 42 - 17 - subtract ones (2-7 needs borrowing): 12 - 7 = 5, then tens 3 - 1 = 2, so 25. Subtraction is the inverse of addition."
+          ]
+        },
+        {
+          "id": "subtraction-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Inverse of addition",
+              "text": "Subtraction undoes addition.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Regrouping",
+              "text": "Borrow from the next place when needed."
+            }
+          ]
+        },
+        {
+          "id": "subtraction-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "difference",
+              "definition": "The answer to a subtraction."
+            },
+            {
+              "term": "regroup (borrow)",
+              "definition": "Taking 1 from the next place to subtract."
+            },
+            {
+              "term": "inverse",
+              "definition": "The opposite operation."
+            }
+          ]
+        },
+        {
+          "id": "subtraction-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gsubtraction-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "subtraction",
+        "take away",
+        "difference"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "multiplication",
+      "title": "Multiplication",
+      "summary": "Adding equal groups - times tables.",
+      "grade1": {
+        "body": "Multiplication is adding equal groups fast. 3 times 4 means 3 groups of 4, which is 12.",
+        "keyWords": [
+          "factor",
+          "product",
+          "array"
+        ]
+      },
+      "grade2": {
+        "body": "Multiplication gives the total of equal groups: 6 × 4 = 24 (six groups of four). The numbers are factors; the answer is the product. Times tables up to 10 × 10 are essential. Multiplication is repeated addition, and division is its inverse. Arrays (rows and columns) help visualise it.",
+        "keyWords": [
+          "array"
+        ]
+      },
+      "sections": [
+        {
+          "id": "multiplication-explanation",
+          "title": "How multiplication works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Multiplication gives the total of equal groups: 6 × 4 = 24 (six groups of four). The numbers are factors; the answer is the product. Times tables up to 10 × 10 are essential. Multiplication is repeated addition, and division is its inverse. Arrays (rows and columns) help visualise it."
+          ]
+        },
+        {
+          "id": "multiplication-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Groups",
+              "text": "3 × 4 = three groups of four.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Product",
+              "text": "The answer to multiplication is the product."
+            }
+          ]
+        },
+        {
+          "id": "multiplication-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "factor",
+              "definition": "A number being multiplied."
+            },
+            {
+              "term": "product",
+              "definition": "The answer to a multiplication."
+            },
+            {
+              "term": "array",
+              "definition": "Objects arranged in rows and columns."
+            }
+          ]
+        },
+        {
+          "id": "multiplication-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmultiplication-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "multiplication",
+        "times",
+        "groups"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "division",
+      "title": "Division",
+      "summary": "Sharing equally into groups.",
+      "grade1": {
+        "body": "Division means sharing equally. 12 shared between 3 friends gives 4 each.",
+        "keyWords": [
+          "dividend",
+          "divisor",
+          "quotient",
+          "remainder"
+        ]
+      },
+      "grade2": {
+        "body": "Division splits a number into equal groups: 20 ÷ 5 = 4 (twenty into groups of five). It is the inverse of multiplication. We can share (20 sweets among 4 people) or group (how many groups of 5 in 20). Remainders appear when sharing is not exact: 14 ÷ 4 = 3 remainder 2.",
+        "keyWords": [
+          "quotient",
+          "remainder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "division-explanation",
+          "title": "How division works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Division splits a number into equal groups: 20 ÷ 5 = 4 (twenty into groups of five). It is the inverse of multiplication. We can share (20 sweets among 4 people) or group (how many groups of 5 in 20). Remainders appear when sharing is not exact: 14 ÷ 4 = 3 remainder 2."
+          ]
+        },
+        {
+          "id": "division-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Inverse of multiplication",
+              "text": "Division undoes multiplication.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Remainder",
+              "text": "What is left over when not exact."
+            }
+          ]
+        },
+        {
+          "id": "division-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dividend",
+              "definition": "The number being divided."
+            },
+            {
+              "term": "divisor",
+              "definition": "The number you divide by."
+            },
+            {
+              "term": "quotient",
+              "definition": "The answer to a division."
+            },
+            {
+              "term": "remainder",
+              "definition": "The amount left over."
+            }
+          ]
+        },
+        {
+          "id": "division-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gdivision-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "division",
+        "share",
+        "groups"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fractions",
+      "title": "Fractions",
+      "summary": "Parts of a whole - halves, thirds, quarters.",
+      "grade1": {
+        "body": "A fraction is part of a whole. One half of a pizza is 1/2. Two quarters make a half.",
+        "keyWords": [
+          "numerator",
+          "denominator",
+          "equivalent fractions"
+        ]
+      },
+      "grade2": {
+        "body": "A fraction has a numerator (top - parts you have) and denominator (bottom - equal parts in the whole). 3/4 means 3 of 4 equal parts. Equivalent fractions have the same value: 1/2 = 2/4 = 4/8. Compare fractions with the same denominator by the numerator; add fractions by keeping the denominator and adding numerators.",
+        "keyWords": [
+          "equivalent fractions"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fractions-explanation",
+          "title": "How fractions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A fraction has a numerator (top - parts you have) and denominator (bottom - equal parts in the whole). 3/4 means 3 of 4 equal parts. Equivalent fractions have the same value: 1/2 = 2/4 = 4/8. Compare fractions with the same denominator by the numerator; add fractions by keeping the denominator and adding numerators."
+          ]
+        },
+        {
+          "id": "fractions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Numerator/denominator",
+              "text": "Top number over bottom number.",
+              "imageId": "shapes"
+            },
+            {
+              "title": "Equivalent",
+              "text": "1/2 = 2/4 = 4/8."
+            }
+          ]
+        },
+        {
+          "id": "fractions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "numerator",
+              "definition": "The top number - parts taken."
+            },
+            {
+              "term": "denominator",
+              "definition": "The bottom number - total equal parts."
+            },
+            {
+              "term": "equivalent fractions",
+              "definition": "Fractions with the same value, like 1/2 and 2/4."
+            }
+          ]
+        },
+        {
+          "id": "fractions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gfractions-1"
+        }
+      ],
+      "imageIds": [
+        "shapes"
+      ],
+      "keywords": [
+        "fractions",
+        "halves",
+        "parts"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "decimals",
+      "title": "Decimals",
+      "summary": "Numbers with a point - tenths and hundredths.",
+      "grade1": {
+        "body": "Decimals use a point to show parts of one. 0.5 is the same as one half.",
+        "keyWords": [
+          "decimal point",
+          "tenths",
+          "hundredths"
+        ]
+      },
+      "grade2": {
+        "body": "A decimal point separates whole numbers from fractions: 0.3 = 3/10 (three tenths), 0.25 = 25/100 (twenty-five hundredths). Place values after the point are tenths, hundredths, thousandths. We use decimals for money (1.50 dirhams), measurements and calculations.",
+        "keyWords": [
+          "hundredths"
+        ]
+      },
+      "sections": [
+        {
+          "id": "decimals-explanation",
+          "title": "How decimals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A decimal point separates whole numbers from fractions: 0.3 = 3/10 (three tenths), 0.25 = 25/100 (twenty-five hundredths). Place values after the point are tenths, hundredths, thousandths. We use decimals for money (1.50 dirhams), measurements and calculations."
+          ]
+        },
+        {
+          "id": "decimals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Tenths",
+              "text": "0.3 = three tenths.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Money",
+              "text": "Decimals are used for money."
+            }
+          ]
+        },
+        {
+          "id": "decimals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "decimal point",
+              "definition": "The dot separating whole and fractional parts."
+            },
+            {
+              "term": "tenths",
+              "definition": "The first place after the decimal point."
+            },
+            {
+              "term": "hundredths",
+              "definition": "The second place after the point."
+            }
+          ]
+        },
+        {
+          "id": "decimals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gdecimals-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "decimals",
+        "point",
+        "tenths"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "geometry-shapes",
+      "title": "2D and 3D shapes",
+      "summary": "Flat shapes and solid shapes.",
+      "grade1": {
+        "body": "A triangle has 3 sides. A square has 4 equal sides. A cube is a 3D box with 6 square faces.",
+        "keyWords": [
+          "polygon",
+          "vertex",
+          "face",
+          "edge"
+        ]
+      },
+      "grade2": {
+        "body": "2D shapes include triangles (3 sides), quadrilaterals (square, rectangle, rhombus, parallelogram), pentagons, hexagons and circles. 3D (solid) shapes include cubes, cuboids, spheres, cylinders, cones and pyramids. We describe them by faces, edges and vertices (corners). A square has 4 vertices; a cube has 8.",
+        "keyWords": [
+          "face",
+          "edge"
+        ]
+      },
+      "sections": [
+        {
+          "id": "geometry-shapes-explanation",
+          "title": "How 2d and 3d shapes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "2D shapes include triangles (3 sides), quadrilaterals (square, rectangle, rhombus, parallelogram), pentagons, hexagons and circles. 3D (solid) shapes include cubes, cuboids, spheres, cylinders, cones and pyramids. We describe them by faces, edges and vertices (corners). A square has 4 vertices; a cube has 8."
+          ]
+        },
+        {
+          "id": "geometry-shapes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Vertices",
+              "text": "Corners of a shape.",
+              "imageId": "shapes"
+            },
+            {
+              "title": "Cube faces",
+              "text": "A cube has 6 faces, 12 edges, 8 vertices."
+            }
+          ]
+        },
+        {
+          "id": "geometry-shapes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "polygon",
+              "definition": "A flat shape with straight sides."
+            },
+            {
+              "term": "vertex",
+              "definition": "A corner where edges meet."
+            },
+            {
+              "term": "face",
+              "definition": "A flat surface of a solid."
+            },
+            {
+              "term": "edge",
+              "definition": "A line where two faces meet."
+            }
+          ]
+        },
+        {
+          "id": "geometry-shapes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-ggeometry-shapes-1"
+        }
+      ],
+      "imageIds": [
+        "shapes"
+      ],
+      "keywords": [
+        "shapes",
+        "geometry",
+        "cube"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "symmetry",
+      "title": "Symmetry",
+      "summary": "When one half mirrors the other.",
+      "grade1": {
+        "body": "A shape has symmetry if one half is a mirror image of the other. A butterfly is symmetrical.",
+        "keyWords": [
+          "line of symmetry",
+          "mirror image"
+        ]
+      },
+      "grade2": {
+        "body": "A line of symmetry divides a shape into two mirror-image halves. A square has 4 lines of symmetry; an equilateral triangle has 3; a circle has infinitely many. Many letters (A, H, M) and animals (butterflies, faces) show symmetry in nature and design.",
+        "keyWords": [
+          "line of symmetry",
+          "mirror image"
+        ]
+      },
+      "sections": [
+        {
+          "id": "symmetry-explanation",
+          "title": "How symmetry works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A line of symmetry divides a shape into two mirror-image halves. A square has 4 lines of symmetry; an equilateral triangle has 3; a circle has infinitely many. Many letters (A, H, M) and animals (butterflies, faces) show symmetry in nature and design."
+          ]
+        },
+        {
+          "id": "symmetry-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Mirror halves",
+              "text": "Symmetry means mirror-image halves.",
+              "imageId": "shapes"
+            },
+            {
+              "title": "Circle",
+              "text": "A circle has infinite lines of symmetry."
+            }
+          ]
+        },
+        {
+          "id": "symmetry-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "line of symmetry",
+              "definition": "A line splitting a shape into mirror halves."
+            },
+            {
+              "term": "mirror image",
+              "definition": "A flipped copy, like in a mirror."
+            }
+          ]
+        },
+        {
+          "id": "symmetry-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gsymmetry-1"
+        }
+      ],
+      "imageIds": [
+        "shapes"
+      ],
+      "keywords": [
+        "symmetry",
+        "mirror",
+        "shapes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "telling-time",
+      "title": "Telling time",
+      "summary": "Reading the clock - o'clock, half past, quarter.",
+      "grade1": {
+        "body": "The short hand shows the hour, the long hand shows the minutes. 3 o'clock means the long hand points to 12.",
+        "keyWords": [
+          "analogue clock",
+          "o'clock",
+          "quarter past / quarter to"
+        ]
+      },
+      "grade2": {
+        "body": "An analogue clock has an hour hand (short) and minute hand (long). Each number is 5 minutes: pointing at 3 = 15 minutes (quarter past). Half past = 30 minutes (hand at 6). Quarter to = 45 minutes (hand at 9). Digital clocks show hours and minutes as digits, e.g. 07:45 = quarter to eight.",
+        "keyWords": [
+          "quarter past / quarter to"
+        ]
+      },
+      "sections": [
+        {
+          "id": "telling-time-explanation",
+          "title": "How telling time works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An analogue clock has an hour hand (short) and minute hand (long). Each number is 5 minutes: pointing at 3 = 15 minutes (quarter past). Half past = 30 minutes (hand at 6). Quarter to = 45 minutes (hand at 9). Digital clocks show hours and minutes as digits, e.g. 07:45 = quarter to eight."
+          ]
+        },
+        {
+          "id": "telling-time-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "5 minutes per number",
+              "text": "Each clock number = 5 minutes.",
+              "imageId": "clock"
+            },
+            {
+              "title": "Hands",
+              "text": "Short hand = hour, long hand = minutes."
+            }
+          ]
+        },
+        {
+          "id": "telling-time-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "analogue clock",
+              "definition": "A clock with hands."
+            },
+            {
+              "term": "o'clock",
+              "definition": "Exactly on the hour."
+            },
+            {
+              "term": "quarter past / quarter to",
+              "definition": "15 minutes after / 15 minutes before the hour."
+            }
+          ]
+        },
+        {
+          "id": "telling-time-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gtelling-time-1"
+        }
+      ],
+      "imageIds": [
+        "clock"
+      ],
+      "keywords": [
+        "time",
+        "clock",
+        "hands"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "measuring-length-mass",
+      "title": "Measuring length and mass",
+      "summary": "Rulers for length, scales for mass.",
+      "grade1": {
+        "body": "Use a ruler to measure length in centimetres. Use a scale to measure mass in grams or kilograms.",
+        "keyWords": [
+          "centimetre (cm)",
+          "kilogram (kg)",
+          "litre (L)"
+        ]
+      },
+      "grade2": {
+        "body": "Length is measured in millimetres, centimetres, metres and kilometres (1 m = 100 cm; 1 km = 1,000 m). Mass is measured in grams and kilograms (1 kg = 1,000 g). Capacity (volume of liquids) uses millilitres and litres (1 L = 1,000 mL). Always read measurements at eye level and choose a sensible unit.",
+        "keyWords": [
+          "litre (L)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "measuring-length-mass-explanation",
+          "title": "How measuring length and mass works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Length is measured in millimetres, centimetres, metres and kilometres (1 m = 100 cm; 1 km = 1,000 m). Mass is measured in grams and kilograms (1 kg = 1,000 g). Capacity (volume of liquids) uses millilitres and litres (1 L = 1,000 mL). Always read measurements at eye level and choose a sensible unit."
+          ]
+        },
+        {
+          "id": "measuring-length-mass-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "100 cm in a metre",
+              "text": "1 m = 100 cm.",
+              "imageId": "ruler"
+            },
+            {
+              "title": "1,000 g in a kg",
+              "text": "1 kg = 1,000 g."
+            }
+          ]
+        },
+        {
+          "id": "measuring-length-mass-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "centimetre (cm)",
+              "definition": "A small length unit - about the width of a fingernail."
+            },
+            {
+              "term": "kilogram (kg)",
+              "definition": "1,000 grams - about a bag of sugar."
+            },
+            {
+              "term": "litre (L)",
+              "definition": "A unit for liquid volume - a big bottle of water."
+            }
+          ]
+        },
+        {
+          "id": "measuring-length-mass-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmeasuring-length-mass-1"
+        }
+      ],
+      "imageIds": [
+        "ruler"
+      ],
+      "keywords": [
+        "measuring",
+        "ruler",
+        "scale"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "patterns-math",
+      "title": "Number and shape patterns",
+      "summary": "Finding the rule that repeats.",
+      "grade1": {
+        "body": "A pattern repeats by a rule. In 2, 4, 6, 8 the rule is add 2. The next number is 10.",
+        "keyWords": [
+          "pattern",
+          "rule",
+          "sequence"
+        ]
+      },
+      "grade2": {
+        "body": "Patterns have a rule: 3, 6, 9, 12 grows by adding 3 (multiples of 3). Shape patterns repeat too: circle, square, circle, square. To continue a pattern, find the rule (add, subtract, multiply, or repeat a group) and apply it. Growing patterns (1, 1+2, 1+2+3...) are triangular numbers.",
+        "keyWords": [
+          "sequence"
+        ]
+      },
+      "sections": [
+        {
+          "id": "patterns-math-explanation",
+          "title": "How number and shape patterns works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Patterns have a rule: 3, 6, 9, 12 grows by adding 3 (multiples of 3). Shape patterns repeat too: circle, square, circle, square. To continue a pattern, find the rule (add, subtract, multiply, or repeat a group) and apply it. Growing patterns (1, 1+2, 1+2+3...) are triangular numbers."
+          ]
+        },
+        {
+          "id": "patterns-math-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Add 2",
+              "text": "2, 4, 6, 8 adds 2 each time.",
+              "imageId": "pattern"
+            },
+            {
+              "title": "Growing patterns",
+              "text": "Triangular numbers grow: 1, 3, 6, 10."
+            }
+          ]
+        },
+        {
+          "id": "patterns-math-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pattern",
+              "definition": "A repeating arrangement with a rule."
+            },
+            {
+              "term": "rule",
+              "definition": "What happens each step of a pattern."
+            },
+            {
+              "term": "sequence",
+              "definition": "Numbers in order following a rule."
+            }
+          ]
+        },
+        {
+          "id": "patterns-math-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gpatterns-math-1"
+        }
+      ],
+      "imageIds": [
+        "pattern"
+      ],
+      "keywords": [
+        "patterns",
+        "rule",
+        "sequence"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "estimation",
+      "title": "Estimation and rounding",
+      "summary": "Making smart guesses with numbers.",
+      "grade1": {
+        "body": "Estimation means making a close guess. Round 47 to the nearest ten: it is about 50.",
+        "keyWords": [
+          "estimate",
+          "round",
+          "nearest ten"
+        ]
+      },
+      "grade2": {
+        "body": "Rounding to the nearest 10: look at the ones digit - 5 or more rounds up, less than 5 rounds down (47 → 50; 42 → 40). Rounding to the nearest 100: look at the tens (250 → 300). Estimation helps check answers: 38 + 21 is about 40 + 20 = 60, so 59 is reasonable.",
+        "keyWords": [
+          "nearest ten"
+        ]
+      },
+      "sections": [
+        {
+          "id": "estimation-explanation",
+          "title": "How estimation and rounding works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Rounding to the nearest 10: look at the ones digit - 5 or more rounds up, less than 5 rounds down (47 → 50; 42 → 40). Rounding to the nearest 100: look at the tens (250 → 300). Estimation helps check answers: 38 + 21 is about 40 + 20 = 60, so 59 is reasonable."
+          ]
+        },
+        {
+          "id": "estimation-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Round up at 5",
+              "text": "Ones digit 5+ rounds up to the next ten.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Check answers",
+              "text": "Estimation checks if answers are sensible."
+            }
+          ]
+        },
+        {
+          "id": "estimation-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "estimate",
+              "definition": "A close guess."
+            },
+            {
+              "term": "round",
+              "definition": "To change a number to a nearby simpler one."
+            },
+            {
+              "term": "nearest ten",
+              "definition": "The closest multiple of 10."
+            }
+          ]
+        },
+        {
+          "id": "estimation-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gestimation-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "estimation",
+        "rounding",
+        "guess"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "word-problems",
+      "title": "Solving word problems",
+      "summary": "Turning stories into number sentences.",
+      "grade1": {
+        "body": "Word problems are maths in a story. Find the numbers and what the question asks.",
+        "keyWords": [
+          "word problem",
+          "number sentence"
+        ]
+      },
+      "grade2": {
+        "body": "To solve a word problem: 1) read carefully, 2) find the numbers and key words (total = add, left = subtract, each = divide, groups of = multiply), 3) write a number sentence, 4) solve, 5) check the answer makes sense. Example: 'Sara has 15 stickers and gives 7 away - how many left?' → 15 - 7 = 8.",
+        "keyWords": [
+          "word problem",
+          "number sentence"
+        ]
+      },
+      "sections": [
+        {
+          "id": "word-problems-explanation",
+          "title": "How solving word problems works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "To solve a word problem: 1) read carefully, 2) find the numbers and key words (total = add, left = subtract, each = divide, groups of = multiply), 3) write a number sentence, 4) solve, 5) check the answer makes sense. Example: 'Sara has 15 stickers and gives 7 away - how many left?' → 15 - 7 = 8."
+          ]
+        },
+        {
+          "id": "word-problems-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Key words",
+              "text": "'Total' means add; 'left' means subtract.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Check",
+              "text": "Always check the answer fits the story."
+            }
+          ]
+        },
+        {
+          "id": "word-problems-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "word problem",
+              "definition": "A maths question in words."
+            },
+            {
+              "term": "number sentence",
+              "definition": "A maths sentence with numbers and an operation."
+            }
+          ]
+        },
+        {
+          "id": "word-problems-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gword-problems-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "word problems",
+        "stories",
+        "solve"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "money-math",
+      "title": "Money",
+      "summary": "Dirhams, fils, and making amounts.",
+      "grade1": {
+        "body": "In the UAE, money is dirhams (AED) and fils. 1 dirham = 100 fils. 25 fils is a quarter dirham.",
+        "keyWords": [
+          "dirham (AED)",
+          "fils",
+          "change"
+        ]
+      },
+      "grade2": {
+        "body": "UAE currency: 1 dirham = 100 fils. Coins come in 1, 5, 10, 25, 50 fils and 1 dirham; notes in 5, 10, 20, 50, 100, 200, 500, 1,000 dirhams. To make an amount, add coins: 1 dirham + 50 fils = 1.50. Change = amount given - price. Always count change back.",
+        "keyWords": [
+          "change"
+        ]
+      },
+      "sections": [
+        {
+          "id": "money-math-explanation",
+          "title": "How money works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "UAE currency: 1 dirham = 100 fils. Coins come in 1, 5, 10, 25, 50 fils and 1 dirham; notes in 5, 10, 20, 50, 100, 200, 500, 1,000 dirhams. To make an amount, add coins: 1 dirham + 50 fils = 1.50. Change = amount given - price. Always count change back."
+          ]
+        },
+        {
+          "id": "money-math-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "100 fils = 1 dirham",
+              "text": "1 AED = 100 fils.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Coins",
+              "text": "Coins: 1, 5, 10, 25, 50 fils, 1 dirham."
+            }
+          ]
+        },
+        {
+          "id": "money-math-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dirham (AED)",
+              "definition": "The UAE currency unit."
+            },
+            {
+              "term": "fils",
+              "definition": "The subunit - 100 fils = 1 dirham."
+            },
+            {
+              "term": "change",
+              "definition": "Money returned after paying more than the price."
+            }
+          ]
+        },
+        {
+          "id": "money-math-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmoney-math-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "money",
+        "dirham",
+        "fils"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "data-and-graphs",
+      "title": "Reading graphs and tables",
+      "summary": "Pictograms, bar charts and tables.",
+      "grade1": {
+        "body": "A pictogram uses pictures to show data. Each picture might stand for 2 apples.",
+        "keyWords": [
+          "data",
+          "pictogram",
+          "bar chart",
+          "key"
+        ]
+      },
+      "grade2": {
+        "body": "Data is information we collect. A tally chart counts with strokes. A pictogram uses a key - one symbol may equal 2 or 5 items. A bar chart uses bars of different heights read against a scale. Tables organise data in rows and columns. Always read the title, labels and key first.",
+        "keyWords": [
+          "bar chart",
+          "key"
+        ]
+      },
+      "sections": [
+        {
+          "id": "data-and-graphs-explanation",
+          "title": "How reading graphs and tables works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Data is information we collect. A tally chart counts with strokes. A pictogram uses a key - one symbol may equal 2 or 5 items. A bar chart uses bars of different heights read against a scale. Tables organise data in rows and columns. Always read the title, labels and key first."
+          ]
+        },
+        {
+          "id": "data-and-graphs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Key",
+              "text": "A pictogram key says what each symbol equals.",
+              "imageId": "pattern"
+            },
+            {
+              "title": "Bar chart",
+              "text": "Bar height shows the amount."
+            }
+          ]
+        },
+        {
+          "id": "data-and-graphs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "data",
+              "definition": "Collected information."
+            },
+            {
+              "term": "pictogram",
+              "definition": "A chart using pictures with a key."
+            },
+            {
+              "term": "bar chart",
+              "definition": "A chart using bars."
+            },
+            {
+              "term": "key",
+              "definition": "Explains what each symbol represents."
+            }
+          ]
+        },
+        {
+          "id": "data-and-graphs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gdata-and-graphs-1"
+        }
+      ],
+      "imageIds": [
+        "pattern"
+      ],
+      "keywords": [
+        "data",
+        "graphs",
+        "charts"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "coordinates",
+      "title": "Coordinates on a grid",
+      "summary": "Finding points with (x, y).",
+      "grade1": {
+        "body": "A grid has across (x) and up (y). The point (3, 2) is 3 across and 2 up.",
+        "keyWords": [
+          "coordinate",
+          "x-axis",
+          "y-axis",
+          "origin"
+        ]
+      },
+      "grade2": {
+        "body": "Coordinates give a point's position: the first number is how far across (x), the second how far up (y) - always across before up! Plot (4, 3) by moving 4 right and 3 up from the origin (0, 0). Shapes can be translated (moved) on a grid by changing their coordinates.",
+        "keyWords": [
+          "y-axis",
+          "origin"
+        ]
+      },
+      "sections": [
+        {
+          "id": "coordinates-explanation",
+          "title": "How coordinates on a grid works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Coordinates give a point's position: the first number is how far across (x), the second how far up (y) - always across before up! Plot (4, 3) by moving 4 right and 3 up from the origin (0, 0). Shapes can be translated (moved) on a grid by changing their coordinates."
+          ]
+        },
+        {
+          "id": "coordinates-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Across then up",
+              "text": "x first (across), then y (up).",
+              "imageId": "pattern"
+            },
+            {
+              "title": "Origin",
+              "text": "The start point (0, 0)."
+            }
+          ]
+        },
+        {
+          "id": "coordinates-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "coordinate",
+              "definition": "A pair of numbers locating a point."
+            },
+            {
+              "term": "x-axis",
+              "definition": "The horizontal (across) line."
+            },
+            {
+              "term": "y-axis",
+              "definition": "The vertical (up) line."
+            },
+            {
+              "term": "origin",
+              "definition": "The point (0, 0)."
+            }
+          ]
+        },
+        {
+          "id": "coordinates-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gcoordinates-1"
+        }
+      ],
+      "imageIds": [
+        "pattern"
+      ],
+      "keywords": [
+        "coordinates",
+        "grid",
+        "x y"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "angles",
+      "title": "Angles",
+      "summary": "The space between two lines meeting at a point.",
+      "grade1": {
+        "body": "An angle is where two lines meet. A right angle is exactly 90 degrees, like a corner of a book.",
+        "keyWords": [
+          "angle",
+          "degree (°)",
+          "protractor",
+          "acute/obtuse"
+        ]
+      },
+      "grade2": {
+        "body": "Angles are measured in degrees (°). A right angle = 90° (square corner). A straight line = 180°. An acute angle is less than 90°; an obtuse angle is more than 90° but less than 180°. A full turn = 360°. We use a protractor to measure angles.",
+        "keyWords": [
+          "protractor",
+          "acute/obtuse"
+        ]
+      },
+      "sections": [
+        {
+          "id": "angles-explanation",
+          "title": "How angles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Angles are measured in degrees (°). A right angle = 90° (square corner). A straight line = 180°. An acute angle is less than 90°; an obtuse angle is more than 90° but less than 180°. A full turn = 360°. We use a protractor to measure angles."
+          ]
+        },
+        {
+          "id": "angles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Right angle",
+              "text": "90 degrees - like a book corner.",
+              "imageId": "shapes"
+            },
+            {
+              "title": "Straight line",
+              "text": "180 degrees."
+            }
+          ]
+        },
+        {
+          "id": "angles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "angle",
+              "definition": "The opening between two lines at a point."
+            },
+            {
+              "term": "degree (°)",
+              "definition": "The unit for measuring angles."
+            },
+            {
+              "term": "protractor",
+              "definition": "A tool for measuring angles."
+            },
+            {
+              "term": "acute/obtuse",
+              "definition": "Less than 90° / more than 90°."
+            }
+          ]
+        },
+        {
+          "id": "angles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gangles-1"
+        }
+      ],
+      "imageIds": [
+        "shapes"
+      ],
+      "keywords": [
+        "angles",
+        "degrees",
+        "protractor"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "perimeter-and-area",
+      "title": "Perimeter and area",
+      "summary": "Distance around vs space inside.",
+      "grade1": {
+        "body": "Perimeter is the distance around a shape. Area is how much space is inside it.",
+        "keyWords": [
+          "perimeter",
+          "area",
+          "square centimetre (cm²)"
+        ]
+      },
+      "grade2": {
+        "body": "Perimeter = add all the side lengths (a 5 cm × 3 cm rectangle has perimeter 5+3+5+3 = 16 cm). Area = length × width for rectangles (5 × 3 = 15 cm²), counting squares inside. Perimeter is measured in cm/m; area in square units (cm², m²).",
+        "keyWords": [
+          "square centimetre (cm²)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "perimeter-and-area-explanation",
+          "title": "How perimeter and area works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Perimeter = add all the side lengths (a 5 cm × 3 cm rectangle has perimeter 5+3+5+3 = 16 cm). Area = length × width for rectangles (5 × 3 = 15 cm²), counting squares inside. Perimeter is measured in cm/m; area in square units (cm², m²)."
+          ]
+        },
+        {
+          "id": "perimeter-and-area-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Perimeter",
+              "text": "Add all sides.",
+              "imageId": "ruler"
+            },
+            {
+              "title": "Area",
+              "text": "Length × width for a rectangle."
+            }
+          ]
+        },
+        {
+          "id": "perimeter-and-area-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "perimeter",
+              "definition": "The distance around a shape."
+            },
+            {
+              "term": "area",
+              "definition": "The space inside a shape."
+            },
+            {
+              "term": "square centimetre (cm²)",
+              "definition": "A unit of area - a square 1 cm on each side."
+            }
+          ]
+        },
+        {
+          "id": "perimeter-and-area-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gperimeter-and-area-1"
+        }
+      ],
+      "imageIds": [
+        "ruler"
+      ],
+      "keywords": [
+        "perimeter",
+        "area",
+        "measure"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "probability",
+      "title": "Chance and probability",
+      "summary": "How likely something is.",
+      "grade1": {
+        "body": "Probability is how likely an event is. It is certain if it always happens, impossible if never.",
+        "keyWords": [
+          "probability",
+          "certain / impossible",
+          "even chance"
+        ]
+      },
+      "grade2": {
+        "body": "Probability can be described as impossible, unlikely, even chance (50/50), likely, or certain. With a fair six-sided dice, rolling a 3 has probability 1/6 - one favourable outcome out of six possible. With a bag of 2 red and 2 blue counters, picking red is 2/4 = 1/2, an even chance.",
+        "keyWords": [
+          "even chance"
+        ]
+      },
+      "sections": [
+        {
+          "id": "probability-explanation",
+          "title": "How chance and probability works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Probability can be described as impossible, unlikely, even chance (50/50), likely, or certain. With a fair six-sided dice, rolling a 3 has probability 1/6 - one favourable outcome out of six possible. With a bag of 2 red and 2 blue counters, picking red is 2/4 = 1/2, an even chance."
+          ]
+        },
+        {
+          "id": "probability-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Dice",
+              "text": "One number on a dice = 1 in 6 chance.",
+              "imageId": "pattern"
+            },
+            {
+              "title": "Even chance",
+              "text": "Equal numbers of outcomes = 50/50."
+            }
+          ]
+        },
+        {
+          "id": "probability-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "probability",
+              "definition": "How likely an event is."
+            },
+            {
+              "term": "certain / impossible",
+              "definition": "Always happens / never happens."
+            },
+            {
+              "term": "even chance",
+              "definition": "50% - equally likely."
+            }
+          ]
+        },
+        {
+          "id": "probability-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gprobability-1"
+        }
+      ],
+      "imageIds": [
+        "pattern"
+      ],
+      "keywords": [
+        "probability",
+        "chance",
+        "likely"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "multiplication-division-link",
+      "title": "Multiplication and division facts",
+      "summary": "Fact families link them.",
+      "grade1": {
+        "body": "If 4 times 5 is 20, then 20 divided by 5 is 4. They are fact families!",
+        "keyWords": [
+          "fact family",
+          "inverse operations"
+        ]
+      },
+      "grade2": {
+        "body": "A fact family uses the same numbers: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5. Knowing one multiplication fact gives three related facts. This is because multiplication and division are inverse operations.",
+        "keyWords": [
+          "fact family",
+          "inverse operations"
+        ]
+      },
+      "sections": [
+        {
+          "id": "multiplication-division-link-explanation",
+          "title": "How multiplication and division facts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A fact family uses the same numbers: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5. Knowing one multiplication fact gives three related facts. This is because multiplication and division are inverse operations."
+          ]
+        },
+        {
+          "id": "multiplication-division-link-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact family",
+              "text": "4×5=20 gives 20÷5=4 and 20÷4=5.",
+              "imageId": "numbers"
+            },
+            {
+              "title": "Inverse",
+              "text": "Division undoes multiplication."
+            }
+          ]
+        },
+        {
+          "id": "multiplication-division-link-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fact family",
+              "definition": "A set of related multiplication/division facts."
+            },
+            {
+              "term": "inverse operations",
+              "definition": "Operations that undo each other."
+            }
+          ]
+        },
+        {
+          "id": "multiplication-division-link-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmultiplication-division-link-1"
+        }
+      ],
+      "imageIds": [
+        "numbers"
+      ],
+      "keywords": [
+        "fact families",
+        "multiply",
+        "divide"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "number-lines",
+      "title": "Number Lines",
+      "summary": "A line that shows every number in order.",
+      "grade1": {
+        "body": "A number line is a line with numbers marked in order.",
+        "keyWords": [
+          "number line",
+          "negative number"
+        ]
+      },
+      "grade2": {
+        "body": "A number line puts numbers in order, with the counting numbers to the right of zero and the negative numbers to the left. It makes many ideas easier to see: numbers that are close together are close on the line, and jumping right is adding while jumping left is subtracting. You can use a number line to count on, to compare numbers, and to show how far apart two numbers are.",
+        "keyWords": [
+          "number line",
+          "negative number"
+        ]
+      },
+      "sections": [
+        {
+          "id": "number-lines-explanation",
+          "title": "How number lines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A number line puts numbers in order, with the counting numbers to the right of zero and the negative numbers to the left. It makes many ideas easier to see: numbers that are close together are close on the line, and jumping right is adding while jumping left is subtracting. You can use a number line to count on, to compare numbers, and to show how far apart two numbers are."
+          ]
+        },
+        {
+          "id": "number-lines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Zero is the middle",
+              "text": "Numbers below zero are negative."
+            },
+            {
+              "title": "Jumping counts",
+              "text": "Moving right adds and moving left subtracts."
+            }
+          ]
+        },
+        {
+          "id": "number-lines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "number line",
+              "definition": "A line marked with numbers in order."
+            },
+            {
+              "term": "negative number",
+              "definition": "A number below zero, written with a minus sign."
+            }
+          ]
+        },
+        {
+          "id": "number-lines-diagram",
+          "title": "Number Lines diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "number-lines-diagram",
+              "imageId": "number-lines-steps",
+              "caption": "Diagram of Number Lines",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "number-lines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gnumber-lines-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "number lines",
+        "counting",
+        "numbers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "numbers-below-zero",
+      "title": "Numbers Below Zero",
+      "summary": "Negative numbers and what they mean.",
+      "grade1": {
+        "body": "Numbers below zero are called negative numbers.",
+        "keyWords": [
+          "negative",
+          "debt"
+        ]
+      },
+      "grade2": {
+        "body": "We use negative numbers to show how much less than zero something is: a temperature of minus 5 degrees is five degrees below freezing, and a debt of 20 dirhams is 20 less than having nothing. On a number line, negative numbers sit to the left of zero and get further from it as they get bigger in size. Adding a negative number works like taking away, so 7 plus minus 3 is 4.",
+        "keyWords": [
+          "negative",
+          "debt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "numbers-below-zero-explanation",
+          "title": "How numbers below zero works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "We use negative numbers to show how much less than zero something is: a temperature of minus 5 degrees is five degrees below freezing, and a debt of 20 dirhams is 20 less than having nothing. On a number line, negative numbers sit to the left of zero and get further from it as they get bigger in size. Adding a negative number works like taking away, so 7 plus minus 3 is 4."
+          ]
+        },
+        {
+          "id": "numbers-below-zero-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Minus means below zero",
+              "text": "A temperature of -5 is five degrees below freezing."
+            },
+            {
+              "title": "Subtracting a negative",
+              "text": "Adding minus 3 is the same as taking away 3."
+            }
+          ]
+        },
+        {
+          "id": "numbers-below-zero-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "negative",
+              "definition": "Less than zero."
+            },
+            {
+              "term": "debt",
+              "definition": "Money that you owe."
+            }
+          ]
+        },
+        {
+          "id": "numbers-below-zero-diagram",
+          "title": "Numbers Below Zero diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "numbers-below-zero-diagram",
+              "imageId": "numbers-below-zero-steps",
+              "caption": "Diagram of Numbers Below Zero",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "numbers-below-zero-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gnumbers-below-zero-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "negative numbers",
+        "zero",
+        "subtracting"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "prime-numbers",
+      "title": "Prime Numbers",
+      "summary": "Numbers that only divide by themselves.",
+      "grade1": {
+        "body": "Prime numbers are the building blocks of all numbers.",
+        "keyWords": [
+          "prime number",
+          "factor"
+        ]
+      },
+      "grade2": {
+        "body": "A prime number has exactly two factors: one and itself. Two, three, five, seven and eleven are primes, but one is not, because one has only one factor. Every number bigger than one can be split into primes, which is why they are called the building blocks of numbers. There are infinitely many primes, and checking a big number for primality takes a lot of careful trial division.",
+        "keyWords": [
+          "prime number",
+          "factor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "prime-numbers-explanation",
+          "title": "How prime numbers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A prime number has exactly two factors: one and itself. Two, three, five, seven and eleven are primes, but one is not, because one has only one factor. Every number bigger than one can be split into primes, which is why they are called the building blocks of numbers. There are infinitely many primes, and checking a big number for primality takes a lot of careful trial division."
+          ]
+        },
+        {
+          "id": "prime-numbers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Exactly two factors",
+              "text": "A prime divides only by one and itself."
+            },
+            {
+              "title": "One is not prime",
+              "text": "One has only one factor."
+            }
+          ]
+        },
+        {
+          "id": "prime-numbers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "prime number",
+              "definition": "A number with exactly two factors."
+            },
+            {
+              "term": "factor",
+              "definition": "A number that divides into another number exactly."
+            }
+          ]
+        },
+        {
+          "id": "prime-numbers-diagram",
+          "title": "Prime Numbers diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "prime-numbers-diagram",
+              "imageId": "prime-numbers-steps",
+              "caption": "Diagram of Prime Numbers",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "prime-numbers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gprime-numbers-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "prime numbers",
+        "factors",
+        "numbers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "factors-and-multiples",
+      "title": "Factors and Multiples",
+      "summary": "Two ways of looking at the same numbers.",
+      "grade1": {
+        "body": "Factors divide a number, multiples are made by multiplying it.",
+        "keyWords": [
+          "factor",
+          "multiple"
+        ]
+      },
+      "grade2": {
+        "body": "The factors of 12 are the numbers that divide into it: 1, 2, 3, 4, 6 and 12. The multiples of 3 are 3, 6, 9, 12 and so on, because they are 3 times something. A number can be described as a multiple of one thing and a factor of another, which is why 12 is a multiple of 3 and a factor of 24. Fractions are usually simplified by taking out common factors.",
+        "keyWords": [
+          "factor",
+          "multiple"
+        ]
+      },
+      "sections": [
+        {
+          "id": "factors-and-multiples-explanation",
+          "title": "How factors and multiples works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The factors of 12 are the numbers that divide into it: 1, 2, 3, 4, 6 and 12. The multiples of 3 are 3, 6, 9, 12 and so on, because they are 3 times something. A number can be described as a multiple of one thing and a factor of another, which is why 12 is a multiple of 3 and a factor of 24. Fractions are usually simplified by taking out common factors."
+          ]
+        },
+        {
+          "id": "factors-and-multiples-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "12 has six factors",
+              "text": "1, 2, 3, 4, 6 and 12."
+            },
+            {
+              "title": "Common factors",
+              "text": "Taking out common factors simplifies fractions."
+            }
+          ]
+        },
+        {
+          "id": "factors-and-multiples-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "factor",
+              "definition": "A number that divides exactly into another."
+            },
+            {
+              "term": "multiple",
+              "definition": "A number found by multiplying another number."
+            }
+          ]
+        },
+        {
+          "id": "factors-and-multiples-diagram",
+          "title": "Factors and Multiples diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "factors-and-multiples-diagram",
+              "imageId": "factors-and-multiples-steps",
+              "caption": "Diagram of Factors and Multiples",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "factors-and-multiples-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gfactors-and-multiples-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "factors",
+        "multiples",
+        "numbers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "roman-numerals",
+      "title": "Roman Numerals",
+      "summary": "Numbers written with letters.",
+      "grade1": {
+        "body": "Roman numerals use letters like I, V and X to show numbers.",
+        "keyWords": [
+          "numeral",
+          "symbol"
+        ]
+      },
+      "grade2": {
+        "body": "Roman numerals were used by the Romans, and we still see them on clock faces and old buildings. The basic symbols are I for 1, V for 5, X for 10, L for 50, C for 100, D for 500 and M for 1000. Smaller numbers placed before a bigger one are subtracted, so IV is 4, while numbers placed after are added, so VI is 6.",
+        "keyWords": [
+          "numeral",
+          "symbol"
+        ]
+      },
+      "sections": [
+        {
+          "id": "roman-numerals-explanation",
+          "title": "How roman numerals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Roman numerals were used by the Romans, and we still see them on clock faces and old buildings. The basic symbols are I for 1, V for 5, X for 10, L for 50, C for 100, D for 500 and M for 1000. Smaller numbers placed before a bigger one are subtracted, so IV is 4, while numbers placed after are added, so VI is 6."
+          ]
+        },
+        {
+          "id": "roman-numerals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Seven symbols",
+              "text": "I, V, X, L, C, D and M cover all the numbers you need."
+            },
+            {
+              "title": "Subtract when smaller comes first",
+              "text": "IV is 4 but VI is 6."
+            }
+          ]
+        },
+        {
+          "id": "roman-numerals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "numeral",
+              "definition": "A written symbol for a number."
+            },
+            {
+              "term": "symbol",
+              "definition": "A sign that stands for something."
+            }
+          ]
+        },
+        {
+          "id": "roman-numerals-diagram",
+          "title": "Roman Numerals diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "roman-numerals-diagram",
+              "imageId": "roman-numerals-steps",
+              "caption": "Diagram of Roman Numerals",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "roman-numerals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-groman-numerals-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "roman numerals",
+        "numbers",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "circles-and-radius",
+      "title": "Circles and Radius",
+      "summary": "The parts that make up a circle.",
+      "grade1": {
+        "body": "A circle is round, and its radius goes from the middle to the edge.",
+        "keyWords": [
+          "radius",
+          "circumference"
+        ]
+      },
+      "grade2": {
+        "body": "A circle is the set of all the points the same distance from its centre, and that distance is the radius. The diameter is twice the radius and crosses the whole circle, and the circumference is the distance right around the edge. Circles appear everywhere, from wheels to coins to the shapes of our eyes, and the relationship between radius, diameter and circumference is used in engineering every day.",
+        "keyWords": [
+          "radius",
+          "circumference"
+        ]
+      },
+      "sections": [
+        {
+          "id": "circles-and-radius-explanation",
+          "title": "How circles and radius works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A circle is the set of all the points the same distance from its centre, and that distance is the radius. The diameter is twice the radius and crosses the whole circle, and the circumference is the distance right around the edge. Circles appear everywhere, from wheels to coins to the shapes of our eyes, and the relationship between radius, diameter and circumference is used in engineering every day."
+          ]
+        },
+        {
+          "id": "circles-and-radius-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Diameter is double the radius",
+              "text": "A diameter crosses the circle through the middle."
+            },
+            {
+              "title": "Circles are everywhere",
+              "text": "Wheels, coins and eyes are all round."
+            }
+          ]
+        },
+        {
+          "id": "circles-and-radius-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "radius",
+              "definition": "The distance from the centre of a circle to its edge."
+            },
+            {
+              "term": "circumference",
+              "definition": "The distance all the way around a circle."
+            }
+          ]
+        },
+        {
+          "id": "circles-and-radius-diagram",
+          "title": "Circles and Radius diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "circles-and-radius-diagram",
+              "imageId": "circles-and-radius-parts",
+              "caption": "Diagram of Circles and Radius",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "circles-and-radius-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gcircles-and-radius-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "circles",
+        "radius",
+        "shapes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "measuring-volume",
+      "title": "Measuring Volume",
+      "summary": "How much space something takes up.",
+      "grade1": {
+        "body": "Volume tells you how much room something takes up.",
+        "keyWords": [
+          "volume",
+          "litre"
+        ]
+      },
+      "grade2": {
+        "body": "Volume is the amount of space a shape takes up, and we measure it in litres or cubic centimetres. A cube of 10 cm on each side holds 1,000 cubic centimetres, which is a litre, and a box's volume is simply length times width times height. Water makes volume easy to see, and that is why a bottle's label tells you how many litres it holds.",
+        "keyWords": [
+          "volume",
+          "litre"
+        ]
+      },
+      "sections": [
+        {
+          "id": "measuring-volume-explanation",
+          "title": "How measuring volume works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Volume is the amount of space a shape takes up, and we measure it in litres or cubic centimetres. A cube of 10 cm on each side holds 1,000 cubic centimetres, which is a litre, and a box's volume is simply length times width times height. Water makes volume easy to see, and that is why a bottle's label tells you how many litres it holds."
+          ]
+        },
+        {
+          "id": "measuring-volume-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Litres and cubic centimetres",
+              "text": "A litre is 1,000 cubic centimetres."
+            },
+            {
+              "title": "Length times width times height",
+              "text": "That is how you work out a box's volume."
+            }
+          ]
+        },
+        {
+          "id": "measuring-volume-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "volume",
+              "definition": "The space a shape takes up."
+            },
+            {
+              "term": "litre",
+              "definition": "A measure of volume, 1,000 cubic centimetres."
+            }
+          ]
+        },
+        {
+          "id": "measuring-volume-diagram",
+          "title": "Measuring Volume diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "measuring-volume-diagram",
+              "imageId": "measuring-volume-steps",
+              "caption": "Diagram of Measuring Volume",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "measuring-volume-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmeasuring-volume-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "volume",
+        "litres",
+        "capacity"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "timetables-and-intervals",
+      "title": "Timetables and Intervals",
+      "summary": "Working out how long things take.",
+      "grade1": {
+        "body": "A timetable tells you when things start and finish.",
+        "keyWords": [
+          "interval",
+          "departure"
+        ]
+      },
+      "grade2": {
+        "body": "Reading a timetable means finding the start time and the end time and working out the difference. If a bus leaves at 8:15 and arrives at 9:05, the journey is 50 minutes, and adding the minutes to the hour is the key skill. Timetables also need careful reading of the notes, because a symbol like an asterisk can mean a service only runs on certain days.",
+        "keyWords": [
+          "interval",
+          "departure"
+        ]
+      },
+      "sections": [
+        {
+          "id": "timetables-and-intervals-explanation",
+          "title": "How timetables and intervals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Reading a timetable means finding the start time and the end time and working out the difference. If a bus leaves at 8:15 and arrives at 9:05, the journey is 50 minutes, and adding the minutes to the hour is the key skill. Timetables also need careful reading of the notes, because a symbol like an asterisk can mean a service only runs on certain days."
+          ]
+        },
+        {
+          "id": "timetables-and-intervals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Count forwards or backwards",
+              "text": "Subtract the start from the finish for the duration."
+            },
+            {
+              "title": "Check the notes",
+              "text": "Symbols can show services that run only sometimes."
+            }
+          ]
+        },
+        {
+          "id": "timetables-and-intervals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "interval",
+              "definition": "The time between two things happening."
+            },
+            {
+              "term": "departure",
+              "definition": "When a bus or train leaves."
+            }
+          ]
+        },
+        {
+          "id": "timetables-and-intervals-diagram",
+          "title": "Timetables and Intervals diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "timetables-and-intervals-diagram",
+              "imageId": "timetables-and-intervals-steps",
+              "caption": "Diagram of Timetables and Intervals",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "timetables-and-intervals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gtimetables-and-intervals-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "timetables",
+        "intervals",
+        "time"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "reading-pie-charts",
+      "title": "Reading Pie Charts",
+      "summary": "Charts that show parts of a whole.",
+      "grade1": {
+        "body": "A pie chart is a circle split into slices showing how a whole is shared.",
+        "keyWords": [
+          "pie chart",
+          "percentage"
+        ]
+      },
+      "grade2": {
+        "body": "In a pie chart, the whole circle stands for everything, and each slice shows one part of it. A slice that covers a quarter of the circle is 25 per cent, one that covers a third is about 33 per cent, and the circle is 100 per cent altogether. Pie charts are good for showing proportions at a glance, but they are less useful for comparing exact small amounts, where a bar chart works better.",
+        "keyWords": [
+          "pie chart",
+          "percentage"
+        ]
+      },
+      "sections": [
+        {
+          "id": "reading-pie-charts-explanation",
+          "title": "How reading pie charts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In a pie chart, the whole circle stands for everything, and each slice shows one part of it. A slice that covers a quarter of the circle is 25 per cent, one that covers a third is about 33 per cent, and the circle is 100 per cent altogether. Pie charts are good for showing proportions at a glance, but they are less useful for comparing exact small amounts, where a bar chart works better."
+          ]
+        },
+        {
+          "id": "reading-pie-charts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "A whole circle is 100%",
+              "text": "Each slice shows its share of the total."
+            },
+            {
+              "title": "Good for proportions",
+              "text": "They show parts of a whole quickly."
+            }
+          ]
+        },
+        {
+          "id": "reading-pie-charts-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pie chart",
+              "definition": "A round chart divided into slices."
+            },
+            {
+              "term": "percentage",
+              "definition": "A part out of a hundred."
+            }
+          ]
+        },
+        {
+          "id": "reading-pie-charts-diagram",
+          "title": "Reading Pie Charts diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "reading-pie-charts-diagram",
+              "imageId": "reading-pie-charts-steps",
+              "caption": "Diagram of Reading Pie Charts",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "reading-pie-charts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-greading-pie-charts-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pie charts",
+        "percentages",
+        "data"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fair-games-and-chance",
+      "title": "Fair Games and Chance",
+      "summary": "What is likely and what is not.",
+      "grade1": {
+        "body": "A fair game gives everyone the same chance of winning.",
+        "keyWords": [
+          "fair",
+          "chance"
+        ]
+      },
+      "grade2": {
+        "body": "A game is fair when each player has the same chance of winning, so the best guess is always half. Some games are not fair: spinning a six-sided die is more likely to give an even number than an odd one, because there are three of each. Over many games the chances settle down to the pattern, which is why a lucky streak at the start does not change the maths in the long run.",
+        "keyWords": [
+          "fair",
+          "chance"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fair-games-and-chance-explanation",
+          "title": "How fair games and chance works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A game is fair when each player has the same chance of winning, so the best guess is always half. Some games are not fair: spinning a six-sided die is more likely to give an even number than an odd one, because there are three of each. Over many games the chances settle down to the pattern, which is why a lucky streak at the start does not change the maths in the long run."
+          ]
+        },
+        {
+          "id": "fair-games-and-chance-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Even and odd are equal",
+              "text": "A fair die has three of each."
+            },
+            {
+              "title": "Long run",
+              "text": "Over many games the pattern settles down."
+            }
+          ]
+        },
+        {
+          "id": "fair-games-and-chance-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fair",
+              "definition": "When everyone has the same chance."
+            },
+            {
+              "term": "chance",
+              "definition": "The likelihood of something happening."
+            }
+          ]
+        },
+        {
+          "id": "fair-games-and-chance-diagram",
+          "title": "Fair Games and Chance diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "fair-games-and-chance-diagram",
+              "imageId": "fair-games-and-chance-steps",
+              "caption": "Diagram of Fair Games and Chance",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "fair-games-and-chance-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gfair-games-and-chance-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "chance",
+        "fair games",
+        "probability"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mental-maths",
+      "title": "Mental Maths",
+      "summary": "Doing sums in your head.",
+      "grade1": {
+        "body": "Mental maths means working out sums without writing them down.",
+        "keyWords": [
+          "mental maths",
+          "adjust"
+        ]
+      },
+      "grade2": {
+        "body": "Fast mental maths comes from patterns and tricks rather than raw speed. Adding a number and then taking it away again is the basis of the compatible numbers trick, and doubling and halving makes many sums easy. Rounding to the nearest ten, then adjusting, helps with bigger numbers. Practising a little each day makes these tricks automatic, which is useful in a shop, in a game or in a test.",
+        "keyWords": [
+          "mental maths",
+          "adjust"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mental-maths-explanation",
+          "title": "How mental maths works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Fast mental maths comes from patterns and tricks rather than raw speed. Adding a number and then taking it away again is the basis of the compatible numbers trick, and doubling and halving makes many sums easy. Rounding to the nearest ten, then adjusting, helps with bigger numbers. Practising a little each day makes these tricks automatic, which is useful in a shop, in a game or in a test."
+          ]
+        },
+        {
+          "id": "mental-maths-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Round then adjust",
+              "text": "Round to 10, then add or take back the difference."
+            },
+            {
+              "title": "Double and halve",
+              "text": "These make many sums quick."
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mental maths",
+              "definition": "Working out sums in your head."
+            },
+            {
+              "term": "adjust",
+              "definition": "To change a little to make it easier."
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-diagram",
+          "title": "Mental Maths diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "mental-maths-diagram",
+              "imageId": "mental-maths-steps",
+              "caption": "Diagram of Mental Maths",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gmental-maths-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "mental maths",
+        "tricks",
+        "speed"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "triangles-and-quadrilaterals",
+      "title": "Triangles and Quadrilaterals",
+      "summary": "Shapes with straight sides.",
+      "grade1": {
+        "body": "Triangles have three sides and quadrilaterals have four.",
+        "keyWords": [
+          "quadrilateral",
+          "interior angle"
+        ]
+      },
+      "grade2": {
+        "body": "A quadrilateral is any shape with four straight sides, and the square, rectangle, rhombus, trapezium and kite are all quadrilaterals. A triangle always has three sides, and the three interior angles of a triangle add up to 180 degrees, so if one angle is 90 degrees the other two must add to 90 degrees too. Shapes with equal sides have equal angles, which is why an equilateral triangle has three 60 degree angles.",
+        "keyWords": [
+          "quadrilateral",
+          "interior angle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "triangles-and-quadrilaterals-explanation",
+          "title": "How triangles and quadrilaterals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A quadrilateral is any shape with four straight sides, and the square, rectangle, rhombus, trapezium and kite are all quadrilaterals. A triangle always has three sides, and the three interior angles of a triangle add up to 180 degrees, so if one angle is 90 degrees the other two must add to 90 degrees too. Shapes with equal sides have equal angles, which is why an equilateral triangle has three 60 degree angles."
+          ]
+        },
+        {
+          "id": "triangles-and-quadrilaterals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Angles add to 180",
+              "text": "The three angles of any triangle make 180 degrees."
+            },
+            {
+              "title": "Many quadrilaterals",
+              "text": "Square, rectangle, rhombus, kite and trapezium are all four-sided."
+            }
+          ]
+        },
+        {
+          "id": "triangles-and-quadrilaterals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "quadrilateral",
+              "definition": "A shape with four straight sides."
+            },
+            {
+              "term": "interior angle",
+              "definition": "An angle on the inside of a shape."
+            }
+          ]
+        },
+        {
+          "id": "triangles-and-quadrilaterals-diagram",
+          "title": "Triangles and Quadrilaterals diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "triangles-and-quadrilaterals-diagram",
+              "imageId": "triangles-and-quadrilaterals-parts",
+              "caption": "Diagram of Triangles and Quadrilaterals",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "triangles-and-quadrilaterals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mathematics-gtriangles-and-quadrilaterals-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "triangles",
+        "quadrilaterals",
+        "shapes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -266,33 +3486,2495 @@
       "imageId": "clock",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "mathematics-legacy-counting",
+      "type": "fill-blank",
+      "prompt": "_____ help us know how many, in what order and how much more or less.",
+      "acceptedAnswers": [
+        "numbers"
+      ],
+      "explanation": "Numbers help us know how many, in what order and how much more or less.",
+      "difficulty": 1,
+      "tags": [
+        "counting"
+      ]
+    },
+    {
+      "id": "mathematics-legacy-addition",
+      "type": "fill-blank",
+      "prompt": "_____ is one of the four things we do with numbers.",
+      "acceptedAnswers": [
+        "adding"
+      ],
+      "explanation": "Adding is one of the four things we do with numbers.",
+      "difficulty": 1,
+      "tags": [
+        "addition"
+      ]
+    },
+    {
+      "id": "mathematics-legacy-time",
+      "type": "true-false",
+      "prompt": "True or false: half past seven means 30 minutes past seven.",
+      "answer": true,
+      "explanation": "Half past seven means 30 minutes past seven.",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "mathematics-legacy-patterns",
+      "type": "fill-blank",
+      "prompt": "_____ help us work out what comes next, and you can find them in floor tiles, music, animals and the stars.",
+      "acceptedAnswers": [
+        "patterns"
+      ],
+      "explanation": "Patterns help us work out what comes next, and you can find them in floor tiles, music, animals and the stars.",
+      "difficulty": 1,
+      "tags": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "mathematics-legacy-measuring",
+      "type": "true-false",
+      "prompt": "True or false: a metre is 100 centimetres.",
+      "answer": true,
+      "explanation": "A metre is 100 centimetres.",
+      "difficulty": 1,
+      "tags": [
+        "measuring"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In 345, what is the 3 worth?",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "explanation": "The 3 is in the hundreds place, worth 300.",
+      "id": "mathematics-gplace-value-1",
+      "difficulty": 1,
+      "tags": [
+        "place-value"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Expand 4,372 into thousands, hundreds, tens and ones?",
+      "acceptedAnswers": [
+        "4,000 + 300 + 70 + 2"
+      ],
+      "explanation": "4,372 = 4,000 + 300 + 70 + 2.",
+      "id": "mathematics-gplace-value-2",
+      "difficulty": 1,
+      "tags": [
+        "place-value"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hundreds place - In 345, the 3 is in the hundreds place = 300.",
+      "answer": true,
+      "explanation": "In 345, the 3 is in the hundreds place = 300.",
+      "id": "mathematics-gplace-value-3",
+      "difficulty": 1,
+      "tags": [
+        "place-value"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Place value means the value of a _____ depends on its position: ones, tens, hundreds, thousands.",
+      "acceptedAnswers": [
+        "digit"
+      ],
+      "explanation": "digit: A single symbol 0-9.",
+      "id": "mathematics-gplace-value-4",
+      "difficulty": 1,
+      "tags": [
+        "place-value"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about place value is true?",
+      "options": [
+        "Hundreds place",
+        "Expanding",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In 345, the 3 is in the hundreds place = 300.",
+      "id": "mathematics-gplace-value-5",
+      "difficulty": 1,
+      "tags": [
+        "place-value"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 15 minus 6?",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "15 - 6 = 9.",
+      "id": "mathematics-gsubtraction-1",
+      "difficulty": 1,
+      "tags": [
+        "subtraction"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the answer to a subtraction called?",
+      "acceptedAnswers": [
+        "The difference"
+      ],
+      "explanation": "It is the difference.",
+      "id": "mathematics-gsubtraction-2",
+      "difficulty": 1,
+      "tags": [
+        "subtraction"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: inverse of addition - Subtraction undoes addition.",
+      "answer": true,
+      "explanation": "Subtraction undoes addition.",
+      "id": "mathematics-gsubtraction-3",
+      "difficulty": 1,
+      "tags": [
+        "subtraction"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Subtraction finds the _____: 15 - 6 = 9.",
+      "acceptedAnswers": [
+        "difference"
+      ],
+      "explanation": "difference: The answer to a subtraction.",
+      "id": "mathematics-gsubtraction-4",
+      "difficulty": 1,
+      "tags": [
+        "subtraction"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about subtraction is true?",
+      "options": [
+        "Inverse of addition",
+        "Regrouping",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Subtraction undoes addition.",
+      "id": "mathematics-gsubtraction-5",
+      "difficulty": 1,
+      "tags": [
+        "subtraction"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 6 times 4?",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "6 × 4 = 24.",
+      "id": "mathematics-gmultiplication-1",
+      "difficulty": 1,
+      "tags": [
+        "multiplication"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the answer to multiplication called?",
+      "acceptedAnswers": [
+        "The product"
+      ],
+      "explanation": "It is the product.",
+      "id": "mathematics-gmultiplication-2",
+      "difficulty": 1,
+      "tags": [
+        "multiplication"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: groups - 3 × 4 = three groups of four.",
+      "answer": true,
+      "explanation": "3 × 4 = three groups of four.",
+      "id": "mathematics-gmultiplication-3",
+      "difficulty": 1,
+      "tags": [
+        "multiplication"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The numbers are _____s; the answer is the product.",
+      "acceptedAnswers": [
+        "factor"
+      ],
+      "explanation": "factor: A number being multiplied.",
+      "id": "mathematics-gmultiplication-4",
+      "difficulty": 1,
+      "tags": [
+        "multiplication"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about multiplication is true?",
+      "options": [
+        "Groups",
+        "Product",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "3 × 4 = three groups of four.",
+      "id": "mathematics-gmultiplication-5",
+      "difficulty": 1,
+      "tags": [
+        "multiplication"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 20 divided by 5?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "20 ÷ 5 = 4.",
+      "id": "mathematics-gdivision-1",
+      "difficulty": 1,
+      "tags": [
+        "division"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 14 divided by 4 with remainder?",
+      "acceptedAnswers": [
+        "3 remainder 2"
+      ],
+      "explanation": "14 ÷ 4 = 3 r 2.",
+      "id": "mathematics-gdivision-2",
+      "difficulty": 1,
+      "tags": [
+        "division"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: inverse of multiplication - Division undoes multiplication.",
+      "answer": true,
+      "explanation": "Division undoes multiplication.",
+      "id": "mathematics-gdivision-3",
+      "difficulty": 1,
+      "tags": [
+        "division"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Division is known for: The number being divided. The missing word is _____.",
+      "acceptedAnswers": [
+        "dividend"
+      ],
+      "explanation": "dividend: The number being divided.",
+      "id": "mathematics-gdivision-4",
+      "difficulty": 1,
+      "tags": [
+        "division"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each division word to its meaning:",
+      "pairs": [
+        {
+          "left": "dividend",
+          "right": "The number being divided."
+        },
+        {
+          "left": "divisor",
+          "right": "The number you divide by."
+        },
+        {
+          "left": "quotient",
+          "right": "The answer to a division."
+        },
+        {
+          "left": "remainder",
+          "right": "The amount left over."
+        }
+      ],
+      "explanation": "dividend = The number being divided.; divisor = The number you divide by.; quotient = The answer to a division.; remainder = The amount left over.",
+      "id": "mathematics-gdivision-5",
+      "difficulty": 1,
+      "tags": [
+        "division"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 1/2 plus 1/4?",
+      "acceptedAnswers": [
+        "3/4"
+      ],
+      "explanation": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "id": "mathematics-gfractions-1",
+      "difficulty": 1,
+      "tags": [
+        "fractions"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Are 1/2 and 2/4 the same?",
+      "acceptedAnswers": [
+        "Yes - equivalent fractions"
+      ],
+      "explanation": "1/2 = 2/4.",
+      "id": "mathematics-gfractions-2",
+      "difficulty": 1,
+      "tags": [
+        "fractions"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: numerator/denominator - Top number over bottom number.",
+      "answer": true,
+      "explanation": "Top number over bottom number.",
+      "id": "mathematics-gfractions-3",
+      "difficulty": 1,
+      "tags": [
+        "fractions"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A fraction has a _____ (top - parts you have) and denominator (bottom - equal parts in the whole).",
+      "acceptedAnswers": [
+        "numerator"
+      ],
+      "explanation": "numerator: The top number - parts taken.",
+      "id": "mathematics-gfractions-4",
+      "difficulty": 1,
+      "tags": [
+        "fractions"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fractions is true?",
+      "options": [
+        "Numerator/denominator",
+        "Equivalent",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Top number over bottom number.",
+      "id": "mathematics-gfractions-5",
+      "difficulty": 1,
+      "tags": [
+        "fractions"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 0.5 as a fraction?",
+      "acceptedAnswers": [
+        "One half (1/2)"
+      ],
+      "explanation": "0.5 = 1/2.",
+      "id": "mathematics-gdecimals-1",
+      "difficulty": 1,
+      "tags": [
+        "decimals"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the first place after the decimal point called?",
+      "acceptedAnswers": [
+        "Tenths"
+      ],
+      "explanation": "It is the tenths place.",
+      "id": "mathematics-gdecimals-2",
+      "difficulty": 1,
+      "tags": [
+        "decimals"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: tenths - 0.3 = three tenths.",
+      "answer": true,
+      "explanation": "0.3 = three tenths.",
+      "id": "mathematics-gdecimals-3",
+      "difficulty": 1,
+      "tags": [
+        "decimals"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ separates whole numbers from fractions: 0.3 = 3/10 (three tenths), 0.25 = 25/100 (twenty-five hundredths).",
+      "acceptedAnswers": [
+        "decimal point",
+        "decimal-point"
+      ],
+      "explanation": "decimal point: The dot separating whole and fractional parts.",
+      "id": "mathematics-gdecimals-4",
+      "difficulty": 1,
+      "tags": [
+        "decimals"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about decimals is true?",
+      "options": [
+        "Tenths",
+        "Money",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "0.3 = three tenths.",
+      "id": "mathematics-gdecimals-5",
+      "difficulty": 1,
+      "tags": [
+        "decimals"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many sides and corners does a triangle have?",
+      "acceptedAnswers": [
+        "Three"
+      ],
+      "explanation": "A triangle has 3 sides and 3 vertices.",
+      "id": "mathematics-ggeometry-shapes-1",
+      "difficulty": 1,
+      "tags": [
+        "geometry-shapes"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Count the flat surfaces of a cube - how many faces?",
+      "acceptedAnswers": [
+        "Six"
+      ],
+      "explanation": "A cube has 6 square faces.",
+      "id": "mathematics-ggeometry-shapes-2",
+      "difficulty": 1,
+      "tags": [
+        "geometry-shapes"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: vertices - Corners of a shape.",
+      "answer": true,
+      "explanation": "Corners of a shape.",
+      "id": "mathematics-ggeometry-shapes-3",
+      "difficulty": 1,
+      "tags": [
+        "geometry-shapes"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "2D and 3D shapes is known for: A flat shape with straight sides. The missing word is _____.",
+      "acceptedAnswers": [
+        "polygon"
+      ],
+      "explanation": "polygon: A flat shape with straight sides.",
+      "id": "mathematics-ggeometry-shapes-4",
+      "difficulty": 1,
+      "tags": [
+        "geometry-shapes"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each 2d and 3d shapes word to its meaning:",
+      "pairs": [
+        {
+          "left": "polygon",
+          "right": "A flat shape with straight sides."
+        },
+        {
+          "left": "vertex",
+          "right": "A corner where edges meet."
+        },
+        {
+          "left": "face",
+          "right": "A flat surface of a solid."
+        },
+        {
+          "left": "edge",
+          "right": "A line where two faces meet."
+        }
+      ],
+      "explanation": "polygon = A flat shape with straight sides.; vertex = A corner where edges meet.; face = A flat surface of a solid.; edge = A line where two faces meet.",
+      "id": "mathematics-ggeometry-shapes-5",
+      "difficulty": 1,
+      "tags": [
+        "geometry-shapes"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many lines of symmetry does a square have?",
+      "acceptedAnswers": [
+        "Four"
+      ],
+      "explanation": "A square has 4 lines of symmetry.",
+      "id": "mathematics-gsymmetry-1",
+      "difficulty": 1,
+      "tags": [
+        "symmetry"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a line of symmetry do?",
+      "acceptedAnswers": [
+        "Splits a shape into mirror halves"
+      ],
+      "explanation": "It divides into two mirror-image halves.",
+      "id": "mathematics-gsymmetry-2",
+      "difficulty": 1,
+      "tags": [
+        "symmetry"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: mirror halves - Symmetry means mirror-image halves.",
+      "answer": true,
+      "explanation": "Symmetry means mirror-image halves.",
+      "id": "mathematics-gsymmetry-3",
+      "difficulty": 1,
+      "tags": [
+        "symmetry"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ divides a shape into two mirror-image halves.",
+      "acceptedAnswers": [
+        "line of symmetry",
+        "line-of-symmetry"
+      ],
+      "explanation": "line of symmetry: A line splitting a shape into mirror halves.",
+      "id": "mathematics-gsymmetry-4",
+      "difficulty": 1,
+      "tags": [
+        "symmetry"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about symmetry is true?",
+      "options": [
+        "Mirror halves",
+        "Circle",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Symmetry means mirror-image halves.",
+      "id": "mathematics-gsymmetry-5",
+      "difficulty": 1,
+      "tags": [
+        "symmetry"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What time is it when the long hand points to 6 and the short hand is between 2 and 3?",
+      "acceptedAnswers": [
+        "Half past 2"
+      ],
+      "explanation": "The long hand at 6 = 30 minutes = half past.",
+      "id": "mathematics-gtelling-time-1",
+      "difficulty": 1,
+      "tags": [
+        "telling-time"
+      ],
+      "imageId": "clock"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many minutes is each number on a clock worth?",
+      "acceptedAnswers": [
+        "5 minutes"
+      ],
+      "explanation": "Each number = 5 minutes.",
+      "id": "mathematics-gtelling-time-2",
+      "difficulty": 1,
+      "tags": [
+        "telling-time"
+      ],
+      "imageId": "clock"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 5 minutes per number - Each clock number = 5 minutes.",
+      "answer": true,
+      "explanation": "Each clock number = 5 minutes.",
+      "id": "mathematics-gtelling-time-3",
+      "difficulty": 1,
+      "tags": [
+        "telling-time"
+      ],
+      "imageId": "clock"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An _____ has an hour hand (short) and minute hand (long).",
+      "acceptedAnswers": [
+        "analogue clock",
+        "analogue-clock"
+      ],
+      "explanation": "analogue clock: A clock with hands.",
+      "id": "mathematics-gtelling-time-4",
+      "difficulty": 1,
+      "tags": [
+        "telling-time"
+      ],
+      "imageId": "clock"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about telling time is true?",
+      "options": [
+        "5 minutes per number",
+        "Hands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each clock number = 5 minutes.",
+      "id": "mathematics-gtelling-time-5",
+      "difficulty": 1,
+      "tags": [
+        "telling-time"
+      ],
+      "imageId": "clock"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many centimetres are in a metre?",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "1 m = 100 cm.",
+      "id": "mathematics-gmeasuring-length-mass-1",
+      "difficulty": 1,
+      "tags": [
+        "measuring-length-mass"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many grams are in a kilogram?",
+      "acceptedAnswers": [
+        "1,000"
+      ],
+      "explanation": "1 kg = 1,000 g.",
+      "id": "mathematics-gmeasuring-length-mass-2",
+      "difficulty": 1,
+      "tags": [
+        "measuring-length-mass"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 100 cm in a metre - 1 m = 100 cm.",
+      "answer": true,
+      "explanation": "1 m = 100 cm.",
+      "id": "mathematics-gmeasuring-length-mass-3",
+      "difficulty": 1,
+      "tags": [
+        "measuring-length-mass"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Measuring length and mass is known for: A small length unit - about the width of a fingernail. The missing word is _____.",
+      "acceptedAnswers": [
+        "centimetre (cm)",
+        "centimetre-(cm)"
+      ],
+      "explanation": "centimetre (cm): A small length unit - about the width of a fingernail.",
+      "id": "mathematics-gmeasuring-length-mass-4",
+      "difficulty": 1,
+      "tags": [
+        "measuring-length-mass"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about measuring length and mass is true?",
+      "options": [
+        "100 cm in a metre",
+        "1,000 g in a kg",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "1 m = 100 cm.",
+      "id": "mathematics-gmeasuring-length-mass-5",
+      "difficulty": 1,
+      "tags": [
+        "measuring-length-mass"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Continue the sequence 5, 10, 15, 20, ... - what is the next term?",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "explanation": "The rule is add 5, so next is 25.",
+      "id": "mathematics-gpatterns-math-1",
+      "difficulty": 1,
+      "tags": [
+        "patterns-math"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a repeating arrangement with a rule called?",
+      "acceptedAnswers": [
+        "A pattern"
+      ],
+      "explanation": "It is a pattern.",
+      "id": "mathematics-gpatterns-math-2",
+      "difficulty": 1,
+      "tags": [
+        "patterns-math"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: add 2 - 2, 4, 6, 8 adds 2 each time.",
+      "answer": true,
+      "explanation": "2, 4, 6, 8 adds 2 each time.",
+      "id": "mathematics-gpatterns-math-3",
+      "difficulty": 1,
+      "tags": [
+        "patterns-math"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s have a rule: 3, 6, 9, 12 grows by adding 3 (multiples of 3).",
+      "acceptedAnswers": [
+        "pattern"
+      ],
+      "explanation": "pattern: A repeating arrangement with a rule.",
+      "id": "mathematics-gpatterns-math-4",
+      "difficulty": 1,
+      "tags": [
+        "patterns-math"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about number and shape patterns is true?",
+      "options": [
+        "Add 2",
+        "Growing patterns",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "2, 4, 6, 8 adds 2 each time.",
+      "id": "mathematics-gpatterns-math-5",
+      "difficulty": 1,
+      "tags": [
+        "patterns-math"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Round 47 to the nearest ten?",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "explanation": "47 rounds to 50.",
+      "id": "mathematics-gestimation-1",
+      "difficulty": 1,
+      "tags": [
+        "estimation"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Round 42 to the nearest ten?",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "42 rounds to 40.",
+      "id": "mathematics-gestimation-2",
+      "difficulty": 1,
+      "tags": [
+        "estimation"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: round up at 5 - Ones digit 5+ rounds up to the next ten.",
+      "answer": true,
+      "explanation": "Ones digit 5+ rounds up to the next ten.",
+      "id": "mathematics-gestimation-3",
+      "difficulty": 1,
+      "tags": [
+        "estimation"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Estimation and rounding is known for: A close guess. The missing word is _____.",
+      "acceptedAnswers": [
+        "estimate"
+      ],
+      "explanation": "estimate: A close guess.",
+      "id": "mathematics-gestimation-4",
+      "difficulty": 1,
+      "tags": [
+        "estimation"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about estimation and rounding is true?",
+      "options": [
+        "Round up at 5",
+        "Check answers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ones digit 5+ rounds up to the next ten.",
+      "id": "mathematics-gestimation-5",
+      "difficulty": 1,
+      "tags": [
+        "estimation"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Sara has 15 stickers and gives away 7 - how many are left?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "15 - 7 = 8 stickers left.",
+      "id": "mathematics-gword-problems-1",
+      "difficulty": 1,
+      "tags": [
+        "word-problems"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the word 'total' usually mean in a problem?",
+      "acceptedAnswers": [
+        "Add"
+      ],
+      "explanation": "'Total' means add.",
+      "id": "mathematics-gword-problems-2",
+      "difficulty": 1,
+      "tags": [
+        "word-problems"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: key words - 'Total' means add; 'left' means subtract.",
+      "answer": true,
+      "explanation": "'Total' means add; 'left' means subtract.",
+      "id": "mathematics-gword-problems-3",
+      "difficulty": 1,
+      "tags": [
+        "word-problems"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "To solve a _____: 1) read carefully, 2) find the numbers and key words (total = add, left = subtract, each = divide, groups of = multiply), 3) write a number sentence, 4) solve, 5) check the answer makes sense.",
+      "acceptedAnswers": [
+        "word problem",
+        "word-problem"
+      ],
+      "explanation": "word problem: A maths question in words.",
+      "id": "mathematics-gword-problems-4",
+      "difficulty": 1,
+      "tags": [
+        "word-problems"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about solving word problems is true?",
+      "options": [
+        "Key words",
+        "Check",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Total' means add; 'left' means subtract.",
+      "id": "mathematics-gword-problems-5",
+      "difficulty": 1,
+      "tags": [
+        "word-problems"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many fils make one dirham?",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "100 fils = 1 dirham.",
+      "id": "mathematics-gmoney-math-1",
+      "difficulty": 1,
+      "tags": [
+        "money-math"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "If a toy costs 2 dirhams and you pay 5, how much change?",
+      "acceptedAnswers": [
+        "3 dirhams"
+      ],
+      "explanation": "5 - 2 = 3 dirhams change.",
+      "id": "mathematics-gmoney-math-2",
+      "difficulty": 1,
+      "tags": [
+        "money-math"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 100 fils = 1 dirham - 1 AED = 100 fils.",
+      "answer": true,
+      "explanation": "1 AED = 100 fils.",
+      "id": "mathematics-gmoney-math-3",
+      "difficulty": 1,
+      "tags": [
+        "money-math"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Money is known for: The UAE currency unit. The missing word is _____.",
+      "acceptedAnswers": [
+        "dirham (aed)",
+        "dirham-(aed)"
+      ],
+      "explanation": "dirham (AED): The UAE currency unit.",
+      "id": "mathematics-gmoney-math-4",
+      "difficulty": 1,
+      "tags": [
+        "money-math"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about money is true?",
+      "options": [
+        "100 fils = 1 dirham",
+        "Coins",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "1 AED = 100 fils.",
+      "id": "mathematics-gmoney-math-5",
+      "difficulty": 1,
+      "tags": [
+        "money-math"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In a pictogram, what tells you what each symbol equals?",
+      "acceptedAnswers": [
+        "The key"
+      ],
+      "explanation": "The key explains the symbols.",
+      "id": "mathematics-gdata-and-graphs-1",
+      "difficulty": 1,
+      "tags": [
+        "data-and-graphs"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What chart uses bars of different heights?",
+      "acceptedAnswers": [
+        "A bar chart"
+      ],
+      "explanation": "Bar charts use bars.",
+      "id": "mathematics-gdata-and-graphs-2",
+      "difficulty": 1,
+      "tags": [
+        "data-and-graphs"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: key - A pictogram key says what each symbol equals.",
+      "answer": true,
+      "explanation": "A pictogram key says what each symbol equals.",
+      "id": "mathematics-gdata-and-graphs-3",
+      "difficulty": 1,
+      "tags": [
+        "data-and-graphs"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is information we collect.",
+      "acceptedAnswers": [
+        "data"
+      ],
+      "explanation": "data: Collected information.",
+      "id": "mathematics-gdata-and-graphs-4",
+      "difficulty": 1,
+      "tags": [
+        "data-and-graphs"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each reading graphs and tables word to its meaning:",
+      "pairs": [
+        {
+          "left": "data",
+          "right": "Collected information."
+        },
+        {
+          "left": "pictogram",
+          "right": "A chart using pictures with a key."
+        },
+        {
+          "left": "bar chart",
+          "right": "A chart using bars."
+        },
+        {
+          "left": "key",
+          "right": "Explains what each symbol represents."
+        }
+      ],
+      "explanation": "data = Collected information.; pictogram = A chart using pictures with a key.; bar chart = A chart using bars.; key = Explains what each symbol represents.",
+      "id": "mathematics-gdata-and-graphs-5",
+      "difficulty": 1,
+      "tags": [
+        "data-and-graphs"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where is the point (3, 2)?",
+      "acceptedAnswers": [
+        "3 across, 2 up"
+      ],
+      "explanation": "x = 3 across, y = 2 up.",
+      "id": "mathematics-gcoordinates-1",
+      "difficulty": 1,
+      "tags": [
+        "coordinates"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which comes first in coordinates - across or up?",
+      "acceptedAnswers": [
+        "Across (x) first"
+      ],
+      "explanation": "Across (x) comes first.",
+      "id": "mathematics-gcoordinates-2",
+      "difficulty": 1,
+      "tags": [
+        "coordinates"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: across then up - x first (across), then y (up).",
+      "answer": true,
+      "explanation": "x first (across), then y (up).",
+      "id": "mathematics-gcoordinates-3",
+      "difficulty": 1,
+      "tags": [
+        "coordinates"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s give a point's position: the first number is how far across (x), the second how far up (y) - always across before up!",
+      "acceptedAnswers": [
+        "coordinate"
+      ],
+      "explanation": "coordinate: A pair of numbers locating a point.",
+      "id": "mathematics-gcoordinates-4",
+      "difficulty": 1,
+      "tags": [
+        "coordinates"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each coordinates on a grid word to its meaning:",
+      "pairs": [
+        {
+          "left": "coordinate",
+          "right": "A pair of numbers locating a point."
+        },
+        {
+          "left": "x-axis",
+          "right": "The horizontal (across) line."
+        },
+        {
+          "left": "y-axis",
+          "right": "The vertical (up) line."
+        },
+        {
+          "left": "origin",
+          "right": "The point (0, 0)."
+        }
+      ],
+      "explanation": "coordinate = A pair of numbers locating a point.; x-axis = The horizontal (across) line.; y-axis = The vertical (up) line.; origin = The point (0, 0).",
+      "id": "mathematics-gcoordinates-5",
+      "difficulty": 1,
+      "tags": [
+        "coordinates"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many degrees is a right angle?",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "explanation": "A right angle is 90°.",
+      "id": "mathematics-gangles-1",
+      "difficulty": 1,
+      "tags": [
+        "angles"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tool measures angles?",
+      "acceptedAnswers": [
+        "A protractor"
+      ],
+      "explanation": "A protractor measures angles.",
+      "id": "mathematics-gangles-2",
+      "difficulty": 1,
+      "tags": [
+        "angles"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: right angle - 90 degrees - like a book corner.",
+      "answer": true,
+      "explanation": "90 degrees - like a book corner.",
+      "id": "mathematics-gangles-3",
+      "difficulty": 1,
+      "tags": [
+        "angles"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are measured in degrees (°).",
+      "acceptedAnswers": [
+        "angle"
+      ],
+      "explanation": "angle: The opening between two lines at a point.",
+      "id": "mathematics-gangles-4",
+      "difficulty": 1,
+      "tags": [
+        "angles"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each angles word to its meaning:",
+      "pairs": [
+        {
+          "left": "angle",
+          "right": "The opening between two lines at a point."
+        },
+        {
+          "left": "degree (°)",
+          "right": "The unit for measuring angles."
+        },
+        {
+          "left": "protractor",
+          "right": "A tool for measuring angles."
+        },
+        {
+          "left": "acute/obtuse",
+          "right": "Less than 90° / more than 90°."
+        }
+      ],
+      "explanation": "angle = The opening between two lines at a point.; degree (°) = The unit for measuring angles.; protractor = A tool for measuring angles.; acute/obtuse = Less than 90° / more than 90°.",
+      "id": "mathematics-gangles-5",
+      "difficulty": 1,
+      "tags": [
+        "angles"
+      ],
+      "imageId": "shapes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the perimeter of a 5 cm by 3 cm rectangle?",
+      "acceptedAnswers": [
+        "16 cm"
+      ],
+      "explanation": "5+3+5+3 = 16 cm.",
+      "id": "mathematics-gperimeter-and-area-1",
+      "difficulty": 1,
+      "tags": [
+        "perimeter-and-area"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the area of a 5 cm by 3 cm rectangle?",
+      "acceptedAnswers": [
+        "15 square cm"
+      ],
+      "explanation": "5 × 3 = 15 cm².",
+      "id": "mathematics-gperimeter-and-area-2",
+      "difficulty": 1,
+      "tags": [
+        "perimeter-and-area"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: perimeter - Add all sides.",
+      "answer": true,
+      "explanation": "Add all sides.",
+      "id": "mathematics-gperimeter-and-area-3",
+      "difficulty": 1,
+      "tags": [
+        "perimeter-and-area"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ = add all the side lengths (a 5 cm × 3 cm rectangle has perimeter 5+3+5+3 = 16 cm).",
+      "acceptedAnswers": [
+        "perimeter"
+      ],
+      "explanation": "perimeter: The distance around a shape.",
+      "id": "mathematics-gperimeter-and-area-4",
+      "difficulty": 1,
+      "tags": [
+        "perimeter-and-area"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about perimeter and area is true?",
+      "options": [
+        "Perimeter",
+        "Area",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Add all sides.",
+      "id": "mathematics-gperimeter-and-area-5",
+      "difficulty": 1,
+      "tags": [
+        "perimeter-and-area"
+      ],
+      "imageId": "ruler"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the chance of rolling a 3 on a fair dice?",
+      "acceptedAnswers": [
+        "1 in 6 (1/6)"
+      ],
+      "explanation": "One side out of six = 1/6.",
+      "id": "mathematics-gprobability-1",
+      "difficulty": 1,
+      "tags": [
+        "probability"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "If something always happens, its probability is...?",
+      "acceptedAnswers": [
+        "Certain (1)"
+      ],
+      "explanation": "It is certain.",
+      "id": "mathematics-gprobability-2",
+      "difficulty": 1,
+      "tags": [
+        "probability"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: dice - One number on a dice = 1 in 6 chance.",
+      "answer": true,
+      "explanation": "One number on a dice = 1 in 6 chance.",
+      "id": "mathematics-gprobability-3",
+      "difficulty": 1,
+      "tags": [
+        "probability"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ can be described as impossible, unlikely, even chance (50/50), likely, or certain.",
+      "acceptedAnswers": [
+        "probability"
+      ],
+      "explanation": "probability: How likely an event is.",
+      "id": "mathematics-gprobability-4",
+      "difficulty": 1,
+      "tags": [
+        "probability"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about chance and probability is true?",
+      "options": [
+        "Dice",
+        "Even chance",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One number on a dice = 1 in 6 chance.",
+      "id": "mathematics-gprobability-5",
+      "difficulty": 1,
+      "tags": [
+        "probability"
+      ],
+      "imageId": "pattern"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "If 7 times 8 is 56, what is 56 divided by 8?",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "56 ÷ 8 = 7.",
+      "id": "mathematics-gmultiplication-division-link-1",
+      "difficulty": 1,
+      "tags": [
+        "multiplication-division-link"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are operations that undo each other called?",
+      "acceptedAnswers": [
+        "Inverse operations"
+      ],
+      "explanation": "Multiplication and division are inverses.",
+      "id": "mathematics-gmultiplication-division-link-2",
+      "difficulty": 1,
+      "tags": [
+        "multiplication-division-link"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fact family - 4×5=20 gives 20÷5=4 and 20÷4=5.",
+      "answer": true,
+      "explanation": "4×5=20 gives 20÷5=4 and 20÷4=5.",
+      "id": "mathematics-gmultiplication-division-link-3",
+      "difficulty": 1,
+      "tags": [
+        "multiplication-division-link"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ uses the same numbers: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5.",
+      "acceptedAnswers": [
+        "fact family",
+        "fact-family"
+      ],
+      "explanation": "fact family: A set of related multiplication/division facts.",
+      "id": "mathematics-gmultiplication-division-link-4",
+      "difficulty": 1,
+      "tags": [
+        "multiplication-division-link"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about multiplication and division facts is true?",
+      "options": [
+        "Fact family",
+        "Inverse",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "4×5=20 gives 20÷5=4 and 20÷4=5.",
+      "id": "mathematics-gmultiplication-division-link-5",
+      "difficulty": 1,
+      "tags": [
+        "multiplication-division-link"
+      ],
+      "imageId": "numbers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which way do you jump to add on a number line?",
+      "acceptedAnswers": [
+        "To the right"
+      ],
+      "explanation": "Adding a positive number moves you to the right.",
+      "id": "mathematics-gnumber-lines-1",
+      "difficulty": 1,
+      "tags": [
+        "number-lines"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: zero is the middle - Numbers below zero are negative.",
+      "answer": true,
+      "explanation": "Numbers below zero are negative.",
+      "id": "mathematics-gnumber-lines-2",
+      "difficulty": 1,
+      "tags": [
+        "number-lines"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ puts numbers in order, with the counting numbers to the right of zero and the negative numbers to the left.",
+      "acceptedAnswers": [
+        "number line",
+        "number-line"
+      ],
+      "explanation": "number line: A line marked with numbers in order.",
+      "id": "mathematics-gnumber-lines-3",
+      "difficulty": 1,
+      "tags": [
+        "number-lines"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about number lines is true?",
+      "options": [
+        "Zero is the middle",
+        "Jumping counts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Numbers below zero are negative.",
+      "id": "mathematics-gnumber-lines-4",
+      "difficulty": 1,
+      "tags": [
+        "number-lines"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about number lines is correct?",
+      "options": [
+        "Jumping counts",
+        "Zero is the middle",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Moving right adds and moving left subtracts.",
+      "id": "mathematics-gnumber-lines-5",
+      "difficulty": 1,
+      "tags": [
+        "number-lines"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 7 plus minus 3?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Adding a negative number is the same as taking away.",
+      "id": "mathematics-gnumbers-below-zero-1",
+      "difficulty": 1,
+      "tags": [
+        "numbers-below-zero"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: minus means below zero - A temperature of -5 is five degrees below freezing.",
+      "answer": true,
+      "explanation": "A temperature of -5 is five degrees below freezing.",
+      "id": "mathematics-gnumbers-below-zero-2",
+      "difficulty": 1,
+      "tags": [
+        "numbers-below-zero"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "We use _____ numbers to show how much less than zero something is: a temperature of minus 5 degrees is five degrees below freezing, and a debt of 20 dirhams is 20 less than having nothing.",
+      "acceptedAnswers": [
+        "negative"
+      ],
+      "explanation": "negative: Less than zero.",
+      "id": "mathematics-gnumbers-below-zero-3",
+      "difficulty": 1,
+      "tags": [
+        "numbers-below-zero"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about numbers below zero is true?",
+      "options": [
+        "Minus means below zero",
+        "Subtracting a negative",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A temperature of -5 is five degrees below freezing.",
+      "id": "mathematics-gnumbers-below-zero-4",
+      "difficulty": 1,
+      "tags": [
+        "numbers-below-zero"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about numbers below zero is correct?",
+      "options": [
+        "Subtracting a negative",
+        "Minus means below zero",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adding minus 3 is the same as taking away 3.",
+      "id": "mathematics-gnumbers-below-zero-5",
+      "difficulty": 1,
+      "tags": [
+        "numbers-below-zero"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is 1 a prime number?",
+      "acceptedAnswers": [
+        "No"
+      ],
+      "explanation": "One has only one factor, so it is not prime.",
+      "id": "mathematics-gprime-numbers-1",
+      "difficulty": 1,
+      "tags": [
+        "prime-numbers"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: exactly two factors - A prime divides only by one and itself.",
+      "answer": true,
+      "explanation": "A prime divides only by one and itself.",
+      "id": "mathematics-gprime-numbers-2",
+      "difficulty": 1,
+      "tags": [
+        "prime-numbers"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ has exactly two factors: one and itself.",
+      "acceptedAnswers": [
+        "prime number",
+        "prime-number"
+      ],
+      "explanation": "prime number: A number with exactly two factors.",
+      "id": "mathematics-gprime-numbers-3",
+      "difficulty": 1,
+      "tags": [
+        "prime-numbers"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about prime numbers is true?",
+      "options": [
+        "Exactly two factors",
+        "One is not prime",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A prime divides only by one and itself.",
+      "id": "mathematics-gprime-numbers-4",
+      "difficulty": 1,
+      "tags": [
+        "prime-numbers"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about prime numbers is correct?",
+      "options": [
+        "One is not prime",
+        "Exactly two factors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One has only one factor.",
+      "id": "mathematics-gprime-numbers-5",
+      "difficulty": 1,
+      "tags": [
+        "prime-numbers"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is 12 a multiple of 3?",
+      "acceptedAnswers": [
+        "Yes"
+      ],
+      "explanation": "12 is 3 times 4, so 3 is a factor of 12.",
+      "id": "mathematics-gfactors-and-multiples-1",
+      "difficulty": 1,
+      "tags": [
+        "factors-and-multiples"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 12 has six factors - 1, 2, 3, 4, 6 and 12.",
+      "answer": true,
+      "explanation": "1, 2, 3, 4, 6 and 12.",
+      "id": "mathematics-gfactors-and-multiples-2",
+      "difficulty": 1,
+      "tags": [
+        "factors-and-multiples"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____s of 12 are the numbers that divide into it: 1, 2, 3, 4, 6 and 12.",
+      "acceptedAnswers": [
+        "factor"
+      ],
+      "explanation": "factor: A number that divides exactly into another.",
+      "id": "mathematics-gfactors-and-multiples-3",
+      "difficulty": 1,
+      "tags": [
+        "factors-and-multiples"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about factors and multiples is true?",
+      "options": [
+        "12 has six factors",
+        "Common factors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "1, 2, 3, 4, 6 and 12.",
+      "id": "mathematics-gfactors-and-multiples-4",
+      "difficulty": 1,
+      "tags": [
+        "factors-and-multiples"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about factors and multiples is correct?",
+      "options": [
+        "Common factors",
+        "12 has six factors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Taking out common factors simplifies fractions.",
+      "id": "mathematics-gfactors-and-multiples-5",
+      "difficulty": 1,
+      "tags": [
+        "factors-and-multiples"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the Roman numeral XV?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "X is 10 and V is 5, so XV is 15.",
+      "id": "mathematics-groman-numerals-1",
+      "difficulty": 1,
+      "tags": [
+        "roman-numerals"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: seven symbols - I, V, X, L, C, D and M cover all the numbers you need.",
+      "answer": true,
+      "explanation": "I, V, X, L, C, D and M cover all the numbers you need.",
+      "id": "mathematics-groman-numerals-2",
+      "difficulty": 1,
+      "tags": [
+        "roman-numerals"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Roman _____s were used by the Romans, and we still see them on clock faces and old buildings.",
+      "acceptedAnswers": [
+        "numeral"
+      ],
+      "explanation": "numeral: A written symbol for a number.",
+      "id": "mathematics-groman-numerals-3",
+      "difficulty": 1,
+      "tags": [
+        "roman-numerals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about roman numerals is true?",
+      "options": [
+        "Seven symbols",
+        "Subtract when smaller comes first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "I, V, X, L, C, D and M cover all the numbers you need.",
+      "id": "mathematics-groman-numerals-4",
+      "difficulty": 1,
+      "tags": [
+        "roman-numerals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about roman numerals is correct?",
+      "options": [
+        "Subtract when smaller comes first",
+        "Seven symbols",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "IV is 4 but VI is 6.",
+      "id": "mathematics-groman-numerals-5",
+      "difficulty": 1,
+      "tags": [
+        "roman-numerals"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long is the diameter of a circle with radius 5?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "The diameter is twice the radius.",
+      "id": "mathematics-gcircles-and-radius-1",
+      "difficulty": 1,
+      "tags": [
+        "circles-and-radius"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: diameter is double the radius - A diameter crosses the circle through the middle.",
+      "answer": true,
+      "explanation": "A diameter crosses the circle through the middle.",
+      "id": "mathematics-gcircles-and-radius-2",
+      "difficulty": 1,
+      "tags": [
+        "circles-and-radius"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A circle is the set of all the points the same distance from its centre, and that distance is the _____.",
+      "acceptedAnswers": [
+        "radius"
+      ],
+      "explanation": "radius: The distance from the centre of a circle to its edge.",
+      "id": "mathematics-gcircles-and-radius-3",
+      "difficulty": 1,
+      "tags": [
+        "circles-and-radius"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about circles and radius is true?",
+      "options": [
+        "Diameter is double the radius",
+        "Circles are everywhere",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A diameter crosses the circle through the middle.",
+      "id": "mathematics-gcircles-and-radius-4",
+      "difficulty": 1,
+      "tags": [
+        "circles-and-radius"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about circles and radius is correct?",
+      "options": [
+        "Circles are everywhere",
+        "Diameter is double the radius",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wheels, coins and eyes are all round.",
+      "id": "mathematics-gcircles-and-radius-5",
+      "difficulty": 1,
+      "tags": [
+        "circles-and-radius"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the volume of a box 2 cm by 3 cm by 4 cm?",
+      "acceptedAnswers": [
+        "24 cubic centimetres"
+      ],
+      "explanation": "Multiply the three lengths together.",
+      "id": "mathematics-gmeasuring-volume-1",
+      "difficulty": 1,
+      "tags": [
+        "measuring-volume"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: litres and cubic centimetres - A litre is 1,000 cubic centimetres.",
+      "answer": true,
+      "explanation": "A litre is 1,000 cubic centimetres.",
+      "id": "mathematics-gmeasuring-volume-2",
+      "difficulty": 1,
+      "tags": [
+        "measuring-volume"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is the amount of space a shape takes up, and we measure it in litres or cubic centimetres.",
+      "acceptedAnswers": [
+        "volume"
+      ],
+      "explanation": "volume: The space a shape takes up.",
+      "id": "mathematics-gmeasuring-volume-3",
+      "difficulty": 1,
+      "tags": [
+        "measuring-volume"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about measuring volume is true?",
+      "options": [
+        "Litres and cubic centimetres",
+        "Length times width times height",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A litre is 1,000 cubic centimetres.",
+      "id": "mathematics-gmeasuring-volume-4",
+      "difficulty": 1,
+      "tags": [
+        "measuring-volume"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about measuring volume is correct?",
+      "options": [
+        "Length times width times height",
+        "Litres and cubic centimetres",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "That is how you work out a box's volume.",
+      "id": "mathematics-gmeasuring-volume-5",
+      "difficulty": 1,
+      "tags": [
+        "measuring-volume"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "A bus leaves at 8:15 and arrives at 9:05. How long is the journey?",
+      "acceptedAnswers": [
+        "50 minutes"
+      ],
+      "explanation": "Subtract 8:15 from 9:05.",
+      "id": "mathematics-gtimetables-and-intervals-1",
+      "difficulty": 1,
+      "tags": [
+        "timetables-and-intervals"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: count forwards or backwards - Subtract the start from the finish for the duration.",
+      "answer": true,
+      "explanation": "Subtract the start from the finish for the duration.",
+      "id": "mathematics-gtimetables-and-intervals-2",
+      "difficulty": 1,
+      "tags": [
+        "timetables-and-intervals"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Timetables and _____s is known for: The time between two things happening.",
+      "acceptedAnswers": [
+        "interval"
+      ],
+      "explanation": "interval: The time between two things happening.",
+      "id": "mathematics-gtimetables-and-intervals-3",
+      "difficulty": 1,
+      "tags": [
+        "timetables-and-intervals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about timetables and intervals is true?",
+      "options": [
+        "Count forwards or backwards",
+        "Check the notes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Subtract the start from the finish for the duration.",
+      "id": "mathematics-gtimetables-and-intervals-4",
+      "difficulty": 1,
+      "tags": [
+        "timetables-and-intervals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about timetables and intervals is correct?",
+      "options": [
+        "Check the notes",
+        "Count forwards or backwards",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Symbols can show services that run only sometimes.",
+      "id": "mathematics-gtimetables-and-intervals-5",
+      "difficulty": 1,
+      "tags": [
+        "timetables-and-intervals"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a slice covering half of a pie chart show?",
+      "acceptedAnswers": [
+        "50 per cent"
+      ],
+      "explanation": "Half of the whole circle is 50 out of 100.",
+      "id": "mathematics-greading-pie-charts-1",
+      "difficulty": 1,
+      "tags": [
+        "reading-pie-charts"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: a whole circle is 100% - Each slice shows its share of the total.",
+      "answer": true,
+      "explanation": "Each slice shows its share of the total.",
+      "id": "mathematics-greading-pie-charts-2",
+      "difficulty": 1,
+      "tags": [
+        "reading-pie-charts"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In a _____, the whole circle stands for everything, and each slice shows one part of it.",
+      "acceptedAnswers": [
+        "pie chart",
+        "pie-chart"
+      ],
+      "explanation": "pie chart: A round chart divided into slices.",
+      "id": "mathematics-greading-pie-charts-3",
+      "difficulty": 1,
+      "tags": [
+        "reading-pie-charts"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reading pie charts is true?",
+      "options": [
+        "A whole circle is 100%",
+        "Good for proportions",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each slice shows its share of the total.",
+      "id": "mathematics-greading-pie-charts-4",
+      "difficulty": 1,
+      "tags": [
+        "reading-pie-charts"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about reading pie charts is correct?",
+      "options": [
+        "Good for proportions",
+        "A whole circle is 100%",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "They show parts of a whole quickly.",
+      "id": "mathematics-greading-pie-charts-5",
+      "difficulty": 1,
+      "tags": [
+        "reading-pie-charts"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is a fair die more likely to give an even number?",
+      "acceptedAnswers": [
+        "No, even and odd are equally likely"
+      ],
+      "explanation": "There are three of each on a fair die.",
+      "id": "mathematics-gfair-games-and-chance-1",
+      "difficulty": 1,
+      "tags": [
+        "fair-games-and-chance"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: even and odd are equal - A fair die has three of each.",
+      "answer": true,
+      "explanation": "A fair die has three of each.",
+      "id": "mathematics-gfair-games-and-chance-2",
+      "difficulty": 1,
+      "tags": [
+        "fair-games-and-chance"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A game is _____ when each player has the same chance of winning, so the best guess is always half.",
+      "acceptedAnswers": [
+        "fair"
+      ],
+      "explanation": "fair: When everyone has the same chance.",
+      "id": "mathematics-gfair-games-and-chance-3",
+      "difficulty": 1,
+      "tags": [
+        "fair-games-and-chance"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fair games and chance is true?",
+      "options": [
+        "Even and odd are equal",
+        "Long run",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A fair die has three of each.",
+      "id": "mathematics-gfair-games-and-chance-4",
+      "difficulty": 1,
+      "tags": [
+        "fair-games-and-chance"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about fair games and chance is correct?",
+      "options": [
+        "Long run",
+        "Even and odd are equal",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Over many games the pattern settles down.",
+      "id": "mathematics-gfair-games-and-chance-5",
+      "difficulty": 1,
+      "tags": [
+        "fair-games-and-chance"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a handy trick for adding 39?",
+      "acceptedAnswers": [
+        "Add 40 and take away 1"
+      ],
+      "explanation": "Rounding to a friendly number makes it quicker.",
+      "id": "mathematics-gmental-maths-1",
+      "difficulty": 1,
+      "tags": [
+        "mental-maths"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: round then adjust - Round to 10, then add or take back the difference.",
+      "answer": true,
+      "explanation": "Round to 10, then add or take back the difference.",
+      "id": "mathematics-gmental-maths-2",
+      "difficulty": 1,
+      "tags": [
+        "mental-maths"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Fast _____ comes from patterns and tricks rather than raw speed.",
+      "acceptedAnswers": [
+        "mental maths",
+        "mental-maths"
+      ],
+      "explanation": "mental maths: Working out sums in your head.",
+      "id": "mathematics-gmental-maths-3",
+      "difficulty": 1,
+      "tags": [
+        "mental-maths"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mental maths is true?",
+      "options": [
+        "Round then adjust",
+        "Double and halve",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Round to 10, then add or take back the difference.",
+      "id": "mathematics-gmental-maths-4",
+      "difficulty": 1,
+      "tags": [
+        "mental-maths"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about mental maths is correct?",
+      "options": [
+        "Double and halve",
+        "Round then adjust",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "These make many sums quick.",
+      "id": "mathematics-gmental-maths-5",
+      "difficulty": 1,
+      "tags": [
+        "mental-maths"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do the three angles of a triangle add up to?",
+      "acceptedAnswers": [
+        "180 degrees"
+      ],
+      "explanation": "That is true for every triangle.",
+      "id": "mathematics-gtriangles-and-quadrilaterals-1",
+      "difficulty": 1,
+      "tags": [
+        "triangles-and-quadrilaterals"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: angles add to 180 - The three angles of any triangle make 180 degrees.",
+      "answer": true,
+      "explanation": "The three angles of any triangle make 180 degrees.",
+      "id": "mathematics-gtriangles-and-quadrilaterals-2",
+      "difficulty": 1,
+      "tags": [
+        "triangles-and-quadrilaterals"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is any shape with four straight sides, and the square, rectangle, rhombus, trapezium and kite are all quadrilaterals.",
+      "acceptedAnswers": [
+        "quadrilateral"
+      ],
+      "explanation": "quadrilateral: A shape with four straight sides.",
+      "id": "mathematics-gtriangles-and-quadrilaterals-3",
+      "difficulty": 1,
+      "tags": [
+        "triangles-and-quadrilaterals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about triangles and quadrilaterals is true?",
+      "options": [
+        "Angles add to 180",
+        "Many quadrilaterals",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The three angles of any triangle make 180 degrees.",
+      "id": "mathematics-gtriangles-and-quadrilaterals-4",
+      "difficulty": 1,
+      "tags": [
+        "triangles-and-quadrilaterals"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about triangles and quadrilaterals is correct?",
+      "options": [
+        "Many quadrilaterals",
+        "Angles add to 180",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Square, rectangle, rhombus, kite and trapezium are all four-sided.",
+      "id": "mathematics-gtriangles-and-quadrilaterals-5",
+      "difficulty": 1,
+      "tags": [
+        "triangles-and-quadrilaterals"
+      ]
     }
   ],
   "assets": [
     {
       "id": "numbers",
-      "full": "images/numbers.webp",
-      "thumb": "images/numbers.thumb.webp"
+      "full": "images/standardized/numbers.webp",
+      "thumb": "images/standardized/numbers.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "shapes",
-      "full": "images/shapes.webp",
-      "thumb": "images/shapes.thumb.webp"
+      "full": "images/standardized/shapes.webp",
+      "thumb": "images/standardized/shapes.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "clock",
-      "full": "images/clock.webp",
-      "thumb": "images/clock.thumb.webp"
+      "full": "images/standardized/clock.webp",
+      "thumb": "images/standardized/clock.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "pattern",
-      "full": "images/pattern.webp",
-      "thumb": "images/pattern.thumb.webp"
+      "full": "images/standardized/pattern.webp",
+      "thumb": "images/standardized/pattern.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "ruler",
-      "full": "images/ruler.webp",
-      "thumb": "images/ruler.thumb.webp"
+      "full": "images/standardized/ruler.webp",
+      "thumb": "images/standardized/ruler.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "number-lines-steps",
+      "full": "images/mathematics/number-lines-steps.svg",
+      "thumb": "images/mathematics/number-lines-steps.svg",
+      "alt": "Using a number line"
+    },
+    {
+      "id": "numbers-below-zero-steps",
+      "full": "images/mathematics/numbers-below-zero-steps.svg",
+      "thumb": "images/mathematics/numbers-below-zero-steps.svg",
+      "alt": "Negative numbers"
+    },
+    {
+      "id": "prime-numbers-steps",
+      "full": "images/mathematics/prime-numbers-steps.svg",
+      "thumb": "images/mathematics/prime-numbers-steps.svg",
+      "alt": "Testing a prime"
+    },
+    {
+      "id": "factors-and-multiples-steps",
+      "full": "images/mathematics/factors-and-multiples-steps.svg",
+      "thumb": "images/mathematics/factors-and-multiples-steps.svg",
+      "alt": "Factors and multiples"
+    },
+    {
+      "id": "roman-numerals-steps",
+      "full": "images/mathematics/roman-numerals-steps.svg",
+      "thumb": "images/mathematics/roman-numerals-steps.svg",
+      "alt": "Reading Roman numerals"
+    },
+    {
+      "id": "circles-and-radius-parts",
+      "full": "images/mathematics/circles-and-radius-parts.svg",
+      "thumb": "images/mathematics/circles-and-radius-parts.svg",
+      "alt": "Parts of a circle"
+    },
+    {
+      "id": "measuring-volume-steps",
+      "full": "images/mathematics/measuring-volume-steps.svg",
+      "thumb": "images/mathematics/measuring-volume-steps.svg",
+      "alt": "Finding volume"
+    },
+    {
+      "id": "timetables-and-intervals-steps",
+      "full": "images/mathematics/timetables-and-intervals-steps.svg",
+      "thumb": "images/mathematics/timetables-and-intervals-steps.svg",
+      "alt": "Reading a timetable"
+    },
+    {
+      "id": "reading-pie-charts-steps",
+      "full": "images/mathematics/reading-pie-charts-steps.svg",
+      "thumb": "images/mathematics/reading-pie-charts-steps.svg",
+      "alt": "Reading a pie chart"
+    },
+    {
+      "id": "fair-games-and-chance-steps",
+      "full": "images/mathematics/fair-games-and-chance-steps.svg",
+      "thumb": "images/mathematics/fair-games-and-chance-steps.svg",
+      "alt": "Fair and unfair games"
+    },
+    {
+      "id": "mental-maths-steps",
+      "full": "images/mathematics/mental-maths-steps.svg",
+      "thumb": "images/mathematics/mental-maths-steps.svg",
+      "alt": "Mental maths trick"
+    },
+    {
+      "id": "triangles-and-quadrilaterals-parts",
+      "full": "images/mathematics/triangles-and-quadrilaterals-parts.svg",
+      "thumb": "images/mathematics/triangles-and-quadrilaterals-parts.svg",
+      "alt": "Straight-sided shapes"
     }
   ],
   "attributions": {
@@ -330,6 +6012,114 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Metr_krawiecki.jpg",
       "attributionRequired": true
+    },
+    "number-lines-steps": {
+      "title": "Using a number line (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "numbers-below-zero-steps": {
+      "title": "Negative numbers (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "prime-numbers-steps": {
+      "title": "Testing a prime (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "factors-and-multiples-steps": {
+      "title": "Factors and multiples (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "roman-numerals-steps": {
+      "title": "Reading Roman numerals (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "circles-and-radius-parts": {
+      "title": "Parts of a circle (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "measuring-volume-steps": {
+      "title": "Finding volume (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "timetables-and-intervals-steps": {
+      "title": "Reading a timetable (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "reading-pie-charts-steps": {
+      "title": "Reading a pie chart (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "fair-games-and-chance-steps": {
+      "title": "Fair and unfair games (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "mental-maths-steps": {
+      "title": "Mental maths trick (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "triangles-and-quadrilaterals-parts": {
+      "title": "Straight-sided shapes (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

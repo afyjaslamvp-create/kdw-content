@@ -1,6 +1,6 @@
 {
   "packId": "countries-flags-capitals",
-  "packVersion": "1.0.0",
+  "packVersion": "1.12.1",
   "schemaVersion": 1,
   "title": "Countries, Flags and Capitals",
   "description": "Learn about the countries of the world.",
@@ -25,7 +25,68 @@
         "flag",
         "uae"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The flag of the United Arab Emirates has four colours in a vertical band on the hoist side.",
+        "keyWords": [
+          "flag",
+          "uae"
+        ]
+      },
+      "grade2": {
+        "body": "The flag of the United Arab Emirates has four colours in a vertical band on the hoist side. The colours are red, green, white and black. The seven white stars stand for the seven emirates that joined together. The seven stars represent the seven emirates. The colours red, green, white and black are shared by several Arab flags. The flag was first raised in 1971 when the UAE was formed.",
+        "keyWords": [
+          "flag",
+          "uae"
+        ]
+      },
+      "sections": [
+        {
+          "id": "uae-flag-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The flag of the United Arab Emirates has four colours in a vertical band on the hoist side."
+          ]
+        },
+        {
+          "id": "uae-flag-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The flag of the United Arab Emirates has four colours in a vertical band on the hoist side. The colours are red, green, white and black. The seven white stars stand for the seven emirates that joined together. The seven stars represent the seven emirates. The colours red, green, white and black are shared by several Arab flags. The flag was first raised in 1971 when the UAE was formed."
+          ]
+        },
+        {
+          "id": "uae-flag-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The seven stars represent the seven emirates."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The colours red, green, white and black are shared by several Arab flags."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The flag was first raised in 1971 when the UAE was formed."
+            }
+          ]
+        },
+        {
+          "id": "uae-flag-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cc-q2"
+        }
+      ]
     },
     {
       "id": "uae-capital",
@@ -44,7 +105,68 @@
         "uae",
         "city"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Abu Dhabi sits on an island in the Persian Gulf.",
+        "keyWords": [
+          "uae",
+          "city"
+        ]
+      },
+      "grade2": {
+        "body": "Abu Dhabi sits on an island in the Persian Gulf. It is the biggest of the seven emirates and has grown very quickly. Dubai is the most famous emirate, but Abu Dhabi is the capital. Abu Dhabi means 'father of the gazelle' in Arabic. The UAE has seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Abu Dhabi and Dubai are both UNESCO World Heritage cities.",
+        "keyWords": [
+          "uae",
+          "city"
+        ]
+      },
+      "sections": [
+        {
+          "id": "uae-capital-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Abu Dhabi sits on an island in the Persian Gulf."
+          ]
+        },
+        {
+          "id": "uae-capital-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Abu Dhabi sits on an island in the Persian Gulf. It is the biggest of the seven emirates and has grown very quickly. Dubai is the most famous emirate, but Abu Dhabi is the capital. Abu Dhabi means 'father of the gazelle' in Arabic. The UAE has seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Abu Dhabi and Dubai are both UNESCO World Heritage cities."
+          ]
+        },
+        {
+          "id": "uae-capital-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Abu Dhabi means 'father of the gazelle' in Arabic."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The UAE has seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Abu Dhabi and Dubai are both UNESCO World Heritage cities."
+            }
+          ]
+        },
+        {
+          "id": "uae-capital-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-legacy-uae-capital"
+        }
+      ]
     },
     {
       "id": "france",
@@ -63,7 +185,68 @@
         "country",
         "france"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "France is famous for the Eiffel Tower, for delicious food and for its many museums.",
+        "keyWords": [
+          "country",
+          "france"
+        ]
+      },
+      "grade2": {
+        "body": "France is famous for the Eiffel Tower, for delicious food and for its many museums. The flag of France has three vertical stripes: blue, white and red. The Eiffel Tower can grow about 15 centimetres in hot summer days. France is called the Hexagon because of its shape on a map. The Louvre is the biggest art museum in the world.",
+        "keyWords": [
+          "country",
+          "france"
+        ]
+      },
+      "sections": [
+        {
+          "id": "france-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "France is famous for the Eiffel Tower, for delicious food and for its many museums."
+          ]
+        },
+        {
+          "id": "france-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "France is famous for the Eiffel Tower, for delicious food and for its many museums. The flag of France has three vertical stripes: blue, white and red. The Eiffel Tower can grow about 15 centimetres in hot summer days. France is called the Hexagon because of its shape on a map. The Louvre is the biggest art museum in the world."
+          ]
+        },
+        {
+          "id": "france-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Eiffel Tower can grow about 15 centimetres in hot summer days."
+            },
+            {
+              "title": "Fact 2",
+              "text": "France is called the Hexagon because of its shape on a map."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The Louvre is the biggest art museum in the world."
+            }
+          ]
+        },
+        {
+          "id": "france-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-legacy-france"
+        }
+      ]
     },
     {
       "id": "japan",
@@ -82,7 +265,68 @@
         "country",
         "japan"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Japan is made of many islands. People there are famous for their amazing food, their trains and their cherry blossom trees in spring.",
+        "keyWords": [
+          "country",
+          "japan"
+        ]
+      },
+      "grade2": {
+        "body": "Japan is made of many islands. People there are famous for their amazing food, their trains and their cherry blossom trees in spring. Tokyo is the capital and the biggest city in the world. Japan is made of more than 6,000 islands. The Shinkansen bullet train travels about 300 kilometres an hour. Japan has more than 100 active volcanoes.",
+        "keyWords": [
+          "country",
+          "japan"
+        ]
+      },
+      "sections": [
+        {
+          "id": "japan-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Japan is made of many islands. People there are famous for their amazing food, their trains and their cherry blossom trees in spring."
+          ]
+        },
+        {
+          "id": "japan-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Japan is made of many islands. People there are famous for their amazing food, their trains and their cherry blossom trees in spring. Tokyo is the capital and the biggest city in the world. Japan is made of more than 6,000 islands. The Shinkansen bullet train travels about 300 kilometres an hour. Japan has more than 100 active volcanoes."
+          ]
+        },
+        {
+          "id": "japan-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Japan is made of more than 6,000 islands."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The Shinkansen bullet train travels about 300 kilometres an hour."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Japan has more than 100 active volcanoes."
+            }
+          ]
+        },
+        {
+          "id": "japan-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-legacy-japan"
+        }
+      ]
     },
     {
       "id": "egypt",
@@ -101,7 +345,68 @@
         "country",
         "egypt"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Egypt is in north east Africa and most people live along the Nile.",
+        "keyWords": [
+          "country",
+          "egypt"
+        ]
+      },
+      "grade2": {
+        "body": "Egypt is in north east Africa and most people live along the Nile. The pyramids were built about 4,500 years ago as tombs for kings. Cairo is the capital. The Great Pyramid is almost 4,500 years old. The Nile is one of the longest rivers in the world. Egypt is one of the oldest countries in the world.",
+        "keyWords": [
+          "country",
+          "egypt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "egypt-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Egypt is in north east Africa and most people live along the Nile."
+          ]
+        },
+        {
+          "id": "egypt-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Egypt is in north east Africa and most people live along the Nile. The pyramids were built about 4,500 years ago as tombs for kings. Cairo is the capital. The Great Pyramid is almost 4,500 years old. The Nile is one of the longest rivers in the world. Egypt is one of the oldest countries in the world."
+          ]
+        },
+        {
+          "id": "egypt-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Great Pyramid is almost 4,500 years old."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The Nile is one of the longest rivers in the world."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Egypt is one of the oldest countries in the world."
+            }
+          ]
+        },
+        {
+          "id": "egypt-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-legacy-egypt"
+        }
+      ]
     },
     {
       "id": "brazil",
@@ -120,7 +425,3004 @@
         "country",
         "brazil"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Brazil is home to the Amazon rainforest, which is the biggest forest on Earth.",
+        "keyWords": [
+          "country",
+          "brazil"
+        ]
+      },
+      "grade2": {
+        "body": "Brazil is home to the Amazon rainforest, which is the biggest forest on Earth. It also has the famous carnival with drums, dancers and bright feathers. Brasilia is the capital. About 60 percent of the Amazon forest is in Brazil. Brazil has won the football World Cup five times. Portuguese is the main language of Brazil.",
+        "keyWords": [
+          "country",
+          "brazil"
+        ]
+      },
+      "sections": [
+        {
+          "id": "brazil-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Brazil is home to the Amazon rainforest, which is the biggest forest on Earth."
+          ]
+        },
+        {
+          "id": "brazil-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Brazil is home to the Amazon rainforest, which is the biggest forest on Earth. It also has the famous carnival with drums, dancers and bright feathers. Brasilia is the capital. About 60 percent of the Amazon forest is in Brazil. Brazil has won the football World Cup five times. Portuguese is the main language of Brazil."
+          ]
+        },
+        {
+          "id": "brazil-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "About 60 percent of the Amazon forest is in Brazil."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Brazil has won the football World Cup five times."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Portuguese is the main language of Brazil."
+            }
+          ]
+        },
+        {
+          "id": "brazil-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "cc-q7"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-country",
+      "title": "What is a country?",
+      "summary": "A nation with its own land, government and flag.",
+      "grade1": {
+        "body": "A country is a nation - like the UAE - with its own land, rules and flag.",
+        "keyWords": [
+          "nation / country",
+          "capital city",
+          "border"
+        ]
+      },
+      "grade2": {
+        "body": "A country (nation) has defined borders, its own government and laws, and often a flag, anthem and capital city. There are about 195 countries in the world. Some are huge (Canada), some tiny (Vatican City). The UN recognises 193 member states.",
+        "keyWords": [
+          "border"
+        ]
+      },
+      "sections": [
+        {
+          "id": "what-is-a-country-explanation",
+          "title": "How what is a country? works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A country (nation) has defined borders, its own government and laws, and often a flag, anthem and capital city. There are about 195 countries in the world. Some are huge (Canada), some tiny (Vatican City). The UN recognises 193 member states."
+          ]
+        },
+        {
+          "id": "what-is-a-country-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "~195 countries",
+              "text": "About 195 countries exist.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "193 UN members",
+              "text": "The UN has 193 member states."
+            }
+          ]
+        },
+        {
+          "id": "what-is-a-country-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "nation / country",
+              "definition": "A land with its own government."
+            },
+            {
+              "term": "capital city",
+              "definition": "The main city where the government sits."
+            },
+            {
+              "term": "border",
+              "definition": "The line between two countries."
+            }
+          ]
+        },
+        {
+          "id": "what-is-a-country-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gwhat-is-a-country-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "country",
+        "nation",
+        "capital"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "flags-meaning",
+      "title": "What flags mean",
+      "summary": "Colours and symbols on a nation's flag.",
+      "grade1": {
+        "body": "A flag uses colours and symbols to represent a country and its values.",
+        "keyWords": [
+          "flag",
+          "emblem / symbol",
+          "National Day"
+        ]
+      },
+      "grade2": {
+        "body": "Flags use colours and emblems with meaning - e.g. red often means courage, green often Islam/nature, white peace. The UAE flag's red stripe stands for courage and sacrifice; the green, white and black represent fertility, peace and strength. Flags fly at embassies, schools and on National Day.",
+        "keyWords": [
+          "National Day"
+        ]
+      },
+      "sections": [
+        {
+          "id": "flags-meaning-explanation",
+          "title": "How what flags mean works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Flags use colours and emblems with meaning - e.g. red often means courage, green often Islam/nature, white peace. The UAE flag's red stripe stands for courage and sacrifice; the green, white and black represent fertility, peace and strength. Flags fly at embassies, schools and on National Day."
+          ]
+        },
+        {
+          "id": "flags-meaning-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Colours have meaning",
+              "text": "Flag colours symbolise values.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "UAE flag",
+              "text": "Red, green, white, black with meaning."
+            }
+          ]
+        },
+        {
+          "id": "flags-meaning-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "flag",
+              "definition": "A cloth symbol of a country."
+            },
+            {
+              "term": "emblem / symbol",
+              "definition": "A picture with meaning."
+            },
+            {
+              "term": "National Day",
+              "definition": "A country's celebration day."
+            }
+          ]
+        },
+        {
+          "id": "flags-meaning-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gflags-meaning-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "flag",
+        "symbols",
+        "UAE"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "united-arab-emirates",
+      "title": "The United Arab Emirates",
+      "summary": "Seven emirates united in 1971.",
+      "grade1": {
+        "body": "The UAE is a country of seven emirates, formed on 2 December 1971, with Abu Dhabi as capital.",
+        "keyWords": [
+          "emirate",
+          "founder"
+        ]
+      },
+      "grade2": {
+        "body": "The United Arab Emirates united seven emirates - Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah - on 2 December 1971, led by Sheikh Zayed bin Sultan Al Nahyan. Abu Dhabi is the capital; Dubai the largest city. It is known for the Burj Khalifa, palm islands and oil wealth turned into modern cities.",
+        "keyWords": [
+          "emirate",
+          "founder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "united-arab-emirates-explanation",
+          "title": "How the united arab emirates works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The United Arab Emirates united seven emirates - Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah - on 2 December 1971, led by Sheikh Zayed bin Sultan Al Nahyan. Abu Dhabi is the capital; Dubai the largest city. It is known for the Burj Khalifa, palm islands and oil wealth turned into modern cities."
+          ]
+        },
+        {
+          "id": "united-arab-emirates-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2 December 1971",
+              "text": "The UAE was formed on 2 December 1971.",
+              "imageId": "abu-dhabi"
+            },
+            {
+              "title": "Seven emirates",
+              "text": "Abu Dhabi, Dubai, Sharjah, Ajman, UAQ, RAK, Fujairah."
+            }
+          ]
+        },
+        {
+          "id": "united-arab-emirates-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "emirate",
+              "definition": "A state ruled by an emir - the UAE has seven."
+            },
+            {
+              "term": "founder",
+              "definition": "Sheikh Zayed founded the UAE."
+            }
+          ]
+        },
+        {
+          "id": "united-arab-emirates-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gunited-arab-emirates-1"
+        }
+      ],
+      "imageIds": [
+        "abu-dhabi"
+      ],
+      "keywords": [
+        "UAE",
+        "emirates",
+        "1971"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "france-paris",
+      "title": "France and Paris",
+      "summary": "A European country famous for Paris and the Eiffel Tower.",
+      "grade1": {
+        "body": "France is a country in Europe; its capital is Paris, home of the Eiffel Tower.",
+        "keyWords": [
+          "tricolore",
+          "capital"
+        ]
+      },
+      "grade2": {
+        "body": "France in Western Europe has Paris as its capital - the 'City of Light'. It is famous for the Eiffel Tower, the Louvre museum (Mona Lisa), bread, cheese and the French language. Its flag is blue, white and red vertical stripes (the tricolore).",
+        "keyWords": [
+          "tricolore",
+          "capital"
+        ]
+      },
+      "sections": [
+        {
+          "id": "france-paris-explanation",
+          "title": "How france and paris works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "France in Western Europe has Paris as its capital - the 'City of Light'. It is famous for the Eiffel Tower, the Louvre museum (Mona Lisa), bread, cheese and the French language. Its flag is blue, white and red vertical stripes (the tricolore)."
+          ]
+        },
+        {
+          "id": "france-paris-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Capital Paris",
+              "text": "Paris is France's capital.",
+              "imageId": "paris"
+            },
+            {
+              "title": "Tricolore",
+              "text": "Blue-white-red flag."
+            }
+          ]
+        },
+        {
+          "id": "france-paris-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tricolore",
+              "definition": "The French blue-white-red flag."
+            },
+            {
+              "term": "capital",
+              "definition": "Paris."
+            }
+          ]
+        },
+        {
+          "id": "france-paris-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gfrance-paris-1"
+        }
+      ],
+      "imageIds": [
+        "paris"
+      ],
+      "keywords": [
+        "France",
+        "Paris",
+        "Europe"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "japan-tokyo",
+      "title": "Japan and Tokyo",
+      "summary": "An island nation in East Asia.",
+      "grade1": {
+        "body": "Japan is an island country in East Asia; its capital is Tokyo. Mount Fuji is its famous mountain.",
+        "keyWords": [
+          "archipelago",
+          "Shinkansen"
+        ]
+      },
+      "grade2": {
+        "body": "Japan is an archipelago of thousands of islands in East Asia. Its capital Tokyo is one of the world's largest cities. Japan is famous for Mount Fuji, cherry blossoms (sakura), sushi, origami, robots and bullet trains (Shinkansen). Its flag is a red circle on white - the 'rising sun'.",
+        "keyWords": [
+          "archipelago",
+          "Shinkansen"
+        ]
+      },
+      "sections": [
+        {
+          "id": "japan-tokyo-explanation",
+          "title": "How japan and tokyo works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Japan is an archipelago of thousands of islands in East Asia. Its capital Tokyo is one of the world's largest cities. Japan is famous for Mount Fuji, cherry blossoms (sakura), sushi, origami, robots and bullet trains (Shinkansen). Its flag is a red circle on white - the 'rising sun'."
+          ]
+        },
+        {
+          "id": "japan-tokyo-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Red circle flag",
+              "text": "Japan's flag shows a red sun disc.",
+              "imageId": "japan-torii"
+            },
+            {
+              "title": "Shinkansen",
+              "text": "Japan's famous bullet trains."
+            }
+          ]
+        },
+        {
+          "id": "japan-tokyo-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "archipelago",
+              "definition": "A chain of islands."
+            },
+            {
+              "term": "Shinkansen",
+              "definition": "Japan's high-speed trains."
+            }
+          ]
+        },
+        {
+          "id": "japan-tokyo-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gjapan-tokyo-1"
+        }
+      ],
+      "imageIds": [
+        "japan-torii"
+      ],
+      "keywords": [
+        "Japan",
+        "Tokyo",
+        "island"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "egypt-cairo",
+      "title": "Egypt and Cairo",
+      "summary": "Home of the pyramids and the Nile.",
+      "grade1": {
+        "body": "Egypt is in North Africa; its capital is Cairo, near the ancient pyramids of Giza.",
+        "keyWords": [
+          "Sphinx",
+          "Eagle of Saladin"
+        ]
+      },
+      "grade2": {
+        "body": "Egypt spans northeast Africa and the Sinai. Its capital Cairo is near the Giza pyramids and the Sphinx. The Nile, the world's longest river, flows through Egypt - ancient Egypt grew along it. Egypt's flag has red, white and black stripes with the Eagle of Saladin.",
+        "keyWords": [
+          "Sphinx",
+          "Eagle of Saladin"
+        ]
+      },
+      "sections": [
+        {
+          "id": "egypt-cairo-explanation",
+          "title": "How egypt and cairo works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Egypt spans northeast Africa and the Sinai. Its capital Cairo is near the Giza pyramids and the Sphinx. The Nile, the world's longest river, flows through Egypt - ancient Egypt grew along it. Egypt's flag has red, white and black stripes with the Eagle of Saladin."
+          ]
+        },
+        {
+          "id": "egypt-cairo-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Longest river",
+              "text": "The Nile flows through Egypt.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Pyramids at Giza",
+              "text": "Near Cairo."
+            }
+          ]
+        },
+        {
+          "id": "egypt-cairo-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Sphinx",
+              "definition": "The lion-bodied statue at Giza."
+            },
+            {
+              "term": "Eagle of Saladin",
+              "definition": "The emblem on Egypt's flag."
+            }
+          ]
+        },
+        {
+          "id": "egypt-cairo-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gegypt-cairo-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "Egypt",
+        "Cairo",
+        "Nile"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "brazil-brasilia",
+      "title": "Brazil and Brasília",
+      "summary": "South America's largest country, home of the Amazon.",
+      "grade1": {
+        "body": "Brazil is the biggest country in South America; its capital is Brasília and it has the Amazon rainforest.",
+        "keyWords": [
+          "rainforest",
+          "Carnival"
+        ]
+      },
+      "grade2": {
+        "body": "Brazil is South America's largest country, famous for the Amazon rainforest and river, Carnival in Rio de Janeiro, football and the Christ the Redeemer statue. Its capital Brasília was purpose-built in 1960. The flag is green with a yellow diamond and blue globe. Portuguese is its language.",
+        "keyWords": [
+          "rainforest",
+          "Carnival"
+        ]
+      },
+      "sections": [
+        {
+          "id": "brazil-brasilia-explanation",
+          "title": "How brazil and brasília works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Brazil is South America's largest country, famous for the Amazon rainforest and river, Carnival in Rio de Janeiro, football and the Christ the Redeemer statue. Its capital Brasília was purpose-built in 1960. The flag is green with a yellow diamond and blue globe. Portuguese is its language."
+          ]
+        },
+        {
+          "id": "brazil-brasilia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Amazon",
+              "text": "The Amazon rainforest and river are in Brazil.",
+              "imageId": "brazil"
+            },
+            {
+              "title": "Language",
+              "text": "Portuguese."
+            }
+          ]
+        },
+        {
+          "id": "brazil-brasilia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rainforest",
+              "definition": "Dense tropical forest."
+            },
+            {
+              "term": "Carnival",
+              "definition": "Brazil's famous festival."
+            }
+          ]
+        },
+        {
+          "id": "brazil-brasilia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gbrazil-brasilia-1"
+        }
+      ],
+      "imageIds": [
+        "brazil"
+      ],
+      "keywords": [
+        "Brazil",
+        "Amazon",
+        "South America"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "united-kingdom",
+      "title": "The United Kingdom",
+      "summary": "England, Scotland, Wales and Northern Ireland.",
+      "grade1": {
+        "body": "The UK is made of four countries; its capital is London, home of Big Ben.",
+        "keyWords": [
+          "Union Jack",
+          "pound (£)"
+        ]
+      },
+      "grade2": {
+        "body": "The United Kingdom comprises England, Scotland, Wales and Northern Ireland. Its capital London has Big Ben, Buckingham Palace and the Tower of London. The flag (Union Jack) combines the crosses of England, Scotland and Ireland. English is the main language; the pound sterling (£) is the currency.",
+        "keyWords": [
+          "Union Jack",
+          "pound (£)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "united-kingdom-explanation",
+          "title": "How the united kingdom works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The United Kingdom comprises England, Scotland, Wales and Northern Ireland. Its capital London has Big Ben, Buckingham Palace and the Tower of London. The flag (Union Jack) combines the crosses of England, Scotland and Ireland. English is the main language; the pound sterling (£) is the currency."
+          ]
+        },
+        {
+          "id": "united-kingdom-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four countries",
+              "text": "England, Scotland, Wales, Northern Ireland.",
+              "imageId": "paris"
+            },
+            {
+              "title": "Union Jack",
+              "text": "The combined-cross flag."
+            }
+          ]
+        },
+        {
+          "id": "united-kingdom-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Union Jack",
+              "definition": "The UK flag."
+            },
+            {
+              "term": "pound (£)",
+              "definition": "British money."
+            }
+          ]
+        },
+        {
+          "id": "united-kingdom-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gunited-kingdom-1"
+        }
+      ],
+      "imageIds": [
+        "paris"
+      ],
+      "keywords": [
+        "UK",
+        "London",
+        "Britain"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "united-states",
+      "title": "The United States",
+      "summary": "A large country in North America; capital Washington, D.C.",
+      "grade1": {
+        "body": "The USA is a big country in North America; its capital is Washington, D.C. New York has the Statue of Liberty.",
+        "keyWords": [
+          "state",
+          "dollar ($)"
+        ]
+      },
+      "grade2": {
+        "body": "The United States of America spans North America with 50 states. Its capital is Washington, D.C. (not New York!). Famous cities: New York (Statue of Liberty, skyscrapers), Los Angeles (Hollywood), Chicago. The flag has 50 stars (states) and 13 stripes (original colonies); the dollar ($) is the currency.",
+        "keyWords": [
+          "state",
+          "dollar ($)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "united-states-explanation",
+          "title": "How the united states works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The United States of America spans North America with 50 states. Its capital is Washington, D.C. (not New York!). Famous cities: New York (Statue of Liberty, skyscrapers), Los Angeles (Hollywood), Chicago. The flag has 50 stars (states) and 13 stripes (original colonies); the dollar ($) is the currency."
+          ]
+        },
+        {
+          "id": "united-states-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "50 states",
+              "text": "The USA has 50 states.",
+              "imageId": "abu-dhabi"
+            },
+            {
+              "title": "Capital",
+              "text": "Washington, D.C."
+            }
+          ]
+        },
+        {
+          "id": "united-states-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "state",
+              "definition": "One of the 50 parts of the USA."
+            },
+            {
+              "term": "dollar ($)",
+              "definition": "US money."
+            }
+          ]
+        },
+        {
+          "id": "united-states-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gunited-states-1"
+        }
+      ],
+      "imageIds": [
+        "abu-dhabi"
+      ],
+      "keywords": [
+        "USA",
+        "Washington",
+        "America"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "china-beijing",
+      "title": "China and Beijing",
+      "summary": "The world's most populous country.",
+      "grade1": {
+        "body": "China is the most populous country; its capital is Beijing, and the Great Wall runs across it.",
+        "keyWords": [
+          "Mandarin",
+          "yuan (¥)"
+        ]
+      },
+      "grade2": {
+        "body": "China in East Asia is the world's most populous country (over 1.4 billion people). Its capital Beijing hosted the 2008 and 2022 Olympics. China is famous for the Great Wall, the Forbidden City, pandas, and inventing paper, printing, the compass and fireworks. Mandarin Chinese is the main language; the yuan (¥) is the currency.",
+        "keyWords": [
+          "Mandarin",
+          "yuan (¥)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "china-beijing-explanation",
+          "title": "How china and beijing works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "China in East Asia is the world's most populous country (over 1.4 billion people). Its capital Beijing hosted the 2008 and 2022 Olympics. China is famous for the Great Wall, the Forbidden City, pandas, and inventing paper, printing, the compass and fireworks. Mandarin Chinese is the main language; the yuan (¥) is the currency."
+          ]
+        },
+        {
+          "id": "china-beijing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Most populous",
+              "text": "Over 1.4 billion people.",
+              "imageId": "japan-torii"
+            },
+            {
+              "title": "Great Wall",
+              "text": "The famous wall is in China."
+            }
+          ]
+        },
+        {
+          "id": "china-beijing-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Mandarin",
+              "definition": "China's main language."
+            },
+            {
+              "term": "yuan (¥)",
+              "definition": "Chinese money."
+            }
+          ]
+        },
+        {
+          "id": "china-beijing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gchina-beijing-1"
+        }
+      ],
+      "imageIds": [
+        "japan-torii"
+      ],
+      "keywords": [
+        "China",
+        "Beijing",
+        "Great Wall"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "india-delhi",
+      "title": "India and New Delhi",
+      "summary": "A huge country in South Asia; home of the Taj Mahal.",
+      "grade1": {
+        "body": "India is a large country in South Asia; its capital is New Delhi, and the Taj Mahal is in Agra.",
+        "keyWords": [
+          "democracy",
+          "rupee (₹)"
+        ]
+      },
+      "grade2": {
+        "body": "India in South Asia is the world's largest democracy with over 1.4 billion people. Its capital is New Delhi. It is famous for the Taj Mahal, the Himalayas, spicy food, yoga, Bollywood films and the Taj's marble beauty. Hindi and English are widely used; the rupee (₹) is the currency.",
+        "keyWords": [
+          "democracy",
+          "rupee (₹)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "india-delhi-explanation",
+          "title": "How india and new delhi works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "India in South Asia is the world's largest democracy with over 1.4 billion people. Its capital is New Delhi. It is famous for the Taj Mahal, the Himalayas, spicy food, yoga, Bollywood films and the Taj's marble beauty. Hindi and English are widely used; the rupee (₹) is the currency."
+          ]
+        },
+        {
+          "id": "india-delhi-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Largest democracy",
+              "text": "India is the world's biggest democracy.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Taj Mahal",
+              "text": "In Agra, India."
+            }
+          ]
+        },
+        {
+          "id": "india-delhi-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "democracy",
+              "definition": "Government by the people's vote."
+            },
+            {
+              "term": "rupee (₹)",
+              "definition": "Indian money."
+            }
+          ]
+        },
+        {
+          "id": "india-delhi-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gindia-delhi-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "India",
+        "New Delhi",
+        "Taj Mahal"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "australia-canberra",
+      "title": "Australia and Canberra",
+      "summary": "The island continent; capital Canberra, big city Sydney.",
+      "grade1": {
+        "body": "Australia is a huge island country; its capital is Canberra, and Sydney has the Opera House.",
+        "keyWords": [
+          "continent",
+          "Outback"
+        ]
+      },
+      "grade2": {
+        "body": "Australia is both a country and a continent, surrounded by ocean. Its capital is Canberra; Sydney is the largest city with the Opera House. Famous for kangaroos, koalas, the Great Barrier Reef, the Outback and beaches. English is spoken; the Australian dollar (A$) is the currency.",
+        "keyWords": [
+          "continent",
+          "Outback"
+        ]
+      },
+      "sections": [
+        {
+          "id": "australia-canberra-explanation",
+          "title": "How australia and canberra works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Australia is both a country and a continent, surrounded by ocean. Its capital is Canberra; Sydney is the largest city with the Opera House. Famous for kangaroos, koalas, the Great Barrier Reef, the Outback and beaches. English is spoken; the Australian dollar (A$) is the currency."
+          ]
+        },
+        {
+          "id": "australia-canberra-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Capital Canberra",
+              "text": "Canberra is the capital, not Sydney.",
+              "imageId": "brazil"
+            },
+            {
+              "title": "Great Barrier Reef",
+              "text": "Off Australia's coast."
+            }
+          ]
+        },
+        {
+          "id": "australia-canberra-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "continent",
+              "definition": "One of the seven largest landmasses."
+            },
+            {
+              "term": "Outback",
+              "definition": "Australia's dry remote interior."
+            }
+          ]
+        },
+        {
+          "id": "australia-canberra-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gaustralia-canberra-1"
+        }
+      ],
+      "imageIds": [
+        "brazil"
+      ],
+      "keywords": [
+        "Australia",
+        "Canberra",
+        "Sydney"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "canada-ottawa",
+      "title": "Canada and Ottawa",
+      "summary": "The second-largest country, very cold in winter.",
+      "grade1": {
+        "body": "Canada is the second-largest country in the world; its capital is Ottawa. It is famous for maple syrup.",
+        "keyWords": [
+          "maple leaf",
+          "bilingual"
+        ]
+      },
+      "grade2": {
+        "body": "Canada in North America is the world's second-largest country by area, with vast forests, lakes and mountains (Rockies). Its capital is Ottawa; Toronto and Vancouver are big cities. Famous for maple syrup, ice hockey, moose, beavers and the red-white flag with a maple leaf. English and French are official languages.",
+        "keyWords": [
+          "maple leaf",
+          "bilingual"
+        ]
+      },
+      "sections": [
+        {
+          "id": "canada-ottawa-explanation",
+          "title": "How canada and ottawa works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Canada in North America is the world's second-largest country by area, with vast forests, lakes and mountains (Rockies). Its capital is Ottawa; Toronto and Vancouver are big cities. Famous for maple syrup, ice hockey, moose, beavers and the red-white flag with a maple leaf. English and French are official languages."
+          ]
+        },
+        {
+          "id": "canada-ottawa-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Second-largest",
+              "text": "Canada is #2 by area.",
+              "imageId": "paris"
+            },
+            {
+              "title": "Maple leaf flag",
+              "text": "Red and white with a maple leaf."
+            }
+          ]
+        },
+        {
+          "id": "canada-ottawa-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "maple leaf",
+              "definition": "On Canada's flag and syrup."
+            },
+            {
+              "term": "bilingual",
+              "definition": "Two official languages: English and French."
+            }
+          ]
+        },
+        {
+          "id": "canada-ottawa-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gcanada-ottawa-1"
+        }
+      ],
+      "imageIds": [
+        "paris"
+      ],
+      "keywords": [
+        "Canada",
+        "Ottawa",
+        "maple"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "germany-berlin",
+      "title": "Germany and Berlin",
+      "summary": "A central European country; capital Berlin.",
+      "grade1": {
+        "body": "Germany is in central Europe; its capital is Berlin, famous for the Brandenburg Gate.",
+        "keyWords": [
+          "euro (€)",
+          "Brandenburg Gate"
+        ]
+      },
+      "grade2": {
+        "body": "Germany in central Europe has Berlin as its capital. It is known for cars (Mercedes, BMW, Volkswagen), the Brandenburg Gate, castles like Neuschwanstein, football and the Brothers Grimm fairy tales. The flag is black, red and gold horizontal stripes. The euro (€) is its currency.",
+        "keyWords": [
+          "euro (€)",
+          "Brandenburg Gate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "germany-berlin-explanation",
+          "title": "How germany and berlin works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Germany in central Europe has Berlin as its capital. It is known for cars (Mercedes, BMW, Volkswagen), the Brandenburg Gate, castles like Neuschwanstein, football and the Brothers Grimm fairy tales. The flag is black, red and gold horizontal stripes. The euro (€) is its currency."
+          ]
+        },
+        {
+          "id": "germany-berlin-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Brandenburg Gate",
+              "text": "In Berlin.",
+              "imageId": "japan-torii"
+            },
+            {
+              "title": "Euro €",
+              "text": "German currency."
+            }
+          ]
+        },
+        {
+          "id": "germany-berlin-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "euro (€)",
+              "definition": "Currency of Germany and many EU countries."
+            },
+            {
+              "term": "Brandenburg Gate",
+              "definition": "Berlin's famous gate."
+            }
+          ]
+        },
+        {
+          "id": "germany-berlin-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-ggermany-berlin-1"
+        }
+      ],
+      "imageIds": [
+        "japan-torii"
+      ],
+      "keywords": [
+        "Germany",
+        "Berlin",
+        "Europe"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "italy-rome",
+      "title": "Italy and Rome",
+      "summary": "The boot-shaped country; capital Rome with the Colosseum.",
+      "grade1": {
+        "body": "Italy looks like a boot on the map; its capital Rome has the Colosseum and pizza!",
+        "keyWords": [
+          "Vatican City",
+          "tricolore"
+        ]
+      },
+      "grade2": {
+        "body": "Italy in southern Europe is shaped like a boot, with Sicily and Sardinia islands. Its capital Rome has the Colosseum and Vatican City (the world's smallest country). Italy is famous for pizza, pasta, the Renaissance, Venice's canals and the Leaning Tower of Pisa. The flag is green, white and red vertical stripes.",
+        "keyWords": [
+          "Vatican City",
+          "tricolore"
+        ]
+      },
+      "sections": [
+        {
+          "id": "italy-rome-explanation",
+          "title": "How italy and rome works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Italy in southern Europe is shaped like a boot, with Sicily and Sardinia islands. Its capital Rome has the Colosseum and Vatican City (the world's smallest country). Italy is famous for pizza, pasta, the Renaissance, Venice's canals and the Leaning Tower of Pisa. The flag is green, white and red vertical stripes."
+          ]
+        },
+        {
+          "id": "italy-rome-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Boot shape",
+              "text": "Italy is boot-shaped.",
+              "imageId": "paris"
+            },
+            {
+              "title": "Vatican City",
+              "text": "Inside Rome - the smallest country."
+            }
+          ]
+        },
+        {
+          "id": "italy-rome-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Vatican City",
+              "definition": "The tiny country inside Rome."
+            },
+            {
+              "term": "tricolore",
+              "definition": "Also used for Italy: green-white-red."
+            }
+          ]
+        },
+        {
+          "id": "italy-rome-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gitaly-rome-1"
+        }
+      ],
+      "imageIds": [
+        "paris"
+      ],
+      "keywords": [
+        "Italy",
+        "Rome",
+        "pizza"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "saudi-arabia",
+      "title": "Saudi Arabia and Riyadh",
+      "summary": "The largest country on the Arabian Peninsula.",
+      "grade1": {
+        "body": "Saudi Arabia is the largest country on the Arabian Peninsula; its capital is Riyadh.",
+        "keyWords": [
+          "riyal",
+          "Empty Quarter"
+        ]
+      },
+      "grade2": {
+        "body": "Saudi Arabia covers most of the Arabian Peninsula; its capital is Riyadh. It is home to Islam's two holiest cities, Mecca and Medina. It has vast deserts (Rub' al Khali), modern cities and huge oil reserves. Arabic is the language; the riyal is the currency.",
+        "keyWords": [
+          "riyal",
+          "Empty Quarter"
+        ]
+      },
+      "sections": [
+        {
+          "id": "saudi-arabia-explanation",
+          "title": "How saudi arabia and riyadh works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Saudi Arabia covers most of the Arabian Peninsula; its capital is Riyadh. It is home to Islam's two holiest cities, Mecca and Medina. It has vast deserts (Rub' al Khali), modern cities and huge oil reserves. Arabic is the language; the riyal is the currency."
+          ]
+        },
+        {
+          "id": "saudi-arabia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Mecca and Medina",
+              "text": "Islam's holiest cities are in Saudi Arabia.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Rub' al Khali",
+              "text": "The Empty Quarter desert."
+            }
+          ]
+        },
+        {
+          "id": "saudi-arabia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "riyal",
+              "definition": "Saudi currency."
+            },
+            {
+              "term": "Empty Quarter",
+              "definition": "Rub' al Khali - a huge desert."
+            }
+          ]
+        },
+        {
+          "id": "saudi-arabia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gsaudi-arabia-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "Saudi Arabia",
+        "Riyadh",
+        "Arabia"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "qatar-doha",
+      "title": "Qatar and Doha",
+      "summary": "A small, wealthy Gulf country.",
+      "grade1": {
+        "body": "Qatar is a small peninsula country in the Gulf; its capital is Doha.",
+        "keyWords": [
+          "peninsula",
+          "riyal"
+        ]
+      },
+      "grade2": {
+        "body": "Qatar is a small, wealthy country on a peninsula in the Arabian Gulf. Its capital Doha has futuristic skyscrapers and hosted the 2022 FIFA World Cup. Qatar is rich in natural gas. Arabic is the language; the Qatari riyal is the currency. Its flag is maroon and white.",
+        "keyWords": [
+          "peninsula",
+          "riyal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "qatar-doha-explanation",
+          "title": "How qatar and doha works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Qatar is a small, wealthy country on a peninsula in the Arabian Gulf. Its capital Doha has futuristic skyscrapers and hosted the 2022 FIFA World Cup. Qatar is rich in natural gas. Arabic is the language; the Qatari riyal is the currency. Its flag is maroon and white."
+          ]
+        },
+        {
+          "id": "qatar-doha-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2022 World Cup",
+              "text": "Qatar hosted it.",
+              "imageId": "abu-dhabi"
+            },
+            {
+              "title": "Natural gas",
+              "text": "Qatar is rich in gas."
+            }
+          ]
+        },
+        {
+          "id": "qatar-doha-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "peninsula",
+              "definition": "Land with water on three sides."
+            },
+            {
+              "term": "riyal",
+              "definition": "Qatari currency."
+            }
+          ]
+        },
+        {
+          "id": "qatar-doha-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gqatar-doha-1"
+        }
+      ],
+      "imageIds": [
+        "abu-dhabi"
+      ],
+      "keywords": [
+        "Qatar",
+        "Doha",
+        "Gulf"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "oman-muscat",
+      "title": "Oman and Muscat",
+      "summary": "A historic Gulf country with forts and mountains.",
+      "grade1": {
+        "body": "Oman is a Gulf country with a long coastline; its capital is Muscat.",
+        "keyWords": [
+          "frankincense",
+          "wadis"
+        ]
+      },
+      "grade2": {
+        "body": "Oman in the southeast of the Arabian Peninsula has Muscat as its capital. It is famous for frankincense, historic forts, the Hajar Mountains, wadis (oases) and traditional dhow sailing ships. Arabic is spoken; the Omani rial is the currency. Oman is known for its hospitality.",
+        "keyWords": [
+          "frankincense",
+          "wadis"
+        ]
+      },
+      "sections": [
+        {
+          "id": "oman-muscat-explanation",
+          "title": "How oman and muscat works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Oman in the southeast of the Arabian Peninsula has Muscat as its capital. It is famous for frankincense, historic forts, the Hajar Mountains, wadis (oases) and traditional dhow sailing ships. Arabic is spoken; the Omani rial is the currency. Oman is known for its hospitality."
+          ]
+        },
+        {
+          "id": "oman-muscat-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Frankincense",
+              "text": "Oman's famous ancient trade.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Dhows",
+              "text": "Traditional Omani ships."
+            }
+          ]
+        },
+        {
+          "id": "oman-muscat-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "frankincense",
+              "definition": "A fragrant resin from trees."
+            },
+            {
+              "term": "wadis",
+              "definition": "Desert valleys with water."
+            }
+          ]
+        },
+        {
+          "id": "oman-muscat-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-goman-muscat-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "Oman",
+        "Muscat",
+        "frankincense"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "kuwait",
+      "title": "Kuwait and Kuwait City",
+      "summary": "A small Gulf country rich in oil.",
+      "grade1": {
+        "body": "Kuwait is a small Gulf country; its capital is Kuwait City, with tall water towers.",
+        "keyWords": [
+          "dinar",
+          "water tower"
+        ]
+      },
+      "grade2": {
+        "body": "Kuwait is a small, oil-rich country at the top of the Arabian Gulf. Its capital Kuwait City is famous for the Kuwait Towers (water towers). Arabic is spoken; the Kuwaiti dinar is one of the world's most valuable currencies. Kuwait's flag has green, white, red and black.",
+        "keyWords": [
+          "dinar",
+          "water tower"
+        ]
+      },
+      "sections": [
+        {
+          "id": "kuwait-explanation",
+          "title": "How kuwait and kuwait city works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Kuwait is a small, oil-rich country at the top of the Arabian Gulf. Its capital Kuwait City is famous for the Kuwait Towers (water towers). Arabic is spoken; the Kuwaiti dinar is one of the world's most valuable currencies. Kuwait's flag has green, white, red and black."
+          ]
+        },
+        {
+          "id": "kuwait-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Kuwait Towers",
+              "text": "Famous landmark.",
+              "imageId": "abu-dhabi"
+            },
+            {
+              "title": "Kuwaiti dinar",
+              "text": "A very valuable currency."
+            }
+          ]
+        },
+        {
+          "id": "kuwait-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dinar",
+              "definition": "Kuwait's currency."
+            },
+            {
+              "term": "water tower",
+              "definition": "Tall towers storing water."
+            }
+          ]
+        },
+        {
+          "id": "kuwait-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gkuwait-1"
+        }
+      ],
+      "imageIds": [
+        "abu-dhabi"
+      ],
+      "keywords": [
+        "Kuwait",
+        "Kuwait City",
+        "Gulf"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "bahrain-manama",
+      "title": "Bahrain and Manama",
+      "summary": "An island nation in the Gulf.",
+      "grade1": {
+        "body": "Bahrain is an island country in the Gulf; its capital is Manama.",
+        "keyWords": [
+          "causeway",
+          "souq"
+        ]
+      },
+      "grade2": {
+        "body": "Bahrain is an archipelago of islands in the Arabian Gulf, connected to Saudi Arabia by a causeway. Its capital Manama is a financial centre with a historic old town (souq). Bahrain was one of the first Gulf states to find oil (1932) and hosted the first Formula 1 race in the Middle East. Arabic is spoken; the Bahraini dinar is the currency.",
+        "keyWords": [
+          "causeway",
+          "souq"
+        ]
+      },
+      "sections": [
+        {
+          "id": "bahrain-manama-explanation",
+          "title": "How bahrain and manama works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Bahrain is an archipelago of islands in the Arabian Gulf, connected to Saudi Arabia by a causeway. Its capital Manama is a financial centre with a historic old town (souq). Bahrain was one of the first Gulf states to find oil (1932) and hosted the first Formula 1 race in the Middle East. Arabic is spoken; the Bahraini dinar is the currency."
+          ]
+        },
+        {
+          "id": "bahrain-manama-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Islands",
+              "text": "Bahrain is a group of islands.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "F1 race",
+              "text": "Bahrain hosts a Formula 1 Grand Prix."
+            }
+          ]
+        },
+        {
+          "id": "bahrain-manama-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "causeway",
+              "definition": "A raised road across water."
+            },
+            {
+              "term": "souq",
+              "definition": "A traditional market."
+            }
+          ]
+        },
+        {
+          "id": "bahrain-manama-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gbahrain-manama-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "Bahrain",
+        "Manama",
+        "islands"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "maps-of-world",
+      "title": "Reading world maps",
+      "summary": "Finding countries on a map.",
+      "grade1": {
+        "body": "A world map shows all the countries. Use the legend to understand colours and symbols.",
+        "keyWords": [
+          "legend / key",
+          "scale",
+          "compass rose"
+        ]
+      },
+      "grade2": {
+        "body": "Maps use a legend (key) for symbols, colours for land/water/elevation, a compass rose for directions, and a scale for real distances. Political maps show countries and capitals (often marked with a star ★). Globes show the true round shape; flat maps stretch some areas.",
+        "keyWords": [
+          "compass rose"
+        ]
+      },
+      "sections": [
+        {
+          "id": "maps-of-world-explanation",
+          "title": "How reading world maps works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Maps use a legend (key) for symbols, colours for land/water/elevation, a compass rose for directions, and a scale for real distances. Political maps show countries and capitals (often marked with a star ★). Globes show the true round shape; flat maps stretch some areas."
+          ]
+        },
+        {
+          "id": "maps-of-world-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Star = capital",
+              "text": "★ often marks a capital city.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Legend",
+              "text": "Explains map symbols."
+            }
+          ]
+        },
+        {
+          "id": "maps-of-world-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "legend / key",
+              "definition": "Explains the map's symbols."
+            },
+            {
+              "term": "scale",
+              "definition": "Shows real distances."
+            },
+            {
+              "term": "compass rose",
+              "definition": "Shows north, south, east, west."
+            }
+          ]
+        },
+        {
+          "id": "maps-of-world-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gmaps-of-world-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "maps",
+        "world",
+        "geography"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "embassies",
+      "title": "Embassies and diplomats",
+      "summary": "A country's home in another country.",
+      "grade1": {
+        "body": "An embassy is one country's official home in another country, run by an ambassador.",
+        "keyWords": [
+          "embassy",
+          "ambassador",
+          "diplomat"
+        ]
+      },
+      "grade2": {
+        "body": "An embassy in a capital city represents another country - it helps citizens (passports, emergencies), promotes trade and friendship, and is headed by an ambassador. Diplomats work to solve problems peacefully between countries. Embassy grounds are treated as the visiting country's soil.",
+        "keyWords": [
+          "diplomat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "embassies-explanation",
+          "title": "How embassies and diplomats works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An embassy in a capital city represents another country - it helps citizens (passports, emergencies), promotes trade and friendship, and is headed by an ambassador. Diplomats work to solve problems peacefully between countries. Embassy grounds are treated as the visiting country's soil."
+          ]
+        },
+        {
+          "id": "embassies-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Ambassador",
+              "text": "Leads the embassy.",
+              "imageId": "uae-flag"
+            },
+            {
+              "title": "Helps citizens",
+              "text": "Passports and emergencies."
+            }
+          ]
+        },
+        {
+          "id": "embassies-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "embassy",
+              "definition": "A country's office in a foreign capital."
+            },
+            {
+              "term": "ambassador",
+              "definition": "The head diplomat."
+            },
+            {
+              "term": "diplomat",
+              "definition": "A person representing their country abroad."
+            }
+          ]
+        },
+        {
+          "id": "embassies-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gembassies-1"
+        }
+      ],
+      "imageIds": [
+        "uae-flag"
+      ],
+      "keywords": [
+        "embassy",
+        "diplomacy",
+        "countries"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "netherlands-amsterdam",
+      "title": "The Netherlands",
+      "summary": "A country of canals, bicycles and tulips.",
+      "grade1": {
+        "body": "The Netherlands is a country in Europe with lots of canals and bicycles.",
+        "keyWords": [
+          "canal",
+          "dike"
+        ]
+      },
+      "grade2": {
+        "body": "The Netherlands is a small country in Western Europe where a quarter of the land is below sea level. Canals, dikes and pumps keep the water away, and most people get around by bicycle. Amsterdam is its best known city, with narrow houses, museums and a flower market that sells millions of tulips each year.",
+        "keyWords": [
+          "canal",
+          "dike"
+        ]
+      },
+      "sections": [
+        {
+          "id": "netherlands-amsterdam-explanation",
+          "title": "How the netherlands works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Netherlands is a small country in Western Europe where a quarter of the land is below sea level. Canals, dikes and pumps keep the water away, and most people get around by bicycle. Amsterdam is its best known city, with narrow houses, museums and a flower market that sells millions of tulips each year."
+          ]
+        },
+        {
+          "id": "netherlands-amsterdam-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Land below the sea",
+              "text": "About a quarter of the Netherlands is below sea level."
+            },
+            {
+              "title": "Bike country",
+              "text": "There are more bicycles than people in the Netherlands."
+            }
+          ]
+        },
+        {
+          "id": "netherlands-amsterdam-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "canal",
+              "definition": "A man-made water channel."
+            },
+            {
+              "term": "dike",
+              "definition": "A wall that keeps water out of low land."
+            }
+          ]
+        },
+        {
+          "id": "netherlands-amsterdam-diagram",
+          "title": "The Netherlands diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "netherlands-amsterdam-diagram",
+              "imageId": "netherlands-parts",
+              "caption": "Diagram of The Netherlands",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "netherlands-amsterdam-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gnetherlands-amsterdam-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "netherlands",
+        "amsterdam",
+        "canals"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "norway-oslo",
+      "title": "Norway",
+      "summary": "A country of deep fjords and northern lights.",
+      "grade1": {
+        "body": "Norway is a country in northern Europe with tall mountains.",
+        "keyWords": [
+          "fjord",
+          "aurora borealis"
+        ]
+      },
+      "grade2": {
+        "body": "Norway's coast is made of fjords, deep valleys that the sea has filled with water. The country is long and thin, and in the far north the sun does not set for weeks in summer. Norway's northern lights, the aurora borealis, dance in the winter sky, and Norway is famous for its fjords, waterfalls and skiing.",
+        "keyWords": [
+          "fjord",
+          "aurora borealis"
+        ]
+      },
+      "sections": [
+        {
+          "id": "norway-oslo-explanation",
+          "title": "How norway works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Norway's coast is made of fjords, deep valleys that the sea has filled with water. The country is long and thin, and in the far north the sun does not set for weeks in summer. Norway's northern lights, the aurora borealis, dance in the winter sky, and Norway is famous for its fjords, waterfalls and skiing."
+          ]
+        },
+        {
+          "id": "norway-oslo-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Longest coastline",
+              "text": "Norway has a very long, winding coastline full of fjords."
+            },
+            {
+              "title": "Midnight sun",
+              "text": "In northern Norway the sun stays up for weeks in summer."
+            }
+          ]
+        },
+        {
+          "id": "norway-oslo-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fjord",
+              "definition": "A deep sea inlet between high cliffs."
+            },
+            {
+              "term": "aurora borealis",
+              "definition": "The dancing lights seen in the far north."
+            }
+          ]
+        },
+        {
+          "id": "norway-oslo-diagram",
+          "title": "Norway diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "norway-oslo-diagram",
+              "imageId": "norway-parts",
+              "caption": "Diagram of Norway",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "norway-oslo-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gnorway-oslo-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "norway",
+        "oslo",
+        "fjords"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sweden-stockholm",
+      "title": "Sweden",
+      "summary": "A country of forests, lakes and winter sport.",
+      "grade1": {
+        "body": "Sweden is a northern country with many forests and lakes.",
+        "keyWords": [
+          "Scandinavia",
+          "midsummer"
+        ]
+      },
+      "grade2": {
+        "body": "Sweden is the largest country in Scandinavia, and more than half of it is forest. It has around 100,000 lakes and thousands of islands. Each year Swedes celebrate midsummer in June by dancing around maypoles and picking wildflowers, and the country is also home to the Nobel prizes.",
+        "keyWords": [
+          "Scandinavia",
+          "midsummer"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sweden-stockholm-explanation",
+          "title": "How sweden works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sweden is the largest country in Scandinavia, and more than half of it is forest. It has around 100,000 lakes and thousands of islands. Each year Swedes celebrate midsummer in June by dancing around maypoles and picking wildflowers, and the country is also home to the Nobel prizes."
+          ]
+        },
+        {
+          "id": "sweden-stockholm-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Forest country",
+              "text": "More than half of Sweden is forest."
+            },
+            {
+              "title": "Nobel prizes",
+              "text": "The Nobel prizes were founded by a Swede, Alfred Nobel."
+            }
+          ]
+        },
+        {
+          "id": "sweden-stockholm-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Scandinavia",
+              "definition": "The group of northern countries Norway, Sweden and Denmark."
+            },
+            {
+              "term": "midsummer",
+              "definition": "The long summer festival in June."
+            }
+          ]
+        },
+        {
+          "id": "sweden-stockholm-diagram",
+          "title": "Sweden diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "sweden-stockholm-diagram",
+              "imageId": "sweden-parts",
+              "caption": "Diagram of Sweden",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "sweden-stockholm-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gsweden-stockholm-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sweden",
+        "stockholm",
+        "forest"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "kenya-nairobi",
+      "title": "Kenya",
+      "summary": "A country of savannah, elephants and runners.",
+      "grade1": {
+        "body": "Kenya is an African country famous for wildlife and running.",
+        "keyWords": [
+          "savannah",
+          "herder"
+        ]
+      },
+      "grade2": {
+        "body": "Kenya lies on the equator in East Africa, so the sun is overhead twice a year. It has big national parks where elephants, lions and giraffes roam, and the Maasai people are famous cattle herders. Kenyan runners have won more marathons than any other country, because many highland towns are at the right height for training.",
+        "keyWords": [
+          "savannah",
+          "herder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "kenya-nairobi-explanation",
+          "title": "How kenya works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Kenya lies on the equator in East Africa, so the sun is overhead twice a year. It has big national parks where elephants, lions and giraffes roam, and the Maasai people are famous cattle herders. Kenyan runners have won more marathons than any other country, because many highland towns are at the right height for training."
+          ]
+        },
+        {
+          "id": "kenya-nairobi-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "On the equator",
+              "text": "The sun passes straight overhead twice each year."
+            },
+            {
+              "title": "Marathon champions",
+              "text": "Kenya has produced many world-class distance runners."
+            }
+          ]
+        },
+        {
+          "id": "kenya-nairobi-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "savannah",
+              "definition": "Open grassland with scattered trees."
+            },
+            {
+              "term": "herder",
+              "definition": "Someone who looks after animals."
+            }
+          ]
+        },
+        {
+          "id": "kenya-nairobi-diagram",
+          "title": "Kenya diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "kenya-nairobi-diagram",
+              "imageId": "kenya-parts",
+              "caption": "Diagram of Kenya",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "kenya-nairobi-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gkenya-nairobi-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "kenya",
+        "nairobi",
+        "wildlife"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "nigeria-abuja",
+      "title": "Nigeria",
+      "summary": "Africa's most populous country, full of music.",
+      "grade1": {
+        "body": "Nigeria is a big country in Africa with many different peoples.",
+        "keyWords": [
+          "Afrobeat",
+          "capital"
+        ]
+      },
+      "grade2": {
+        "body": "Nigeria is the most populous country in Africa, with more than 200 million people who speak more than 500 languages. Its capital Abuja is a planned modern city, while Lagos is the busy commercial heart. Nigerian music such as Afrobeat has influenced pop music all over the world.",
+        "keyWords": [
+          "Afrobeat",
+          "capital"
+        ]
+      },
+      "sections": [
+        {
+          "id": "nigeria-abuja-explanation",
+          "title": "How nigeria works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Nigeria is the most populous country in Africa, with more than 200 million people who speak more than 500 languages. Its capital Abuja is a planned modern city, while Lagos is the busy commercial heart. Nigerian music such as Afrobeat has influenced pop music all over the world."
+          ]
+        },
+        {
+          "id": "nigeria-abuja-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Most populous in Africa",
+              "text": "More than 200 million people live in Nigeria."
+            },
+            {
+              "title": "Afrobeat",
+              "text": "Nigerian rhythms have shaped pop music worldwide."
+            }
+          ]
+        },
+        {
+          "id": "nigeria-abuja-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Afrobeat",
+              "definition": "A lively music style from West Africa."
+            },
+            {
+              "term": "capital",
+              "definition": "The city where a country's government sits."
+            }
+          ]
+        },
+        {
+          "id": "nigeria-abuja-diagram",
+          "title": "Nigeria diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "nigeria-abuja-diagram",
+              "imageId": "nigeria-parts",
+              "caption": "Diagram of Nigeria",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "nigeria-abuja-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gnigeria-abuja-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "nigeria",
+        "abuja",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "morocco-rabat",
+      "title": "Morocco",
+      "summary": "A country of markets, medinas and mountains.",
+      "grade1": {
+        "body": "Morocco is a country in North Africa with markets and mountains.",
+        "keyWords": [
+          "medina",
+          "tagine"
+        ]
+      },
+      "grade2": {
+        "body": "Morocco is in North Africa, where Africa meets Europe. Its old towns are called medinas, full of winding lanes, spice stalls and woven carpets. The Atlas Mountains run across the country, and the Sahara desert covers the south-east. Moroccan food uses sweet and savoury flavours together, like tagine with honey and raisins.",
+        "keyWords": [
+          "medina",
+          "tagine"
+        ]
+      },
+      "sections": [
+        {
+          "id": "morocco-rabat-explanation",
+          "title": "How morocco works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Morocco is in North Africa, where Africa meets Europe. Its old towns are called medinas, full of winding lanes, spice stalls and woven carpets. The Atlas Mountains run across the country, and the Sahara desert covers the south-east. Moroccan food uses sweet and savoury flavours together, like tagine with honey and raisins."
+          ]
+        },
+        {
+          "id": "morocco-rabat-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Medinas",
+              "text": "Moroccan old towns are called medinas."
+            },
+            {
+              "title": "Two seas",
+              "text": "Morocco faces the Mediterranean and the Atlantic Ocean."
+            }
+          ]
+        },
+        {
+          "id": "morocco-rabat-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "medina",
+              "definition": "An old walled town of narrow streets."
+            },
+            {
+              "term": "tagine",
+              "definition": "A stew cooked in a pot with a pointed lid."
+            }
+          ]
+        },
+        {
+          "id": "morocco-rabat-diagram",
+          "title": "Morocco diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "morocco-rabat-diagram",
+              "imageId": "morocco-parts",
+              "caption": "Diagram of Morocco",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "morocco-rabat-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gmorocco-rabat-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "morocco",
+        "rabat",
+        "market"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "greece-athens",
+      "title": "Greece",
+      "summary": "The birthplace of democracy and the Olympic Games.",
+      "grade1": {
+        "body": "Greece is a country with thousands of islands and old temples.",
+        "keyWords": [
+          "acropolis",
+          "democracy"
+        ]
+      },
+      "grade2": {
+        "body": "Greece is a country in south-east Europe with thousands of islands in two seas. Athens, its capital, has the Acropolis, where the Parthenon has stood for about 2,400 years. The ancient Greeks invented theatre, the Olympic Games and democracy, and today Greece welcomes millions of visitors to its islands, museums and food.",
+        "keyWords": [
+          "acropolis",
+          "democracy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "greece-athens-explanation",
+          "title": "How greece works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Greece is a country in south-east Europe with thousands of islands in two seas. Athens, its capital, has the Acropolis, where the Parthenon has stood for about 2,400 years. The ancient Greeks invented theatre, the Olympic Games and democracy, and today Greece welcomes millions of visitors to its islands, museums and food."
+          ]
+        },
+        {
+          "id": "greece-athens-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2,400 years old",
+              "text": "The Parthenon temple is about 2,400 years old."
+            },
+            {
+              "title": "Thousands of islands",
+              "text": "Greece has more than 2,000 islands."
+            }
+          ]
+        },
+        {
+          "id": "greece-athens-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "acropolis",
+              "definition": "A high city or hill, with the oldest buildings."
+            },
+            {
+              "term": "democracy",
+              "definition": "A system where the people choose their leaders."
+            }
+          ]
+        },
+        {
+          "id": "greece-athens-diagram",
+          "title": "Greece diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "greece-athens-diagram",
+              "imageId": "greece-parts",
+              "caption": "Diagram of Greece",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "greece-athens-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-ggreece-athens-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "greece",
+        "athens",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "portugal-lisbon",
+      "title": "Portugal",
+      "summary": "A country of explorers, tiles and fado music.",
+      "grade1": {
+        "body": "Portugal is a country on the edge of Europe with a long coast.",
+        "keyWords": [
+          "fado",
+          "tile"
+        ]
+      },
+      "grade2": {
+        "body": "Portugal faces the Atlantic Ocean, and its long coast has one of the oldest trading traditions in Europe. Portuguese explorers such as Vasco da Gama and Ferdinand Magellan sailed to new lands, and Lisbon's yellow trams climb its seven hills. The country is also famous for tiled buildings, pastéis de nata and the sad music of fado.",
+        "keyWords": [
+          "fado",
+          "tile"
+        ]
+      },
+      "sections": [
+        {
+          "id": "portugal-lisbon-explanation",
+          "title": "How portugal works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Portugal faces the Atlantic Ocean, and its long coast has one of the oldest trading traditions in Europe. Portuguese explorers such as Vasco da Gama and Ferdinand Magellan sailed to new lands, and Lisbon's yellow trams climb its seven hills. The country is also famous for tiled buildings, pastéis de nata and the sad music of fado."
+          ]
+        },
+        {
+          "id": "portugal-lisbon-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Explorers",
+              "text": "Portuguese sailors led the way to new trade routes."
+            },
+            {
+              "title": "Blue tiles",
+              "text": "Portuguese buildings are covered in painted tiles."
+            }
+          ]
+        },
+        {
+          "id": "portugal-lisbon-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fado",
+              "definition": "A sad Portuguese song with a guitar."
+            },
+            {
+              "term": "tile",
+              "definition": "A small square of painted ceramic."
+            }
+          ]
+        },
+        {
+          "id": "portugal-lisbon-diagram",
+          "title": "Portugal diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "portugal-lisbon-diagram",
+              "imageId": "portugal-parts",
+              "caption": "Diagram of Portugal",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "portugal-lisbon-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gportugal-lisbon-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "portugal",
+        "lisbon",
+        "tiles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "switzerland-berne",
+      "title": "Switzerland",
+      "summary": "A country of mountains, chocolate and clocks.",
+      "grade1": {
+        "body": "Switzerland is a country of tall mountains and neat towns.",
+        "keyWords": [
+          "alps",
+          "neutral"
+        ]
+      },
+      "grade2": {
+        "body": "Switzerland sits in the middle of Europe with the Alps across it. It has four languages, including German, French, Italian and Romansh, and its trains run so punctually that the railway station clock is used as the country's time standard. Swiss people are known for watches, cheese, chocolate and careful recycling, and the country stays neutral in wars.",
+        "keyWords": [
+          "alps",
+          "neutral"
+        ]
+      },
+      "sections": [
+        {
+          "id": "switzerland-berne-explanation",
+          "title": "How switzerland works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Switzerland sits in the middle of Europe with the Alps across it. It has four languages, including German, French, Italian and Romansh, and its trains run so punctually that the railway station clock is used as the country's time standard. Swiss people are known for watches, cheese, chocolate and careful recycling, and the country stays neutral in wars."
+          ]
+        },
+        {
+          "id": "switzerland-berne-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four languages",
+              "text": "German, French, Italian and Romansh are all official."
+            },
+            {
+              "title": "Punctual trains",
+              "text": "Swiss trains are famous for always running on time."
+            }
+          ]
+        },
+        {
+          "id": "switzerland-berne-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "alps",
+              "definition": "The great mountain range across southern Europe."
+            },
+            {
+              "term": "neutral",
+              "definition": "Not taking sides in a war."
+            }
+          ]
+        },
+        {
+          "id": "switzerland-berne-diagram",
+          "title": "Switzerland diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "switzerland-berne-diagram",
+              "imageId": "switzerland-parts",
+              "caption": "Diagram of Switzerland",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "switzerland-berne-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gswitzerland-berne-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "switzerland",
+        "berne",
+        "alps"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pakistan-islamabad",
+      "title": "Pakistan",
+      "summary": "A mountain country with ancient history.",
+      "grade1": {
+        "body": "Pakistan is a country in South Asia with mountains and deserts.",
+        "keyWords": [
+          "Indus plain",
+          "civilisation"
+        ]
+      },
+      "grade2": {
+        "body": "Pakistan is one of the youngest countries in the world, made in 1947, but the land is ancient: the Indus Valley Civilisation built cities here more than 4,000 years ago. The north has the Karakoram mountains and K2, the second highest mountain on Earth, while the south has deserts and the flat, green Indus plain where most people live.",
+        "keyWords": [
+          "Indus plain",
+          "civilisation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pakistan-islamabad-explanation",
+          "title": "How pakistan works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Pakistan is one of the youngest countries in the world, made in 1947, but the land is ancient: the Indus Valley Civilisation built cities here more than 4,000 years ago. The north has the Karakoram mountains and K2, the second highest mountain on Earth, while the south has deserts and the flat, green Indus plain where most people live."
+          ]
+        },
+        {
+          "id": "pakistan-islamabad-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "K2",
+              "text": "K2, at 8,611 metres, is the world's second highest mountain."
+            },
+            {
+              "title": "Ancient cities",
+              "text": "The Indus Valley Civilisation built great cities here."
+            }
+          ]
+        },
+        {
+          "id": "pakistan-islamabad-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Indus plain",
+              "definition": "The wide fertile river plain in the south."
+            },
+            {
+              "term": "civilisation",
+              "definition": "A society with its own ways of living."
+            }
+          ]
+        },
+        {
+          "id": "pakistan-islamabad-diagram",
+          "title": "Pakistan diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pakistan-islamabad-diagram",
+              "imageId": "pakistan-parts",
+              "caption": "Diagram of Pakistan",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pakistan-islamabad-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gpakistan-islamabad-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pakistan",
+        "islamabad",
+        "mountains"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "indonesia-jakarta",
+      "title": "Indonesia",
+      "summary": "The biggest island country, spread across the sea.",
+      "grade1": {
+        "body": "Indonesia is made of thousands of islands across the sea.",
+        "keyWords": [
+          "archipelago",
+          "island"
+        ]
+      },
+      "grade2": {
+        "body": "Indonesia is the largest island country in the world, spread across more than 17,000 islands between the Indian and Pacific Oceans. Jakarta is its capital and one of the biggest cities on Earth, while Bali is famous for temples and rice terraces. Indonesia has more active volcanoes than any other country and is the largest producer of palm oil.",
+        "keyWords": [
+          "archipelago",
+          "island"
+        ]
+      },
+      "sections": [
+        {
+          "id": "indonesia-jakarta-explanation",
+          "title": "How indonesia works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Indonesia is the largest island country in the world, spread across more than 17,000 islands between the Indian and Pacific Oceans. Jakarta is its capital and one of the biggest cities on Earth, while Bali is famous for temples and rice terraces. Indonesia has more active volcanoes than any other country and is the largest producer of palm oil."
+          ]
+        },
+        {
+          "id": "indonesia-jakarta-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "17,000 islands",
+              "text": "Indonesia is made of more than 17,000 islands."
+            },
+            {
+              "title": "Volcano country",
+              "text": "It has the most active volcanoes of any country."
+            }
+          ]
+        },
+        {
+          "id": "indonesia-jakarta-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "archipelago",
+              "definition": "A group of islands in the sea."
+            },
+            {
+              "term": "island",
+              "definition": "Land with water all around it."
+            }
+          ]
+        },
+        {
+          "id": "indonesia-jakarta-diagram",
+          "title": "Indonesia diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "indonesia-jakarta-diagram",
+              "imageId": "indonesia-parts",
+              "caption": "Diagram of Indonesia",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "indonesia-jakarta-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gindonesia-jakarta-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "indonesia",
+        "jakarta",
+        "islands"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "new-zealand-wellington",
+      "title": "New Zealand",
+      "summary": "Two green islands with wild nature.",
+      "grade1": {
+        "body": "New Zealand is two main islands with mountains and sheep.",
+        "keyWords": [
+          "fiord",
+          "maori"
+        ]
+      },
+      "grade2": {
+        "body": "New Zealand is made mostly of two large islands in the south-west Pacific Ocean. It has snow-caked Southern Alps, green fjords and forests full of unique birds, including the kiwi and the flightless kakapo. The Maori people, the first settlers, arrived about 1,300 years ago, and the country is now known for rugby, bungee jumping and protecting the wild.",
+        "keyWords": [
+          "fiord",
+          "maori"
+        ]
+      },
+      "sections": [
+        {
+          "id": "new-zealand-wellington-explanation",
+          "title": "How new zealand works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "New Zealand is made mostly of two large islands in the south-west Pacific Ocean. It has snow-caked Southern Alps, green fjords and forests full of unique birds, including the kiwi and the flightless kakapo. The Maori people, the first settlers, arrived about 1,300 years ago, and the country is now known for rugby, bungee jumping and protecting the wild."
+          ]
+        },
+        {
+          "id": "new-zealand-wellington-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two main islands",
+              "text": "Most people live on the larger North Island."
+            },
+            {
+              "title": "Unique birds",
+              "text": "The kiwi and kakapo are found nowhere else."
+            }
+          ]
+        },
+        {
+          "id": "new-zealand-wellington-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fiord",
+              "definition": "A deep inlet with steep cliffs, like in Norway."
+            },
+            {
+              "term": "maori",
+              "definition": "The first people to settle in New Zealand."
+            }
+          ]
+        },
+        {
+          "id": "new-zealand-wellington-diagram",
+          "title": "New Zealand diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "new-zealand-wellington-diagram",
+              "imageId": "new-zealand-parts",
+              "caption": "Diagram of New Zealand",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "new-zealand-wellington-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "countries-gnew-zealand-wellington-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "new zealand",
+        "wellington",
+        "wildlife"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -263,38 +3565,2569 @@
       "imageId": "brazil",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "countries-legacy-uae-capital",
+      "type": "true-false",
+      "prompt": "True or false: abu Dhabi means 'father of the gazelle' in Arabic.",
+      "answer": true,
+      "explanation": "Abu Dhabi means 'father of the gazelle' in Arabic.",
+      "difficulty": 1,
+      "tags": [
+        "uae-capital"
+      ]
+    },
+    {
+      "id": "countries-legacy-france",
+      "type": "fill-blank",
+      "prompt": "_____ is famous for the Eiffel Tower, for delicious food and for its many museums.",
+      "acceptedAnswers": [
+        "france"
+      ],
+      "explanation": "France is famous for the Eiffel Tower, for delicious food and for its many museums.",
+      "difficulty": 1,
+      "tags": [
+        "france"
+      ]
+    },
+    {
+      "id": "countries-legacy-japan",
+      "type": "fill-blank",
+      "prompt": "_____ is made of many islands.",
+      "acceptedAnswers": [
+        "japan"
+      ],
+      "explanation": "Japan is made of many islands.",
+      "difficulty": 1,
+      "tags": [
+        "japan"
+      ]
+    },
+    {
+      "id": "countries-legacy-egypt",
+      "type": "fill-blank",
+      "prompt": "_____ is in north east Africa and most people live along the Nile.",
+      "acceptedAnswers": [
+        "egypt"
+      ],
+      "explanation": "Egypt is in north east Africa and most people live along the Nile.",
+      "difficulty": 1,
+      "tags": [
+        "egypt"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Roughly how many nations exist on Earth?",
+      "acceptedAnswers": [
+        "About 195"
+      ],
+      "explanation": "Around 195 countries.",
+      "id": "countries-gwhat-is-a-country-1",
+      "difficulty": 1,
+      "tags": [
+        "what-is-a-country"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the main city of a country called?",
+      "acceptedAnswers": [
+        "The capital"
+      ],
+      "explanation": "The capital city.",
+      "id": "countries-gwhat-is-a-country-2",
+      "difficulty": 1,
+      "tags": [
+        "what-is-a-country"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ~195 countries - About 195 countries exist.",
+      "answer": true,
+      "explanation": "About 195 countries exist.",
+      "id": "countries-gwhat-is-a-country-3",
+      "difficulty": 1,
+      "tags": [
+        "what-is-a-country"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "What is a country? is known for: A land with its own government. The missing word is _____.",
+      "acceptedAnswers": [
+        "nation / country",
+        "nation-/-country"
+      ],
+      "explanation": "nation / country: A land with its own government.",
+      "id": "countries-gwhat-is-a-country-4",
+      "difficulty": 1,
+      "tags": [
+        "what-is-a-country"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about what is a country? is true?",
+      "options": [
+        "~195 countries",
+        "193 UN members",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "About 195 countries exist.",
+      "id": "countries-gwhat-is-a-country-5",
+      "difficulty": 1,
+      "tags": [
+        "what-is-a-country"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a country's cloth symbol called?",
+      "acceptedAnswers": [
+        "Its flag"
+      ],
+      "explanation": "The flag.",
+      "id": "countries-gflags-meaning-1",
+      "difficulty": 1,
+      "tags": [
+        "flags-meaning"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the red stripe on the UAE flag stand for?",
+      "acceptedAnswers": [
+        "Courage and sacrifice"
+      ],
+      "explanation": "Red = bravery.",
+      "id": "countries-gflags-meaning-2",
+      "difficulty": 1,
+      "tags": [
+        "flags-meaning"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: colours have meaning - Flag colours symbolise values.",
+      "answer": true,
+      "explanation": "Flag colours symbolise values.",
+      "id": "countries-gflags-meaning-3",
+      "difficulty": 1,
+      "tags": [
+        "flags-meaning"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s use colours and emblems with meaning - e.g.",
+      "acceptedAnswers": [
+        "flag"
+      ],
+      "explanation": "flag: A cloth symbol of a country.",
+      "id": "countries-gflags-meaning-4",
+      "difficulty": 1,
+      "tags": [
+        "flags-meaning"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about what flags mean is true?",
+      "options": [
+        "Colours have meaning",
+        "UAE flag",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flag colours symbolise values.",
+      "id": "countries-gflags-meaning-5",
+      "difficulty": 1,
+      "tags": [
+        "flags-meaning"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On what date did the seven emirates unite?",
+      "acceptedAnswers": [
+        "2 December 1971"
+      ],
+      "explanation": "The UAE was formed on 2 December 1971.",
+      "id": "countries-gunited-arab-emirates-1",
+      "difficulty": 1,
+      "tags": [
+        "united-arab-emirates"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which city is the UAE's capital?",
+      "acceptedAnswers": [
+        "Abu Dhabi"
+      ],
+      "explanation": "Abu Dhabi is the UAE capital.",
+      "id": "countries-gunited-arab-emirates-2",
+      "difficulty": 1,
+      "tags": [
+        "united-arab-emirates"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2 December 1971 - The UAE was formed on 2 December 1971.",
+      "answer": true,
+      "explanation": "The UAE was formed on 2 December 1971.",
+      "id": "countries-gunited-arab-emirates-3",
+      "difficulty": 1,
+      "tags": [
+        "united-arab-emirates"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The United Arab _____s united seven emirates - Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah - on 2 December 1971, led by Sheikh Zayed bin Sultan Al Nahyan.",
+      "acceptedAnswers": [
+        "emirate"
+      ],
+      "explanation": "emirate: A state ruled by an emir - the UAE has seven.",
+      "id": "countries-gunited-arab-emirates-4",
+      "difficulty": 1,
+      "tags": [
+        "united-arab-emirates"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the united arab emirates is true?",
+      "options": [
+        "2 December 1971",
+        "Seven emirates",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The UAE was formed on 2 December 1971.",
+      "id": "countries-gunited-arab-emirates-5",
+      "difficulty": 1,
+      "tags": [
+        "united-arab-emirates"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which French city is the capital?",
+      "acceptedAnswers": [
+        "Paris"
+      ],
+      "explanation": "Paris is the capital of France.",
+      "id": "countries-gfrance-paris-1",
+      "difficulty": 1,
+      "tags": [
+        "france-paris"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the colours of the French flag?",
+      "acceptedAnswers": [
+        "Blue, white and red"
+      ],
+      "explanation": "The tricolore.",
+      "id": "countries-gfrance-paris-2",
+      "difficulty": 1,
+      "tags": [
+        "france-paris"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: capital Paris - Paris is France's capital.",
+      "answer": true,
+      "explanation": "Paris is France's capital.",
+      "id": "countries-gfrance-paris-3",
+      "difficulty": 1,
+      "tags": [
+        "france-paris"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its flag is blue, white and red vertical stripes (the _____).",
+      "acceptedAnswers": [
+        "tricolore"
+      ],
+      "explanation": "tricolore: The French blue-white-red flag.",
+      "id": "countries-gfrance-paris-4",
+      "difficulty": 1,
+      "tags": [
+        "france-paris"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about france and paris is true?",
+      "options": [
+        "Capital Paris",
+        "Tricolore",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Paris is France's capital.",
+      "id": "countries-gfrance-paris-5",
+      "difficulty": 1,
+      "tags": [
+        "france-paris"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Japan?",
+      "acceptedAnswers": [
+        "Tokyo"
+      ],
+      "explanation": "Tokyo.",
+      "id": "countries-gjapan-tokyo-1",
+      "difficulty": 1,
+      "tags": [
+        "japan-tokyo"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does Japan's flag look like?",
+      "acceptedAnswers": [
+        "A red circle on white"
+      ],
+      "explanation": "The rising sun.",
+      "id": "countries-gjapan-tokyo-2",
+      "difficulty": 1,
+      "tags": [
+        "japan-tokyo"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: red circle flag - Japan's flag shows a red sun disc.",
+      "answer": true,
+      "explanation": "Japan's flag shows a red sun disc.",
+      "id": "countries-gjapan-tokyo-3",
+      "difficulty": 1,
+      "tags": [
+        "japan-tokyo"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Japan is an _____ of thousands of islands in East Asia.",
+      "acceptedAnswers": [
+        "archipelago"
+      ],
+      "explanation": "archipelago: A chain of islands.",
+      "id": "countries-gjapan-tokyo-4",
+      "difficulty": 1,
+      "tags": [
+        "japan-tokyo"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about japan and tokyo is true?",
+      "options": [
+        "Red circle flag",
+        "Shinkansen",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Japan's flag shows a red sun disc.",
+      "id": "countries-gjapan-tokyo-5",
+      "difficulty": 1,
+      "tags": [
+        "japan-tokyo"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Egypt?",
+      "acceptedAnswers": [
+        "Cairo"
+      ],
+      "explanation": "Cairo.",
+      "id": "countries-gegypt-cairo-1",
+      "difficulty": 1,
+      "tags": [
+        "egypt-cairo"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which river is the world's longest and flows through Egypt?",
+      "acceptedAnswers": [
+        "The Nile"
+      ],
+      "explanation": "The Nile.",
+      "id": "countries-gegypt-cairo-2",
+      "difficulty": 1,
+      "tags": [
+        "egypt-cairo"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: longest river - The Nile flows through Egypt.",
+      "answer": true,
+      "explanation": "The Nile flows through Egypt.",
+      "id": "countries-gegypt-cairo-3",
+      "difficulty": 1,
+      "tags": [
+        "egypt-cairo"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its capital Cairo is near the Giza pyramids and the _____.",
+      "acceptedAnswers": [
+        "sphinx"
+      ],
+      "explanation": "Sphinx: The lion-bodied statue at Giza.",
+      "id": "countries-gegypt-cairo-4",
+      "difficulty": 1,
+      "tags": [
+        "egypt-cairo"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about egypt and cairo is true?",
+      "options": [
+        "Longest river",
+        "Pyramids at Giza",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Nile flows through Egypt.",
+      "id": "countries-gegypt-cairo-5",
+      "difficulty": 1,
+      "tags": [
+        "egypt-cairo"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Brazil?",
+      "acceptedAnswers": [
+        "Brasília"
+      ],
+      "explanation": "Brasília.",
+      "id": "countries-gbrazil-brasilia-1",
+      "difficulty": 1,
+      "tags": [
+        "brazil-brasilia"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which language do Brazilians speak?",
+      "acceptedAnswers": [
+        "Portuguese"
+      ],
+      "explanation": "Portuguese.",
+      "id": "countries-gbrazil-brasilia-2",
+      "difficulty": 1,
+      "tags": [
+        "brazil-brasilia"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: amazon - The Amazon rainforest and river are in Brazil.",
+      "answer": true,
+      "explanation": "The Amazon rainforest and river are in Brazil.",
+      "id": "countries-gbrazil-brasilia-3",
+      "difficulty": 1,
+      "tags": [
+        "brazil-brasilia"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Brazil is South America's largest country, famous for the Amazon _____ and river, Carnival in Rio de Janeiro, football and the Christ the Redeemer statue.",
+      "acceptedAnswers": [
+        "rainforest"
+      ],
+      "explanation": "rainforest: Dense tropical forest.",
+      "id": "countries-gbrazil-brasilia-4",
+      "difficulty": 1,
+      "tags": [
+        "brazil-brasilia"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about brazil and brasília is true?",
+      "options": [
+        "Amazon",
+        "Language",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Amazon rainforest and river are in Brazil.",
+      "id": "countries-gbrazil-brasilia-5",
+      "difficulty": 1,
+      "tags": [
+        "brazil-brasilia"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of the UK?",
+      "acceptedAnswers": [
+        "London"
+      ],
+      "explanation": "London.",
+      "id": "countries-gunited-kingdom-1",
+      "difficulty": 1,
+      "tags": [
+        "united-kingdom"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the UK's flag called?",
+      "acceptedAnswers": [
+        "The Union Jack"
+      ],
+      "explanation": "The Union Jack.",
+      "id": "countries-gunited-kingdom-2",
+      "difficulty": 1,
+      "tags": [
+        "united-kingdom"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four countries - England, Scotland, Wales, Northern Ireland.",
+      "answer": true,
+      "explanation": "England, Scotland, Wales, Northern Ireland.",
+      "id": "countries-gunited-kingdom-3",
+      "difficulty": 1,
+      "tags": [
+        "united-kingdom"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The flag (_____) combines the crosses of England, Scotland and Ireland.",
+      "acceptedAnswers": [
+        "union jack",
+        "union-jack"
+      ],
+      "explanation": "Union Jack: The UK flag.",
+      "id": "countries-gunited-kingdom-4",
+      "difficulty": 1,
+      "tags": [
+        "united-kingdom"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the united kingdom is true?",
+      "options": [
+        "Four countries",
+        "Union Jack",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "England, Scotland, Wales, Northern Ireland.",
+      "id": "countries-gunited-kingdom-5",
+      "difficulty": 1,
+      "tags": [
+        "united-kingdom"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of the USA?",
+      "acceptedAnswers": [
+        "Washington, D.C."
+      ],
+      "explanation": "Washington, D.C.",
+      "id": "countries-gunited-states-1",
+      "difficulty": 1,
+      "tags": [
+        "united-states"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many states does the USA have?",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "explanation": "50 states.",
+      "id": "countries-gunited-states-2",
+      "difficulty": 1,
+      "tags": [
+        "united-states"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 50 states - The USA has 50 states.",
+      "answer": true,
+      "explanation": "The USA has 50 states.",
+      "id": "countries-gunited-states-3",
+      "difficulty": 1,
+      "tags": [
+        "united-states"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The United _____s of America spans North America with 50 states.",
+      "acceptedAnswers": [
+        "state"
+      ],
+      "explanation": "state: One of the 50 parts of the USA.",
+      "id": "countries-gunited-states-4",
+      "difficulty": 1,
+      "tags": [
+        "united-states"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the united states is true?",
+      "options": [
+        "50 states",
+        "Capital",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The USA has 50 states.",
+      "id": "countries-gunited-states-5",
+      "difficulty": 1,
+      "tags": [
+        "united-states"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of China?",
+      "acceptedAnswers": [
+        "Beijing"
+      ],
+      "explanation": "Beijing.",
+      "id": "countries-gchina-beijing-1",
+      "difficulty": 1,
+      "tags": [
+        "china-beijing"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous wall is in China?",
+      "acceptedAnswers": [
+        "The Great Wall"
+      ],
+      "explanation": "The Great Wall of China.",
+      "id": "countries-gchina-beijing-2",
+      "difficulty": 1,
+      "tags": [
+        "china-beijing"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: most populous - Over 1.4 billion people.",
+      "answer": true,
+      "explanation": "Over 1.4 billion people.",
+      "id": "countries-gchina-beijing-3",
+      "difficulty": 1,
+      "tags": [
+        "china-beijing"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ Chinese is the main language; the yuan (¥) is the currency.",
+      "acceptedAnswers": [
+        "mandarin"
+      ],
+      "explanation": "Mandarin: China's main language.",
+      "id": "countries-gchina-beijing-4",
+      "difficulty": 1,
+      "tags": [
+        "china-beijing"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about china and beijing is true?",
+      "options": [
+        "Most populous",
+        "Great Wall",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Over 1.4 billion people.",
+      "id": "countries-gchina-beijing-5",
+      "difficulty": 1,
+      "tags": [
+        "china-beijing"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of India?",
+      "acceptedAnswers": [
+        "New Delhi"
+      ],
+      "explanation": "New Delhi.",
+      "id": "countries-gindia-delhi-1",
+      "difficulty": 1,
+      "tags": [
+        "india-delhi"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which currency does India use?",
+      "acceptedAnswers": [
+        "The rupee (₹)"
+      ],
+      "explanation": "The Indian rupee.",
+      "id": "countries-gindia-delhi-2",
+      "difficulty": 1,
+      "tags": [
+        "india-delhi"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: largest democracy - India is the world's biggest democracy.",
+      "answer": true,
+      "explanation": "India is the world's biggest democracy.",
+      "id": "countries-gindia-delhi-3",
+      "difficulty": 1,
+      "tags": [
+        "india-delhi"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "India in South Asia is the world's largest _____ with over 1.4 billion people.",
+      "acceptedAnswers": [
+        "democracy"
+      ],
+      "explanation": "democracy: Government by the people's vote.",
+      "id": "countries-gindia-delhi-4",
+      "difficulty": 1,
+      "tags": [
+        "india-delhi"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about india and new delhi is true?",
+      "options": [
+        "Largest democracy",
+        "Taj Mahal",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "India is the world's biggest democracy.",
+      "id": "countries-gindia-delhi-5",
+      "difficulty": 1,
+      "tags": [
+        "india-delhi"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Australia?",
+      "acceptedAnswers": [
+        "Canberra"
+      ],
+      "explanation": "Canberra (not Sydney).",
+      "id": "countries-gaustralia-canberra-1",
+      "difficulty": 1,
+      "tags": [
+        "australia-canberra"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What reef off Australia is visible from space?",
+      "acceptedAnswers": [
+        "The Great Barrier Reef"
+      ],
+      "explanation": "The Great Barrier Reef.",
+      "id": "countries-gaustralia-canberra-2",
+      "difficulty": 1,
+      "tags": [
+        "australia-canberra"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: capital Canberra - Canberra is the capital, not Sydney.",
+      "answer": true,
+      "explanation": "Canberra is the capital, not Sydney.",
+      "id": "countries-gaustralia-canberra-3",
+      "difficulty": 1,
+      "tags": [
+        "australia-canberra"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Australia is both a country and a _____, surrounded by ocean.",
+      "acceptedAnswers": [
+        "continent"
+      ],
+      "explanation": "continent: One of the seven largest landmasses.",
+      "id": "countries-gaustralia-canberra-4",
+      "difficulty": 1,
+      "tags": [
+        "australia-canberra"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about australia and canberra is true?",
+      "options": [
+        "Capital Canberra",
+        "Great Barrier Reef",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Canberra is the capital, not Sydney.",
+      "id": "countries-gaustralia-canberra-5",
+      "difficulty": 1,
+      "tags": [
+        "australia-canberra"
+      ],
+      "imageId": "brazil"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Canada?",
+      "acceptedAnswers": [
+        "Ottawa"
+      ],
+      "explanation": "Ottawa.",
+      "id": "countries-gcanada-ottawa-1",
+      "difficulty": 1,
+      "tags": [
+        "canada-ottawa"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What leaf is on Canada's flag?",
+      "acceptedAnswers": [
+        "A maple leaf"
+      ],
+      "explanation": "The maple leaf.",
+      "id": "countries-gcanada-ottawa-2",
+      "difficulty": 1,
+      "tags": [
+        "canada-ottawa"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: second-largest - Canada is #2 by area.",
+      "answer": true,
+      "explanation": "Canada is #2 by area.",
+      "id": "countries-gcanada-ottawa-3",
+      "difficulty": 1,
+      "tags": [
+        "canada-ottawa"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Famous for maple syrup, ice hockey, moose, beavers and the red-white flag with a _____.",
+      "acceptedAnswers": [
+        "maple leaf",
+        "maple-leaf"
+      ],
+      "explanation": "maple leaf: On Canada's flag and syrup.",
+      "id": "countries-gcanada-ottawa-4",
+      "difficulty": 1,
+      "tags": [
+        "canada-ottawa"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about canada and ottawa is true?",
+      "options": [
+        "Second-largest",
+        "Maple leaf flag",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Canada is #2 by area.",
+      "id": "countries-gcanada-ottawa-5",
+      "difficulty": 1,
+      "tags": [
+        "canada-ottawa"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Germany?",
+      "acceptedAnswers": [
+        "Berlin"
+      ],
+      "explanation": "Berlin.",
+      "id": "countries-ggermany-berlin-1",
+      "difficulty": 1,
+      "tags": [
+        "germany-berlin"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What currency does Germany use?",
+      "acceptedAnswers": [
+        "The euro (€)"
+      ],
+      "explanation": "The euro.",
+      "id": "countries-ggermany-berlin-2",
+      "difficulty": 1,
+      "tags": [
+        "germany-berlin"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: brandenburg Gate - In Berlin.",
+      "answer": true,
+      "explanation": "In Berlin.",
+      "id": "countries-ggermany-berlin-3",
+      "difficulty": 1,
+      "tags": [
+        "germany-berlin"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____ is its currency.",
+      "acceptedAnswers": [
+        "euro (€)",
+        "euro-(€)"
+      ],
+      "explanation": "euro (€): Currency of Germany and many EU countries.",
+      "id": "countries-ggermany-berlin-4",
+      "difficulty": 1,
+      "tags": [
+        "germany-berlin"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about germany and berlin is true?",
+      "options": [
+        "Brandenburg Gate",
+        "Euro €",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In Berlin.",
+      "id": "countries-ggermany-berlin-5",
+      "difficulty": 1,
+      "tags": [
+        "germany-berlin"
+      ],
+      "imageId": "japan-torii"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Italy?",
+      "acceptedAnswers": [
+        "Rome"
+      ],
+      "explanation": "Rome.",
+      "id": "countries-gitaly-rome-1",
+      "difficulty": 1,
+      "tags": [
+        "italy-rome"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tiny country is inside Rome?",
+      "acceptedAnswers": [
+        "Vatican City"
+      ],
+      "explanation": "Vatican City.",
+      "id": "countries-gitaly-rome-2",
+      "difficulty": 1,
+      "tags": [
+        "italy-rome"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: boot shape - Italy is boot-shaped.",
+      "answer": true,
+      "explanation": "Italy is boot-shaped.",
+      "id": "countries-gitaly-rome-3",
+      "difficulty": 1,
+      "tags": [
+        "italy-rome"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its capital Rome has the Colosseum and _____ (the world's smallest country).",
+      "acceptedAnswers": [
+        "vatican city",
+        "vatican-city"
+      ],
+      "explanation": "Vatican City: The tiny country inside Rome.",
+      "id": "countries-gitaly-rome-4",
+      "difficulty": 1,
+      "tags": [
+        "italy-rome"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about italy and rome is true?",
+      "options": [
+        "Boot shape",
+        "Vatican City",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Italy is boot-shaped.",
+      "id": "countries-gitaly-rome-5",
+      "difficulty": 1,
+      "tags": [
+        "italy-rome"
+      ],
+      "imageId": "paris"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Saudi Arabia?",
+      "acceptedAnswers": [
+        "Riyadh"
+      ],
+      "explanation": "Riyadh.",
+      "id": "countries-gsaudi-arabia-1",
+      "difficulty": 1,
+      "tags": [
+        "saudi-arabia"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country are Mecca and Medina?",
+      "acceptedAnswers": [
+        "Saudi Arabia"
+      ],
+      "explanation": "Saudi Arabia.",
+      "id": "countries-gsaudi-arabia-2",
+      "difficulty": 1,
+      "tags": [
+        "saudi-arabia"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: mecca and Medina - Islam's holiest cities are in Saudi Arabia.",
+      "answer": true,
+      "explanation": "Islam's holiest cities are in Saudi Arabia.",
+      "id": "countries-gsaudi-arabia-3",
+      "difficulty": 1,
+      "tags": [
+        "saudi-arabia"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Arabic is the language; the _____ is the currency.",
+      "acceptedAnswers": [
+        "riyal"
+      ],
+      "explanation": "riyal: Saudi currency.",
+      "id": "countries-gsaudi-arabia-4",
+      "difficulty": 1,
+      "tags": [
+        "saudi-arabia"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about saudi arabia and riyadh is true?",
+      "options": [
+        "Mecca and Medina",
+        "Rub' al Khali",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Islam's holiest cities are in Saudi Arabia.",
+      "id": "countries-gsaudi-arabia-5",
+      "difficulty": 1,
+      "tags": [
+        "saudi-arabia"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Qatar?",
+      "acceptedAnswers": [
+        "Doha"
+      ],
+      "explanation": "Doha.",
+      "id": "countries-gqatar-doha-1",
+      "difficulty": 1,
+      "tags": [
+        "qatar-doha"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which World Cup did Qatar host in 2022?",
+      "acceptedAnswers": [
+        "The FIFA World Cup 2022"
+      ],
+      "explanation": "Qatar hosted the 2022 FIFA World Cup.",
+      "id": "countries-gqatar-doha-2",
+      "difficulty": 1,
+      "tags": [
+        "qatar-doha"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2022 World Cup - Qatar hosted it.",
+      "answer": true,
+      "explanation": "Qatar hosted it.",
+      "id": "countries-gqatar-doha-3",
+      "difficulty": 1,
+      "tags": [
+        "qatar-doha"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Qatar is a small, wealthy country on a _____ in the Arabian Gulf.",
+      "acceptedAnswers": [
+        "peninsula"
+      ],
+      "explanation": "peninsula: Land with water on three sides.",
+      "id": "countries-gqatar-doha-4",
+      "difficulty": 1,
+      "tags": [
+        "qatar-doha"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about qatar and doha is true?",
+      "options": [
+        "2022 World Cup",
+        "Natural gas",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Qatar hosted it.",
+      "id": "countries-gqatar-doha-5",
+      "difficulty": 1,
+      "tags": [
+        "qatar-doha"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Oman?",
+      "acceptedAnswers": [
+        "Muscat"
+      ],
+      "explanation": "Muscat.",
+      "id": "countries-goman-muscat-1",
+      "difficulty": 1,
+      "tags": [
+        "oman-muscat"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What fragrant resin is Oman famous for?",
+      "acceptedAnswers": [
+        "Frankincense"
+      ],
+      "explanation": "Frankincense.",
+      "id": "countries-goman-muscat-2",
+      "difficulty": 1,
+      "tags": [
+        "oman-muscat"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: frankincense - Oman's famous ancient trade.",
+      "answer": true,
+      "explanation": "Oman's famous ancient trade.",
+      "id": "countries-goman-muscat-3",
+      "difficulty": 1,
+      "tags": [
+        "oman-muscat"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It is famous for _____, historic forts, the Hajar Mountains, wadis (oases) and traditional dhow sailing ships.",
+      "acceptedAnswers": [
+        "frankincense"
+      ],
+      "explanation": "frankincense: A fragrant resin from trees.",
+      "id": "countries-goman-muscat-4",
+      "difficulty": 1,
+      "tags": [
+        "oman-muscat"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about oman and muscat is true?",
+      "options": [
+        "Frankincense",
+        "Dhows",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Oman's famous ancient trade.",
+      "id": "countries-goman-muscat-5",
+      "difficulty": 1,
+      "tags": [
+        "oman-muscat"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Kuwait?",
+      "acceptedAnswers": [
+        "Kuwait City"
+      ],
+      "explanation": "Kuwait City.",
+      "id": "countries-gkuwait-1",
+      "difficulty": 1,
+      "tags": [
+        "kuwait"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are Kuwait City's famous towers called?",
+      "acceptedAnswers": [
+        "The Kuwait Towers"
+      ],
+      "explanation": "The Kuwait Towers.",
+      "id": "countries-gkuwait-2",
+      "difficulty": 1,
+      "tags": [
+        "kuwait"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: kuwait Towers - Famous landmark.",
+      "answer": true,
+      "explanation": "Famous landmark.",
+      "id": "countries-gkuwait-3",
+      "difficulty": 1,
+      "tags": [
+        "kuwait"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Arabic is spoken; the Kuwaiti _____ is one of the world's most valuable currencies.",
+      "acceptedAnswers": [
+        "dinar"
+      ],
+      "explanation": "dinar: Kuwait's currency.",
+      "id": "countries-gkuwait-4",
+      "difficulty": 1,
+      "tags": [
+        "kuwait"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about kuwait and kuwait city is true?",
+      "options": [
+        "Kuwait Towers",
+        "Kuwaiti dinar",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Famous landmark.",
+      "id": "countries-gkuwait-5",
+      "difficulty": 1,
+      "tags": [
+        "kuwait"
+      ],
+      "imageId": "abu-dhabi"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the capital of Bahrain?",
+      "acceptedAnswers": [
+        "Manama"
+      ],
+      "explanation": "Manama.",
+      "id": "countries-gbahrain-manama-1",
+      "difficulty": 1,
+      "tags": [
+        "bahrain-manama"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which Gulf country hosts a Formula 1 race?",
+      "acceptedAnswers": [
+        "Bahrain"
+      ],
+      "explanation": "Bahrain hosts the Bahrain Grand Prix.",
+      "id": "countries-gbahrain-manama-2",
+      "difficulty": 1,
+      "tags": [
+        "bahrain-manama"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: islands - Bahrain is a group of islands.",
+      "answer": true,
+      "explanation": "Bahrain is a group of islands.",
+      "id": "countries-gbahrain-manama-3",
+      "difficulty": 1,
+      "tags": [
+        "bahrain-manama"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Bahrain is an archipelago of islands in the Arabian Gulf, connected to Saudi Arabia by a _____.",
+      "acceptedAnswers": [
+        "causeway"
+      ],
+      "explanation": "causeway: A raised road across water.",
+      "id": "countries-gbahrain-manama-4",
+      "difficulty": 1,
+      "tags": [
+        "bahrain-manama"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about bahrain and manama is true?",
+      "options": [
+        "Islands",
+        "F1 race",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bahrain is a group of islands.",
+      "id": "countries-gbahrain-manama-5",
+      "difficulty": 1,
+      "tags": [
+        "bahrain-manama"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What symbol often marks a capital on a map?",
+      "acceptedAnswers": [
+        "A star (★)"
+      ],
+      "explanation": "A star marks capitals.",
+      "id": "countries-gmaps-of-world-1",
+      "difficulty": 1,
+      "tags": [
+        "maps-of-world"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What part of a map explains its symbols?",
+      "acceptedAnswers": [
+        "The legend (key)"
+      ],
+      "explanation": "The legend.",
+      "id": "countries-gmaps-of-world-2",
+      "difficulty": 1,
+      "tags": [
+        "maps-of-world"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: star = capital - ★ often marks a capital city.",
+      "answer": true,
+      "explanation": "★ often marks a capital city.",
+      "id": "countries-gmaps-of-world-3",
+      "difficulty": 1,
+      "tags": [
+        "maps-of-world"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Reading world maps is known for: Explains the map's symbols. The missing word is _____.",
+      "acceptedAnswers": [
+        "legend / key",
+        "legend-/-key"
+      ],
+      "explanation": "legend / key: Explains the map's symbols.",
+      "id": "countries-gmaps-of-world-4",
+      "difficulty": 1,
+      "tags": [
+        "maps-of-world"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reading world maps is true?",
+      "options": [
+        "Star = capital",
+        "Legend",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "★ often marks a capital city.",
+      "id": "countries-gmaps-of-world-5",
+      "difficulty": 1,
+      "tags": [
+        "maps-of-world"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a country's official home abroad called?",
+      "acceptedAnswers": [
+        "An embassy"
+      ],
+      "explanation": "An embassy.",
+      "id": "countries-gembassies-1",
+      "difficulty": 1,
+      "tags": [
+        "embassies"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who leads an embassy?",
+      "acceptedAnswers": [
+        "The ambassador"
+      ],
+      "explanation": "The ambassador.",
+      "id": "countries-gembassies-2",
+      "difficulty": 1,
+      "tags": [
+        "embassies"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ambassador - Leads the embassy.",
+      "answer": true,
+      "explanation": "Leads the embassy.",
+      "id": "countries-gembassies-3",
+      "difficulty": 1,
+      "tags": [
+        "embassies"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An _____ in a capital city represents another country - it helps citizens (passports, emergencies), promotes trade and friendship, and is headed by an ambassador.",
+      "acceptedAnswers": [
+        "embassy"
+      ],
+      "explanation": "embassy: A country's office in a foreign capital.",
+      "id": "countries-gembassies-4",
+      "difficulty": 1,
+      "tags": [
+        "embassies"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about embassies and diplomats is true?",
+      "options": [
+        "Ambassador",
+        "Helps citizens",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Leads the embassy.",
+      "id": "countries-gembassies-5",
+      "difficulty": 1,
+      "tags": [
+        "embassies"
+      ],
+      "imageId": "uae-flag"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do the Dutch keep water off their land?",
+      "acceptedAnswers": [
+        "With canals, dikes and pumps"
+      ],
+      "explanation": "Dikes, canals and pumping stations keep the low land dry.",
+      "id": "countries-gnetherlands-amsterdam-1",
+      "difficulty": 1,
+      "tags": [
+        "netherlands-amsterdam"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: land below the sea - About a quarter of the Netherlands is below sea level.",
+      "answer": true,
+      "explanation": "About a quarter of the Netherlands is below sea level.",
+      "id": "countries-gnetherlands-amsterdam-2",
+      "difficulty": 1,
+      "tags": [
+        "netherlands-amsterdam"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s, dikes and pumps keep the water away, and most people get around by bicycle.",
+      "acceptedAnswers": [
+        "canal"
+      ],
+      "explanation": "canal: A man-made water channel.",
+      "id": "countries-gnetherlands-amsterdam-3",
+      "difficulty": 1,
+      "tags": [
+        "netherlands-amsterdam"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the netherlands is true?",
+      "options": [
+        "Land below the sea",
+        "Bike country",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "About a quarter of the Netherlands is below sea level.",
+      "id": "countries-gnetherlands-amsterdam-4",
+      "difficulty": 1,
+      "tags": [
+        "netherlands-amsterdam"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the netherlands is correct?",
+      "options": [
+        "Bike country",
+        "Land below the sea",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "There are more bicycles than people in the Netherlands.",
+      "id": "countries-gnetherlands-amsterdam-5",
+      "difficulty": 1,
+      "tags": [
+        "netherlands-amsterdam"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a fjord?",
+      "acceptedAnswers": [
+        "A deep valley filled with sea water"
+      ],
+      "explanation": "Fjords are narrow sea inlets made by glaciers.",
+      "id": "countries-gnorway-oslo-1",
+      "difficulty": 1,
+      "tags": [
+        "norway-oslo"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: longest coastline - Norway has a very long, winding coastline full of fjords.",
+      "answer": true,
+      "explanation": "Norway has a very long, winding coastline full of fjords.",
+      "id": "countries-gnorway-oslo-2",
+      "difficulty": 1,
+      "tags": [
+        "norway-oslo"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Norway's coast is made of _____s, deep valleys that the sea has filled with water.",
+      "acceptedAnswers": [
+        "fjord"
+      ],
+      "explanation": "fjord: A deep sea inlet between high cliffs.",
+      "id": "countries-gnorway-oslo-3",
+      "difficulty": 1,
+      "tags": [
+        "norway-oslo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about norway is true?",
+      "options": [
+        "Longest coastline",
+        "Midnight sun",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Norway has a very long, winding coastline full of fjords.",
+      "id": "countries-gnorway-oslo-4",
+      "difficulty": 1,
+      "tags": [
+        "norway-oslo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about norway is correct?",
+      "options": [
+        "Midnight sun",
+        "Longest coastline",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In northern Norway the sun stays up for weeks in summer.",
+      "id": "countries-gnorway-oslo-5",
+      "difficulty": 1,
+      "tags": [
+        "norway-oslo"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is more than half of Sweden covered by?",
+      "acceptedAnswers": [
+        "Forest"
+      ],
+      "explanation": "Around 55 per cent of Sweden is covered by forest.",
+      "id": "countries-gsweden-stockholm-1",
+      "difficulty": 1,
+      "tags": [
+        "sweden-stockholm"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: forest country - More than half of Sweden is forest.",
+      "answer": true,
+      "explanation": "More than half of Sweden is forest.",
+      "id": "countries-gsweden-stockholm-2",
+      "difficulty": 1,
+      "tags": [
+        "sweden-stockholm"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sweden is the largest country in _____, and more than half of it is forest.",
+      "acceptedAnswers": [
+        "scandinavia"
+      ],
+      "explanation": "Scandinavia: The group of northern countries Norway, Sweden and Denmark.",
+      "id": "countries-gsweden-stockholm-3",
+      "difficulty": 1,
+      "tags": [
+        "sweden-stockholm"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sweden is true?",
+      "options": [
+        "Forest country",
+        "Nobel prizes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "More than half of Sweden is forest.",
+      "id": "countries-gsweden-stockholm-4",
+      "difficulty": 1,
+      "tags": [
+        "sweden-stockholm"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about sweden is correct?",
+      "options": [
+        "Nobel prizes",
+        "Forest country",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Nobel prizes were founded by a Swede, Alfred Nobel.",
+      "id": "countries-gsweden-stockholm-5",
+      "difficulty": 1,
+      "tags": [
+        "sweden-stockholm"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On which line of the world is Kenya?",
+      "acceptedAnswers": [
+        "The equator"
+      ],
+      "explanation": "Kenya sits on the equator in East Africa.",
+      "id": "countries-gkenya-nairobi-1",
+      "difficulty": 1,
+      "tags": [
+        "kenya-nairobi"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: on the equator - The sun passes straight overhead twice each year.",
+      "answer": true,
+      "explanation": "The sun passes straight overhead twice each year.",
+      "id": "countries-gkenya-nairobi-2",
+      "difficulty": 1,
+      "tags": [
+        "kenya-nairobi"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Kenya is known for: Open grassland with scattered trees. The missing word is _____.",
+      "acceptedAnswers": [
+        "savannah"
+      ],
+      "explanation": "savannah: Open grassland with scattered trees.",
+      "id": "countries-gkenya-nairobi-3",
+      "difficulty": 1,
+      "tags": [
+        "kenya-nairobi"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about kenya is true?",
+      "options": [
+        "On the equator",
+        "Marathon champions",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The sun passes straight overhead twice each year.",
+      "id": "countries-gkenya-nairobi-4",
+      "difficulty": 1,
+      "tags": [
+        "kenya-nairobi"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about kenya is correct?",
+      "options": [
+        "Marathon champions",
+        "On the equator",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kenya has produced many world-class distance runners.",
+      "id": "countries-gkenya-nairobi-5",
+      "difficulty": 1,
+      "tags": [
+        "kenya-nairobi"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is Nigeria's capital city?",
+      "acceptedAnswers": [
+        "Abuja"
+      ],
+      "explanation": "Abuja is the capital of Nigeria.",
+      "id": "countries-gnigeria-abuja-1",
+      "difficulty": 1,
+      "tags": [
+        "nigeria-abuja"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: most populous in Africa - More than 200 million people live in Nigeria.",
+      "answer": true,
+      "explanation": "More than 200 million people live in Nigeria.",
+      "id": "countries-gnigeria-abuja-2",
+      "difficulty": 1,
+      "tags": [
+        "nigeria-abuja"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Nigerian music such as _____ has influenced pop music all over the world.",
+      "acceptedAnswers": [
+        "afrobeat"
+      ],
+      "explanation": "Afrobeat: A lively music style from West Africa.",
+      "id": "countries-gnigeria-abuja-3",
+      "difficulty": 1,
+      "tags": [
+        "nigeria-abuja"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nigeria is true?",
+      "options": [
+        "Most populous in Africa",
+        "Afrobeat",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "More than 200 million people live in Nigeria.",
+      "id": "countries-gnigeria-abuja-4",
+      "difficulty": 1,
+      "tags": [
+        "nigeria-abuja"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about nigeria is correct?",
+      "options": [
+        "Afrobeat",
+        "Most populous in Africa",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nigerian rhythms have shaped pop music worldwide.",
+      "id": "countries-gnigeria-abuja-5",
+      "difficulty": 1,
+      "tags": [
+        "nigeria-abuja"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a medina?",
+      "acceptedAnswers": [
+        "An old walled town with narrow streets"
+      ],
+      "explanation": "Medinas are the historic old towns of Morocco and other cities.",
+      "id": "countries-gmorocco-rabat-1",
+      "difficulty": 1,
+      "tags": [
+        "morocco-rabat"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: medinas - Moroccan old towns are called medinas.",
+      "answer": true,
+      "explanation": "Moroccan old towns are called medinas.",
+      "id": "countries-gmorocco-rabat-2",
+      "difficulty": 1,
+      "tags": [
+        "morocco-rabat"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its old towns are called _____s, full of winding lanes, spice stalls and woven carpets.",
+      "acceptedAnswers": [
+        "medina"
+      ],
+      "explanation": "medina: An old walled town of narrow streets.",
+      "id": "countries-gmorocco-rabat-3",
+      "difficulty": 1,
+      "tags": [
+        "morocco-rabat"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about morocco is true?",
+      "options": [
+        "Medinas",
+        "Two seas",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Moroccan old towns are called medinas.",
+      "id": "countries-gmorocco-rabat-4",
+      "difficulty": 1,
+      "tags": [
+        "morocco-rabat"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about morocco is correct?",
+      "options": [
+        "Two seas",
+        "Medinas",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Morocco faces the Mediterranean and the Atlantic Ocean.",
+      "id": "countries-gmorocco-rabat-5",
+      "difficulty": 1,
+      "tags": [
+        "morocco-rabat"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which famous temple stands on the Acropolis in Athens?",
+      "acceptedAnswers": [
+        "The Parthenon"
+      ],
+      "explanation": "The Parthenon is the great temple on the Acropolis of Athens.",
+      "id": "countries-ggreece-athens-1",
+      "difficulty": 1,
+      "tags": [
+        "greece-athens"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2,400 years old - The Parthenon temple is about 2,400 years old.",
+      "answer": true,
+      "explanation": "The Parthenon temple is about 2,400 years old.",
+      "id": "countries-ggreece-athens-2",
+      "difficulty": 1,
+      "tags": [
+        "greece-athens"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Athens, its capital, has the _____, where the Parthenon has stood for about 2,400 years.",
+      "acceptedAnswers": [
+        "acropolis"
+      ],
+      "explanation": "acropolis: A high city or hill, with the oldest buildings.",
+      "id": "countries-ggreece-athens-3",
+      "difficulty": 1,
+      "tags": [
+        "greece-athens"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about greece is true?",
+      "options": [
+        "2,400 years old",
+        "Thousands of islands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Parthenon temple is about 2,400 years old.",
+      "id": "countries-ggreece-athens-4",
+      "difficulty": 1,
+      "tags": [
+        "greece-athens"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about greece is correct?",
+      "options": [
+        "Thousands of islands",
+        "2,400 years old",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Greece has more than 2,000 islands.",
+      "id": "countries-ggreece-athens-5",
+      "difficulty": 1,
+      "tags": [
+        "greece-athens"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What music is Portugal famous for?",
+      "acceptedAnswers": [
+        "Fado"
+      ],
+      "explanation": "Fado is the traditional Portuguese song style, often sung with a guitar.",
+      "id": "countries-gportugal-lisbon-1",
+      "difficulty": 1,
+      "tags": [
+        "portugal-lisbon"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: explorers - Portuguese sailors led the way to new trade routes.",
+      "answer": true,
+      "explanation": "Portuguese sailors led the way to new trade routes.",
+      "id": "countries-gportugal-lisbon-2",
+      "difficulty": 1,
+      "tags": [
+        "portugal-lisbon"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The country is also famous for tiled buildings, pastéis de nata and the sad music of _____.",
+      "acceptedAnswers": [
+        "fado"
+      ],
+      "explanation": "fado: A sad Portuguese song with a guitar.",
+      "id": "countries-gportugal-lisbon-3",
+      "difficulty": 1,
+      "tags": [
+        "portugal-lisbon"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about portugal is true?",
+      "options": [
+        "Explorers",
+        "Blue tiles",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Portuguese sailors led the way to new trade routes.",
+      "id": "countries-gportugal-lisbon-4",
+      "difficulty": 1,
+      "tags": [
+        "portugal-lisbon"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about portugal is correct?",
+      "options": [
+        "Blue tiles",
+        "Explorers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Portuguese buildings are covered in painted tiles.",
+      "id": "countries-gportugal-lisbon-5",
+      "difficulty": 1,
+      "tags": [
+        "portugal-lisbon"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which mountain range runs across Switzerland?",
+      "acceptedAnswers": [
+        "The Alps"
+      ],
+      "explanation": "The Alps cover much of southern Switzerland.",
+      "id": "countries-gswitzerland-berne-1",
+      "difficulty": 1,
+      "tags": [
+        "switzerland-berne"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four languages - German, French, Italian and Romansh are all official.",
+      "answer": true,
+      "explanation": "German, French, Italian and Romansh are all official.",
+      "id": "countries-gswitzerland-berne-2",
+      "difficulty": 1,
+      "tags": [
+        "switzerland-berne"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Switzerland sits in the middle of Europe with the _____ across it.",
+      "acceptedAnswers": [
+        "alps"
+      ],
+      "explanation": "alps: The great mountain range across southern Europe.",
+      "id": "countries-gswitzerland-berne-3",
+      "difficulty": 1,
+      "tags": [
+        "switzerland-berne"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about switzerland is true?",
+      "options": [
+        "Four languages",
+        "Punctual trains",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "German, French, Italian and Romansh are all official.",
+      "id": "countries-gswitzerland-berne-4",
+      "difficulty": 1,
+      "tags": [
+        "switzerland-berne"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about switzerland is correct?",
+      "options": [
+        "Punctual trains",
+        "Four languages",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Swiss trains are famous for always running on time.",
+      "id": "countries-gswitzerland-berne-5",
+      "difficulty": 1,
+      "tags": [
+        "switzerland-berne"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the highest mountain in Pakistan?",
+      "acceptedAnswers": [
+        "K2"
+      ],
+      "explanation": "K2 is in the Karakoram range and is the second highest mountain in the world.",
+      "id": "countries-gpakistan-islamabad-1",
+      "difficulty": 1,
+      "tags": [
+        "pakistan-islamabad"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: k2 - K2, at 8,611 metres, is the world's second highest mountain.",
+      "answer": true,
+      "explanation": "K2, at 8,611 metres, is the world's second highest mountain.",
+      "id": "countries-gpakistan-islamabad-2",
+      "difficulty": 1,
+      "tags": [
+        "pakistan-islamabad"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The north has the Karakoram mountains and K2, the second highest mountain on Earth, while the south has deserts and the flat, green _____ where most people live.",
+      "acceptedAnswers": [
+        "indus plain",
+        "indus-plain"
+      ],
+      "explanation": "Indus plain: The wide fertile river plain in the south.",
+      "id": "countries-gpakistan-islamabad-3",
+      "difficulty": 1,
+      "tags": [
+        "pakistan-islamabad"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pakistan is true?",
+      "options": [
+        "K2",
+        "Ancient cities",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "K2, at 8,611 metres, is the world's second highest mountain.",
+      "id": "countries-gpakistan-islamabad-4",
+      "difficulty": 1,
+      "tags": [
+        "pakistan-islamabad"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pakistan is correct?",
+      "options": [
+        "Ancient cities",
+        "K2",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Indus Valley Civilisation built great cities here.",
+      "id": "countries-gpakistan-islamabad-5",
+      "difficulty": 1,
+      "tags": [
+        "pakistan-islamabad"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of country is Indonesia?",
+      "acceptedAnswers": [
+        "An island country"
+      ],
+      "explanation": "Indonesia is an archipelago of more than 17,000 islands.",
+      "id": "countries-gindonesia-jakarta-1",
+      "difficulty": 1,
+      "tags": [
+        "indonesia-jakarta"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 17,000 islands - Indonesia is made of more than 17,000 islands.",
+      "answer": true,
+      "explanation": "Indonesia is made of more than 17,000 islands.",
+      "id": "countries-gindonesia-jakarta-2",
+      "difficulty": 1,
+      "tags": [
+        "indonesia-jakarta"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Indonesia is known for: A group of islands in the sea. The missing word is _____.",
+      "acceptedAnswers": [
+        "archipelago"
+      ],
+      "explanation": "archipelago: A group of islands in the sea.",
+      "id": "countries-gindonesia-jakarta-3",
+      "difficulty": 1,
+      "tags": [
+        "indonesia-jakarta"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about indonesia is true?",
+      "options": [
+        "17,000 islands",
+        "Volcano country",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Indonesia is made of more than 17,000 islands.",
+      "id": "countries-gindonesia-jakarta-4",
+      "difficulty": 1,
+      "tags": [
+        "indonesia-jakarta"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about indonesia is correct?",
+      "options": [
+        "Volcano country",
+        "17,000 islands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It has the most active volcanoes of any country.",
+      "id": "countries-gindonesia-jakarta-5",
+      "difficulty": 1,
+      "tags": [
+        "indonesia-jakarta"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the flightless bird of New Zealand called?",
+      "acceptedAnswers": [
+        "The kiwi"
+      ],
+      "explanation": "The kiwi is a flightless bird found only in New Zealand.",
+      "id": "countries-gnew-zealand-wellington-1",
+      "difficulty": 1,
+      "tags": [
+        "new-zealand-wellington"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two main islands - Most people live on the larger North Island.",
+      "answer": true,
+      "explanation": "Most people live on the larger North Island.",
+      "id": "countries-gnew-zealand-wellington-2",
+      "difficulty": 1,
+      "tags": [
+        "new-zealand-wellington"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "New Zealand is known for: A deep inlet with steep cliffs, like in Norway. The missing word is _____.",
+      "acceptedAnswers": [
+        "fiord"
+      ],
+      "explanation": "fiord: A deep inlet with steep cliffs, like in Norway.",
+      "id": "countries-gnew-zealand-wellington-3",
+      "difficulty": 1,
+      "tags": [
+        "new-zealand-wellington"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about new zealand is true?",
+      "options": [
+        "Two main islands",
+        "Unique birds",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Most people live on the larger North Island.",
+      "id": "countries-gnew-zealand-wellington-4",
+      "difficulty": 1,
+      "tags": [
+        "new-zealand-wellington"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about new zealand is correct?",
+      "options": [
+        "Unique birds",
+        "Two main islands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The kiwi and kakapo are found nowhere else.",
+      "id": "countries-gnew-zealand-wellington-5",
+      "difficulty": 1,
+      "tags": [
+        "new-zealand-wellington"
+      ]
     }
   ],
   "assets": [
     {
       "id": "uae-flag",
-      "full": "images/uae-flag.webp",
-      "thumb": "images/uae-flag.thumb.webp"
+      "full": "images/standardized/uae-flag.webp",
+      "thumb": "images/standardized/uae-flag.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "abu-dhabi",
-      "full": "images/abu-dhabi.webp",
-      "thumb": "images/abu-dhabi.thumb.webp"
+      "full": "images/standardized/abu-dhabi.webp",
+      "thumb": "images/standardized/abu-dhabi.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "paris",
-      "full": "images/paris.webp",
-      "thumb": "images/paris.thumb.webp"
+      "full": "images/standardized/paris.webp",
+      "thumb": "images/standardized/paris.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "japan-torii",
-      "full": "images/japan-torii.webp",
-      "thumb": "images/japan-torii.thumb.webp"
+      "full": "images/standardized/japan-torii.webp",
+      "thumb": "images/standardized/japan-torii.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "pyramid",
-      "full": "images/pyramid.webp",
-      "thumb": "images/pyramid.thumb.webp"
+      "full": "images/standardized/pyramid.webp",
+      "thumb": "images/standardized/pyramid.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "brazil",
-      "full": "images/brazil.webp",
-      "thumb": "images/brazil.thumb.webp"
+      "full": "images/standardized/brazil.webp",
+      "thumb": "images/standardized/brazil.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "netherlands-parts",
+      "full": "images/countries-flags-capitals/netherlands-parts.svg",
+      "thumb": "images/countries-flags-capitals/netherlands-parts.svg",
+      "alt": "The Netherlands"
+    },
+    {
+      "id": "norway-parts",
+      "full": "images/countries-flags-capitals/norway-parts.svg",
+      "thumb": "images/countries-flags-capitals/norway-parts.svg",
+      "alt": "Norway"
+    },
+    {
+      "id": "sweden-parts",
+      "full": "images/countries-flags-capitals/sweden-parts.svg",
+      "thumb": "images/countries-flags-capitals/sweden-parts.svg",
+      "alt": "Sweden"
+    },
+    {
+      "id": "kenya-parts",
+      "full": "images/countries-flags-capitals/kenya-parts.svg",
+      "thumb": "images/countries-flags-capitals/kenya-parts.svg",
+      "alt": "Kenya"
+    },
+    {
+      "id": "nigeria-parts",
+      "full": "images/countries-flags-capitals/nigeria-parts.svg",
+      "thumb": "images/countries-flags-capitals/nigeria-parts.svg",
+      "alt": "Nigeria"
+    },
+    {
+      "id": "morocco-parts",
+      "full": "images/countries-flags-capitals/morocco-parts.svg",
+      "thumb": "images/countries-flags-capitals/morocco-parts.svg",
+      "alt": "Morocco"
+    },
+    {
+      "id": "greece-parts",
+      "full": "images/countries-flags-capitals/greece-parts.svg",
+      "thumb": "images/countries-flags-capitals/greece-parts.svg",
+      "alt": "Greece"
+    },
+    {
+      "id": "portugal-parts",
+      "full": "images/countries-flags-capitals/portugal-parts.svg",
+      "thumb": "images/countries-flags-capitals/portugal-parts.svg",
+      "alt": "Portugal"
+    },
+    {
+      "id": "switzerland-parts",
+      "full": "images/countries-flags-capitals/switzerland-parts.svg",
+      "thumb": "images/countries-flags-capitals/switzerland-parts.svg",
+      "alt": "Switzerland"
+    },
+    {
+      "id": "pakistan-parts",
+      "full": "images/countries-flags-capitals/pakistan-parts.svg",
+      "thumb": "images/countries-flags-capitals/pakistan-parts.svg",
+      "alt": "Pakistan"
+    },
+    {
+      "id": "indonesia-parts",
+      "full": "images/countries-flags-capitals/indonesia-parts.svg",
+      "thumb": "images/countries-flags-capitals/indonesia-parts.svg",
+      "alt": "Indonesia"
+    },
+    {
+      "id": "new-zealand-parts",
+      "full": "images/countries-flags-capitals/new-zealand-parts.svg",
+      "thumb": "images/countries-flags-capitals/new-zealand-parts.svg",
+      "alt": "New Zealand"
     }
   ],
   "attributions": {
@@ -339,6 +6172,114 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer,_sunset.jpg",
       "attributionRequired": true
+    },
+    "netherlands-parts": {
+      "title": "The Netherlands (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "norway-parts": {
+      "title": "Norway (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "sweden-parts": {
+      "title": "Sweden (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "kenya-parts": {
+      "title": "Kenya (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "nigeria-parts": {
+      "title": "Nigeria (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "morocco-parts": {
+      "title": "Morocco (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "greece-parts": {
+      "title": "Greece (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "portugal-parts": {
+      "title": "Portugal (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "switzerland-parts": {
+      "title": "Switzerland (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pakistan-parts": {
+      "title": "Pakistan (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "indonesia-parts": {
+      "title": "Indonesia (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "new-zealand-parts": {
+      "title": "New Zealand (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

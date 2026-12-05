@@ -1,6 +1,6 @@
 {
   "packId": "art-and-music",
-  "packVersion": "1.0.0",
+  "packVersion": "1.10.1",
   "schemaVersion": 1,
   "title": "Art and Music",
   "description": "Colours, sounds, songs and making things.",
@@ -25,7 +25,68 @@
         "art",
         "colour"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Red, yellow and blue are the main colours.",
+        "keyWords": [
+          "art",
+          "colour"
+        ]
+      },
+      "grade2": {
+        "body": "Red, yellow and blue are the main colours. Mixing two of them makes a new one: red and yellow make orange, blue and yellow make green. Light and paint behave a little differently when they mix. Red and yellow make orange. Blue and yellow make green. A rainbow is the spectrum of light split into colours.",
+        "keyWords": [
+          "art",
+          "colour"
+        ]
+      },
+      "sections": [
+        {
+          "id": "colour-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Red, yellow and blue are the main colours."
+          ]
+        },
+        {
+          "id": "colour-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Red, yellow and blue are the main colours. Mixing two of them makes a new one: red and yellow make orange, blue and yellow make green. Light and paint behave a little differently when they mix. Red and yellow make orange. Blue and yellow make green. A rainbow is the spectrum of light split into colours."
+          ]
+        },
+        {
+          "id": "colour-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Red and yellow make orange."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Blue and yellow make green."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A rainbow is the spectrum of light split into colours."
+            }
+          ]
+        },
+        {
+          "id": "colour-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-colour"
+        }
+      ]
     },
     {
       "id": "shapes-art",
@@ -44,7 +105,68 @@
         "art",
         "drawing"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Artists draw with lines, squares, circles and triangles.",
+        "keyWords": [
+          "art",
+          "drawing"
+        ]
+      },
+      "grade2": {
+        "body": "Artists draw with lines, squares, circles and triangles. Large simple shapes first, then smaller details on top, is a good way to build a picture. Looking carefully at the real thing helps you draw it well. Every picture can be broken down into simple shapes. Drawing big shapes first makes the drawing easier. Artists look carefully before they draw.",
+        "keyWords": [
+          "art",
+          "drawing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "shapes-art-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Artists draw with lines, squares, circles and triangles."
+          ]
+        },
+        {
+          "id": "shapes-art-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Artists draw with lines, squares, circles and triangles. Large simple shapes first, then smaller details on top, is a good way to build a picture. Looking carefully at the real thing helps you draw it well. Every picture can be broken down into simple shapes. Drawing big shapes first makes the drawing easier. Artists look carefully before they draw."
+          ]
+        },
+        {
+          "id": "shapes-art-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Every picture can be broken down into simple shapes."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Drawing big shapes first makes the drawing easier."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Artists look carefully before they draw."
+            }
+          ]
+        },
+        {
+          "id": "shapes-art-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-shapes-art"
+        }
+      ]
     },
     {
       "id": "famous-artists",
@@ -63,7 +185,68 @@
         "art",
         "artists"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Leonardo da Vinci painted the Mona Lisa and designed flying machines.",
+        "keyWords": [
+          "art",
+          "artists"
+        ]
+      },
+      "grade2": {
+        "body": "Leonardo da Vinci painted the Mona Lisa and designed flying machines. Vincent van Gogh painted thick bright strokes of sunflowers. Frida Kahlo painted many pictures of herself and her family. Leonardo da Vinci was also an inventor and scientist. Van Gogh painted more than 2,000 works in about ten years. Frida Kahlo's pictures often show her in Mexican dress.",
+        "keyWords": [
+          "art",
+          "artists"
+        ]
+      },
+      "sections": [
+        {
+          "id": "famous-artists-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Leonardo da Vinci painted the Mona Lisa and designed flying machines."
+          ]
+        },
+        {
+          "id": "famous-artists-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Leonardo da Vinci painted the Mona Lisa and designed flying machines. Vincent van Gogh painted thick bright strokes of sunflowers. Frida Kahlo painted many pictures of herself and her family. Leonardo da Vinci was also an inventor and scientist. Van Gogh painted more than 2,000 works in about ten years. Frida Kahlo's pictures often show her in Mexican dress."
+          ]
+        },
+        {
+          "id": "famous-artists-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Leonardo da Vinci was also an inventor and scientist."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Van Gogh painted more than 2,000 works in about ten years."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Frida Kahlo's pictures often show her in Mexican dress."
+            }
+          ]
+        },
+        {
+          "id": "famous-artists-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-famous-artists"
+        }
+      ]
     },
     {
       "id": "music",
@@ -82,7 +265,68 @@
         "music",
         "music"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Music has a beat, a melody and a rhythm.",
+        "keyWords": [
+          "music",
+          "music"
+        ]
+      },
+      "grade2": {
+        "body": "Music has a beat, a melody and a rhythm. Songs from long ago are still sung today, and different countries have their own instruments and tunes. Some people play by ear without reading music. Every culture has its own instruments and songs. Playing an instrument needs practice and patience.",
+        "keyWords": [
+          "music",
+          "music"
+        ]
+      },
+      "sections": [
+        {
+          "id": "music-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Music has a beat, a melody and a rhythm."
+          ]
+        },
+        {
+          "id": "music-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Music has a beat, a melody and a rhythm. Songs from long ago are still sung today, and different countries have their own instruments and tunes. Some people play by ear without reading music. Every culture has its own instruments and songs. Playing an instrument needs practice and patience."
+          ]
+        },
+        {
+          "id": "music-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Music has a beat, a melody and a rhythm."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Every culture has its own instruments and songs."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Playing an instrument needs practice and patience."
+            }
+          ]
+        },
+        {
+          "id": "music-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-music"
+        }
+      ]
     },
     {
       "id": "instruments",
@@ -101,7 +345,68 @@
         "music",
         "instruments"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Strings, woodwind, brass and drums are the big families of instruments.",
+        "keyWords": [
+          "music",
+          "instruments"
+        ]
+      },
+      "grade2": {
+        "body": "Strings, woodwind, brass and drums are the big families of instruments. A violin makes sound with strings, a flute with air, and a drum when you hit it. Many instruments are made from wood, metal or skin. A violin makes sound with vibrating strings. A flute makes sound with air. Instruments are usually made from wood, metal or skin.",
+        "keyWords": [
+          "music",
+          "instruments"
+        ]
+      },
+      "sections": [
+        {
+          "id": "instruments-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Strings, woodwind, brass and drums are the big families of instruments."
+          ]
+        },
+        {
+          "id": "instruments-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Strings, woodwind, brass and drums are the big families of instruments. A violin makes sound with strings, a flute with air, and a drum when you hit it. Many instruments are made from wood, metal or skin. A violin makes sound with vibrating strings. A flute makes sound with air. Instruments are usually made from wood, metal or skin."
+          ]
+        },
+        {
+          "id": "instruments-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A violin makes sound with vibrating strings."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A flute makes sound with air."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Instruments are usually made from wood, metal or skin."
+            }
+          ]
+        },
+        {
+          "id": "instruments-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-instruments"
+        }
+      ]
     },
     {
       "id": "rhythm",
@@ -120,7 +425,3074 @@
         "music",
         "rhythm"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Your heartbeat is a steady beat. Music is built from beats that are long and short - that is rhythm.",
+        "keyWords": [
+          "music",
+          "rhythm"
+        ]
+      },
+      "grade2": {
+        "body": "Your heartbeat is a steady beat. Music is built from beats that are long and short - that is rhythm. Clapping along to a song helps you feel the beat and makes the music easier to remember. Clapping helps you feel the beat of a song. A pattern of long and short sounds is a rhythm.",
+        "keyWords": [
+          "music",
+          "rhythm"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rhythm-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Your heartbeat is a steady beat. Music is built from beats that are long and short - that is rhythm."
+          ]
+        },
+        {
+          "id": "rhythm-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Your heartbeat is a steady beat. Music is built from beats that are long and short - that is rhythm. Clapping along to a song helps you feel the beat and makes the music easier to remember. Clapping helps you feel the beat of a song. A pattern of long and short sounds is a rhythm."
+          ]
+        },
+        {
+          "id": "rhythm-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Clapping helps you feel the beat of a song."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A pattern of long and short sounds is a rhythm."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Your heartbeat is a steady beat."
+            }
+          ]
+        },
+        {
+          "id": "rhythm-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-legacy-rhythm"
+        }
+      ]
+    },
+    {
+      "id": "primary-colours",
+      "title": "Primary colours",
+      "summary": "Red, yellow and blue - the colours you mix to make others.",
+      "grade1": {
+        "body": "Red, yellow and blue are primary colours. You cannot mix other colours to make them.",
+        "keyWords": [
+          "primary colour",
+          "secondary colour",
+          "colour wheel"
+        ]
+      },
+      "grade2": {
+        "body": "Primary colours (red, yellow, blue) cannot be made by mixing. Mixing two primaries gives a secondary: red+yellow=orange, yellow+blue=green, blue+red=purple. Mixing all three gives brown or grey. Artists use this colour wheel to plan paintings.",
+        "keyWords": [
+          "colour wheel"
+        ]
+      },
+      "sections": [
+        {
+          "id": "primary-colours-explanation",
+          "title": "How primary colours works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Primary colours (red, yellow, blue) cannot be made by mixing. Mixing two primaries gives a secondary: red+yellow=orange, yellow+blue=green, blue+red=purple. Mixing all three gives brown or grey. Artists use this colour wheel to plan paintings."
+          ]
+        },
+        {
+          "id": "primary-colours-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Three primaries",
+              "text": "Red, yellow, blue.",
+              "imageId": "colour-wheel"
+            },
+            {
+              "title": "Secondaries",
+              "text": "Orange, green, purple from mixing primaries."
+            }
+          ]
+        },
+        {
+          "id": "primary-colours-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "primary colour",
+              "definition": "A colour that cannot be mixed from others."
+            },
+            {
+              "term": "secondary colour",
+              "definition": "Made by mixing two primaries."
+            },
+            {
+              "term": "colour wheel",
+              "definition": "A circle showing how colours relate."
+            }
+          ]
+        },
+        {
+          "id": "primary-colours-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gprimary-colours-1"
+        }
+      ],
+      "imageIds": [
+        "colour-wheel"
+      ],
+      "keywords": [
+        "colours",
+        "painting",
+        "mixing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "warm-cool-colours",
+      "title": "Warm and cool colours",
+      "summary": "Colours that feel hot or cold.",
+      "grade1": {
+        "body": "Red, orange and yellow feel warm like the sun. Blue, green and purple feel cool like the sea.",
+        "keyWords": [
+          "warm colour",
+          "cool colour",
+          "contrast"
+        ]
+      },
+      "grade2": {
+        "body": "Warm colours (red, orange, yellow) seem to advance and feel energetic - fire, sun. Cool colours (blue, green, purple) seem to recede and feel calm - water, shade. Artists use warm/cool contrast to make paintings lively and to show depth.",
+        "keyWords": [
+          "contrast"
+        ]
+      },
+      "sections": [
+        {
+          "id": "warm-cool-colours-explanation",
+          "title": "How warm and cool colours works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Warm colours (red, orange, yellow) seem to advance and feel energetic - fire, sun. Cool colours (blue, green, purple) seem to recede and feel calm - water, shade. Artists use warm/cool contrast to make paintings lively and to show depth."
+          ]
+        },
+        {
+          "id": "warm-cool-colours-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Warm = fire",
+              "text": "Reds and oranges feel hot.",
+              "imageId": "colour-wheel"
+            },
+            {
+              "title": "Cool = water",
+              "text": "Blues and greens feel cool."
+            }
+          ]
+        },
+        {
+          "id": "warm-cool-colours-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "warm colour",
+              "definition": "Reds, oranges, yellows."
+            },
+            {
+              "term": "cool colour",
+              "definition": "Blues, greens, purples."
+            },
+            {
+              "term": "contrast",
+              "definition": "Putting opposites together to stand out."
+            }
+          ]
+        },
+        {
+          "id": "warm-cool-colours-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gwarm-cool-colours-1"
+        }
+      ],
+      "imageIds": [
+        "colour-wheel"
+      ],
+      "keywords": [
+        "colours",
+        "warm",
+        "cool"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sketching",
+      "title": "Sketching and drawing",
+      "summary": "Looking closely and drawing what you see.",
+      "grade1": {
+        "body": "Sketching means drawing quickly with light lines to plan a picture.",
+        "keyWords": [
+          "sketch",
+          "shading",
+          "proportion"
+        ]
+      },
+      "grade2": {
+        "body": "Artists sketch with light pencil strokes to map shapes and proportions before adding detail or colour. Techniques: outline, shading (light to dark), cross-hatching (crossed lines), and blending. Drawing improves with practice - start with simple shapes like circles and boxes.",
+        "keyWords": [
+          "proportion"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sketching-explanation",
+          "title": "How sketching and drawing works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Artists sketch with light pencil strokes to map shapes and proportions before adding detail or colour. Techniques: outline, shading (light to dark), cross-hatching (crossed lines), and blending. Drawing improves with practice - start with simple shapes like circles and boxes."
+          ]
+        },
+        {
+          "id": "sketching-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Light lines first",
+              "text": "Sketch lightly, then darken.",
+              "imageId": "sketchbook"
+            },
+            {
+              "title": "Shapes first",
+              "text": "Start with basic shapes."
+            }
+          ]
+        },
+        {
+          "id": "sketching-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sketch",
+              "definition": "A quick light drawing."
+            },
+            {
+              "term": "shading",
+              "definition": "Adding light and dark to show form."
+            },
+            {
+              "term": "proportion",
+              "definition": "The right relative sizes of parts."
+            }
+          ]
+        },
+        {
+          "id": "sketching-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gsketching-1"
+        }
+      ],
+      "imageIds": [
+        "sketchbook"
+      ],
+      "keywords": [
+        "drawing",
+        "sketch",
+        "art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "painting-techniques",
+      "title": "Painting techniques",
+      "summary": "Brushes, water and layers.",
+      "grade1": {
+        "body": "Painting with watercolours or acrylics uses different brush strokes to make effects.",
+        "keyWords": [
+          "watercolour",
+          "acrylic",
+          "glazing"
+        ]
+      },
+      "grade2": {
+        "body": "Watercolour uses water to blend and lighten; acrylic dries fast and bold. Techniques: wet-on-wet (paint on damp paper for soft blends), dry brush (little paint for texture), glazing (thin transparent layers), impasto (thick paint texture). Clean brushes between colours!",
+        "keyWords": [
+          "glazing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "painting-techniques-explanation",
+          "title": "How painting techniques works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Watercolour uses water to blend and lighten; acrylic dries fast and bold. Techniques: wet-on-wet (paint on damp paper for soft blends), dry brush (little paint for texture), glazing (thin transparent layers), impasto (thick paint texture). Clean brushes between colours!"
+          ]
+        },
+        {
+          "id": "painting-techniques-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Wet-on-wet",
+              "text": "Painting on damp paper blends softly.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Impasto",
+              "text": "Thick paint makes texture."
+            }
+          ]
+        },
+        {
+          "id": "painting-techniques-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "watercolour",
+              "definition": "Paint mixed with water."
+            },
+            {
+              "term": "acrylic",
+              "definition": "Fast-drying plastic-based paint."
+            },
+            {
+              "term": "glazing",
+              "definition": "A thin transparent paint layer."
+            }
+          ]
+        },
+        {
+          "id": "painting-techniques-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gpainting-techniques-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "painting",
+        "brushes",
+        "techniques"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sculpture",
+      "title": "Sculpture",
+      "summary": "Three-dimensional art you can walk around.",
+      "grade1": {
+        "body": "A sculpture is art in 3D - like a statue you can see from all sides.",
+        "keyWords": [
+          "sculpture",
+          "carving",
+          "casting"
+        ]
+      },
+      "grade2": {
+        "body": "Sculptors shape clay, stone, metal, wood or even ice into 3D forms. Techniques: modelling (adding clay), carving (cutting away), casting (pouring metal into a mould), assembling. Famous sculptors include Michelangelo, whose David is carved from marble.",
+        "keyWords": [
+          "casting"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sculpture-explanation",
+          "title": "How sculpture works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sculptors shape clay, stone, metal, wood or even ice into 3D forms. Techniques: modelling (adding clay), carving (cutting away), casting (pouring metal into a mould), assembling. Famous sculptors include Michelangelo, whose David is carved from marble."
+          ]
+        },
+        {
+          "id": "sculpture-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "3D art",
+              "text": "Sculpture can be viewed from all sides.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Materials",
+              "text": "Clay, stone, metal, wood, ice."
+            }
+          ]
+        },
+        {
+          "id": "sculpture-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sculpture",
+              "definition": "Three-dimensional artwork."
+            },
+            {
+              "term": "carving",
+              "definition": "Cutting material away."
+            },
+            {
+              "term": "casting",
+              "definition": "Pouring liquid material into a mould."
+            }
+          ]
+        },
+        {
+          "id": "sculpture-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gsculpture-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "sculpture",
+        "statue",
+        "3D art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "melody",
+      "title": "Melody",
+      "summary": "The tune you can sing.",
+      "grade1": {
+        "body": "A melody is a series of notes one after another - the part you sing or hum.",
+        "keyWords": [
+          "melody",
+          "pitch",
+          "harmony"
+        ]
+      },
+      "grade2": {
+        "body": "A melody is a sequence of pitches (high and low notes) that sounds complete - the 'tune' of a song. Melodies move by steps (nearby notes) and leaps (far notes). Composers combine melody with rhythm and harmony to make music.",
+        "keyWords": [
+          "harmony"
+        ]
+      },
+      "sections": [
+        {
+          "id": "melody-explanation",
+          "title": "How melody works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A melody is a sequence of pitches (high and low notes) that sounds complete - the 'tune' of a song. Melodies move by steps (nearby notes) and leaps (far notes). Composers combine melody with rhythm and harmony to make music."
+          ]
+        },
+        {
+          "id": "melody-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Steps and leaps",
+              "text": "Melodies move by small or big jumps in pitch.",
+              "imageId": "music-notes"
+            },
+            {
+              "title": "The tune",
+              "text": "Melody is what you hum."
+            }
+          ]
+        },
+        {
+          "id": "melody-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "melody",
+              "definition": "A sequence of notes forming a tune."
+            },
+            {
+              "term": "pitch",
+              "definition": "How high or low a note is."
+            },
+            {
+              "term": "harmony",
+              "definition": "Notes played together with the melody."
+            }
+          ]
+        },
+        {
+          "id": "melody-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gmelody-1"
+        }
+      ],
+      "imageIds": [
+        "music-notes"
+      ],
+      "keywords": [
+        "melody",
+        "tune",
+        "notes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "violin",
+      "title": "The violin",
+      "summary": "A small string instrument played with a bow.",
+      "grade1": {
+        "body": "The violin has four strings and is played with a bow. It makes a high, singing sound.",
+        "keyWords": [
+          "bow",
+          "string",
+          "rosin"
+        ]
+      },
+      "grade2": {
+        "body": "The violin is the smallest, highest member of the string family (violin, viola, cello, double bass). Its four strings are tuned G-D-A-E; the bow's horsehair (rubbed with rosin) vibrates the strings. Fretless, so players must place fingers precisely. Used in orchestras, folk and classical music worldwide.",
+        "keyWords": [
+          "rosin"
+        ]
+      },
+      "sections": [
+        {
+          "id": "violin-explanation",
+          "title": "How the violin works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The violin is the smallest, highest member of the string family (violin, viola, cello, double bass). Its four strings are tuned G-D-A-E; the bow's horsehair (rubbed with rosin) vibrates the strings. Fretless, so players must place fingers precisely. Used in orchestras, folk and classical music worldwide."
+          ]
+        },
+        {
+          "id": "violin-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four strings",
+              "text": "The violin has four strings.",
+              "imageId": "violin"
+            },
+            {
+              "title": "Played with a bow",
+              "text": "A bow makes the sound."
+            }
+          ]
+        },
+        {
+          "id": "violin-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "bow",
+              "definition": "A stick with horsehair that plays strings."
+            },
+            {
+              "term": "string",
+              "definition": "A stretched wire that vibrates to make sound."
+            },
+            {
+              "term": "rosin",
+              "definition": "Sticky powder rubbed on bow hair."
+            }
+          ]
+        },
+        {
+          "id": "violin-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gviolin-1"
+        }
+      ],
+      "imageIds": [
+        "violin"
+      ],
+      "keywords": [
+        "violin",
+        "strings",
+        "bow"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "drums",
+      "title": "Drums and percussion",
+      "summary": "Instruments you hit to keep the beat.",
+      "grade1": {
+        "body": "Drums are played by hitting with sticks or hands - they keep the beat in music.",
+        "keyWords": [
+          "drumhead",
+          "percussion",
+          "drum kit"
+        ]
+      },
+      "grade2": {
+        "body": "Percussion instruments produce sound when struck, shaken or scraped. Drums have a stretched skin (drumhead) over a shell; the tabla (Indian), djembe (West African) and drum kit are examples. Percussion often leads the rhythm and marks special moments in music.",
+        "keyWords": [
+          "drum kit"
+        ]
+      },
+      "sections": [
+        {
+          "id": "drums-explanation",
+          "title": "How drums and percussion works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Percussion instruments produce sound when struck, shaken or scraped. Drums have a stretched skin (drumhead) over a shell; the tabla (Indian), djembe (West African) and drum kit are examples. Percussion often leads the rhythm and marks special moments in music."
+          ]
+        },
+        {
+          "id": "drums-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Struck instruments",
+              "text": "Hit, shaken or scraped.",
+              "imageId": "drums"
+            },
+            {
+              "title": "Keep the beat",
+              "text": "Percussion often carries rhythm."
+            }
+          ]
+        },
+        {
+          "id": "drums-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "drumhead",
+              "definition": "The stretched skin of a drum."
+            },
+            {
+              "term": "percussion",
+              "definition": "Instruments played by striking."
+            },
+            {
+              "term": "drum kit",
+              "definition": "A set of drums and cymbals."
+            }
+          ]
+        },
+        {
+          "id": "drums-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gdrums-1"
+        }
+      ],
+      "imageIds": [
+        "drums"
+      ],
+      "keywords": [
+        "drums",
+        "percussion",
+        "beat"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "orchestras",
+      "title": "Orchestras",
+      "summary": "Big groups of musicians playing together.",
+      "grade1": {
+        "body": "An orchestra is a large group of musicians led by a conductor, playing classical music.",
+        "keyWords": [
+          "orchestra",
+          "conductor",
+          "symphony"
+        ]
+      },
+      "grade2": {
+        "body": "A symphony orchestra has four families: strings (violins, cellos), woodwind (flutes, clarinets), brass (trumpets, trombones) and percussion (drums, cymbals), plus piano/harp. The conductor waves a baton, keeping everyone in time and balanced. Concerts are held in concert halls.",
+        "keyWords": [
+          "symphony"
+        ]
+      },
+      "sections": [
+        {
+          "id": "orchestras-explanation",
+          "title": "How orchestras works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A symphony orchestra has four families: strings (violins, cellos), woodwind (flutes, clarinets), brass (trumpets, trombones) and percussion (drums, cymbals), plus piano/harp. The conductor waves a baton, keeping everyone in time and balanced. Concerts are held in concert halls."
+          ]
+        },
+        {
+          "id": "orchestras-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four families",
+              "text": "Strings, woodwind, brass, percussion.",
+              "imageId": "violin"
+            },
+            {
+              "title": "Conductor",
+              "text": "The leader with a baton."
+            }
+          ]
+        },
+        {
+          "id": "orchestras-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "orchestra",
+              "definition": "A large ensemble of musicians."
+            },
+            {
+              "term": "conductor",
+              "definition": "The leader who directs the orchestra."
+            },
+            {
+              "term": "symphony",
+              "definition": "A long orchestral composition."
+            }
+          ]
+        },
+        {
+          "id": "orchestras-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gorchestras-1"
+        }
+      ],
+      "imageIds": [
+        "violin"
+      ],
+      "keywords": [
+        "orchestra",
+        "conductor",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "calligraphy",
+      "title": "Calligraphy",
+      "summary": "Beautiful handwriting as art.",
+      "grade1": {
+        "body": "Calligraphy is the art of beautiful writing - used in Arabic and Chinese art.",
+        "keyWords": [
+          "calligraphy",
+          "brush stroke"
+        ]
+      },
+      "grade2": {
+        "body": "Calligraphy ('beautiful writing') turns letters into art using special pens or brushes. Arabic calligraphy decorates mosques and the Qur'an; Chinese calligraphy uses ink and rice paper with expressive brush strokes. It takes years of practice to master flowing, balanced letters.",
+        "keyWords": [
+          "calligraphy",
+          "brush stroke"
+        ]
+      },
+      "sections": [
+        {
+          "id": "calligraphy-explanation",
+          "title": "How calligraphy works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Calligraphy ('beautiful writing') turns letters into art using special pens or brushes. Arabic calligraphy decorates mosques and the Qur'an; Chinese calligraphy uses ink and rice paper with expressive brush strokes. It takes years of practice to master flowing, balanced letters."
+          ]
+        },
+        {
+          "id": "calligraphy-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Arabic and Chinese",
+              "text": "Both cultures prize calligraphy.",
+              "imageId": "sketchbook"
+            },
+            {
+              "title": "Ink and brush",
+              "text": "Traditional tools."
+            }
+          ]
+        },
+        {
+          "id": "calligraphy-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "calligraphy",
+              "definition": "The art of beautiful writing."
+            },
+            {
+              "term": "brush stroke",
+              "definition": "One movement of the brush."
+            }
+          ]
+        },
+        {
+          "id": "calligraphy-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gcalligraphy-1"
+        }
+      ],
+      "imageIds": [
+        "sketchbook"
+      ],
+      "keywords": [
+        "calligraphy",
+        "writing",
+        "art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "drawing-perspective",
+      "title": "Perspective in art",
+      "summary": "Making flat paper look 3D.",
+      "grade1": {
+        "body": "Perspective makes a drawing look deep, like a road going into the distance.",
+        "keyWords": [
+          "perspective",
+          "vanishing point",
+          "horizon line"
+        ]
+      },
+      "grade2": {
+        "body": "Perspective uses a horizon line and vanishing points: parallel lines seem to meet far away. One-point perspective (a road), two-point (a corner of a building), three-point (looking up at a tower). Renaissance artists developed these rules to make realistic scenes.",
+        "keyWords": [
+          "horizon line"
+        ]
+      },
+      "sections": [
+        {
+          "id": "drawing-perspective-explanation",
+          "title": "How perspective in art works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Perspective uses a horizon line and vanishing points: parallel lines seem to meet far away. One-point perspective (a road), two-point (a corner of a building), three-point (looking up at a tower). Renaissance artists developed these rules to make realistic scenes."
+          ]
+        },
+        {
+          "id": "drawing-perspective-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Vanishing point",
+              "text": "Where parallel lines appear to meet.",
+              "imageId": "sketchbook"
+            },
+            {
+              "title": "Horizon line",
+              "text": "The eye-level line across a picture."
+            }
+          ]
+        },
+        {
+          "id": "drawing-perspective-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "perspective",
+              "definition": "Techniques making flat art look 3D."
+            },
+            {
+              "term": "vanishing point",
+              "definition": "The far point where lines seem to meet."
+            },
+            {
+              "term": "horizon line",
+              "definition": "The eye-level line."
+            }
+          ]
+        },
+        {
+          "id": "drawing-perspective-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gdrawing-perspective-1"
+        }
+      ],
+      "imageIds": [
+        "sketchbook"
+      ],
+      "keywords": [
+        "perspective",
+        "drawing",
+        "3D"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "portraits",
+      "title": "Portrait art",
+      "summary": "Paintings and photos of people.",
+      "grade1": {
+        "body": "A portrait is a picture of a person - painting, drawing or photo.",
+        "keyWords": [
+          "portrait",
+          "self-portrait",
+          "proportion"
+        ]
+      },
+      "grade2": {
+        "body": "Portraits show a person's face and character. Artists study the proportions of the face (eyes halfway down the head, etc.) and lighting. Famous portraits: the Mona Lisa by Leonardo da Vinci. Self-portraits show the artist themselves. Portraits can be realistic or stylised.",
+        "keyWords": [
+          "proportion"
+        ]
+      },
+      "sections": [
+        {
+          "id": "portraits-explanation",
+          "title": "How portrait art works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Portraits show a person's face and character. Artists study the proportions of the face (eyes halfway down the head, etc.) and lighting. Famous portraits: the Mona Lisa by Leonardo da Vinci. Self-portraits show the artist themselves. Portraits can be realistic or stylised."
+          ]
+        },
+        {
+          "id": "portraits-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Face proportions",
+              "text": "Eyes sit halfway down the head.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Mona Lisa",
+              "text": "Leonardo's famous portrait."
+            }
+          ]
+        },
+        {
+          "id": "portraits-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "portrait",
+              "definition": "Artwork of a person."
+            },
+            {
+              "term": "self-portrait",
+              "definition": "A portrait of the artist."
+            },
+            {
+              "term": "proportion",
+              "definition": "Correct relative sizes."
+            }
+          ]
+        },
+        {
+          "id": "portraits-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gportraits-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "portrait",
+        "people",
+        "art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "comics-and-storyboards",
+      "title": "Comics and storyboards",
+      "summary": "Drawing stories in panels.",
+      "grade1": {
+        "body": "Comics tell stories in picture panels with speech bubbles.",
+        "keyWords": [
+          "panel",
+          "storyboard",
+          "speech bubble"
+        ]
+      },
+      "grade2": {
+        "body": "Comics combine sequential drawings (panels) with captions and speech bubbles. Storyboards plan films the same way - each panel shows a shot. Artists use action lines and simple shapes to show movement. Manga (Japanese comics) and graphic novels are popular forms.",
+        "keyWords": [
+          "speech bubble"
+        ]
+      },
+      "sections": [
+        {
+          "id": "comics-and-storyboards-explanation",
+          "title": "How comics and storyboards works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Comics combine sequential drawings (panels) with captions and speech bubbles. Storyboards plan films the same way - each panel shows a shot. Artists use action lines and simple shapes to show movement. Manga (Japanese comics) and graphic novels are popular forms."
+          ]
+        },
+        {
+          "id": "comics-and-storyboards-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Panels",
+              "text": "Comic pictures in sequence.",
+              "imageId": "sketchbook"
+            },
+            {
+              "title": "Speech bubbles",
+              "text": "Show what characters say."
+            }
+          ]
+        },
+        {
+          "id": "comics-and-storyboards-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "panel",
+              "definition": "One frame of a comic."
+            },
+            {
+              "term": "storyboard",
+              "definition": "A drawn plan of a film's scenes."
+            },
+            {
+              "term": "speech bubble",
+              "definition": "A shape containing dialogue."
+            }
+          ]
+        },
+        {
+          "id": "comics-and-storyboards-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gcomics-and-storyboards-1"
+        }
+      ],
+      "imageIds": [
+        "sketchbook"
+      ],
+      "keywords": [
+        "comics",
+        "panels",
+        "stories"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "songs-and-hymns",
+      "title": "Singing together",
+      "summary": "Songs, hymns and group singing.",
+      "grade1": {
+        "body": "Singing together makes us happy - in choirs, at school or at celebrations.",
+        "keyWords": [
+          "choir",
+          "soprano / alto / tenor / bass",
+          "anthem"
+        ]
+      },
+      "grade2": {
+        "body": "A choir is a group singing together, often in parts: soprano (high), alto (lower women), tenor (high men), bass (low). Singing needs good posture, breathing from the diaphragm and listening to others. National anthems and hymns unite people.",
+        "keyWords": [
+          "anthem"
+        ]
+      },
+      "sections": [
+        {
+          "id": "songs-and-hymns-explanation",
+          "title": "How singing together works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A choir is a group singing together, often in parts: soprano (high), alto (lower women), tenor (high men), bass (low). Singing needs good posture, breathing from the diaphragm and listening to others. National anthems and hymns unite people."
+          ]
+        },
+        {
+          "id": "songs-and-hymns-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Choir parts",
+              "text": "Soprano, alto, tenor, bass.",
+              "imageId": "music-notes"
+            },
+            {
+              "title": "Breathe low",
+              "text": "Sing from the diaphragm."
+            }
+          ]
+        },
+        {
+          "id": "songs-and-hymns-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "choir",
+              "definition": "A group of singers."
+            },
+            {
+              "term": "soprano / alto / tenor / bass",
+              "definition": "The four voice parts."
+            },
+            {
+              "term": "anthem",
+              "definition": "A nation's special song."
+            }
+          ]
+        },
+        {
+          "id": "songs-and-hymns-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gsongs-and-hymns-1"
+        }
+      ],
+      "imageIds": [
+        "music-notes"
+      ],
+      "keywords": [
+        "singing",
+        "choir",
+        "songs"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "music-notation",
+      "title": "Reading music",
+      "summary": "Notes on a staff.",
+      "grade1": {
+        "body": "Musicians read notes on a five-line staff - each note has a pitch and a length.",
+        "keyWords": [
+          "staff",
+          "clef",
+          "rest"
+        ]
+      },
+      "grade2": {
+        "body": "A staff has five lines and four spaces; notes placed higher sound higher. A clef (treble G or bass F) fixes the pitches. Note shapes show duration: whole, half, quarter, eighth notes. Rests are silent. Reading music lets musicians play together without hearing it first.",
+        "keyWords": [
+          "rest"
+        ]
+      },
+      "sections": [
+        {
+          "id": "music-notation-explanation",
+          "title": "How reading music works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A staff has five lines and four spaces; notes placed higher sound higher. A clef (treble G or bass F) fixes the pitches. Note shapes show duration: whole, half, quarter, eighth notes. Rests are silent. Reading music lets musicians play together without hearing it first."
+          ]
+        },
+        {
+          "id": "music-notation-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Five lines",
+              "text": "The staff has five lines.",
+              "imageId": "music-notes"
+            },
+            {
+              "title": "Clef",
+              "text": "The treble or bass clef sets the pitches."
+            }
+          ]
+        },
+        {
+          "id": "music-notation-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "staff",
+              "definition": "The five-line grid for notes."
+            },
+            {
+              "term": "clef",
+              "definition": "The symbol fixing note pitches."
+            },
+            {
+              "term": "rest",
+              "definition": "A silent note."
+            }
+          ]
+        },
+        {
+          "id": "music-notation-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gmusic-notation-1"
+        }
+      ],
+      "imageIds": [
+        "music-notes"
+      ],
+      "keywords": [
+        "music reading",
+        "staff",
+        "notes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "art-movements",
+      "title": "Art movements",
+      "summary": "Different styles through history.",
+      "grade1": {
+        "body": "Art has had many styles - Impressionism, Cubism and more - each looking at the world differently.",
+        "keyWords": [
+          "art movement",
+          "Impressionism",
+          "Cubism"
+        ]
+      },
+      "grade2": {
+        "body": "Art movements are groups of artists sharing a style: Impressionism (Monet - light and colour dabs), Cubism (Picasso - shapes from many angles), Surrealism (Dalí - dreamlike scenes), Pop Art (Warhol - everyday objects brightly coloured). Each movement reacted to the one before.",
+        "keyWords": [
+          "Cubism"
+        ]
+      },
+      "sections": [
+        {
+          "id": "art-movements-explanation",
+          "title": "How art movements works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Art movements are groups of artists sharing a style: Impressionism (Monet - light and colour dabs), Cubism (Picasso - shapes from many angles), Surrealism (Dalí - dreamlike scenes), Pop Art (Warhol - everyday objects brightly coloured). Each movement reacted to the one before."
+          ]
+        },
+        {
+          "id": "art-movements-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Impressionism",
+              "text": "Monet painted light with quick dabs.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Cubism",
+              "text": "Picasso showed shapes from many angles."
+            }
+          ]
+        },
+        {
+          "id": "art-movements-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "art movement",
+              "definition": "A shared style across artists/times."
+            },
+            {
+              "term": "Impressionism",
+              "definition": "Painting light and moment."
+            },
+            {
+              "term": "Cubism",
+              "definition": "Breaking forms into geometric shapes."
+            }
+          ]
+        },
+        {
+          "id": "art-movements-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gart-movements-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "art history",
+        "movements",
+        "styles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "crafts",
+      "title": "Handicrafts",
+      "summary": "Making useful and beautiful things by hand.",
+      "grade1": {
+        "body": "Crafts like weaving, pottery and paper-making are made by hand.",
+        "keyWords": [
+          "weaving",
+          "pottery",
+          "loom"
+        ]
+      },
+      "grade2": {
+        "body": "Handicrafts use traditional skills: weaving (interlacing threads on a loom), pottery (shaping and firing clay), paper-making, jewellery, basketry. Many cultures have distinctive crafts - Emirati crafts include palm-leaf weaving (safeera) and pottery. Handmade items are unique and preserve heritage.",
+        "keyWords": [
+          "loom"
+        ]
+      },
+      "sections": [
+        {
+          "id": "crafts-explanation",
+          "title": "How handicrafts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Handicrafts use traditional skills: weaving (interlacing threads on a loom), pottery (shaping and firing clay), paper-making, jewellery, basketry. Many cultures have distinctive crafts - Emirati crafts include palm-leaf weaving (safeera) and pottery. Handmade items are unique and preserve heritage."
+          ]
+        },
+        {
+          "id": "crafts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Handmade",
+              "text": "Crafts are made by hand, not machines.",
+              "imageId": "sketchbook"
+            },
+            {
+              "title": "Heritage",
+              "text": "Crafts keep traditions alive."
+            }
+          ]
+        },
+        {
+          "id": "crafts-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "weaving",
+              "definition": "Interlacing threads to make fabric."
+            },
+            {
+              "term": "pottery",
+              "definition": "Shaping clay then firing it hard."
+            },
+            {
+              "term": "loom",
+              "definition": "A frame for weaving."
+            }
+          ]
+        },
+        {
+          "id": "crafts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gcrafts-1"
+        }
+      ],
+      "imageIds": [
+        "sketchbook"
+      ],
+      "keywords": [
+        "crafts",
+        "handmade",
+        "traditions"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "digital-art",
+      "title": "Digital art",
+      "summary": "Creating art on computers and tablets.",
+      "grade1": {
+        "body": "Digital art is made on a computer or tablet with a stylus or mouse.",
+        "keyWords": [
+          "digital art",
+          "layer",
+          "stylus"
+        ]
+      },
+      "grade2": {
+        "body": "Digital artists use software with layers, brushes and undo to paint, draw and animate on screens. A stylus pen feels like a real pencil. Digital art is used for games, films, illustrations and animations - and files can be copied perfectly without losing quality.",
+        "keyWords": [
+          "stylus"
+        ]
+      },
+      "sections": [
+        {
+          "id": "digital-art-explanation",
+          "title": "How digital art works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Digital artists use software with layers, brushes and undo to paint, draw and animate on screens. A stylus pen feels like a real pencil. Digital art is used for games, films, illustrations and animations - and files can be copied perfectly without losing quality."
+          ]
+        },
+        {
+          "id": "digital-art-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Layers",
+              "text": "Digital art uses stacked layers.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Undo",
+              "text": "Mistakes are easy to fix."
+            }
+          ]
+        },
+        {
+          "id": "digital-art-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "digital art",
+              "definition": "Art made with computers/tablets."
+            },
+            {
+              "term": "layer",
+              "definition": "A transparent sheet in digital art."
+            },
+            {
+              "term": "stylus",
+              "definition": "A pen for touchscreens."
+            }
+          ]
+        },
+        {
+          "id": "digital-art-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gdigital-art-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "digital art",
+        "tablet",
+        "computer"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "music-history",
+      "title": "Music through history",
+      "summary": "From drums to streaming.",
+      "grade1": {
+        "body": "People have made music since ancient times - drums, flutes and songs.",
+        "keyWords": [
+          "genre",
+          "streaming"
+        ]
+      },
+      "grade2": {
+        "body": "Music history: ancient instruments (flutes, lyres) → medieval chants → Renaissance polyphony → Baroque (Bach) → Classical (Mozart, Beethoven) → Romantic → jazz, rock and pop (1900s) → digital streaming today. Each era added new instruments, styles and technology (records, radio, internet).",
+        "keyWords": [
+          "genre",
+          "streaming"
+        ]
+      },
+      "sections": [
+        {
+          "id": "music-history-explanation",
+          "title": "How music through history works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Music history: ancient instruments (flutes, lyres) → medieval chants → Renaissance polyphony → Baroque (Bach) → Classical (Mozart, Beethoven) → Romantic → jazz, rock and pop (1900s) → digital streaming today. Each era added new instruments, styles and technology (records, radio, internet)."
+          ]
+        },
+        {
+          "id": "music-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Ancient to modern",
+              "text": "Music evolved over thousands of years.",
+              "imageId": "music-notes"
+            },
+            {
+              "title": "Streaming",
+              "text": "Today music streams over the internet."
+            }
+          ]
+        },
+        {
+          "id": "music-history-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "genre",
+              "definition": "A style of music - classical, jazz, pop."
+            },
+            {
+              "term": "streaming",
+              "definition": "Playing music over the internet without downloading."
+            }
+          ]
+        },
+        {
+          "id": "music-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gmusic-history-1"
+        }
+      ],
+      "imageIds": [
+        "music-notes"
+      ],
+      "keywords": [
+        "music history",
+        "genres",
+        "streaming"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "dance",
+      "title": "Dance",
+      "summary": "Moving to music.",
+      "grade1": {
+        "body": "Dance is moving your body to music - every culture has its own dances.",
+        "keyWords": [
+          "choreography",
+          "ballet",
+          "rhythm"
+        ]
+      },
+      "grade2": {
+        "body": "Dance uses rhythm, steps and expression. Styles include ballet (graceful, on toes), hip-hop (street styles), salsa (Latin partner dance) and traditional dances like the UAE's Al-Ayyala. Dancers train for balance, strength and timing. Dance tells stories and celebrates at festivals.",
+        "keyWords": [
+          "rhythm"
+        ]
+      },
+      "sections": [
+        {
+          "id": "dance-explanation",
+          "title": "How dance works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Dance uses rhythm, steps and expression. Styles include ballet (graceful, on toes), hip-hop (street styles), salsa (Latin partner dance) and traditional dances like the UAE's Al-Ayyala. Dancers train for balance, strength and timing. Dance tells stories and celebrates at festivals."
+          ]
+        },
+        {
+          "id": "dance-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Every culture dances",
+              "text": "All cultures have dances.",
+              "imageId": "drums"
+            },
+            {
+              "title": "Ballet",
+              "text": "Ballet uses pointe shoes and graceful moves."
+            }
+          ]
+        },
+        {
+          "id": "dance-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "choreography",
+              "definition": "The planned steps of a dance."
+            },
+            {
+              "term": "ballet",
+              "definition": "A classical dance style."
+            },
+            {
+              "term": "rhythm",
+              "definition": "Moving with the beat."
+            }
+          ]
+        },
+        {
+          "id": "dance-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gdance-1"
+        }
+      ],
+      "imageIds": [
+        "drums"
+      ],
+      "keywords": [
+        "dance",
+        "movement",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "theatre",
+      "title": "Theatre and drama",
+      "summary": "Acting stories on a stage.",
+      "grade1": {
+        "body": "Theatre is actors performing a story on stage for an audience.",
+        "keyWords": [
+          "theatre",
+          "comedy",
+          "tragedy",
+          "puppet"
+        ]
+      },
+      "grade2": {
+        "body": "In theatre, actors play characters using voice, movement and emotion; sets, costumes and lights create the world. Plays can be funny (comedy), sad (tragedy) or musical. Puppet theatre uses puppets instead of actors. Theatre needs teamwork - writers, directors, actors, crew.",
+        "keyWords": [
+          "tragedy",
+          "puppet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "theatre-explanation",
+          "title": "How theatre and drama works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In theatre, actors play characters using voice, movement and emotion; sets, costumes and lights create the world. Plays can be funny (comedy), sad (tragedy) or musical. Puppet theatre uses puppets instead of actors. Theatre needs teamwork - writers, directors, actors, crew."
+          ]
+        },
+        {
+          "id": "theatre-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Stage",
+              "text": "Actors perform on a stage.",
+              "imageId": "painting"
+            },
+            {
+              "title": "Comedy/tragedy",
+              "text": "Funny and sad play types."
+            }
+          ]
+        },
+        {
+          "id": "theatre-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "theatre",
+              "definition": "Live stage performance."
+            },
+            {
+              "term": "comedy",
+              "definition": "A funny play."
+            },
+            {
+              "term": "tragedy",
+              "definition": "A sad play."
+            },
+            {
+              "term": "puppet",
+              "definition": "A doll moved to act."
+            }
+          ]
+        },
+        {
+          "id": "theatre-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gtheatre-1"
+        }
+      ],
+      "imageIds": [
+        "painting"
+      ],
+      "keywords": [
+        "theatre",
+        "acting",
+        "stage"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "rhythm-2",
+      "title": "Rhythm in music",
+      "summary": "The pattern of long and short sounds.",
+      "grade1": {
+        "body": "Rhythm is the beat pattern in music - some notes are long, some short.",
+        "keyWords": [
+          "beat",
+          "rhythm",
+          "bar / measure"
+        ]
+      },
+      "grade2": {
+        "body": "Rhythm is the arrangement of sounds in time: beats (steady pulse), and notes longer or shorter than the beat. Clapping a rhythm helps feel it. Time signatures (like 4/4) count beats per bar - four quarter-note beats.",
+        "keyWords": [
+          "bar / measure"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rhythm-2-explanation",
+          "title": "How rhythm in music works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Rhythm is the arrangement of sounds in time: beats (steady pulse), and notes longer or shorter than the beat. Clapping a rhythm helps feel it. Time signatures (like 4/4) count beats per bar - four quarter-note beats."
+          ]
+        },
+        {
+          "id": "rhythm-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Beat",
+              "text": "The steady pulse you tap.",
+              "imageId": "music-notes"
+            },
+            {
+              "title": "4/4 time",
+              "text": "Four beats in each bar."
+            }
+          ]
+        },
+        {
+          "id": "rhythm-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "beat",
+              "definition": "The steady pulse of music."
+            },
+            {
+              "term": "rhythm",
+              "definition": "The pattern of long and short notes."
+            },
+            {
+              "term": "bar / measure",
+              "definition": "One group of beats."
+            }
+          ]
+        },
+        {
+          "id": "rhythm-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-grhythm-2-1"
+        }
+      ],
+      "imageIds": [
+        "music-notes"
+      ],
+      "keywords": [
+        "rhythm",
+        "beat",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "collage",
+      "title": "Collage",
+      "summary": "Making pictures by gluing pieces of paper together.",
+      "grade1": {
+        "body": "Collage is when you cut paper and glue the pieces to make a picture.",
+        "keyWords": [
+          "collage",
+          "glue stick"
+        ]
+      },
+      "grade2": {
+        "body": "A collage is built from many different pieces: photos, newspaper, coloured paper or fabric. Artists like David Hockney and Hannah Höch made famous collages. Collage is easy to start, because you can use magazines, wrappers and old drawings instead of new paper.",
+        "keyWords": [
+          "collage",
+          "glue stick"
+        ]
+      },
+      "sections": [
+        {
+          "id": "collage-explanation",
+          "title": "How collage works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A collage is built from many different pieces: photos, newspaper, coloured paper or fabric. Artists like David Hockney and Hannah Höch made famous collages. Collage is easy to start, because you can use magazines, wrappers and old drawings instead of new paper."
+          ]
+        },
+        {
+          "id": "collage-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Many materials",
+              "text": "Collage can use paper, fabric, photos and even leaves."
+            },
+            {
+              "title": "Henri Matisse",
+              "text": "Matisse cut coloured paper to make famous cut-out collages."
+            }
+          ]
+        },
+        {
+          "id": "collage-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "collage",
+              "definition": "A picture made by gluing pieces together."
+            },
+            {
+              "term": "glue stick",
+              "definition": "A tool used to stick paper down."
+            }
+          ]
+        },
+        {
+          "id": "collage-diagram",
+          "title": "Collage diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "collage-diagram",
+              "imageId": "collage-steps",
+              "caption": "Diagram of Collage",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "collage-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gcollage-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "collage",
+        "paper",
+        "art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pottery",
+      "title": "Pottery",
+      "summary": "Shaping clay into pots and bowls.",
+      "grade1": {
+        "body": "Pottery is making pots out of clay in a kiln.",
+        "keyWords": [
+          "clay",
+          "kiln"
+        ]
+      },
+      "grade2": {
+        "body": "Pottery is one of the oldest crafts. A potter shapes wet clay with their hands or on a wheel, lets it dry, and then fires it in a kiln so it becomes hard and permanent. Clay pots have been found that are over 5,000 years old, and people still use clay to cook and store food today.",
+        "keyWords": [
+          "clay",
+          "kiln"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pottery-explanation",
+          "title": "How pottery works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Pottery is one of the oldest crafts. A potter shapes wet clay with their hands or on a wheel, lets it dry, and then fires it in a kiln so it becomes hard and permanent. Clay pots have been found that are over 5,000 years old, and people still use clay to cook and store food today."
+          ]
+        },
+        {
+          "id": "pottery-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Kiln",
+              "text": "A kiln is an oven that bakes clay until it is hard."
+            },
+            {
+              "title": "Very old craft",
+              "text": "People have made clay pots for over 5,000 years."
+            }
+          ]
+        },
+        {
+          "id": "pottery-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "clay",
+              "definition": "Soft earth that becomes hard when it is baked."
+            },
+            {
+              "term": "kiln",
+              "definition": "An oven used to bake clay or glass."
+            }
+          ]
+        },
+        {
+          "id": "pottery-diagram",
+          "title": "Pottery diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pottery-diagram",
+              "imageId": "pottery-steps",
+              "caption": "Diagram of Pottery",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pottery-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gpottery-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pottery",
+        "clay",
+        "kiln"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "origami",
+      "title": "Origami",
+      "summary": "The Japanese art of folding paper.",
+      "grade1": {
+        "body": "Origami is folding paper to make shapes without glue or scissors.",
+        "keyWords": [
+          "fold",
+          "crease"
+        ]
+      },
+      "grade2": {
+        "body": "Origami comes from Japan, where the words ori mean folding and kami mean paper. Folders use only their hands and one square of paper to make cranes, flowers and boats. It is a good way to train the brain, because every fold must be planned before it is made.",
+        "keyWords": [
+          "fold",
+          "crease"
+        ]
+      },
+      "sections": [
+        {
+          "id": "origami-explanation",
+          "title": "How origami works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Origami comes from Japan, where the words ori mean folding and kami mean paper. Folders use only their hands and one square of paper to make cranes, flowers and boats. It is a good way to train the brain, because every fold must be planned before it is made."
+          ]
+        },
+        {
+          "id": "origami-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Cranes",
+              "text": "A thousand folded cranes is a wish in Japan."
+            },
+            {
+              "title": "One sheet",
+              "text": "Traditional origami uses a single square of paper."
+            }
+          ]
+        },
+        {
+          "id": "origami-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fold",
+              "definition": "To bend paper over on itself."
+            },
+            {
+              "term": "crease",
+              "definition": "The line left where paper was folded."
+            }
+          ]
+        },
+        {
+          "id": "origami-diagram",
+          "title": "Origami diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "origami-diagram",
+              "imageId": "origami-steps",
+              "caption": "Diagram of Origami",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "origami-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gorigami-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "origami",
+        "paper folding",
+        "japan"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "printmaking",
+      "title": "Printmaking",
+      "summary": "Printing pictures from a carved block.",
+      "grade1": {
+        "body": "Printmaking is printing many copies of the same picture.",
+        "keyWords": [
+          "block",
+          "ink"
+        ]
+      },
+      "grade2": {
+        "body": "To make a print, an artist carves a block, inks it, and presses paper onto it. The carved-away parts stay white, so the picture shows up in relief. Long ago this was the only way to make many copies of a picture, so prints became a way for art to travel around the world.",
+        "keyWords": [
+          "block",
+          "ink"
+        ]
+      },
+      "sections": [
+        {
+          "id": "printmaking-explanation",
+          "title": "How printmaking works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "To make a print, an artist carves a block, inks it, and presses paper onto it. The carved-away parts stay white, so the picture shows up in relief. Long ago this was the only way to make many copies of a picture, so prints became a way for art to travel around the world."
+          ]
+        },
+        {
+          "id": "printmaking-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Many copies",
+              "text": "One carved block can print dozens of pictures."
+            },
+            {
+              "title": "Old technique",
+              "text": "Prints were the first way to copy images before cameras."
+            }
+          ]
+        },
+        {
+          "id": "printmaking-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "block",
+              "definition": "The flat piece that is carved to print."
+            },
+            {
+              "term": "ink",
+              "definition": "Coloured liquid used to print."
+            }
+          ]
+        },
+        {
+          "id": "printmaking-diagram",
+          "title": "Printmaking diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "printmaking-diagram",
+              "imageId": "printmaking-steps",
+              "caption": "Diagram of Printmaking",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "printmaking-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gprintmaking-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "printmaking",
+        "printing",
+        "carving"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "stained-glass",
+      "title": "Stained Glass",
+      "summary": "Coloured glass that shines with light.",
+      "grade1": {
+        "body": "Stained glass windows are made of coloured glass pieces.",
+        "keyWords": [
+          "stained glass",
+          "cathedral"
+        ]
+      },
+      "grade2": {
+        "body": "Stained glass windows are built from small pieces of coloured glass held together with strips of lead. When sunlight shines through, the glass glows and turns the room into colours. The technique was perfected in the Middle Ages, when big windows in cathedrals told Bible stories to people who could not read.",
+        "keyWords": [
+          "stained glass",
+          "cathedral"
+        ]
+      },
+      "sections": [
+        {
+          "id": "stained-glass-explanation",
+          "title": "How stained glass works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stained glass windows are built from small pieces of coloured glass held together with strips of lead. When sunlight shines through, the glass glows and turns the room into colours. The technique was perfected in the Middle Ages, when big windows in cathedrals told Bible stories to people who could not read."
+          ]
+        },
+        {
+          "id": "stained-glass-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Lead strips",
+              "text": "Lead holds the glass pieces together like a puzzle."
+            },
+            {
+              "title": "Glowing light",
+              "text": "Coloured glass glows when light passes through it."
+            }
+          ]
+        },
+        {
+          "id": "stained-glass-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "stained glass",
+              "definition": "Coloured glass that lets coloured light through."
+            },
+            {
+              "term": "cathedral",
+              "definition": "A large Christian church building."
+            }
+          ]
+        },
+        {
+          "id": "stained-glass-diagram",
+          "title": "Stained Glass diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "stained-glass-diagram",
+              "imageId": "stained-glass-steps",
+              "caption": "Diagram of Stained Glass",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "stained-glass-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gstained-glass-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "stained glass",
+        "colour",
+        "windows"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mural-painting",
+      "title": "Mural Painting",
+      "summary": "Huge paintings painted on walls.",
+      "grade1": {
+        "body": "A mural is a big picture painted straight onto a wall.",
+        "keyWords": [
+          "mural",
+          "fresco"
+        ]
+      },
+      "grade2": {
+        "body": "Murals are painted directly on walls, ceilings or floors, often very large. Some ancient Greek and Roman murals survived thousands of years underground. Today street artists paint murals in cities, and famous ones like Diego Rivera's in Mexico tell the history of a country in pictures.",
+        "keyWords": [
+          "mural",
+          "fresco"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mural-painting-explanation",
+          "title": "How mural painting works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Murals are painted directly on walls, ceilings or floors, often very large. Some ancient Greek and Roman murals survived thousands of years underground. Today street artists paint murals in cities, and famous ones like Diego Rivera's in Mexico tell the history of a country in pictures."
+          ]
+        },
+        {
+          "id": "mural-painting-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Ancient survivors",
+              "text": "Some Roman murals still exist after 2,000 years."
+            },
+            {
+              "title": "Storytelling",
+              "text": "Murals often show the history of a place."
+            }
+          ]
+        },
+        {
+          "id": "mural-painting-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mural",
+              "definition": "A painting made on a wall."
+            },
+            {
+              "term": "fresco",
+              "definition": "A painting painted on wet plaster."
+            }
+          ]
+        },
+        {
+          "id": "mural-painting-diagram",
+          "title": "Mural Painting diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "mural-painting-diagram",
+              "imageId": "mural-steps",
+              "caption": "Diagram of Mural Painting",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "mural-painting-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gmural-painting-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "mural",
+        "wall painting",
+        "street art"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "shadow-puppetry",
+      "title": "Shadow Puppets",
+      "summary": "Storytelling with cut-out shapes and light.",
+      "grade1": {
+        "body": "Shadow puppets tell stories behind a lit screen.",
+        "keyWords": [
+          "puppet",
+          "shadow"
+        ]
+      },
+      "grade2": {
+        "body": "In shadow puppetry a lamp lights a white screen and a puppeteer moves flat leather figures behind it, so the audience sees only shadows. The tradition is very old and was practised in China, India, Indonesia and the Middle East. Puppeteers also sing and speak the story themselves, so the show is music, art and theatre together.",
+        "keyWords": [
+          "puppet",
+          "shadow"
+        ]
+      },
+      "sections": [
+        {
+          "id": "shadow-puppetry-explanation",
+          "title": "How shadow puppets works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In shadow puppetry a lamp lights a white screen and a puppeteer moves flat leather figures behind it, so the audience sees only shadows. The tradition is very old and was practised in China, India, Indonesia and the Middle East. Puppeteers also sing and speak the story themselves, so the show is music, art and theatre together."
+          ]
+        },
+        {
+          "id": "shadow-puppetry-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Lamp and screen",
+              "text": "A lamp behind a screen casts the shadows."
+            },
+            {
+              "title": "Old tradition",
+              "text": "Shadow puppetry was used in many countries long ago."
+            }
+          ]
+        },
+        {
+          "id": "shadow-puppetry-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "puppet",
+              "definition": "A figure moved by strings or hands."
+            },
+            {
+              "term": "shadow",
+              "definition": "A dark shape made by blocking light."
+            }
+          ]
+        },
+        {
+          "id": "shadow-puppetry-diagram",
+          "title": "Shadow Puppets diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "shadow-puppetry-diagram",
+              "imageId": "shadow-puppetry-steps",
+              "caption": "Diagram of Shadow Puppets",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "shadow-puppetry-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gshadow-puppetry-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "shadow puppets",
+        "theatre",
+        "light"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "paper-cutting",
+      "title": "Paper Cutting",
+      "summary": "Cutting shapes from paper as an art form.",
+      "grade1": {
+        "body": "Paper cutting makes patterns by cutting out shapes from one sheet.",
+        "keyWords": [
+          "folk art",
+          "pattern"
+        ]
+      },
+      "grade2": {
+        "body": "Paper cutting is an old folk art in many countries, from China to Mexico. The artist folds the paper and cuts along a drawn pattern, so one sheet can give many matching shapes. Chinese paper cutting is often red, because red means good luck, and the patterns are often animals or flowers.",
+        "keyWords": [
+          "folk art",
+          "pattern"
+        ]
+      },
+      "sections": [
+        {
+          "id": "paper-cutting-explanation",
+          "title": "How paper cutting works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Paper cutting is an old folk art in many countries, from China to Mexico. The artist folds the paper and cuts along a drawn pattern, so one sheet can give many matching shapes. Chinese paper cutting is often red, because red means good luck, and the patterns are often animals or flowers."
+          ]
+        },
+        {
+          "id": "paper-cutting-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Red for luck",
+              "text": "Chinese paper cutting is often red, a colour of good luck."
+            },
+            {
+              "title": "Fold and cut",
+              "text": "Folding the paper first makes matching shapes."
+            }
+          ]
+        },
+        {
+          "id": "paper-cutting-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "folk art",
+              "definition": "Traditional art made by ordinary people."
+            },
+            {
+              "term": "pattern",
+              "definition": "A shape or design that repeats."
+            }
+          ]
+        },
+        {
+          "id": "paper-cutting-diagram",
+          "title": "Paper Cutting diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "paper-cutting-diagram",
+              "imageId": "paper-cutting-steps",
+              "caption": "Diagram of Paper Cutting",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "paper-cutting-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gpaper-cutting-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "paper cutting",
+        "folk art",
+        "pattern"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "singing-voice",
+      "title": "The Singing Voice",
+      "summary": "How voices make music.",
+      "grade1": {
+        "body": "Your voice makes sound when air from your lungs pushes through your vocal cords.",
+        "keyWords": [
+          "vocal cords",
+          "pitch"
+        ]
+      },
+      "grade2": {
+        "body": "When we sing, air from the lungs pushes against two stretchy bands in the throat called the vocal cords. They vibrate, and that vibration makes the sound. Tightening the cords makes the pitch higher and relaxing them makes it lower. This is how every singer, from a grandfather chanting to a pop star on stage, makes music.",
+        "keyWords": [
+          "vocal cords",
+          "pitch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "singing-voice-explanation",
+          "title": "How the singing voice works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "When we sing, air from the lungs pushes against two stretchy bands in the throat called the vocal cords. They vibrate, and that vibration makes the sound. Tightening the cords makes the pitch higher and relaxing them makes it lower. This is how every singer, from a grandfather chanting to a pop star on stage, makes music."
+          ]
+        },
+        {
+          "id": "singing-voice-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Vocal cords",
+              "text": "The vocal cords are two stretchy bands inside the throat."
+            },
+            {
+              "title": "Lung power",
+              "text": "The air that powers a voice comes from the lungs."
+            }
+          ]
+        },
+        {
+          "id": "singing-voice-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vocal cords",
+              "definition": "Stretchy bands in the throat that make sound."
+            },
+            {
+              "term": "pitch",
+              "definition": "How high or low a note is."
+            }
+          ]
+        },
+        {
+          "id": "singing-voice-diagram",
+          "title": "The Singing Voice diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "singing-voice-diagram",
+              "imageId": "singing-voice-steps",
+              "caption": "Diagram of The Singing Voice",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "singing-voice-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gsinging-voice-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "singing",
+        "voice",
+        "vocal cords"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tempo",
+      "title": "Tempo",
+      "summary": "Whether music is fast or slow.",
+      "grade1": {
+        "body": "Tempo means how fast or slow a piece of music is played.",
+        "keyWords": [
+          "tempo",
+          "beat"
+        ]
+      },
+      "grade2": {
+        "body": "Tempo is the speed of a piece of music, and it is shown in beats per minute. A march is slow and steady, a waltz has a swing, and a dragon boat race has a fast beat that matches the paddles. Changing the tempo of the same tune gives a completely different feeling.",
+        "keyWords": [
+          "tempo",
+          "beat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tempo-explanation",
+          "title": "How tempo works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Tempo is the speed of a piece of music, and it is shown in beats per minute. A march is slow and steady, a waltz has a swing, and a dragon boat race has a fast beat that matches the paddles. Changing the tempo of the same tune gives a completely different feeling."
+          ]
+        },
+        {
+          "id": "tempo-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Beats per minute",
+              "text": "Tempo is counted in beats per minute."
+            },
+            {
+              "title": "Same tune, new feeling",
+              "text": "Playing a tune faster or slower changes its mood."
+            }
+          ]
+        },
+        {
+          "id": "tempo-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tempo",
+              "definition": "The speed of a piece of music."
+            },
+            {
+              "term": "beat",
+              "definition": "A pulse you can clap along to."
+            }
+          ]
+        },
+        {
+          "id": "tempo-diagram",
+          "title": "Tempo diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tempo-diagram",
+              "imageId": "tempo-steps",
+              "caption": "Diagram of Tempo",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tempo-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gtempo-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "tempo",
+        "speed",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "concerts",
+      "title": "Going to a Concert",
+      "summary": "Watching musicians play live.",
+      "grade1": {
+        "body": "At a concert musicians play for a live audience.",
+        "keyWords": [
+          "concert",
+          "orchestra"
+        ]
+      },
+      "grade2": {
+        "body": "A concert is a live show, and it is different from listening at home. Musicians play louder and the audience can clap, sing or dance along. Big concert halls are designed so that every seat hears the music clearly, and famous orchestras sometimes play to thousands of people with no microphones at all.",
+        "keyWords": [
+          "concert",
+          "orchestra"
+        ]
+      },
+      "sections": [
+        {
+          "id": "concerts-explanation",
+          "title": "How going to a concert works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A concert is a live show, and it is different from listening at home. Musicians play louder and the audience can clap, sing or dance along. Big concert halls are designed so that every seat hears the music clearly, and famous orchestras sometimes play to thousands of people with no microphones at all."
+          ]
+        },
+        {
+          "id": "concerts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "No microphones needed",
+              "text": "Good orchestras can fill a hall with sound alone."
+            },
+            {
+              "title": "Audience energy",
+              "text": "Clapping and cheering are part of the show."
+            }
+          ]
+        },
+        {
+          "id": "concerts-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "concert",
+              "definition": "A live performance of music."
+            },
+            {
+              "term": "orchestra",
+              "definition": "A large group of musicians playing together."
+            }
+          ]
+        },
+        {
+          "id": "concerts-diagram",
+          "title": "Going to a Concert diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "concerts-diagram",
+              "imageId": "concerts-steps",
+              "caption": "Diagram of Going to a Concert",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "concerts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gconcerts-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "concert",
+        "live music",
+        "audience"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "folk-songs",
+      "title": "Folk Songs",
+      "summary": "Songs people pass down through generations.",
+      "grade1": {
+        "body": "Folk songs are old songs that families and villages pass on.",
+        "keyWords": [
+          "folk song",
+          "chorus"
+        ]
+      },
+      "grade2": {
+        "body": "Folk songs were never written down by a famous composer; they were sung by ordinary people and remembered by heart. They travelled with families and traders, so the same tune can sound different in different countries. Many folk songs are about work, love and the weather, and they often have a repeating chorus.",
+        "keyWords": [
+          "folk song",
+          "chorus"
+        ]
+      },
+      "sections": [
+        {
+          "id": "folk-songs-explanation",
+          "title": "How folk songs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Folk songs were never written down by a famous composer; they were sung by ordinary people and remembered by heart. They travelled with families and traders, so the same tune can sound different in different countries. Many folk songs are about work, love and the weather, and they often have a repeating chorus."
+          ]
+        },
+        {
+          "id": "folk-songs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Passed by ear",
+              "text": "Many folk songs were never written down."
+            },
+            {
+              "title": "Same tune, new words",
+              "text": "Travellers changed the words to fit their own home."
+            }
+          ]
+        },
+        {
+          "id": "folk-songs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "folk song",
+              "definition": "A traditional song passed on by people."
+            },
+            {
+              "term": "chorus",
+              "definition": "The part of a song everyone joins in with."
+            }
+          ]
+        },
+        {
+          "id": "folk-songs-diagram",
+          "title": "Folk Songs diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "folk-songs-diagram",
+              "imageId": "folk-songs-steps",
+              "caption": "Diagram of Folk Songs",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "folk-songs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "art-gfolk-songs-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "folk songs",
+        "tradition",
+        "singing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -266,38 +3638,2604 @@
       "imageId": "colour-wheel",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "art-legacy-colour",
+      "type": "true-false",
+      "prompt": "True or false: red and yellow make orange.",
+      "answer": true,
+      "explanation": "Red and yellow make orange.",
+      "difficulty": 1,
+      "tags": [
+        "colour"
+      ]
+    },
+    {
+      "id": "art-legacy-shapes-art",
+      "type": "true-false",
+      "prompt": "True or false: every picture can be broken down into simple shapes.",
+      "answer": true,
+      "explanation": "Every picture can be broken down into simple shapes.",
+      "difficulty": 1,
+      "tags": [
+        "shapes-art"
+      ]
+    },
+    {
+      "id": "art-legacy-famous-artists",
+      "type": "true-false",
+      "prompt": "True or false: leonardo da Vinci was also an inventor and scientist.",
+      "answer": true,
+      "explanation": "Leonardo da Vinci was also an inventor and scientist.",
+      "difficulty": 1,
+      "tags": [
+        "famous-artists"
+      ]
+    },
+    {
+      "id": "art-legacy-music",
+      "type": "fill-blank",
+      "prompt": "_____ has a beat, a melody and a rhythm.",
+      "acceptedAnswers": [
+        "music"
+      ],
+      "explanation": "Music has a beat, a melody and a rhythm.",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "art-legacy-instruments",
+      "type": "fill-blank",
+      "prompt": "Strings, woodwind, brass and drums are the big families of _____.",
+      "acceptedAnswers": [
+        "instruments"
+      ],
+      "explanation": "Strings, woodwind, brass and drums are the big families of instruments.",
+      "difficulty": 1,
+      "tags": [
+        "instruments"
+      ]
+    },
+    {
+      "id": "art-legacy-rhythm",
+      "type": "fill-blank",
+      "prompt": "_____ is built from beats that are long and short - that is rhythm.",
+      "acceptedAnswers": [
+        "music"
+      ],
+      "explanation": "Music is built from beats that are long and short - that is rhythm.",
+      "difficulty": 1,
+      "tags": [
+        "rhythm"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the three primary colours?",
+      "acceptedAnswers": [
+        "Red, yellow and blue"
+      ],
+      "explanation": "Those are the primaries.",
+      "id": "art-gprimary-colours-1",
+      "difficulty": 1,
+      "tags": [
+        "primary-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What colour do red and yellow make?",
+      "acceptedAnswers": [
+        "Orange"
+      ],
+      "explanation": "Red + yellow = orange.",
+      "id": "art-gprimary-colours-2",
+      "difficulty": 1,
+      "tags": [
+        "primary-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: three primaries - Red, yellow, blue.",
+      "answer": true,
+      "explanation": "Red, yellow, blue.",
+      "id": "art-gprimary-colours-3",
+      "difficulty": 1,
+      "tags": [
+        "primary-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s (red, yellow, blue) cannot be made by mixing.",
+      "acceptedAnswers": [
+        "primary colour",
+        "primary-colour"
+      ],
+      "explanation": "primary colour: A colour that cannot be mixed from others.",
+      "id": "art-gprimary-colours-4",
+      "difficulty": 1,
+      "tags": [
+        "primary-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about primary colours is true?",
+      "options": [
+        "Three primaries",
+        "Secondaries",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Red, yellow, blue.",
+      "id": "art-gprimary-colours-5",
+      "difficulty": 1,
+      "tags": [
+        "primary-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which colours feel warm, like the sun?",
+      "acceptedAnswers": [
+        "Red, orange and yellow"
+      ],
+      "explanation": "Those are warm colours.",
+      "id": "art-gwarm-cool-colours-1",
+      "difficulty": 1,
+      "tags": [
+        "warm-cool-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which colours feel cool, like the sea?",
+      "acceptedAnswers": [
+        "Blue, green and purple"
+      ],
+      "explanation": "Those are cool colours.",
+      "id": "art-gwarm-cool-colours-2",
+      "difficulty": 1,
+      "tags": [
+        "warm-cool-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: warm = fire - Reds and oranges feel hot.",
+      "answer": true,
+      "explanation": "Reds and oranges feel hot.",
+      "id": "art-gwarm-cool-colours-3",
+      "difficulty": 1,
+      "tags": [
+        "warm-cool-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s (red, orange, yellow) seem to advance and feel energetic - fire, sun.",
+      "acceptedAnswers": [
+        "warm colour",
+        "warm-colour"
+      ],
+      "explanation": "warm colour: Reds, oranges, yellows.",
+      "id": "art-gwarm-cool-colours-4",
+      "difficulty": 1,
+      "tags": [
+        "warm-cool-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about warm and cool colours is true?",
+      "options": [
+        "Warm = fire",
+        "Cool = water",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reds and oranges feel hot.",
+      "id": "art-gwarm-cool-colours-5",
+      "difficulty": 1,
+      "tags": [
+        "warm-cool-colours"
+      ],
+      "imageId": "colour-wheel"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you draw first in a sketch?",
+      "acceptedAnswers": [
+        "Light outlines of basic shapes"
+      ],
+      "explanation": "Start with light simple shapes.",
+      "id": "art-gsketching-1",
+      "difficulty": 1,
+      "tags": [
+        "sketching"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is adding light and dark called?",
+      "acceptedAnswers": [
+        "Shading"
+      ],
+      "explanation": "It is shading.",
+      "id": "art-gsketching-2",
+      "difficulty": 1,
+      "tags": [
+        "sketching"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: light lines first - Sketch lightly, then darken.",
+      "answer": true,
+      "explanation": "Sketch lightly, then darken.",
+      "id": "art-gsketching-3",
+      "difficulty": 1,
+      "tags": [
+        "sketching"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Artists _____ with light pencil strokes to map shapes and proportions before adding detail or colour.",
+      "acceptedAnswers": [
+        "sketch"
+      ],
+      "explanation": "sketch: A quick light drawing.",
+      "id": "art-gsketching-4",
+      "difficulty": 1,
+      "tags": [
+        "sketching"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sketching and drawing is true?",
+      "options": [
+        "Light lines first",
+        "Shapes first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sketch lightly, then darken.",
+      "id": "art-gsketching-5",
+      "difficulty": 1,
+      "tags": [
+        "sketching"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What paint is mixed with water?",
+      "acceptedAnswers": [
+        "Watercolour"
+      ],
+      "explanation": "Watercolour uses water.",
+      "id": "art-gpainting-techniques-1",
+      "difficulty": 1,
+      "tags": [
+        "painting-techniques"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What technique uses thick paint for texture?",
+      "acceptedAnswers": [
+        "Impasto"
+      ],
+      "explanation": "Impasto adds thick texture.",
+      "id": "art-gpainting-techniques-2",
+      "difficulty": 1,
+      "tags": [
+        "painting-techniques"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: wet-on-wet - Painting on damp paper blends softly.",
+      "answer": true,
+      "explanation": "Painting on damp paper blends softly.",
+      "id": "art-gpainting-techniques-3",
+      "difficulty": 1,
+      "tags": [
+        "painting-techniques"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ uses water to blend and lighten; acrylic dries fast and bold.",
+      "acceptedAnswers": [
+        "watercolour"
+      ],
+      "explanation": "watercolour: Paint mixed with water.",
+      "id": "art-gpainting-techniques-4",
+      "difficulty": 1,
+      "tags": [
+        "painting-techniques"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about painting techniques is true?",
+      "options": [
+        "Wet-on-wet",
+        "Impasto",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Painting on damp paper blends softly.",
+      "id": "art-gpainting-techniques-5",
+      "difficulty": 1,
+      "tags": [
+        "painting-techniques"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is 3D art you can walk around called?",
+      "acceptedAnswers": [
+        "Sculpture"
+      ],
+      "explanation": "It is sculpture.",
+      "id": "art-gsculpture-1",
+      "difficulty": 1,
+      "tags": [
+        "sculpture"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is cutting stone away called?",
+      "acceptedAnswers": [
+        "Carving"
+      ],
+      "explanation": "Carving removes material.",
+      "id": "art-gsculpture-2",
+      "difficulty": 1,
+      "tags": [
+        "sculpture"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 3D art - Sculpture can be viewed from all sides.",
+      "answer": true,
+      "explanation": "Sculpture can be viewed from all sides.",
+      "id": "art-gsculpture-3",
+      "difficulty": 1,
+      "tags": [
+        "sculpture"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is known for: Three-dimensional artwork.",
+      "acceptedAnswers": [
+        "sculpture"
+      ],
+      "explanation": "sculpture: Three-dimensional artwork.",
+      "id": "art-gsculpture-4",
+      "difficulty": 1,
+      "tags": [
+        "sculpture"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sculpture is true?",
+      "options": [
+        "3D art",
+        "Materials",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sculpture can be viewed from all sides.",
+      "id": "art-gsculpture-5",
+      "difficulty": 1,
+      "tags": [
+        "sculpture"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the steady pulse in music called?",
+      "acceptedAnswers": [
+        "The beat"
+      ],
+      "explanation": "The beat is the pulse.",
+      "id": "art-grhythm-2-1",
+      "difficulty": 1,
+      "tags": [
+        "rhythm-2"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the pattern of long and short notes called?",
+      "acceptedAnswers": [
+        "Rhythm"
+      ],
+      "explanation": "It is rhythm.",
+      "id": "art-grhythm-2-2",
+      "difficulty": 1,
+      "tags": [
+        "rhythm-2"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: beat - The steady pulse you tap.",
+      "answer": true,
+      "explanation": "The steady pulse you tap.",
+      "id": "art-grhythm-2-3",
+      "difficulty": 1,
+      "tags": [
+        "rhythm-2"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Rhythm is the arrangement of sounds in time: _____s (steady pulse), and notes longer or shorter than the beat.",
+      "acceptedAnswers": [
+        "beat"
+      ],
+      "explanation": "beat: The steady pulse of music.",
+      "id": "art-grhythm-2-4",
+      "difficulty": 1,
+      "tags": [
+        "rhythm-2"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rhythm in music is true?",
+      "options": [
+        "Beat",
+        "4/4 time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The steady pulse you tap.",
+      "id": "art-grhythm-2-5",
+      "difficulty": 1,
+      "tags": [
+        "rhythm-2"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the tune of a song called?",
+      "acceptedAnswers": [
+        "The melody"
+      ],
+      "explanation": "It is the melody.",
+      "id": "art-gmelody-1",
+      "difficulty": 1,
+      "tags": [
+        "melody"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How high or low a note sounds is its...?",
+      "acceptedAnswers": [
+        "Pitch"
+      ],
+      "explanation": "Pitch is the highness/lowness.",
+      "id": "art-gmelody-2",
+      "difficulty": 1,
+      "tags": [
+        "melody"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: steps and leaps - Melodies move by small or big jumps in pitch.",
+      "answer": true,
+      "explanation": "Melodies move by small or big jumps in pitch.",
+      "id": "art-gmelody-3",
+      "difficulty": 1,
+      "tags": [
+        "melody"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a sequence of pitches (high and low notes) that sounds complete - the 'tune' of a song.",
+      "acceptedAnswers": [
+        "melody"
+      ],
+      "explanation": "melody: A sequence of notes forming a tune.",
+      "id": "art-gmelody-4",
+      "difficulty": 1,
+      "tags": [
+        "melody"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about melody is true?",
+      "options": [
+        "Steps and leaps",
+        "The tune",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Melodies move by small or big jumps in pitch.",
+      "id": "art-gmelody-5",
+      "difficulty": 1,
+      "tags": [
+        "melody"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many strings does a violin have?",
+      "acceptedAnswers": [
+        "Four"
+      ],
+      "explanation": "A violin has four strings.",
+      "id": "art-gviolin-1",
+      "difficulty": 1,
+      "tags": [
+        "violin"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is rubbed on a bow to make it grip the strings?",
+      "acceptedAnswers": [
+        "Rosin"
+      ],
+      "explanation": "Rosin makes the bow grip.",
+      "id": "art-gviolin-2",
+      "difficulty": 1,
+      "tags": [
+        "violin"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four strings - The violin has four strings.",
+      "answer": true,
+      "explanation": "The violin has four strings.",
+      "id": "art-gviolin-3",
+      "difficulty": 1,
+      "tags": [
+        "violin"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its four strings are tuned G-D-A-E; the _____'s horsehair (rubbed with rosin) vibrates the strings.",
+      "acceptedAnswers": [
+        "bow"
+      ],
+      "explanation": "bow: A stick with horsehair that plays strings.",
+      "id": "art-gviolin-4",
+      "difficulty": 1,
+      "tags": [
+        "violin"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the violin is true?",
+      "options": [
+        "Four strings",
+        "Played with a bow",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The violin has four strings.",
+      "id": "art-gviolin-5",
+      "difficulty": 1,
+      "tags": [
+        "violin"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What family of instruments is played by hitting?",
+      "acceptedAnswers": [
+        "Percussion"
+      ],
+      "explanation": "Percussion instruments.",
+      "id": "art-gdrums-1",
+      "difficulty": 1,
+      "tags": [
+        "drums"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the stretched skin on a drum called?",
+      "acceptedAnswers": [
+        "The drumhead"
+      ],
+      "explanation": "It is the drumhead.",
+      "id": "art-gdrums-2",
+      "difficulty": 1,
+      "tags": [
+        "drums"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: struck instruments - Hit, shaken or scraped.",
+      "answer": true,
+      "explanation": "Hit, shaken or scraped.",
+      "id": "art-gdrums-3",
+      "difficulty": 1,
+      "tags": [
+        "drums"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Drums have a stretched skin (_____) over a shell; the tabla (Indian), djembe (West African) and drum kit are examples.",
+      "acceptedAnswers": [
+        "drumhead"
+      ],
+      "explanation": "drumhead: The stretched skin of a drum.",
+      "id": "art-gdrums-4",
+      "difficulty": 1,
+      "tags": [
+        "drums"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about drums and percussion is true?",
+      "options": [
+        "Struck instruments",
+        "Keep the beat",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hit, shaken or scraped.",
+      "id": "art-gdrums-5",
+      "difficulty": 1,
+      "tags": [
+        "drums"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the four instrument families in an orchestra?",
+      "acceptedAnswers": [
+        "Strings, woodwind, brass, percussion"
+      ],
+      "explanation": "Those four families.",
+      "id": "art-gorchestras-1",
+      "difficulty": 1,
+      "tags": [
+        "orchestras"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who leads an orchestra?",
+      "acceptedAnswers": [
+        "The conductor"
+      ],
+      "explanation": "The conductor leads.",
+      "id": "art-gorchestras-2",
+      "difficulty": 1,
+      "tags": [
+        "orchestras"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four families - Strings, woodwind, brass, percussion.",
+      "answer": true,
+      "explanation": "Strings, woodwind, brass, percussion.",
+      "id": "art-gorchestras-3",
+      "difficulty": 1,
+      "tags": [
+        "orchestras"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A symphony _____ has four families: strings (violins, cellos), woodwind (flutes, clarinets), brass (trumpets, trombones) and percussion (drums, cymbals), plus piano/harp.",
+      "acceptedAnswers": [
+        "orchestra"
+      ],
+      "explanation": "orchestra: A large ensemble of musicians.",
+      "id": "art-gorchestras-4",
+      "difficulty": 1,
+      "tags": [
+        "orchestras"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about orchestras is true?",
+      "options": [
+        "Four families",
+        "Conductor",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Strings, woodwind, brass, percussion.",
+      "id": "art-gorchestras-5",
+      "difficulty": 1,
+      "tags": [
+        "orchestras"
+      ],
+      "imageId": "violin"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the art of beautiful writing called?",
+      "acceptedAnswers": [
+        "Calligraphy"
+      ],
+      "explanation": "It is calligraphy.",
+      "id": "art-gcalligraphy-1",
+      "difficulty": 1,
+      "tags": [
+        "calligraphy"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What traditional tool is used in Chinese calligraphy?",
+      "acceptedAnswers": [
+        "A brush with ink"
+      ],
+      "explanation": "Brush and ink.",
+      "id": "art-gcalligraphy-2",
+      "difficulty": 1,
+      "tags": [
+        "calligraphy"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: arabic and Chinese - Both cultures prize calligraphy.",
+      "answer": true,
+      "explanation": "Both cultures prize calligraphy.",
+      "id": "art-gcalligraphy-3",
+      "difficulty": 1,
+      "tags": [
+        "calligraphy"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ ('beautiful writing') turns letters into art using special pens or brushes.",
+      "acceptedAnswers": [
+        "calligraphy"
+      ],
+      "explanation": "calligraphy: The art of beautiful writing.",
+      "id": "art-gcalligraphy-4",
+      "difficulty": 1,
+      "tags": [
+        "calligraphy"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about calligraphy is true?",
+      "options": [
+        "Arabic and Chinese",
+        "Ink and brush",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both cultures prize calligraphy.",
+      "id": "art-gcalligraphy-5",
+      "difficulty": 1,
+      "tags": [
+        "calligraphy"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes parallel lines look like they meet far away?",
+      "acceptedAnswers": [
+        "A vanishing point"
+      ],
+      "explanation": "Vanishing points create depth.",
+      "id": "art-gdrawing-perspective-1",
+      "difficulty": 1,
+      "tags": [
+        "drawing-perspective"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the eye-level line across a drawing called?",
+      "acceptedAnswers": [
+        "The horizon line"
+      ],
+      "explanation": "It is the horizon line.",
+      "id": "art-gdrawing-perspective-2",
+      "difficulty": 1,
+      "tags": [
+        "drawing-perspective"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: vanishing point - Where parallel lines appear to meet.",
+      "answer": true,
+      "explanation": "Where parallel lines appear to meet.",
+      "id": "art-gdrawing-perspective-3",
+      "difficulty": 1,
+      "tags": [
+        "drawing-perspective"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ uses a horizon line and vanishing points: parallel lines seem to meet far away.",
+      "acceptedAnswers": [
+        "perspective"
+      ],
+      "explanation": "perspective: Techniques making flat art look 3D.",
+      "id": "art-gdrawing-perspective-4",
+      "difficulty": 1,
+      "tags": [
+        "drawing-perspective"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about perspective in art is true?",
+      "options": [
+        "Vanishing point",
+        "Horizon line",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Where parallel lines appear to meet.",
+      "id": "art-gdrawing-perspective-5",
+      "difficulty": 1,
+      "tags": [
+        "drawing-perspective"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a picture of a person called?",
+      "acceptedAnswers": [
+        "A portrait"
+      ],
+      "explanation": "It is a portrait.",
+      "id": "art-gportraits-1",
+      "difficulty": 1,
+      "tags": [
+        "portraits"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who painted the famous Mona Lisa portrait?",
+      "acceptedAnswers": [
+        "Leonardo da Vinci"
+      ],
+      "explanation": "Leonardo da Vinci.",
+      "id": "art-gportraits-2",
+      "difficulty": 1,
+      "tags": [
+        "portraits"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: face proportions - Eyes sit halfway down the head.",
+      "answer": true,
+      "explanation": "Eyes sit halfway down the head.",
+      "id": "art-gportraits-3",
+      "difficulty": 1,
+      "tags": [
+        "portraits"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s show a person's face and character.",
+      "acceptedAnswers": [
+        "portrait"
+      ],
+      "explanation": "portrait: Artwork of a person.",
+      "id": "art-gportraits-4",
+      "difficulty": 1,
+      "tags": [
+        "portraits"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about portrait art is true?",
+      "options": [
+        "Face proportions",
+        "Mona Lisa",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Eyes sit halfway down the head.",
+      "id": "art-gportraits-5",
+      "difficulty": 1,
+      "tags": [
+        "portraits"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are comic pictures in sequence called?",
+      "acceptedAnswers": [
+        "Panels"
+      ],
+      "explanation": "Panels make up a comic.",
+      "id": "art-gcomics-and-storyboards-1",
+      "difficulty": 1,
+      "tags": [
+        "comics-and-storyboards"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What shows what characters say in a comic?",
+      "acceptedAnswers": [
+        "Speech bubbles"
+      ],
+      "explanation": "Speech bubbles hold dialogue.",
+      "id": "art-gcomics-and-storyboards-2",
+      "difficulty": 1,
+      "tags": [
+        "comics-and-storyboards"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: panels - Comic pictures in sequence.",
+      "answer": true,
+      "explanation": "Comic pictures in sequence.",
+      "id": "art-gcomics-and-storyboards-3",
+      "difficulty": 1,
+      "tags": [
+        "comics-and-storyboards"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Comics combine sequential drawings (_____s) with captions and speech bubbles.",
+      "acceptedAnswers": [
+        "panel"
+      ],
+      "explanation": "panel: One frame of a comic.",
+      "id": "art-gcomics-and-storyboards-4",
+      "difficulty": 1,
+      "tags": [
+        "comics-and-storyboards"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about comics and storyboards is true?",
+      "options": [
+        "Panels",
+        "Speech bubbles",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Comic pictures in sequence.",
+      "id": "art-gcomics-and-storyboards-5",
+      "difficulty": 1,
+      "tags": [
+        "comics-and-storyboards"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a group of singers called?",
+      "acceptedAnswers": [
+        "A choir"
+      ],
+      "explanation": "A choir sings together.",
+      "id": "art-gsongs-and-hymns-1",
+      "difficulty": 1,
+      "tags": [
+        "songs-and-hymns"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the four choir voice parts?",
+      "acceptedAnswers": [
+        "Soprano, alto, tenor, bass"
+      ],
+      "explanation": "Those are the parts.",
+      "id": "art-gsongs-and-hymns-2",
+      "difficulty": 1,
+      "tags": [
+        "songs-and-hymns"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: choir parts - Soprano, alto, tenor, bass.",
+      "answer": true,
+      "explanation": "Soprano, alto, tenor, bass.",
+      "id": "art-gsongs-and-hymns-3",
+      "difficulty": 1,
+      "tags": [
+        "songs-and-hymns"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a group singing together, often in parts: soprano (high), alto (lower women), tenor (high men), bass (low).",
+      "acceptedAnswers": [
+        "choir"
+      ],
+      "explanation": "choir: A group of singers.",
+      "id": "art-gsongs-and-hymns-4",
+      "difficulty": 1,
+      "tags": [
+        "songs-and-hymns"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about singing together is true?",
+      "options": [
+        "Choir parts",
+        "Breathe low",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Soprano, alto, tenor, bass.",
+      "id": "art-gsongs-and-hymns-5",
+      "difficulty": 1,
+      "tags": [
+        "songs-and-hymns"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many lines does a music staff have?",
+      "acceptedAnswers": [
+        "Five"
+      ],
+      "explanation": "A staff has five lines.",
+      "id": "art-gmusic-notation-1",
+      "difficulty": 1,
+      "tags": [
+        "music-notation"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What symbol fixes which notes the lines represent?",
+      "acceptedAnswers": [
+        "A clef (treble or bass)"
+      ],
+      "explanation": "The clef does.",
+      "id": "art-gmusic-notation-2",
+      "difficulty": 1,
+      "tags": [
+        "music-notation"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: five lines - The staff has five lines.",
+      "answer": true,
+      "explanation": "The staff has five lines.",
+      "id": "art-gmusic-notation-3",
+      "difficulty": 1,
+      "tags": [
+        "music-notation"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ has five lines and four spaces; notes placed higher sound higher.",
+      "acceptedAnswers": [
+        "staff"
+      ],
+      "explanation": "staff: The five-line grid for notes.",
+      "id": "art-gmusic-notation-4",
+      "difficulty": 1,
+      "tags": [
+        "music-notation"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reading music is true?",
+      "options": [
+        "Five lines",
+        "Clef",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The staff has five lines.",
+      "id": "art-gmusic-notation-5",
+      "difficulty": 1,
+      "tags": [
+        "music-notation"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which movement did Monet belong to?",
+      "acceptedAnswers": [
+        "Impressionism"
+      ],
+      "explanation": "Monet was an Impressionist.",
+      "id": "art-gart-movements-1",
+      "difficulty": 1,
+      "tags": [
+        "art-movements"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which artist is famous for Cubism?",
+      "acceptedAnswers": [
+        "Pablo Picasso"
+      ],
+      "explanation": "Picasso pioneered Cubism.",
+      "id": "art-gart-movements-2",
+      "difficulty": 1,
+      "tags": [
+        "art-movements"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: impressionism - Monet painted light with quick dabs.",
+      "answer": true,
+      "explanation": "Monet painted light with quick dabs.",
+      "id": "art-gart-movements-3",
+      "difficulty": 1,
+      "tags": [
+        "art-movements"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are groups of artists sharing a style: Impressionism (Monet - light and colour dabs), Cubism (Picasso - shapes from many angles), Surrealism (Dalí - dreamlike scenes), Pop Art (Warhol - everyday objects brightly coloured).",
+      "acceptedAnswers": [
+        "art movement",
+        "art-movement"
+      ],
+      "explanation": "art movement: A shared style across artists/times.",
+      "id": "art-gart-movements-4",
+      "difficulty": 1,
+      "tags": [
+        "art-movements"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about art movements is true?",
+      "options": [
+        "Impressionism",
+        "Cubism",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Monet painted light with quick dabs.",
+      "id": "art-gart-movements-5",
+      "difficulty": 1,
+      "tags": [
+        "art-movements"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is making things by hand called?",
+      "acceptedAnswers": [
+        "Crafts / handicrafts"
+      ],
+      "explanation": "Handicrafts.",
+      "id": "art-gcrafts-1",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is shaping and firing clay called?",
+      "acceptedAnswers": [
+        "Pottery"
+      ],
+      "explanation": "It is pottery.",
+      "id": "art-gcrafts-2",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: handmade - Crafts are made by hand, not machines.",
+      "answer": true,
+      "explanation": "Crafts are made by hand, not machines.",
+      "id": "art-gcrafts-3",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Handicrafts use traditional skills: _____ (interlacing threads on a loom), pottery (shaping and firing clay), paper-making, jewellery, basketry.",
+      "acceptedAnswers": [
+        "weaving"
+      ],
+      "explanation": "weaving: Interlacing threads to make fabric.",
+      "id": "art-gcrafts-4",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about handicrafts is true?",
+      "options": [
+        "Handmade",
+        "Heritage",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Crafts are made by hand, not machines.",
+      "id": "art-gcrafts-5",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "imageId": "sketchbook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is art made on a computer called?",
+      "acceptedAnswers": [
+        "Digital art"
+      ],
+      "explanation": "Digital art.",
+      "id": "art-gdigital-art-1",
+      "difficulty": 1,
+      "tags": [
+        "digital-art"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What pen-like tool is used on tablets?",
+      "acceptedAnswers": [
+        "A stylus"
+      ],
+      "explanation": "A stylus pen.",
+      "id": "art-gdigital-art-2",
+      "difficulty": 1,
+      "tags": [
+        "digital-art"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: layers - Digital art uses stacked layers.",
+      "answer": true,
+      "explanation": "Digital art uses stacked layers.",
+      "id": "art-gdigital-art-3",
+      "difficulty": 1,
+      "tags": [
+        "digital-art"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ists use software with layers, brushes and undo to paint, draw and animate on screens.",
+      "acceptedAnswers": [
+        "digital art",
+        "digital-art"
+      ],
+      "explanation": "digital art: Art made with computers/tablets.",
+      "id": "art-gdigital-art-4",
+      "difficulty": 1,
+      "tags": [
+        "digital-art"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about digital art is true?",
+      "options": [
+        "Layers",
+        "Undo",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Digital art uses stacked layers.",
+      "id": "art-gdigital-art-5",
+      "difficulty": 1,
+      "tags": [
+        "digital-art"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a style of music called?",
+      "acceptedAnswers": [
+        "A genre"
+      ],
+      "explanation": "It is a genre.",
+      "id": "art-gmusic-history-1",
+      "difficulty": 1,
+      "tags": [
+        "music-history"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What lets you play music instantly over the internet?",
+      "acceptedAnswers": [
+        "Streaming"
+      ],
+      "explanation": "Streaming does.",
+      "id": "art-gmusic-history-2",
+      "difficulty": 1,
+      "tags": [
+        "music-history"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ancient to modern - Music evolved over thousands of years.",
+      "answer": true,
+      "explanation": "Music evolved over thousands of years.",
+      "id": "art-gmusic-history-3",
+      "difficulty": 1,
+      "tags": [
+        "music-history"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Music through history is known for: A style of music - classical, jazz, pop. The missing word is _____.",
+      "acceptedAnswers": [
+        "genre"
+      ],
+      "explanation": "genre: A style of music - classical, jazz, pop.",
+      "id": "art-gmusic-history-4",
+      "difficulty": 1,
+      "tags": [
+        "music-history"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about music through history is true?",
+      "options": [
+        "Ancient to modern",
+        "Streaming",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Music evolved over thousands of years.",
+      "id": "art-gmusic-history-5",
+      "difficulty": 1,
+      "tags": [
+        "music-history"
+      ],
+      "imageId": "music-notes"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is moving your body to music called?",
+      "acceptedAnswers": [
+        "Dance"
+      ],
+      "explanation": "It is dance.",
+      "id": "art-gdance-1",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the planned steps of a dance called?",
+      "acceptedAnswers": [
+        "Choreography"
+      ],
+      "explanation": "Choreography.",
+      "id": "art-gdance-2",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: every culture dances - All cultures have dances.",
+      "answer": true,
+      "explanation": "All cultures have dances.",
+      "id": "art-gdance-3",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Dance is known for: The planned steps of a dance. The missing word is _____.",
+      "acceptedAnswers": [
+        "choreography"
+      ],
+      "explanation": "choreography: The planned steps of a dance.",
+      "id": "art-gdance-4",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about dance is true?",
+      "options": [
+        "Every culture dances",
+        "Ballet",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "All cultures have dances.",
+      "id": "art-gdance-5",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "imageId": "drums"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is live acting on a stage called?",
+      "acceptedAnswers": [
+        "Theatre"
+      ],
+      "explanation": "Theatre.",
+      "id": "art-gtheatre-1",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a funny play called?",
+      "acceptedAnswers": [
+        "A comedy"
+      ],
+      "explanation": "A comedy.",
+      "id": "art-gtheatre-2",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: stage - Actors perform on a stage.",
+      "answer": true,
+      "explanation": "Actors perform on a stage.",
+      "id": "art-gtheatre-3",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In _____, actors play characters using voice, movement and emotion; sets, costumes and lights create the world.",
+      "acceptedAnswers": [
+        "theatre"
+      ],
+      "explanation": "theatre: Live stage performance.",
+      "id": "art-gtheatre-4",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each theatre and drama word to its meaning:",
+      "pairs": [
+        {
+          "left": "theatre",
+          "right": "Live stage performance."
+        },
+        {
+          "left": "comedy",
+          "right": "A funny play."
+        },
+        {
+          "left": "tragedy",
+          "right": "A sad play."
+        },
+        {
+          "left": "puppet",
+          "right": "A doll moved to act."
+        }
+      ],
+      "explanation": "theatre = Live stage performance.; comedy = A funny play.; tragedy = A sad play.; puppet = A doll moved to act.",
+      "id": "art-gtheatre-5",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "imageId": "painting"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How is a collage made?",
+      "acceptedAnswers": [
+        "By gluing pieces of paper and other materials together"
+      ],
+      "explanation": "A collage is made by sticking many different pieces onto a base.",
+      "id": "art-gcollage-1",
+      "difficulty": 1,
+      "tags": [
+        "collage"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: many materials - Collage can use paper, fabric, photos and even leaves.",
+      "answer": true,
+      "explanation": "Collage can use paper, fabric, photos and even leaves.",
+      "id": "art-gcollage-2",
+      "difficulty": 1,
+      "tags": [
+        "collage"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is built from many different pieces: photos, newspaper, coloured paper or fabric.",
+      "acceptedAnswers": [
+        "collage"
+      ],
+      "explanation": "collage: A picture made by gluing pieces together.",
+      "id": "art-gcollage-3",
+      "difficulty": 1,
+      "tags": [
+        "collage"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about collage is true?",
+      "options": [
+        "Many materials",
+        "Henri Matisse",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Collage can use paper, fabric, photos and even leaves.",
+      "id": "art-gcollage-4",
+      "difficulty": 1,
+      "tags": [
+        "collage"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about collage is correct?",
+      "options": [
+        "Henri Matisse",
+        "Many materials",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matisse cut coloured paper to make famous cut-out collages.",
+      "id": "art-gcollage-5",
+      "difficulty": 1,
+      "tags": [
+        "collage"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes clay pots hard?",
+      "acceptedAnswers": [
+        "Baking them in a kiln"
+      ],
+      "explanation": "Firing the dried clay in a hot kiln makes it hard and lasting.",
+      "id": "art-gpottery-1",
+      "difficulty": 1,
+      "tags": [
+        "pottery"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: kiln - A kiln is an oven that bakes clay until it is hard.",
+      "answer": true,
+      "explanation": "A kiln is an oven that bakes clay until it is hard.",
+      "id": "art-gpottery-2",
+      "difficulty": 1,
+      "tags": [
+        "pottery"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A potter shapes wet _____ with their hands or on a wheel, lets it dry, and then fires it in a kiln so it becomes hard and permanent.",
+      "acceptedAnswers": [
+        "clay"
+      ],
+      "explanation": "clay: Soft earth that becomes hard when it is baked.",
+      "id": "art-gpottery-3",
+      "difficulty": 1,
+      "tags": [
+        "pottery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pottery is true?",
+      "options": [
+        "Kiln",
+        "Very old craft",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A kiln is an oven that bakes clay until it is hard.",
+      "id": "art-gpottery-4",
+      "difficulty": 1,
+      "tags": [
+        "pottery"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pottery is correct?",
+      "options": [
+        "Very old craft",
+        "Kiln",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "People have made clay pots for over 5,000 years.",
+      "id": "art-gpottery-5",
+      "difficulty": 1,
+      "tags": [
+        "pottery"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many sheets of paper does traditional origami use?",
+      "acceptedAnswers": [
+        "One"
+      ],
+      "explanation": "Traditional origami uses a single square of paper and no glue or scissors.",
+      "id": "art-gorigami-1",
+      "difficulty": 1,
+      "tags": [
+        "origami"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cranes - A thousand folded cranes is a wish in Japan.",
+      "answer": true,
+      "explanation": "A thousand folded cranes is a wish in Japan.",
+      "id": "art-gorigami-2",
+      "difficulty": 1,
+      "tags": [
+        "origami"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Origami comes from Japan, where the words ori mean _____ing and kami mean paper.",
+      "acceptedAnswers": [
+        "fold"
+      ],
+      "explanation": "fold: To bend paper over on itself.",
+      "id": "art-gorigami-3",
+      "difficulty": 1,
+      "tags": [
+        "origami"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about origami is true?",
+      "options": [
+        "Cranes",
+        "One sheet",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A thousand folded cranes is a wish in Japan.",
+      "id": "art-gorigami-4",
+      "difficulty": 1,
+      "tags": [
+        "origami"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about origami is correct?",
+      "options": [
+        "One sheet",
+        "Cranes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Traditional origami uses a single square of paper.",
+      "id": "art-gorigami-5",
+      "difficulty": 1,
+      "tags": [
+        "origami"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is carved to make a print?",
+      "acceptedAnswers": [
+        "A block"
+      ],
+      "explanation": "The artist carves a block, inks it and presses paper on it.",
+      "id": "art-gprintmaking-1",
+      "difficulty": 1,
+      "tags": [
+        "printmaking"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: many copies - One carved block can print dozens of pictures.",
+      "answer": true,
+      "explanation": "One carved block can print dozens of pictures.",
+      "id": "art-gprintmaking-2",
+      "difficulty": 1,
+      "tags": [
+        "printmaking"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "To make a print, an artist carves a _____, inks it, and presses paper onto it.",
+      "acceptedAnswers": [
+        "block"
+      ],
+      "explanation": "block: The flat piece that is carved to print.",
+      "id": "art-gprintmaking-3",
+      "difficulty": 1,
+      "tags": [
+        "printmaking"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about printmaking is true?",
+      "options": [
+        "Many copies",
+        "Old technique",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One carved block can print dozens of pictures.",
+      "id": "art-gprintmaking-4",
+      "difficulty": 1,
+      "tags": [
+        "printmaking"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about printmaking is correct?",
+      "options": [
+        "Old technique",
+        "Many copies",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Prints were the first way to copy images before cameras.",
+      "id": "art-gprintmaking-5",
+      "difficulty": 1,
+      "tags": [
+        "printmaking"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do stained glass windows glow?",
+      "acceptedAnswers": [
+        "Light passes through the coloured glass"
+      ],
+      "explanation": "Sunlight passing through coloured glass makes the window shine.",
+      "id": "art-gstained-glass-1",
+      "difficulty": 1,
+      "tags": [
+        "stained-glass"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: lead strips - Lead holds the glass pieces together like a puzzle.",
+      "answer": true,
+      "explanation": "Lead holds the glass pieces together like a puzzle.",
+      "id": "art-gstained-glass-2",
+      "difficulty": 1,
+      "tags": [
+        "stained-glass"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ windows are built from small pieces of coloured glass held together with strips of lead.",
+      "acceptedAnswers": [
+        "stained glass",
+        "stained-glass"
+      ],
+      "explanation": "stained glass: Coloured glass that lets coloured light through.",
+      "id": "art-gstained-glass-3",
+      "difficulty": 1,
+      "tags": [
+        "stained-glass"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about stained glass is true?",
+      "options": [
+        "Lead strips",
+        "Glowing light",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead holds the glass pieces together like a puzzle.",
+      "id": "art-gstained-glass-4",
+      "difficulty": 1,
+      "tags": [
+        "stained-glass"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about stained glass is correct?",
+      "options": [
+        "Glowing light",
+        "Lead strips",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Coloured glass glows when light passes through it.",
+      "id": "art-gstained-glass-5",
+      "difficulty": 1,
+      "tags": [
+        "stained-glass"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where is a mural painted?",
+      "acceptedAnswers": [
+        "On a wall or ceiling"
+      ],
+      "explanation": "A mural is painted directly onto a wall, ceiling or floor.",
+      "id": "art-gmural-painting-1",
+      "difficulty": 1,
+      "tags": [
+        "mural-painting"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ancient survivors - Some Roman murals still exist after 2,000 years.",
+      "answer": true,
+      "explanation": "Some Roman murals still exist after 2,000 years.",
+      "id": "art-gmural-painting-2",
+      "difficulty": 1,
+      "tags": [
+        "mural-painting"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are painted directly on walls, ceilings or floors, often very large.",
+      "acceptedAnswers": [
+        "mural"
+      ],
+      "explanation": "mural: A painting made on a wall.",
+      "id": "art-gmural-painting-3",
+      "difficulty": 1,
+      "tags": [
+        "mural-painting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mural painting is true?",
+      "options": [
+        "Ancient survivors",
+        "Storytelling",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Some Roman murals still exist after 2,000 years.",
+      "id": "art-gmural-painting-4",
+      "difficulty": 1,
+      "tags": [
+        "mural-painting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about mural painting is correct?",
+      "options": [
+        "Storytelling",
+        "Ancient survivors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Murals often show the history of a place.",
+      "id": "art-gmural-painting-5",
+      "difficulty": 1,
+      "tags": [
+        "mural-painting"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do shadow puppets work?",
+      "acceptedAnswers": [
+        "A lamp casts their shadow onto a lit screen"
+      ],
+      "explanation": "The puppeteer moves the figures between a lamp and a screen.",
+      "id": "art-gshadow-puppetry-1",
+      "difficulty": 1,
+      "tags": [
+        "shadow-puppetry"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: lamp and screen - A lamp behind a screen casts the shadows.",
+      "answer": true,
+      "explanation": "A lamp behind a screen casts the shadows.",
+      "id": "art-gshadow-puppetry-2",
+      "difficulty": 1,
+      "tags": [
+        "shadow-puppetry"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In shadow _____ry a lamp lights a white screen and a puppeteer moves flat leather figures behind it, so the audience sees only shadows.",
+      "acceptedAnswers": [
+        "puppet"
+      ],
+      "explanation": "puppet: A figure moved by strings or hands.",
+      "id": "art-gshadow-puppetry-3",
+      "difficulty": 1,
+      "tags": [
+        "shadow-puppetry"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about shadow puppets is true?",
+      "options": [
+        "Lamp and screen",
+        "Old tradition",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A lamp behind a screen casts the shadows.",
+      "id": "art-gshadow-puppetry-4",
+      "difficulty": 1,
+      "tags": [
+        "shadow-puppetry"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about shadow puppets is correct?",
+      "options": [
+        "Old tradition",
+        "Lamp and screen",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Shadow puppetry was used in many countries long ago.",
+      "id": "art-gshadow-puppetry-5",
+      "difficulty": 1,
+      "tags": [
+        "shadow-puppetry"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is paper cutting often red?",
+      "acceptedAnswers": [
+        "Red is a colour of good luck in China"
+      ],
+      "explanation": "Chinese paper cutting is traditionally red because red means good luck.",
+      "id": "art-gpaper-cutting-1",
+      "difficulty": 1,
+      "tags": [
+        "paper-cutting"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: red for luck - Chinese paper cutting is often red, a colour of good luck.",
+      "answer": true,
+      "explanation": "Chinese paper cutting is often red, a colour of good luck.",
+      "id": "art-gpaper-cutting-2",
+      "difficulty": 1,
+      "tags": [
+        "paper-cutting"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Paper cutting is an old _____ in many countries, from China to Mexico.",
+      "acceptedAnswers": [
+        "folk art",
+        "folk-art"
+      ],
+      "explanation": "folk art: Traditional art made by ordinary people.",
+      "id": "art-gpaper-cutting-3",
+      "difficulty": 1,
+      "tags": [
+        "paper-cutting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about paper cutting is true?",
+      "options": [
+        "Red for luck",
+        "Fold and cut",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chinese paper cutting is often red, a colour of good luck.",
+      "id": "art-gpaper-cutting-4",
+      "difficulty": 1,
+      "tags": [
+        "paper-cutting"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about paper cutting is correct?",
+      "options": [
+        "Fold and cut",
+        "Red for luck",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Folding the paper first makes matching shapes.",
+      "id": "art-gpaper-cutting-5",
+      "difficulty": 1,
+      "tags": [
+        "paper-cutting"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes a voice sound?",
+      "acceptedAnswers": [
+        "Vibrating vocal cords"
+      ],
+      "explanation": "Air pushes the vocal cords, and their vibration makes the sound.",
+      "id": "art-gsinging-voice-1",
+      "difficulty": 1,
+      "tags": [
+        "singing-voice"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: vocal cords - The vocal cords are two stretchy bands inside the throat.",
+      "answer": true,
+      "explanation": "The vocal cords are two stretchy bands inside the throat.",
+      "id": "art-gsinging-voice-2",
+      "difficulty": 1,
+      "tags": [
+        "singing-voice"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "When we sing, air from the lungs pushes against two stretchy bands in the throat called the _____.",
+      "acceptedAnswers": [
+        "vocal cords",
+        "vocal-cords"
+      ],
+      "explanation": "vocal cords: Stretchy bands in the throat that make sound.",
+      "id": "art-gsinging-voice-3",
+      "difficulty": 1,
+      "tags": [
+        "singing-voice"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the singing voice is true?",
+      "options": [
+        "Vocal cords",
+        "Lung power",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The vocal cords are two stretchy bands inside the throat.",
+      "id": "art-gsinging-voice-4",
+      "difficulty": 1,
+      "tags": [
+        "singing-voice"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the singing voice is correct?",
+      "options": [
+        "Lung power",
+        "Vocal cords",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The air that powers a voice comes from the lungs.",
+      "id": "art-gsinging-voice-5",
+      "difficulty": 1,
+      "tags": [
+        "singing-voice"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does tempo tell us about a song?",
+      "acceptedAnswers": [
+        "How fast or slow it is played"
+      ],
+      "explanation": "Tempo is the speed of the music, counted in beats per minute.",
+      "id": "art-gtempo-1",
+      "difficulty": 1,
+      "tags": [
+        "tempo"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: beats per minute - Tempo is counted in beats per minute.",
+      "answer": true,
+      "explanation": "Tempo is counted in beats per minute.",
+      "id": "art-gtempo-2",
+      "difficulty": 1,
+      "tags": [
+        "tempo"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is the speed of a piece of music, and it is shown in beats per minute.",
+      "acceptedAnswers": [
+        "tempo"
+      ],
+      "explanation": "tempo: The speed of a piece of music.",
+      "id": "art-gtempo-3",
+      "difficulty": 1,
+      "tags": [
+        "tempo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tempo is true?",
+      "options": [
+        "Beats per minute",
+        "Same tune, new feeling",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tempo is counted in beats per minute.",
+      "id": "art-gtempo-4",
+      "difficulty": 1,
+      "tags": [
+        "tempo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about tempo is correct?",
+      "options": [
+        "Same tune, new feeling",
+        "Beats per minute",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Playing a tune faster or slower changes its mood.",
+      "id": "art-gtempo-5",
+      "difficulty": 1,
+      "tags": [
+        "tempo"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How is a concert different from listening to music at home?",
+      "acceptedAnswers": [
+        "The music is played live in front of you"
+      ],
+      "explanation": "At a concert musicians play for the audience in the room.",
+      "id": "art-gconcerts-1",
+      "difficulty": 1,
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: no microphones needed - Good orchestras can fill a hall with sound alone.",
+      "answer": true,
+      "explanation": "Good orchestras can fill a hall with sound alone.",
+      "id": "art-gconcerts-2",
+      "difficulty": 1,
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a live show, and it is different from listening at home.",
+      "acceptedAnswers": [
+        "concert"
+      ],
+      "explanation": "concert: A live performance of music.",
+      "id": "art-gconcerts-3",
+      "difficulty": 1,
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about going to a concert is true?",
+      "options": [
+        "No microphones needed",
+        "Audience energy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Good orchestras can fill a hall with sound alone.",
+      "id": "art-gconcerts-4",
+      "difficulty": 1,
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about going to a concert is correct?",
+      "options": [
+        "Audience energy",
+        "No microphones needed",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Clapping and cheering are part of the show.",
+      "id": "art-gconcerts-5",
+      "difficulty": 1,
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How are folk songs usually passed on?",
+      "acceptedAnswers": [
+        "People sing them to each other"
+      ],
+      "explanation": "Folk songs were remembered and sung by ordinary people.",
+      "id": "art-gfolk-songs-1",
+      "difficulty": 1,
+      "tags": [
+        "folk-songs"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: passed by ear - Many folk songs were never written down.",
+      "answer": true,
+      "explanation": "Many folk songs were never written down.",
+      "id": "art-gfolk-songs-2",
+      "difficulty": 1,
+      "tags": [
+        "folk-songs"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s were never written down by a famous composer; they were sung by ordinary people and remembered by heart.",
+      "acceptedAnswers": [
+        "folk song",
+        "folk-song"
+      ],
+      "explanation": "folk song: A traditional song passed on by people.",
+      "id": "art-gfolk-songs-3",
+      "difficulty": 1,
+      "tags": [
+        "folk-songs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about folk songs is true?",
+      "options": [
+        "Passed by ear",
+        "Same tune, new words",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many folk songs were never written down.",
+      "id": "art-gfolk-songs-4",
+      "difficulty": 1,
+      "tags": [
+        "folk-songs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about folk songs is correct?",
+      "options": [
+        "Same tune, new words",
+        "Passed by ear",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Travellers changed the words to fit their own home.",
+      "id": "art-gfolk-songs-5",
+      "difficulty": 1,
+      "tags": [
+        "folk-songs"
+      ]
     }
   ],
   "assets": [
     {
       "id": "colour-wheel",
-      "full": "images/colour-wheel.webp",
-      "thumb": "images/colour-wheel.thumb.webp"
+      "full": "images/standardized/colour-wheel.webp",
+      "thumb": "images/standardized/colour-wheel.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "sketchbook",
-      "full": "images/sketchbook.webp",
-      "thumb": "images/sketchbook.thumb.webp"
+      "full": "images/standardized/sketchbook.webp",
+      "thumb": "images/standardized/sketchbook.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "painting",
-      "full": "images/painting.webp",
-      "thumb": "images/painting.thumb.webp"
+      "full": "images/standardized/painting.webp",
+      "thumb": "images/standardized/painting.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "music-notes",
-      "full": "images/music-notes.webp",
-      "thumb": "images/music-notes.thumb.webp"
+      "full": "images/standardized/music-notes.webp",
+      "thumb": "images/standardized/music-notes.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "violin",
-      "full": "images/violin.webp",
-      "thumb": "images/violin.thumb.webp"
+      "full": "images/standardized/violin.webp",
+      "thumb": "images/standardized/violin.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "drums",
-      "full": "images/drums.webp",
-      "thumb": "images/drums.thumb.webp"
+      "full": "images/standardized/drums.webp",
+      "thumb": "images/standardized/drums.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "collage-steps",
+      "full": "images/art-and-music/collage-steps.svg",
+      "thumb": "images/art-and-music/collage-steps.svg",
+      "alt": "Making a collage"
+    },
+    {
+      "id": "pottery-steps",
+      "full": "images/art-and-music/pottery-steps.svg",
+      "thumb": "images/art-and-music/pottery-steps.svg",
+      "alt": "Making a pot"
+    },
+    {
+      "id": "origami-steps",
+      "full": "images/art-and-music/origami-steps.svg",
+      "thumb": "images/art-and-music/origami-steps.svg",
+      "alt": "Folding origami"
+    },
+    {
+      "id": "printmaking-steps",
+      "full": "images/art-and-music/printmaking-steps.svg",
+      "thumb": "images/art-and-music/printmaking-steps.svg",
+      "alt": "Making a print"
+    },
+    {
+      "id": "stained-glass-steps",
+      "full": "images/art-and-music/stained-glass-steps.svg",
+      "thumb": "images/art-and-music/stained-glass-steps.svg",
+      "alt": "Stained glass"
+    },
+    {
+      "id": "mural-steps",
+      "full": "images/art-and-music/mural-steps.svg",
+      "thumb": "images/art-and-music/mural-steps.svg",
+      "alt": "Painting a mural"
+    },
+    {
+      "id": "shadow-puppetry-steps",
+      "full": "images/art-and-music/shadow-puppetry-steps.svg",
+      "thumb": "images/art-and-music/shadow-puppetry-steps.svg",
+      "alt": "Shadow show"
+    },
+    {
+      "id": "paper-cutting-steps",
+      "full": "images/art-and-music/paper-cutting-steps.svg",
+      "thumb": "images/art-and-music/paper-cutting-steps.svg",
+      "alt": "Paper cutting"
+    },
+    {
+      "id": "singing-voice-steps",
+      "full": "images/art-and-music/singing-voice-steps.svg",
+      "thumb": "images/art-and-music/singing-voice-steps.svg",
+      "alt": "How a voice works"
+    },
+    {
+      "id": "tempo-steps",
+      "full": "images/art-and-music/tempo-steps.svg",
+      "thumb": "images/art-and-music/tempo-steps.svg",
+      "alt": "Slow and fast beats"
+    },
+    {
+      "id": "concerts-steps",
+      "full": "images/art-and-music/concerts-steps.svg",
+      "thumb": "images/art-and-music/concerts-steps.svg",
+      "alt": "At a concert"
+    },
+    {
+      "id": "folk-songs-steps",
+      "full": "images/art-and-music/folk-songs-steps.svg",
+      "thumb": "images/art-and-music/folk-songs-steps.svg",
+      "alt": "A folk song"
     }
   ],
   "attributions": {
@@ -342,6 +6280,114 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_drum_kit_made_by_Mapex_Drums_-_Cacon_Photos-_Copyleft_-_Creative_Commons_01.jpg",
       "attributionRequired": true
+    },
+    "collage-steps": {
+      "title": "Making a collage (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pottery-steps": {
+      "title": "Making a pot (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "origami-steps": {
+      "title": "Folding origami (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "printmaking-steps": {
+      "title": "Making a print (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "stained-glass-steps": {
+      "title": "Stained glass (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "mural-steps": {
+      "title": "Painting a mural (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "shadow-puppetry-steps": {
+      "title": "Shadow show (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "paper-cutting-steps": {
+      "title": "Paper cutting (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "singing-voice-steps": {
+      "title": "How a voice works (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tempo-steps": {
+      "title": "Slow and fast beats (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "concerts-steps": {
+      "title": "At a concert (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "folk-songs-steps": {
+      "title": "A folk song (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

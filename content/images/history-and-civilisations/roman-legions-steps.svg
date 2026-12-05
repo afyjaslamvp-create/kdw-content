@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Verdana, Arial, sans-serif">
+<rect width="800" height="460" rx="24" fill="#ffffff"/>
+<text x="400" y="44" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f2933">The Roman legion</text>
+<rect x="40" y="220.0" width="140" height="90" rx="16" fill="#2f6fed"/>
+<text x="110" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">Build the camp</text>
+<text x="110" y="286" text-anchor="middle" font-size="14" fill="#eaf0ff">1</text>
+<text x="207" y="275" text-anchor="middle" font-size="26" fill="#5b6b7c">→</text>
+<rect x="233" y="220.0" width="140" height="90" rx="16" fill="#14804a"/>
+<text x="303" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">Drill the soldiers</text>
+<text x="303" y="286" text-anchor="middle" font-size="14" fill="#eaf0ff">2</text>
+<text x="400" y="275" text-anchor="middle" font-size="26" fill="#5b6b7c">→</text>
+<rect x="427" y="220.0" width="140" height="90" rx="16" fill="#b45309"/>
+<text x="497" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">March in formation</text>
+<text x="497" y="286" text-anchor="middle" font-size="14" fill="#eaf0ff">3</text>
+<text x="593" y="275" text-anchor="middle" font-size="26" fill="#5b6b7c">→</text>
+<rect x="620" y="220.0" width="140" height="90" rx="16" fill="#b42318"/>
+<text x="690" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">Build roads</text>
+<text x="690" y="286" text-anchor="middle" font-size="14" fill="#eaf0ff">4</text>
+</svg>

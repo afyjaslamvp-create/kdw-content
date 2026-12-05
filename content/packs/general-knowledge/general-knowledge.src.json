@@ -1,6 +1,6 @@
 {
   "packId": "general-knowledge",
-  "packVersion": "1.0.0",
+  "packVersion": "1.12.1",
   "schemaVersion": 1,
   "title": "General Knowledge",
   "description": "Big questions about the world we live in.",
@@ -16,11 +16,23 @@
       "curiosityQuestion": "What do you think would happen if the Earth stopped spinning?",
       "grade1": {
         "body": "The Sun is a big glowing star in the sky. When our side of the Earth faces the Sun, it is daytime. We can play outside and see everything clearly. When our side turns away from the Sun, it is nighttime. It gets dark, and we can see the Moon and stars. The Earth keeps spinning all the time, like a top.",
-        "keyWords": ["Sun", "Moon", "Earth", "day", "night"]
+        "keyWords": [
+          "Sun",
+          "Moon",
+          "Earth",
+          "day",
+          "night"
+        ]
       },
       "grade2": {
         "body": "The Earth spins around an imaginary line called its axis. One full spin takes about 24 hours. The side of Earth facing the Sun has daylight because sunlight reaches it. The side facing away from the Sun is in darkness, which is night. As Earth keeps spinning, every place moves from day into night and back into day again. The Moon does not make its own light; it reflects light from the Sun.",
-        "keyWords": ["axis", "rotation", "horizon", "reflects", "daylight"]
+        "keyWords": [
+          "axis",
+          "rotation",
+          "horizon",
+          "reflects",
+          "daylight"
+        ]
       },
       "sections": [
         {
@@ -152,11 +164,24 @@
           "title": "Keep exploring",
           "type": "related",
           "grade": "both",
-          "relatedIds": ["seasons", "shadows", "moon"]
+          "relatedIds": [
+            "seasons",
+            "shadows",
+            "moon"
+          ]
         }
       ],
-      "imageIds": ["sun", "moon"],
-      "keywords": ["sun", "moon", "day", "night", "space"],
+      "imageIds": [
+        "sun",
+        "moon"
+      ],
+      "keywords": [
+        "sun",
+        "moon",
+        "day",
+        "night",
+        "space"
+      ],
       "readMinutes": 3
     },
     {
@@ -167,11 +192,23 @@
       "curiosityQuestion": "What would it be like if every day was the same temperature?",
       "grade1": {
         "body": "The Earth leans to one side as it travels around the Sun. This lean is called a tilt. When your part of Earth leans toward the Sun, it is summer there. When your part leans away from the Sun, it is winter there. Spring and autumn are in between.",
-        "keyWords": ["season", "summer", "winter", "tilt", "Earth"]
+        "keyWords": [
+          "season",
+          "summer",
+          "winter",
+          "tilt",
+          "Earth"
+        ]
       },
       "grade2": {
         "body": "Earth's axis is tilted at about 23.5 degrees. As Earth travels around the Sun, this tilt means different parts of Earth get more or less direct sunlight at different times of year. When your hemisphere tilts toward the Sun, you have summer. When it tilts away, you have winter. Spring and autumn happen when neither hemisphere is tilted strongly toward or away from the Sun. That is why Australia has summer when the northern hemisphere has winter.",
-        "keyWords": ["axis", "tilt", "hemisphere", "orbit", "equinox"]
+        "keyWords": [
+          "axis",
+          "tilt",
+          "hemisphere",
+          "orbit",
+          "equinox"
+        ]
       },
       "sections": [
         {
@@ -254,11 +291,22 @@
           "title": "Keep exploring",
           "type": "related",
           "grade": "both",
-          "relatedIds": ["day-and-night", "clouds", "rain"]
+          "relatedIds": [
+            "day-and-night",
+            "clouds",
+            "rain"
+          ]
         }
       ],
-      "imageIds": ["earth-seasons"],
-      "keywords": ["seasons", "weather", "sun", "earth"],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "seasons",
+        "weather",
+        "sun",
+        "earth"
+      ],
       "readMinutes": 3
     },
     {
@@ -269,11 +317,23 @@
       "curiosityQuestion": "Where do you think the water goes after it soaks into the ground?",
       "grade1": {
         "body": "The Sun warms water in rivers, lakes and the sea. The water becomes vapour and floats up into the sky. When the vapour cools high up, it turns back into tiny drops. Those drops fall as rain.",
-        "keyWords": ["rain", "water", "vapour", "cloud", "Sun"]
+        "keyWords": [
+          "rain",
+          "water",
+          "vapour",
+          "cloud",
+          "Sun"
+        ]
       },
       "grade2": {
         "body": "The Sun heats water in oceans, lakes and rivers. The water turns into an invisible gas called water vapour and rises into the air. High up where it is cold, the vapour cools and turns back into tiny water drops. These drops gather in clouds. When the drops join together and become heavy enough, they fall as rain. This is part of the water cycle.",
-        "keyWords": ["vapour", "evaporates", "condenses", "water cycle", "clouds"]
+        "keyWords": [
+          "vapour",
+          "evaporates",
+          "condenses",
+          "water cycle",
+          "clouds"
+        ]
       },
       "sections": [
         {
@@ -348,7 +408,12 @@
           "activity": {
             "title": "Make a mini water cycle",
             "description": "Warm water in a bowl, cover it with plastic wrap, and watch droplets form and fall like rain.",
-            "materials": ["A bowl", "Warm water", "Plastic wrap", "A small weight"],
+            "materials": [
+              "A bowl",
+              "Warm water",
+              "Plastic wrap",
+              "A small weight"
+            ],
             "steps": [
               "Pour warm water into a bowl.",
               "Cover the bowl tightly with plastic wrap.",
@@ -370,11 +435,21 @@
           "title": "Keep exploring",
           "type": "related",
           "grade": "both",
-          "relatedIds": ["clouds", "day-and-night", "shadows"]
+          "relatedIds": [
+            "clouds",
+            "day-and-night",
+            "shadows"
+          ]
         }
       ],
-      "imageIds": ["rain-cloud"],
-      "keywords": ["rain", "water", "clouds"],
+      "imageIds": [
+        "rain-cloud"
+      ],
+      "keywords": [
+        "rain",
+        "water",
+        "clouds"
+      ],
       "readMinutes": 3
     },
     {
@@ -385,11 +460,22 @@
       "curiosityQuestion": "Why can't you see your shadow at night?",
       "grade1": {
         "body": "Light travels in straight lines. When something like a tree or a person stands in front of the Sun, the light cannot pass through. Behind them it is dark. That dark shape is a shadow.",
-        "keyWords": ["light", "shadow", "Sun", "block"]
+        "keyWords": [
+          "light",
+          "shadow",
+          "Sun",
+          "block"
+        ]
       },
       "grade2": {
         "body": "Light travels in straight lines from the Sun. When an object blocks the light, the area behind the object stays dark because the light cannot reach it. That dark shape is a shadow. The shape of the shadow matches the object that blocks the light. As the Sun moves across the sky, shadows change direction and length.",
-        "keyWords": ["light", "shadow", "block", "straight line", "direction"]
+        "keyWords": [
+          "light",
+          "shadow",
+          "block",
+          "straight line",
+          "direction"
+        ]
       },
       "sections": [
         {
@@ -474,7 +560,10 @@
           "activity": {
             "title": "Trace your shadow",
             "description": "Go outside on a sunny day and trace your shadow with chalk. Come back later and trace it again to see how it moved.",
-            "materials": ["Chalk", "A sunny outdoor spot"],
+            "materials": [
+              "Chalk",
+              "A sunny outdoor spot"
+            ],
             "steps": [
               "Stand in a sunny spot.",
               "Ask a friend to trace around your shadow with chalk.",
@@ -496,11 +585,21 @@
           "title": "Keep exploring",
           "type": "related",
           "grade": "both",
-          "relatedIds": ["day-and-night", "clouds", "sun"]
+          "relatedIds": [
+            "day-and-night",
+            "clouds",
+            "sun"
+          ]
         }
       ],
-      "imageIds": ["shadow"],
-      "keywords": ["light", "shadow", "sun"],
+      "imageIds": [
+        "shadow"
+      ],
+      "keywords": [
+        "light",
+        "shadow",
+        "sun"
+      ],
       "readMinutes": 3
     },
     {
@@ -520,7 +619,68 @@
         "clouds",
         "sky"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When water vapour rises high into the cold sky it turns into tiny drops or ice crystals.",
+        "keyWords": [
+          "clouds",
+          "sky"
+        ]
+      },
+      "grade2": {
+        "body": "When water vapour rises high into the cold sky it turns into tiny drops or ice crystals. Lots of drops together make a cloud. When the drops join and become heavy enough they fall as rain. Clouds can look like animals or shapes. Cirrus clouds are thin and high up. Every cloud is made of water.",
+        "keyWords": [
+          "clouds",
+          "sky"
+        ]
+      },
+      "sections": [
+        {
+          "id": "clouds-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When water vapour rises high into the cold sky it turns into tiny drops or ice crystals."
+          ]
+        },
+        {
+          "id": "clouds-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When water vapour rises high into the cold sky it turns into tiny drops or ice crystals. Lots of drops together make a cloud. When the drops join and become heavy enough they fall as rain. Clouds can look like animals or shapes. Cirrus clouds are thin and high up. Every cloud is made of water."
+          ]
+        },
+        {
+          "id": "clouds-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Clouds can look like animals or shapes."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Cirrus clouds are thin and high up."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Every cloud is made of water."
+            }
+          ]
+        },
+        {
+          "id": "clouds-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "gk-q8"
+        }
+      ]
     },
     {
       "id": "senses",
@@ -539,7 +699,3066 @@
         "senses",
         "body"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Our eyes help us see, our ears help us hear, our nose helps us smell, our tongue helps us taste and our skin helps us feel.",
+        "keyWords": [
+          "senses",
+          "body"
+        ]
+      },
+      "grade2": {
+        "body": "Our eyes help us see, our ears help us hear, our nose helps us smell, our tongue helps us taste and our skin helps us feel. Every part of the body has a job. Some people cannot see well and use their other senses more. Your sense of smell helps you find food and danger. Fingers are very sensitive - they can feel a tiny rain drop.",
+        "keyWords": [
+          "senses",
+          "body"
+        ]
+      },
+      "sections": [
+        {
+          "id": "senses-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Our eyes help us see, our ears help us hear, our nose helps us smell, our tongue helps us taste and our skin helps us feel."
+          ]
+        },
+        {
+          "id": "senses-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Our eyes help us see, our ears help us hear, our nose helps us smell, our tongue helps us taste and our skin helps us feel. Every part of the body has a job. Some people cannot see well and use their other senses more. Your sense of smell helps you find food and danger. Fingers are very sensitive - they can feel a tiny rain drop."
+          ]
+        },
+        {
+          "id": "senses-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Some people cannot see well and use their other senses more."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Your sense of smell helps you find food and danger."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Fingers are very sensitive - they can feel a tiny rain drop."
+            }
+          ]
+        },
+        {
+          "id": "senses-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-legacy-senses"
+        }
+      ]
+    },
+    {
+      "id": "day-night-cycle",
+      "title": "Why day and night happen",
+      "summary": "Earth spinning gives us day and night.",
+      "grade1": {
+        "body": "Day and night happen because Earth spins like a top. The side facing the Sun has day.",
+        "keyWords": [
+          "rotate",
+          "axis",
+          "orbit"
+        ]
+      },
+      "grade2": {
+        "body": "Earth rotates once every 24 hours on its axis. The half facing the Sun has daylight; the half facing away has night. The Sun seems to rise and set, but really Earth is turning. Earth also orbits the Sun once a year.",
+        "keyWords": [
+          "orbit"
+        ]
+      },
+      "sections": [
+        {
+          "id": "day-night-cycle-explanation",
+          "title": "How why day and night happen works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Earth rotates once every 24 hours on its axis. The half facing the Sun has daylight; the half facing away has night. The Sun seems to rise and set, but really Earth is turning. Earth also orbits the Sun once a year."
+          ]
+        },
+        {
+          "id": "day-night-cycle-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "24 hours",
+              "text": "One full spin = 24 hours = one day.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Sun seems to move",
+              "text": "Earth does the turning."
+            }
+          ]
+        },
+        {
+          "id": "day-night-cycle-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rotate",
+              "definition": "To spin around an axis."
+            },
+            {
+              "term": "axis",
+              "definition": "The imaginary line Earth spins on."
+            },
+            {
+              "term": "orbit",
+              "definition": "The path around the Sun."
+            }
+          ]
+        },
+        {
+          "id": "day-night-cycle-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gday-night-cycle-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "day night",
+        "Earth",
+        "spin"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "moon-phases",
+      "title": "The Moon's changing shape",
+      "summary": "The Moon looks different each night as it orbits Earth.",
+      "grade1": {
+        "body": "The Moon changes shape in the sky - new moon, crescent, half, full moon - then repeats.",
+        "keyWords": [
+          "phase",
+          "lunar eclipse",
+          "waxing / waning"
+        ]
+      },
+      "grade2": {
+        "body": "The Moon orbits Earth about every 29.5 days. We see different amounts of its sunlit half: new moon (dark), crescent, first quarter, full moon, last quarter. The Moon does not make its own light - it reflects sunlight. A lunar eclipse happens when Earth blocks sunlight from the full Moon.",
+        "keyWords": [
+          "waxing / waning"
+        ]
+      },
+      "sections": [
+        {
+          "id": "moon-phases-explanation",
+          "title": "How the moon's changing shape works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Moon orbits Earth about every 29.5 days. We see different amounts of its sunlit half: new moon (dark), crescent, first quarter, full moon, last quarter. The Moon does not make its own light - it reflects sunlight. A lunar eclipse happens when Earth blocks sunlight from the full Moon."
+          ]
+        },
+        {
+          "id": "moon-phases-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "29.5 days",
+              "text": "One lunar cycle is about 29.5 days.",
+              "imageId": "moon"
+            },
+            {
+              "title": "Reflects sunlight",
+              "text": "The Moon shines by reflected light."
+            }
+          ]
+        },
+        {
+          "id": "moon-phases-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "phase",
+              "definition": "A stage of the Moon's appearance."
+            },
+            {
+              "term": "lunar eclipse",
+              "definition": "Earth's shadow on the full Moon."
+            },
+            {
+              "term": "waxing / waning",
+              "definition": "Growing / shrinking."
+            }
+          ]
+        },
+        {
+          "id": "moon-phases-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gmoon-phases-1"
+        }
+      ],
+      "imageIds": [
+        "moon"
+      ],
+      "keywords": [
+        "moon",
+        "phases",
+        "sky"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "solar-system-gk",
+      "title": "The planets",
+      "summary": "Eight planets travel around the Sun.",
+      "grade1": {
+        "body": "Eight planets go around the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+        "keyWords": [
+          "planet",
+          "dwarf planet",
+          "moon"
+        ]
+      },
+      "grade2": {
+        "body": "The eight planets in order from the Sun: Mercury, Venus, Earth, Mars (rocky inner planets), then Jupiter, Saturn, Uranus, Neptune (gas/ice giants). Earth is the only known planet with life. Pluto is now classed as a dwarf planet. Moons orbit many planets - Jupiter has over 90!",
+        "keyWords": [
+          "moon"
+        ]
+      },
+      "sections": [
+        {
+          "id": "solar-system-gk-explanation",
+          "title": "How the planets works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The eight planets in order from the Sun: Mercury, Venus, Earth, Mars (rocky inner planets), then Jupiter, Saturn, Uranus, Neptune (gas/ice giants). Earth is the only known planet with life. Pluto is now classed as a dwarf planet. Moons orbit many planets - Jupiter has over 90!"
+          ]
+        },
+        {
+          "id": "solar-system-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Eight planets",
+              "text": "Mercury to Neptune.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "Pluto",
+              "text": "A dwarf planet now."
+            }
+          ]
+        },
+        {
+          "id": "solar-system-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "planet",
+              "definition": "A large body orbiting a star."
+            },
+            {
+              "term": "dwarf planet",
+              "definition": "A small round body, like Pluto."
+            },
+            {
+              "term": "moon",
+              "definition": "A natural satellite of a planet."
+            }
+          ]
+        },
+        {
+          "id": "solar-system-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gsolar-system-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "planets",
+        "solar system",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "stars-gk",
+      "title": "Stars in the night sky",
+      "summary": "Suns far away, grouped into patterns.",
+      "grade1": {
+        "body": "Stars are giant balls of hot gas, far away. Groups of stars form constellations like Orion.",
+        "keyWords": [
+          "star",
+          "constellation",
+          "light-year"
+        ]
+      },
+      "grade2": {
+        "body": "Stars are huge glowing balls of gas - our Sun is a star. The nearest star after the Sun is Proxima Centauri, 4.2 light-years away. A light-year is the distance light travels in a year - about 9.5 trillion km. Ancient people joined stars into constellations (Orion, Ursa Major) to tell stories and navigate.",
+        "keyWords": [
+          "light-year"
+        ]
+      },
+      "sections": [
+        {
+          "id": "stars-gk-explanation",
+          "title": "How stars in the night sky works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stars are huge glowing balls of gas - our Sun is a star. The nearest star after the Sun is Proxima Centauri, 4.2 light-years away. A light-year is the distance light travels in a year - about 9.5 trillion km. Ancient people joined stars into constellations (Orion, Ursa Major) to tell stories and navigate."
+          ]
+        },
+        {
+          "id": "stars-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sun is a star",
+              "text": "Our nearest star.",
+              "imageId": "moon"
+            },
+            {
+              "title": "Light-year",
+              "text": "~9.5 trillion km."
+            }
+          ]
+        },
+        {
+          "id": "stars-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "star",
+              "definition": "A glowing ball of gas in space."
+            },
+            {
+              "term": "constellation",
+              "definition": "A pattern of stars."
+            },
+            {
+              "term": "light-year",
+              "definition": "Distance light travels in one year."
+            }
+          ]
+        },
+        {
+          "id": "stars-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gstars-gk-1"
+        }
+      ],
+      "imageIds": [
+        "moon"
+      ],
+      "keywords": [
+        "stars",
+        "constellations",
+        "space"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "weather-basics",
+      "title": "Weather basics",
+      "summary": "Sun, wind, rain and temperature.",
+      "grade1": {
+        "body": "Weather is what the air is like outside - sunny, rainy, windy, hot or cold.",
+        "keyWords": [
+          "meteorologist",
+          "barometer",
+          "anemometer"
+        ]
+      },
+      "grade2": {
+        "body": "Weather comes from the Sun heating Earth unevenly, making wind, clouds, rain and storms. A thermometer measures temperature, a barometer air pressure, an anemometer wind speed, and a rain gauge rainfall. Meteorologists forecast it using satellites and computers.",
+        "keyWords": [
+          "anemometer"
+        ]
+      },
+      "sections": [
+        {
+          "id": "weather-basics-explanation",
+          "title": "How weather basics works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Weather comes from the Sun heating Earth unevenly, making wind, clouds, rain and storms. A thermometer measures temperature, a barometer air pressure, an anemometer wind speed, and a rain gauge rainfall. Meteorologists forecast it using satellites and computers."
+          ]
+        },
+        {
+          "id": "weather-basics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sun drives weather",
+              "text": "Uneven heating causes it.",
+              "imageId": "rain-cloud"
+            },
+            {
+              "title": "Instruments",
+              "text": "Thermometer, barometer, anemometer, rain gauge."
+            }
+          ]
+        },
+        {
+          "id": "weather-basics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "meteorologist",
+              "definition": "A weather scientist."
+            },
+            {
+              "term": "barometer",
+              "definition": "Measures air pressure."
+            },
+            {
+              "term": "anemometer",
+              "definition": "Measures wind speed."
+            }
+          ]
+        },
+        {
+          "id": "weather-basics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gweather-basics-1"
+        }
+      ],
+      "imageIds": [
+        "rain-cloud"
+      ],
+      "keywords": [
+        "weather",
+        "sun",
+        "air"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "water-cycle-gk",
+      "title": "Where rain comes from",
+      "summary": "Evaporation, clouds, rain - the water cycle.",
+      "grade1": {
+        "body": "Rain comes from clouds. Clouds form when water vapour rises, cools and condenses.",
+        "keyWords": [
+          "evaporate",
+          "condense",
+          "droplet"
+        ]
+      },
+      "grade2": {
+        "body": "The Sun evaporates water from seas and lakes into invisible vapour. High up it cools and condenses into tiny droplets - a cloud. When droplets join and get heavy, they fall as rain (or snow/hail). The water flows back to rivers and seas, and the cycle repeats.",
+        "keyWords": [
+          "droplet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "water-cycle-gk-explanation",
+          "title": "How where rain comes from works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Sun evaporates water from seas and lakes into invisible vapour. High up it cools and condenses into tiny droplets - a cloud. When droplets join and get heavy, they fall as rain (or snow/hail). The water flows back to rivers and seas, and the cycle repeats."
+          ]
+        },
+        {
+          "id": "water-cycle-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Evaporation",
+              "text": "Water becomes vapour.",
+              "imageId": "rain-cloud"
+            },
+            {
+              "title": "Condensation",
+              "text": "Vapour forms droplets."
+            }
+          ]
+        },
+        {
+          "id": "water-cycle-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "evaporate",
+              "definition": "To turn into vapour."
+            },
+            {
+              "term": "condense",
+              "definition": "To turn from gas into liquid."
+            },
+            {
+              "term": "droplet",
+              "definition": "A tiny drop of water."
+            }
+          ]
+        },
+        {
+          "id": "water-cycle-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gwater-cycle-gk-1"
+        }
+      ],
+      "imageIds": [
+        "rain-cloud"
+      ],
+      "keywords": [
+        "rain",
+        "water cycle",
+        "clouds"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "five-senses-gk",
+      "title": "The five senses explained",
+      "summary": "Sight, hearing, smell, taste and touch.",
+      "grade1": {
+        "body": "We explore the world with five senses: eyes (see), ears (hear), nose (smell), tongue (taste), skin (touch).",
+        "keyWords": [
+          "senses",
+          "nerve",
+          "receptor"
+        ]
+      },
+      "grade2": {
+        "body": "The five senses: sight (eyes detect light), hearing (ears detect sound), smell (nose detects chemicals), taste (tongue detects flavours - sweet, sour, salty, bitter), touch (skin detects pressure, temperature, pain). They send messages along nerves to the brain.",
+        "keyWords": [
+          "receptor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "five-senses-gk-explanation",
+          "title": "How the five senses explained works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The five senses: sight (eyes detect light), hearing (ears detect sound), smell (nose detects chemicals), taste (tongue detects flavours - sweet, sour, salty, bitter), touch (skin detects pressure, temperature, pain). They send messages along nerves to the brain."
+          ]
+        },
+        {
+          "id": "five-senses-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Five senses",
+              "text": "See, hear, smell, taste, touch.",
+              "imageId": "five-senses"
+            },
+            {
+              "title": "Nerves to brain",
+              "text": "Messages travel to the brain."
+            }
+          ]
+        },
+        {
+          "id": "five-senses-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "senses",
+              "definition": "Ways the body experiences the world."
+            },
+            {
+              "term": "nerve",
+              "definition": "A fibre carrying messages in the body."
+            },
+            {
+              "term": "receptor",
+              "definition": "A cell detecting a stimulus."
+            }
+          ]
+        },
+        {
+          "id": "five-senses-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gfive-senses-gk-1"
+        }
+      ],
+      "imageIds": [
+        "five-senses"
+      ],
+      "keywords": [
+        "senses",
+        "body",
+        "brain"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "magnets-gk",
+      "title": "Magnets",
+      "summary": "They attract iron and point north.",
+      "grade1": {
+        "body": "A magnet pulls iron objects and has a north and south pole. Opposite poles attract.",
+        "keyWords": [
+          "pole",
+          "attract / repel",
+          "magnetic field"
+        ]
+      },
+      "grade2": {
+        "body": "Magnets attract iron, nickel and cobalt. Every magnet has a north and south pole; like poles repel, opposite poles attract. Earth is a giant magnet - compass needles point north. Magnets are in motors, speakers, fridge doors and MRI machines.",
+        "keyWords": [
+          "magnetic field"
+        ]
+      },
+      "sections": [
+        {
+          "id": "magnets-gk-explanation",
+          "title": "How magnets works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Magnets attract iron, nickel and cobalt. Every magnet has a north and south pole; like poles repel, opposite poles attract. Earth is a giant magnet - compass needles point north. Magnets are in motors, speakers, fridge doors and MRI machines."
+          ]
+        },
+        {
+          "id": "magnets-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two poles",
+              "text": "North and south.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Earth is a magnet",
+              "text": "That's why compasses work."
+            }
+          ]
+        },
+        {
+          "id": "magnets-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pole",
+              "definition": "The end of a magnet."
+            },
+            {
+              "term": "attract / repel",
+              "definition": "Pull together / push apart."
+            },
+            {
+              "term": "magnetic field",
+              "definition": "The invisible force area."
+            }
+          ]
+        },
+        {
+          "id": "magnets-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gmagnets-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "magnets",
+        "poles",
+        "iron"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "electricity-gk",
+      "title": "Electricity at home",
+      "summary": "It powers our lights, TVs and fridges.",
+      "grade1": {
+        "body": "Electricity flows through wires to power lights and devices at home - never play with sockets!",
+        "keyWords": [
+          "electron",
+          "circuit",
+          "fuse"
+        ]
+      },
+      "grade2": {
+        "body": "Electricity is a flow of electrons through wires from power stations to homes. It needs a closed circuit to flow. Plugs have switches and fuses for safety. Never touch sockets with wet hands or metal objects - electricity can be dangerous. Save energy by switching off lights and devices.",
+        "keyWords": [
+          "fuse"
+        ]
+      },
+      "sections": [
+        {
+          "id": "electricity-gk-explanation",
+          "title": "How electricity at home works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Electricity is a flow of electrons through wires from power stations to homes. It needs a closed circuit to flow. Plugs have switches and fuses for safety. Never touch sockets with wet hands or metal objects - electricity can be dangerous. Save energy by switching off lights and devices."
+          ]
+        },
+        {
+          "id": "electricity-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Closed circuit needed",
+              "text": "Electricity needs a loop.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Safety",
+              "text": "Never play with sockets."
+            }
+          ]
+        },
+        {
+          "id": "electricity-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "electron",
+              "definition": "A tiny charged particle."
+            },
+            {
+              "term": "circuit",
+              "definition": "A closed path for current."
+            },
+            {
+              "term": "fuse",
+              "definition": "A safety device that breaks the circuit."
+            }
+          ]
+        },
+        {
+          "id": "electricity-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gelectricity-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "electricity",
+        "safety",
+        "home"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "recycling-gk",
+      "title": "Reduce, reuse, recycle",
+      "summary": "Three ways to help the planet.",
+      "grade1": {
+        "body": "Reduce waste, reuse things, recycle materials - the 3 Rs help the Earth.",
+        "keyWords": [
+          "reduce",
+          "reuse",
+          "recycle",
+          "compost"
+        ]
+      },
+      "grade2": {
+        "body": "The 3 Rs: Reduce (use less - say no to extra bags), Reuse (use things again - bottles, boxes), Recycle (turn old paper, plastic, glass and metal into new products). Compost food scraps too. Together they cut pollution and save resources.",
+        "keyWords": [
+          "recycle",
+          "compost"
+        ]
+      },
+      "sections": [
+        {
+          "id": "recycling-gk-explanation",
+          "title": "How reduce, reuse, recycle works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The 3 Rs: Reduce (use less - say no to extra bags), Reuse (use things again - bottles, boxes), Recycle (turn old paper, plastic, glass and metal into new products). Compost food scraps too. Together they cut pollution and save resources."
+          ]
+        },
+        {
+          "id": "recycling-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "3 Rs",
+              "text": "Reduce, reuse, recycle.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "Compost",
+              "text": "Rot food scraps into soil."
+            }
+          ]
+        },
+        {
+          "id": "recycling-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "reduce",
+              "definition": "Use less."
+            },
+            {
+              "term": "reuse",
+              "definition": "Use again."
+            },
+            {
+              "term": "recycle",
+              "definition": "Make new from old."
+            },
+            {
+              "term": "compost",
+              "definition": "Decayed matter for soil."
+            }
+          ]
+        },
+        {
+          "id": "recycling-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-grecycling-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "recycling",
+        "3 Rs",
+        "planet"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "healthy-habits-gk",
+      "title": "Healthy habits",
+      "summary": "Eat well, sleep well, move daily.",
+      "grade1": {
+        "body": "Healthy habits: eat fruit and vegetables, drink water, sleep 9-11 hours, and play outside.",
+        "keyWords": [
+          "habit",
+          "balanced diet"
+        ]
+      },
+      "grade2": {
+        "body": "Stay healthy by: eating balanced meals (fruit, vegetables, grains, protein), drinking water, sleeping enough (children ~9-11 hours), exercising daily, washing hands, and brushing teeth twice a day. Small daily habits keep the body strong and the mind sharp.",
+        "keyWords": [
+          "habit",
+          "balanced diet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "healthy-habits-gk-explanation",
+          "title": "How healthy habits works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stay healthy by: eating balanced meals (fruit, vegetables, grains, protein), drinking water, sleeping enough (children ~9-11 hours), exercising daily, washing hands, and brushing teeth twice a day. Small daily habits keep the body strong and the mind sharp."
+          ]
+        },
+        {
+          "id": "healthy-habits-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "9-11 hours sleep",
+              "text": "Children need about 9-11 hours.",
+              "imageId": "five-senses"
+            },
+            {
+              "title": "Wash hands",
+              "text": "Stops germs."
+            }
+          ]
+        },
+        {
+          "id": "healthy-habits-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "habit",
+              "definition": "Something you do regularly."
+            },
+            {
+              "term": "balanced diet",
+              "definition": "A mix of all food groups."
+            }
+          ]
+        },
+        {
+          "id": "healthy-habits-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-ghealthy-habits-gk-1"
+        }
+      ],
+      "imageIds": [
+        "five-senses"
+      ],
+      "keywords": [
+        "health",
+        "habits",
+        "sleep"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "continents-gk",
+      "title": "The seven continents",
+      "summary": "The big landmasses of Earth.",
+      "grade1": {
+        "body": "Earth has seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
+        "keyWords": [
+          "continent",
+          "ocean"
+        ]
+      },
+      "grade2": {
+        "body": "The seven continents are Asia (largest), Africa, North America, South America, Antarctica, Europe and Australia/Oceania. Oceans separate them: the Pacific, Atlantic, Indian, Southern and Arctic. Each continent has its own animals, climates and cultures.",
+        "keyWords": [
+          "continent",
+          "ocean"
+        ]
+      },
+      "sections": [
+        {
+          "id": "continents-gk-explanation",
+          "title": "How the seven continents works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The seven continents are Asia (largest), Africa, North America, South America, Antarctica, Europe and Australia/Oceania. Oceans separate them: the Pacific, Atlantic, Indian, Southern and Arctic. Each continent has its own animals, climates and cultures."
+          ]
+        },
+        {
+          "id": "continents-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Asia largest",
+              "text": "Asia is the biggest continent.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "Five oceans",
+              "text": "Pacific, Atlantic, Indian, Southern, Arctic."
+            }
+          ]
+        },
+        {
+          "id": "continents-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "continent",
+              "definition": "One of the seven largest landmasses."
+            },
+            {
+              "term": "ocean",
+              "definition": "A huge body of salt water."
+            }
+          ]
+        },
+        {
+          "id": "continents-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gcontinents-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "continents",
+        "Earth",
+        "geography"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "maps-and-globes-gk",
+      "title": "Maps and globes",
+      "summary": "Tools to see the world.",
+      "grade1": {
+        "body": "A globe is a round model of Earth. Maps show countries on flat paper.",
+        "keyWords": [
+          "globe",
+          "legend",
+          "projection"
+        ]
+      },
+      "grade2": {
+        "body": "A globe shows Earth's true shape. Flat maps use projections and have a scale, legend (key) and compass rose. Latitude lines run east-west; longitude lines run north-south and meet at the poles. GPS satellites help pinpoint locations on maps.",
+        "keyWords": [
+          "projection"
+        ]
+      },
+      "sections": [
+        {
+          "id": "maps-and-globes-gk-explanation",
+          "title": "How maps and globes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A globe shows Earth's true shape. Flat maps use projections and have a scale, legend (key) and compass rose. Latitude lines run east-west; longitude lines run north-south and meet at the poles. GPS satellites help pinpoint locations on maps."
+          ]
+        },
+        {
+          "id": "maps-and-globes-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Latitude/longitude",
+              "text": "Grid lines finding any place.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "GPS",
+              "text": "Satellite navigation."
+            }
+          ]
+        },
+        {
+          "id": "maps-and-globes-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "globe",
+              "definition": "A spherical model of Earth."
+            },
+            {
+              "term": "legend",
+              "definition": "Map key explaining symbols."
+            },
+            {
+              "term": "projection",
+              "definition": "Flattening the round Earth onto paper."
+            }
+          ]
+        },
+        {
+          "id": "maps-and-globes-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gmaps-and-globes-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "maps",
+        "globe",
+        "navigation"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "time-zones",
+      "title": "Time zones",
+      "summary": "Different places have different times.",
+      "grade1": {
+        "body": "The world is split into time zones - when it's morning in the UAE, it's night in America!",
+        "keyWords": [
+          "time zone",
+          "UTC/GMT",
+          "daylight saving"
+        ]
+      },
+      "grade2": {
+        "body": "Earth's 24-hour spin is divided into 24 time zones, each about 1 hour different. The Prime Meridian (0° longitude, through Greenwich, UK) sets GMT/UTC. The UAE is UTC+4 (Gulf Standard Time) - no daylight saving. Travelling east you add hours, west you subtract.",
+        "keyWords": [
+          "daylight saving"
+        ]
+      },
+      "sections": [
+        {
+          "id": "time-zones-explanation",
+          "title": "How time zones works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Earth's 24-hour spin is divided into 24 time zones, each about 1 hour different. The Prime Meridian (0° longitude, through Greenwich, UK) sets GMT/UTC. The UAE is UTC+4 (Gulf Standard Time) - no daylight saving. Travelling east you add hours, west you subtract."
+          ]
+        },
+        {
+          "id": "time-zones-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "UTC+4",
+              "text": "UAE time is 4 hours ahead of UTC.",
+              "imageId": "sun"
+            },
+            {
+              "title": "24 zones",
+              "text": "About one per hour."
+            }
+          ]
+        },
+        {
+          "id": "time-zones-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "time zone",
+              "definition": "A region with the same standard time."
+            },
+            {
+              "term": "UTC/GMT",
+              "definition": "The world time standard at 0° longitude."
+            },
+            {
+              "term": "daylight saving",
+              "definition": "Clocks moved forward in summer (not in the UAE)."
+            }
+          ]
+        },
+        {
+          "id": "time-zones-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gtime-zones-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "time zones",
+        "clocks",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "money-gk",
+      "title": "Money and coins",
+      "summary": "Coins and notes used to buy things.",
+      "grade1": {
+        "body": "Money lets us buy things. In the UAE we use dirhams and fils: 100 fils = 1 dirham.",
+        "keyWords": [
+          "currency",
+          "dirham",
+          "budget"
+        ]
+      },
+      "grade2": {
+        "body": "Every country has currency: UAE dirhams (AED) and fils (1 AED = 100 fils), US dollars ($), euros (€), British pounds (£), Japanese yen (¥). Coins and notes have values; you can save money in a bank and earn it by working. Budgeting means planning how to spend and save wisely.",
+        "keyWords": [
+          "budget"
+        ]
+      },
+      "sections": [
+        {
+          "id": "money-gk-explanation",
+          "title": "How money and coins works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Every country has currency: UAE dirhams (AED) and fils (1 AED = 100 fils), US dollars ($), euros (€), British pounds (£), Japanese yen (¥). Coins and notes have values; you can save money in a bank and earn it by working. Budgeting means planning how to spend and save wisely."
+          ]
+        },
+        {
+          "id": "money-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "100 fils = 1 dirham",
+              "text": "UAE currency.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Save in a bank",
+              "text": "Banks keep money safe."
+            }
+          ]
+        },
+        {
+          "id": "money-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "currency",
+              "definition": "A country's money system."
+            },
+            {
+              "term": "dirham",
+              "definition": "UAE money unit."
+            },
+            {
+              "term": "budget",
+              "definition": "A plan for spending and saving."
+            }
+          ]
+        },
+        {
+          "id": "money-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gmoney-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "money",
+        "dirham",
+        "saving"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "transport-gk",
+      "title": "Getting around",
+      "summary": "Cars, buses, trains, bikes, ships and planes.",
+      "grade1": {
+        "body": "We travel by car, bus, train, bicycle, ship and aeroplane.",
+        "keyWords": [
+          "public transport",
+          "commute"
+        ]
+      },
+      "grade2": {
+        "body": "Transport types: road (cars, buses, bikes), rail (trains, metro), water (ships, boats) and air (aeroplanes, helicopters). Each has pros and cons - walking and cycling are healthy and green; public transport reduces traffic; planes are fastest for long distances. Always follow safety rules: seatbelts, helmets, life jackets.",
+        "keyWords": [
+          "public transport",
+          "commute"
+        ]
+      },
+      "sections": [
+        {
+          "id": "transport-gk-explanation",
+          "title": "How getting around works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Transport types: road (cars, buses, bikes), rail (trains, metro), water (ships, boats) and air (aeroplanes, helicopters). Each has pros and cons - walking and cycling are healthy and green; public transport reduces traffic; planes are fastest for long distances. Always follow safety rules: seatbelts, helmets, life jackets."
+          ]
+        },
+        {
+          "id": "transport-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four types",
+              "text": "Road, rail, water, air.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Safety gear",
+              "text": "Seatbelts, helmets, life jackets."
+            }
+          ]
+        },
+        {
+          "id": "transport-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "public transport",
+              "definition": "Shared vehicles - buses, trains, metro."
+            },
+            {
+              "term": "commute",
+              "definition": "The daily journey to work/school."
+            }
+          ]
+        },
+        {
+          "id": "transport-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gtransport-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "transport",
+        "travel",
+        "safety"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "communication-gk",
+      "title": "How we communicate",
+      "summary": "From letters to video calls.",
+      "grade1": {
+        "body": "People communicate by speaking, writing, phones and the internet.",
+        "keyWords": [
+          "communication",
+          "video call"
+        ]
+      },
+      "grade2": {
+        "body": "Communication evolved: speaking and gestures, then writing (letters, books), then telephone (1876), radio, TV, and today the internet - email, messages, video calls and social media. Clear communication shares ideas, feelings and news across the world instantly.",
+        "keyWords": [
+          "communication",
+          "video call"
+        ]
+      },
+      "sections": [
+        {
+          "id": "communication-gk-explanation",
+          "title": "How how we communicate works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Communication evolved: speaking and gestures, then writing (letters, books), then telephone (1876), radio, TV, and today the internet - email, messages, video calls and social media. Clear communication shares ideas, feelings and news across the world instantly."
+          ]
+        },
+        {
+          "id": "communication-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Internet",
+              "text": "Instant global messaging.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Telephone 1876",
+              "text": "Bell invented it."
+            }
+          ]
+        },
+        {
+          "id": "communication-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "communication",
+              "definition": "Sharing information with others."
+            },
+            {
+              "term": "video call",
+              "definition": "Talking face-to-face over a screen."
+            }
+          ]
+        },
+        {
+          "id": "communication-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gcommunication-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "communication",
+        "internet",
+        "phones"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "space-exploration-gk",
+      "title": "Humans in space",
+      "summary": "Rockets, satellites and astronauts.",
+      "grade1": {
+        "body": "Rockets carry astronauts and satellites into space. The ISS is a space laboratory.",
+        "keyWords": [
+          "satellite",
+          "space probe",
+          "ISS"
+        ]
+      },
+      "grade2": {
+        "body": "Since Sputnik (1957) and the Moon landing (1969), humans have launched thousands of satellites for GPS, weather, TV and science. Astronauts live on the International Space Station (ISS), orbiting Earth every 90 minutes. Rovers explore Mars. The UAE's Hope probe reached Mars in 2021!",
+        "keyWords": [
+          "ISS"
+        ]
+      },
+      "sections": [
+        {
+          "id": "space-exploration-gk-explanation",
+          "title": "How humans in space works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Since Sputnik (1957) and the Moon landing (1969), humans have launched thousands of satellites for GPS, weather, TV and science. Astronauts live on the International Space Station (ISS), orbiting Earth every 90 minutes. Rovers explore Mars. The UAE's Hope probe reached Mars in 2021!"
+          ]
+        },
+        {
+          "id": "space-exploration-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "ISS orbits every 90 min",
+              "text": "16 sunrises a day up there!",
+              "imageId": "moon"
+            },
+            {
+              "title": "UAE Hope probe 2021",
+              "text": "Reached Mars."
+            }
+          ]
+        },
+        {
+          "id": "space-exploration-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "satellite",
+              "definition": "An object orbiting Earth."
+            },
+            {
+              "term": "space probe",
+              "definition": "An unmanned explorer sent to space."
+            },
+            {
+              "term": "ISS",
+              "definition": "International Space Station."
+            }
+          ]
+        },
+        {
+          "id": "space-exploration-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gspace-exploration-gk-1"
+        }
+      ],
+      "imageIds": [
+        "moon"
+      ],
+      "keywords": [
+        "space",
+        "astronauts",
+        "ISS"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "dinosaurs-gk",
+      "title": "Dinosaurs",
+      "summary": "Giant reptiles that ruled Earth millions of years ago.",
+      "grade1": {
+        "body": "Dinosaurs lived millions of years ago - some huge like Brachiosaurus, some fierce like T-rex.",
+        "keyWords": [
+          "fossil",
+          "extinct",
+          "palaeontologist"
+        ]
+      },
+      "grade2": {
+        "body": "Dinosaurs ruled Earth from about 230 to 66 million years ago, then died out (likely after an asteroid impact). Types: long-necked sauropods, armoured stegosaurus, meat-eating T-rex, and later birds evolved from dinosaurs. Fossils and bones tell us about them.",
+        "keyWords": [
+          "palaeontologist"
+        ]
+      },
+      "sections": [
+        {
+          "id": "dinosaurs-gk-explanation",
+          "title": "How dinosaurs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Dinosaurs ruled Earth from about 230 to 66 million years ago, then died out (likely after an asteroid impact). Types: long-necked sauropods, armoured stegosaurus, meat-eating T-rex, and later birds evolved from dinosaurs. Fossils and bones tell us about them."
+          ]
+        },
+        {
+          "id": "dinosaurs-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "66 million years ago",
+              "text": "They died out then.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "Birds are dinosaurs",
+              "text": "Birds evolved from them."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fossil",
+              "definition": "Preserved remains in rock."
+            },
+            {
+              "term": "extinct",
+              "definition": "No longer living."
+            },
+            {
+              "term": "palaeontologist",
+              "definition": "A fossil scientist."
+            }
+          ]
+        },
+        {
+          "id": "dinosaurs-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gdinosaurs-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "dinosaurs",
+        "fossils",
+        "extinct"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "oceans-gk",
+      "title": "The oceans",
+      "summary": "Huge salty seas covering most of Earth.",
+      "grade1": {
+        "body": "Oceans cover about 71% of Earth. The five oceans are the Pacific, Atlantic, Indian, Southern and Arctic.",
+        "keyWords": [
+          "plankton",
+          "trench",
+          "currents"
+        ]
+      },
+      "grade2": {
+        "body": "Oceans hold 97% of Earth's water and cover 71% of its surface. They regulate climate, produce much of our oxygen (phytoplankton), and are home to whales, fish, coral reefs and the deepest place - the Mariana Trench (~11 km). Protect them from plastic pollution!",
+        "keyWords": [
+          "currents"
+        ]
+      },
+      "sections": [
+        {
+          "id": "oceans-gk-explanation",
+          "title": "How the oceans works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Oceans hold 97% of Earth's water and cover 71% of its surface. They regulate climate, produce much of our oxygen (phytoplankton), and are home to whales, fish, coral reefs and the deepest place - the Mariana Trench (~11 km). Protect them from plastic pollution!"
+          ]
+        },
+        {
+          "id": "oceans-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "71% of Earth",
+              "text": "Oceans cover most of the planet.",
+              "imageId": "rain-cloud"
+            },
+            {
+              "title": "Mariana Trench",
+              "text": "~11 km deep."
+            }
+          ]
+        },
+        {
+          "id": "oceans-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "plankton",
+              "definition": "Tiny drifting sea organisms."
+            },
+            {
+              "term": "trench",
+              "definition": "A deep valley in the ocean floor."
+            },
+            {
+              "term": "currents",
+              "definition": "River-like flows in the sea."
+            }
+          ]
+        },
+        {
+          "id": "oceans-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-goceans-gk-1"
+        }
+      ],
+      "imageIds": [
+        "rain-cloud"
+      ],
+      "keywords": [
+        "ocean",
+        "water",
+        "deep"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mountains-gk",
+      "title": "Mountains",
+      "summary": "High land with peaks and snow.",
+      "grade1": {
+        "body": "Mountains are very high land. Mount Everest is the highest mountain on Earth.",
+        "keyWords": [
+          "peak",
+          "tectonic plates",
+          "altitude"
+        ]
+      },
+      "grade2": {
+        "body": "Mountains form when tectonic plates push land up. The Himalayas in Asia include Mount Everest (8,849 m), the world's highest peak. Mountains affect weather (rain shadows), have their own plants and animals, and people climb them. The UAE's Jebel Jais in Ras Al Khaimah is about 1,934 m high.",
+        "keyWords": [
+          "altitude"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mountains-gk-explanation",
+          "title": "How mountains works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Mountains form when tectonic plates push land up. The Himalayas in Asia include Mount Everest (8,849 m), the world's highest peak. Mountains affect weather (rain shadows), have their own plants and animals, and people climb them. The UAE's Jebel Jais in Ras Al Khaimah is about 1,934 m high."
+          ]
+        },
+        {
+          "id": "mountains-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Everest 8,849 m",
+              "text": "The world's highest mountain.",
+              "imageId": "earth-seasons"
+            },
+            {
+              "title": "Jebel Jais",
+              "text": "UAE's highest peak, ~1,934 m."
+            }
+          ]
+        },
+        {
+          "id": "mountains-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "peak",
+              "definition": "The top of a mountain."
+            },
+            {
+              "term": "tectonic plates",
+              "definition": "Huge slabs of Earth's crust."
+            },
+            {
+              "term": "altitude",
+              "definition": "Height above sea level."
+            }
+          ]
+        },
+        {
+          "id": "mountains-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gmountains-gk-1"
+        }
+      ],
+      "imageIds": [
+        "earth-seasons"
+      ],
+      "keywords": [
+        "mountains",
+        "Everest",
+        "peaks"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "deserts-gk",
+      "title": "Deserts",
+      "summary": "Hot, dry lands with little rain.",
+      "grade1": {
+        "body": "Deserts are very dry places with little rain - like the Rub' al Khali near the UAE.",
+        "keyWords": [
+          "arid",
+          "oasis",
+          "dune"
+        ]
+      },
+      "grade2": {
+        "body": "Deserts get less than 250 mm of rain a year. They can be hot (Sahara, Rub' al Khali) or cold (Gobi, Antarctica is a desert!). Plants and animals there adapt to save water - cacti, camels. Deserts have sand dunes, oases and starry skies. About one-third of Earth's land is desert.",
+        "keyWords": [
+          "dune"
+        ]
+      },
+      "sections": [
+        {
+          "id": "deserts-gk-explanation",
+          "title": "How deserts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Deserts get less than 250 mm of rain a year. They can be hot (Sahara, Rub' al Khali) or cold (Gobi, Antarctica is a desert!). Plants and animals there adapt to save water - cacti, camels. Deserts have sand dunes, oases and starry skies. About one-third of Earth's land is desert."
+          ]
+        },
+        {
+          "id": "deserts-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "<250 mm rain",
+              "text": "Very little rain.",
+              "imageId": "sun"
+            },
+            {
+              "title": "Antarctica is a desert",
+              "text": "Cold desert!"
+            }
+          ]
+        },
+        {
+          "id": "deserts-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "arid",
+              "definition": "Very dry."
+            },
+            {
+              "term": "oasis",
+              "definition": "A fertile spot in a desert with water."
+            },
+            {
+              "term": "dune",
+              "definition": "A hill of sand."
+            }
+          ]
+        },
+        {
+          "id": "deserts-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gdeserts-gk-1"
+        }
+      ],
+      "imageIds": [
+        "sun"
+      ],
+      "keywords": [
+        "desert",
+        "dry",
+        "oasis"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "volcanoes-gk",
+      "title": "Volcanoes and Lava",
+      "summary": "Mountains that build their own hot mountains.",
+      "grade1": {
+        "body": "A volcano can shoot hot melted rock into the air.",
+        "keyWords": [
+          "lava",
+          "magma"
+        ]
+      },
+      "grade2": {
+        "body": "Volcanoes form where the ground is thin and hot rock pushes up from deep inside the Earth. The melted rock is called magma underground and lava once it reaches the surface. When lava cools it becomes rock, and over millions of years these layers build new mountains. The word volcano comes from the Roman god of fire, Vulcan, and today about 1,300 volcanoes are watched by scientists worldwide.",
+        "keyWords": [
+          "lava",
+          "magma"
+        ]
+      },
+      "sections": [
+        {
+          "id": "volcanoes-gk-explanation",
+          "title": "How volcanoes and lava works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Volcanoes form where the ground is thin and hot rock pushes up from deep inside the Earth. The melted rock is called magma underground and lava once it reaches the surface. When lava cools it becomes rock, and over millions of years these layers build new mountains. The word volcano comes from the Roman god of fire, Vulcan, and today about 1,300 volcanoes are watched by scientists worldwide."
+          ]
+        },
+        {
+          "id": "volcanoes-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Magma and lava",
+              "text": "Magma is melted rock underground and lava is the same rock at the surface."
+            },
+            {
+              "title": "Watching volcanoes",
+              "text": "Around 1,300 volcanoes are monitored by scientists."
+            }
+          ]
+        },
+        {
+          "id": "volcanoes-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lava",
+              "definition": "Melted rock that has reached the surface."
+            },
+            {
+              "term": "magma",
+              "definition": "Melted rock under the ground."
+            }
+          ]
+        },
+        {
+          "id": "volcanoes-gk-diagram",
+          "title": "Volcanoes and Lava diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "volcanoes-gk-diagram",
+              "imageId": "volcanoes-gk-steps",
+              "caption": "Diagram of Volcanoes and Lava",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "volcanoes-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gvolcanoes-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "volcanoes",
+        "lava",
+        "earth"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "rainbow-gk",
+      "title": "Rainbows",
+      "summary": "Seven colours made by rain and sunlight.",
+      "grade1": {
+        "body": "A rainbow appears when sunlight shines through raindrops.",
+        "keyWords": [
+          "spectrum",
+          "refraction"
+        ]
+      },
+      "grade2": {
+        "body": "Sunlight looks white but is really made of many colours. When it passes through a raindrop it bends and splits, and that is why we see a rainbow with red on top and violet at the bottom. A rainbow is really a full circle, but we only see half of it from the ground, and it appears opposite the Sun, so rainbows are common in the afternoon.",
+        "keyWords": [
+          "spectrum",
+          "refraction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rainbow-gk-explanation",
+          "title": "How rainbows works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sunlight looks white but is really made of many colours. When it passes through a raindrop it bends and splits, and that is why we see a rainbow with red on top and violet at the bottom. A rainbow is really a full circle, but we only see half of it from the ground, and it appears opposite the Sun, so rainbows are common in the afternoon."
+          ]
+        },
+        {
+          "id": "rainbow-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Seven colours",
+              "text": "Red, orange, yellow, green, blue, indigo and violet make the rainbow."
+            },
+            {
+              "title": "Full circle",
+              "text": "A rainbow is a complete circle, but we see only half of it."
+            }
+          ]
+        },
+        {
+          "id": "rainbow-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "spectrum",
+              "definition": "The band of colours that light splits into."
+            },
+            {
+              "term": "refraction",
+              "definition": "Bending of light as it enters something."
+            }
+          ]
+        },
+        {
+          "id": "rainbow-gk-diagram",
+          "title": "Rainbows diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "rainbow-gk-diagram",
+              "imageId": "rainbow-gk-steps",
+              "caption": "Diagram of Rainbows",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "rainbow-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-grainbow-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "rainbows",
+        "light",
+        "colours"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gravity-gk",
+      "title": "Gravity on Earth",
+      "summary": "The pull that keeps things on the ground.",
+      "grade1": {
+        "body": "Gravity pulls things down towards the ground.",
+        "keyWords": [
+          "gravity",
+          "weightless"
+        ]
+      },
+      "grade2": {
+        "body": "Gravity is the force that pulls objects towards each other, and the Earth's gravity keeps us, our buildings and the Moon in place. The pull gets weaker further away, which is why an astronaut on the Moon, where gravity is about one sixth of Earth's, can jump high. Newton worked out the rules of gravity, and today it helps us work out where to send a spacecraft.",
+        "keyWords": [
+          "gravity",
+          "weightless"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gravity-gk-explanation",
+          "title": "How gravity on earth works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Gravity is the force that pulls objects towards each other, and the Earth's gravity keeps us, our buildings and the Moon in place. The pull gets weaker further away, which is why an astronaut on the Moon, where gravity is about one sixth of Earth's, can jump high. Newton worked out the rules of gravity, and today it helps us work out where to send a spacecraft."
+          ]
+        },
+        {
+          "id": "gravity-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One sixth",
+              "text": "Gravity on the Moon is about one sixth of gravity on Earth."
+            },
+            {
+              "title": "Pulls the ocean",
+              "text": "The Moon's gravity helps make the ocean tides."
+            }
+          ]
+        },
+        {
+          "id": "gravity-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gravity",
+              "definition": "The force that pulls things towards each other."
+            },
+            {
+              "term": "weightless",
+              "definition": "Floating, as if there is no pull down."
+            }
+          ]
+        },
+        {
+          "id": "gravity-gk-diagram",
+          "title": "Gravity on Earth diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "gravity-gk-diagram",
+              "imageId": "gravity-gk-steps",
+              "caption": "Diagram of Gravity on Earth",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "gravity-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-ggravity-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "gravity",
+        "moon",
+        "pull"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sound-gk",
+      "title": "How Sound Travels",
+      "summary": "Sounds that need something to travel through.",
+      "grade1": {
+        "body": "Sound is a vibration that travels through air, water or solid things.",
+        "keyWords": [
+          "vibration",
+          "vacuum"
+        ]
+      },
+      "grade2": {
+        "body": "A sound starts when something vibrates, and the vibration pushes the air in waves that our ears pick up. Sound needs something to travel through, so it goes well through water and steel but not through a vacuum, where there is nothing to carry it. This is why an alarm clock in space cannot be heard, and why whales can hear each other across vast oceans.",
+        "keyWords": [
+          "vibration",
+          "vacuum"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sound-gk-explanation",
+          "title": "How how sound travels works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A sound starts when something vibrates, and the vibration pushes the air in waves that our ears pick up. Sound needs something to travel through, so it goes well through water and steel but not through a vacuum, where there is nothing to carry it. This is why an alarm clock in space cannot be heard, and why whales can hear each other across vast oceans."
+          ]
+        },
+        {
+          "id": "sound-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sound needs a medium",
+              "text": "In a vacuum, where there is no air, sound cannot travel."
+            },
+            {
+              "title": "Faster in water",
+              "text": "Sound travels about four times faster in water than in air."
+            }
+          ]
+        },
+        {
+          "id": "sound-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vibration",
+              "definition": "A shaking movement."
+            },
+            {
+              "term": "vacuum",
+              "definition": "A space with no air or matter in it."
+            }
+          ]
+        },
+        {
+          "id": "sound-gk-diagram",
+          "title": "How Sound Travels diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "sound-gk-diagram",
+              "imageId": "sound-gk-steps",
+              "caption": "Diagram of How Sound Travels",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "sound-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gsound-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "sound",
+        "vibration",
+        "ears"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "states-of-matter-gk",
+      "title": "Solids, Liquids and Gases",
+      "summary": "Three states of everything around us.",
+      "grade1": {
+        "body": "Everything is a solid, a liquid or a gas.",
+        "keyWords": [
+          "state of matter",
+          "vapour"
+        ]
+      },
+      "grade2": {
+        "body": "Matter comes in three main states. A solid keeps its shape, like ice; a liquid flows and takes the shape of its container, like water; and a gas spreads out to fill the whole space, like the air around us. Heating a solid makes it a liquid and a liquid a gas, and cooling does the opposite. Water does this in front of our eyes every day as ice, water and water vapour.",
+        "keyWords": [
+          "state of matter",
+          "vapour"
+        ]
+      },
+      "sections": [
+        {
+          "id": "states-of-matter-gk-explanation",
+          "title": "How solids, liquids and gases works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Matter comes in three main states. A solid keeps its shape, like ice; a liquid flows and takes the shape of its container, like water; and a gas spreads out to fill the whole space, like the air around us. Heating a solid makes it a liquid and a liquid a gas, and cooling does the opposite. Water does this in front of our eyes every day as ice, water and water vapour."
+          ]
+        },
+        {
+          "id": "states-of-matter-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Three states",
+              "text": "Solid, liquid and gas are the three states of matter."
+            },
+            {
+              "title": "Water does it too",
+              "text": "Ice melts to water and water evaporates to vapour."
+            }
+          ]
+        },
+        {
+          "id": "states-of-matter-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "state of matter",
+              "definition": "Whether something is a solid, liquid or gas."
+            },
+            {
+              "term": "vapour",
+              "definition": "A gas made from a liquid, like water vapour."
+            }
+          ]
+        },
+        {
+          "id": "states-of-matter-gk-diagram",
+          "title": "Solids, Liquids and Gases diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "states-of-matter-gk-diagram",
+              "imageId": "states-of-matter-gk-steps",
+              "caption": "Diagram of Solids, Liquids and Gases",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "states-of-matter-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gstates-of-matter-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "states of matter",
+        "solid liquid gas",
+        "water"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fossils-gk",
+      "title": "How Fossils Form",
+      "summary": "Stones that keep a record of long ago.",
+      "grade1": {
+        "body": "Fossils are the preserved remains or marks of ancient living things.",
+        "keyWords": [
+          "fossil",
+          "sediment"
+        ]
+      },
+      "grade2": {
+        "body": "Fossils form when an organism is buried quickly in mud or sand and hard parts such as bones, shells or teeth slowly turn into stone. Layers of rock build up over millions of years, so the age of a fossil can be read from the layer it is in. Fossils give us the history of life, and from them we know that dinosaurs lived long before humans appeared.",
+        "keyWords": [
+          "fossil",
+          "sediment"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fossils-gk-explanation",
+          "title": "How how fossils form works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Fossils form when an organism is buried quickly in mud or sand and hard parts such as bones, shells or teeth slowly turn into stone. Layers of rock build up over millions of years, so the age of a fossil can be read from the layer it is in. Fossils give us the history of life, and from them we know that dinosaurs lived long before humans appeared."
+          ]
+        },
+        {
+          "id": "fossils-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Rock layers",
+              "text": "Scientists read the age of fossils from the rock layers around them."
+            },
+            {
+              "title": "Dinosaur clues",
+              "text": "Fossils are the main evidence that dinosaurs existed."
+            }
+          ]
+        },
+        {
+          "id": "fossils-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fossil",
+              "definition": "The preserved remains or traces of ancient life."
+            },
+            {
+              "term": "sediment",
+              "definition": "Sand, mud or rock that settles in layers."
+            }
+          ]
+        },
+        {
+          "id": "fossils-gk-diagram",
+          "title": "How Fossils Form diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "fossils-gk-diagram",
+              "imageId": "fossils-gk-steps",
+              "caption": "Diagram of How Fossils Form",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "fossils-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gfossils-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "fossils",
+        "dinosaurs",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "plants-gk",
+      "title": "Plants Around Us",
+      "summary": "Green living things that make their own food.",
+      "grade1": {
+        "body": "Plants use sunlight to make their own food from water and air.",
+        "keyWords": [
+          "chlorophyll",
+          "oxygen"
+        ]
+      },
+      "grade2": {
+        "body": "Plants are green because of chlorophyll, a green substance in their leaves that catches sunlight. Using light energy, water from the roots and carbon dioxide from the air, they make sugar for food and give out oxygen. That is why forests are called the lungs of the Earth, and why a plant in a dark room turns pale and weak.",
+        "keyWords": [
+          "chlorophyll",
+          "oxygen"
+        ]
+      },
+      "sections": [
+        {
+          "id": "plants-gk-explanation",
+          "title": "How plants around us works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Plants are green because of chlorophyll, a green substance in their leaves that catches sunlight. Using light energy, water from the roots and carbon dioxide from the air, they make sugar for food and give out oxygen. That is why forests are called the lungs of the Earth, and why a plant in a dark room turns pale and weak."
+          ]
+        },
+        {
+          "id": "plants-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Chlorophyll",
+              "text": "The green substance in leaves that traps sunlight."
+            },
+            {
+              "title": "Oxygen",
+              "text": "Plants release the oxygen we breathe."
+            }
+          ]
+        },
+        {
+          "id": "plants-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "chlorophyll",
+              "definition": "The green colour in leaves that catches sunlight."
+            },
+            {
+              "term": "oxygen",
+              "definition": "The gas we breathe out and plants release."
+            }
+          ]
+        },
+        {
+          "id": "plants-gk-diagram",
+          "title": "Plants Around Us diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "plants-gk-diagram",
+              "imageId": "plants-gk-steps",
+              "caption": "Diagram of Plants Around Us",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "plants-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gplants-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "plants",
+        "leaves",
+        "sunlight"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "energy-gk",
+      "title": "Energy Around Us",
+      "summary": "Energy that changes from one form to another.",
+      "grade1": {
+        "body": "Energy is what makes things happen, and it changes form.",
+        "keyWords": [
+          "energy",
+          "heat"
+        ]
+      },
+      "grade2": {
+        "body": "Energy comes in many forms: light from the Sun, heat from a fire, movement, sound and electricity. It cannot be made or destroyed, but it can change form, and often some is lost as heat. A solar panel turns light energy into electricity, a moving brake turns movement into heat, and your body turns food energy into movement and warmth.",
+        "keyWords": [
+          "energy",
+          "heat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "energy-gk-explanation",
+          "title": "How energy around us works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Energy comes in many forms: light from the Sun, heat from a fire, movement, sound and electricity. It cannot be made or destroyed, but it can change form, and often some is lost as heat. A solar panel turns light energy into electricity, a moving brake turns movement into heat, and your body turns food energy into movement and warmth."
+          ]
+        },
+        {
+          "id": "energy-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Energy is never lost",
+              "text": "It only changes from one form into another."
+            },
+            {
+              "title": "Solar panels",
+              "text": "They turn sunlight into electricity."
+            }
+          ]
+        },
+        {
+          "id": "energy-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "energy",
+              "definition": "The ability to make things happen."
+            },
+            {
+              "term": "heat",
+              "definition": "Energy that makes something warmer."
+            }
+          ]
+        },
+        {
+          "id": "energy-gk-diagram",
+          "title": "Energy Around Us diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "energy-gk-diagram",
+              "imageId": "energy-gk-steps",
+              "caption": "Diagram of Energy Around Us",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "energy-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-genergy-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "energy",
+        "light heat",
+        "electricity"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "forces-gk",
+      "title": "Forces You Cannot See",
+      "summary": "Pushes and pulls that change how things move.",
+      "grade1": {
+        "body": "Forces push or pull, and they change how things move.",
+        "keyWords": [
+          "force",
+          "friction"
+        ]
+      },
+      "grade2": {
+        "body": "A force is a push or a pull, and forces change the speed, direction or shape of an object. Gravity pulls, friction slows things down, magnets pull, and air pushes against a moving object. Friction is a force that helps us walk but also wears out shoes and slows a bicycle, and stronger forces make things move faster.",
+        "keyWords": [
+          "force",
+          "friction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "forces-gk-explanation",
+          "title": "How forces you cannot see works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A force is a push or a pull, and forces change the speed, direction or shape of an object. Gravity pulls, friction slows things down, magnets pull, and air pushes against a moving object. Friction is a force that helps us walk but also wears out shoes and slows a bicycle, and stronger forces make things move faster."
+          ]
+        },
+        {
+          "id": "forces-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Push and pull",
+              "text": "All forces are a push or a pull."
+            },
+            {
+              "title": "Friction wears things out",
+              "text": "It slows sliding and wears out shoes and tyres."
+            }
+          ]
+        },
+        {
+          "id": "forces-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "force",
+              "definition": "A push or a pull."
+            },
+            {
+              "term": "friction",
+              "definition": "The force that slows two things rubbing together."
+            }
+          ]
+        },
+        {
+          "id": "forces-gk-diagram",
+          "title": "Forces You Cannot See diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "forces-gk-diagram",
+              "imageId": "forces-gk-steps",
+              "caption": "Diagram of Forces You Cannot See",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "forces-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gforces-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "forces",
+        "push pull",
+        "friction"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "habitats-gk",
+      "title": "Habitats",
+      "summary": "The homes that plants and animals live in.",
+      "grade1": {
+        "body": "A habitat is the place where an animal or plant lives.",
+        "keyWords": [
+          "habitat",
+          "wetland"
+        ]
+      },
+      "grade2": {
+        "body": "A habitat gives an animal everything it needs: food, water, shelter and space to breed. Deserts, rainforests, oceans, arctic ice, grasslands and wetlands are very different habitats, and each one suits certain species. An animal that depends on a shrinking habitat, like a polar bear on sea ice, is in danger, which is why protecting habitats is so important.",
+        "keyWords": [
+          "habitat",
+          "wetland"
+        ]
+      },
+      "sections": [
+        {
+          "id": "habitats-gk-explanation",
+          "title": "How habitats works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A habitat gives an animal everything it needs: food, water, shelter and space to breed. Deserts, rainforests, oceans, arctic ice, grasslands and wetlands are very different habitats, and each one suits certain species. An animal that depends on a shrinking habitat, like a polar bear on sea ice, is in danger, which is why protecting habitats is so important."
+          ]
+        },
+        {
+          "id": "habitats-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four needs",
+              "text": "A habitat must supply food, water, shelter and space."
+            },
+            {
+              "title": "Specialised animals",
+              "text": "Each habitat suits the species that live there."
+            }
+          ]
+        },
+        {
+          "id": "habitats-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "habitat",
+              "definition": "The natural home of a plant or animal."
+            },
+            {
+              "term": "wetland",
+              "definition": "Land that is covered by water part of the time."
+            }
+          ]
+        },
+        {
+          "id": "habitats-gk-diagram",
+          "title": "Habitats diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "habitats-gk-diagram",
+              "imageId": "habitats-gk-steps",
+              "caption": "Diagram of Habitats",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "habitats-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-ghabitats-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "habitats",
+        "homes",
+        "nature"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "food-chain-basics",
+      "title": "Food Chain Basics",
+      "summary": "Who eats whom in nature.",
+      "grade1": {
+        "body": "A food chain shows who eats who, starting with plants.",
+        "keyWords": [
+          "producer",
+          "herbivore"
+        ]
+      },
+      "grade2": {
+        "body": "Every food chain begins with a producer, usually a green plant that makes its own food. Herbivores eat the plants, and carnivores eat the herbivores. A single food chain is really a web, because most animals eat more than one thing, and removing one species can upset the whole balance. That is why nature reserves protect whole habitats rather than single animals.",
+        "keyWords": [
+          "producer",
+          "herbivore"
+        ]
+      },
+      "sections": [
+        {
+          "id": "food-chain-basics-explanation",
+          "title": "How food chain basics works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Every food chain begins with a producer, usually a green plant that makes its own food. Herbivores eat the plants, and carnivores eat the herbivores. A single food chain is really a web, because most animals eat more than one thing, and removing one species can upset the whole balance. That is why nature reserves protect whole habitats rather than single animals."
+          ]
+        },
+        {
+          "id": "food-chain-basics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Producers first",
+              "text": "Green plants start every food chain."
+            },
+            {
+              "title": "Food webs",
+              "text": "Most animals eat several things, so chains join into webs."
+            }
+          ]
+        },
+        {
+          "id": "food-chain-basics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "producer",
+              "definition": "A living thing that makes its own food, like a plant."
+            },
+            {
+              "term": "herbivore",
+              "definition": "An animal that eats plants."
+            }
+          ]
+        },
+        {
+          "id": "food-chain-basics-diagram",
+          "title": "Food Chain Basics diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "food-chain-basics-diagram",
+              "imageId": "food-chain-basics-steps",
+              "caption": "Diagram of Food Chain Basics",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "food-chain-basics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gfood-chain-basics-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "food chain",
+        "plants animals",
+        "nature"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "desert-animals-gk",
+      "title": "Desert Animals",
+      "summary": "Animals that live where it barely rains.",
+      "grade1": {
+        "body": "Desert animals know how to live without much water.",
+        "keyWords": [
+          "desert",
+          "camel"
+        ]
+      },
+      "grade2": {
+        "body": "In hot deserts animals survive by hiding in the shade during the day and moving at night. Many get their water from the food they eat, so a camel can drink rarely and a fennec fox gets most of its water from insects. Some animals, like the desert kit fox, have big ears that help them lose heat, and many burrow to escape the heat of the sand.",
+        "keyWords": [
+          "desert",
+          "camel"
+        ]
+      },
+      "sections": [
+        {
+          "id": "desert-animals-gk-explanation",
+          "title": "How desert animals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In hot deserts animals survive by hiding in the shade during the day and moving at night. Many get their water from the food they eat, so a camel can drink rarely and a fennec fox gets most of its water from insects. Some animals, like the desert kit fox, have big ears that help them lose heat, and many burrow to escape the heat of the sand."
+          ]
+        },
+        {
+          "id": "desert-animals-gk-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Night hunters",
+              "text": "Many desert animals move only after sunset."
+            },
+            {
+              "title": "Water from food",
+              "text": "Camel milk and desert plants give many animals their water."
+            }
+          ]
+        },
+        {
+          "id": "desert-animals-gk-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "desert",
+              "definition": "A very dry place with little rain."
+            },
+            {
+              "term": "camel",
+              "definition": "A desert animal with a hump of stored fat."
+            }
+          ]
+        },
+        {
+          "id": "desert-animals-gk-diagram",
+          "title": "Desert Animals diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "desert-animals-gk-diagram",
+              "imageId": "desert-animals-gk-steps",
+              "caption": "Diagram of Desert Animals",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "desert-animals-gk-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "general-gdesert-animals-gk-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "desert animals",
+        "camel",
+        "heat"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -684,7 +3903,12 @@
       "id": "gk-q11",
       "type": "ordering",
       "prompt": "Put these parts of the day in order from morning to night",
-      "items": ["Morning", "Midday", "Evening", "Night"],
+      "items": [
+        "Morning",
+        "Midday",
+        "Evening",
+        "Night"
+      ],
       "explanation": "The day goes morning → midday → evening → night as the Earth keeps turning.",
       "imageId": "sun",
       "difficulty": 1,
@@ -695,51 +3919,2564 @@
       "type": "matching",
       "prompt": "Match each object to what it does",
       "pairs": [
-        { "left": "Sun", "right": "Gives us light and warmth" },
-        { "left": "Moon", "right": "Reflects the Sun's light" },
-        { "left": "Earth", "right": "Spins once every 24 hours" }
+        {
+          "left": "Sun",
+          "right": "Gives us light and warmth"
+        },
+        {
+          "left": "Moon",
+          "right": "Reflects the Sun's light"
+        },
+        {
+          "left": "Earth",
+          "right": "Spins once every 24 hours"
+        }
       ],
       "explanation": "The Sun makes light, the Moon bounces it, and the Earth's spin gives us day and night.",
       "imageId": "moon",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "general-legacy-senses",
+      "type": "fill-blank",
+      "prompt": "Every part of the _____ has a job.",
+      "acceptedAnswers": [
+        "body"
+      ],
+      "explanation": "Every part of the body has a job.",
+      "difficulty": 1,
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long does Earth take to spin once?",
+      "acceptedAnswers": [
+        "24 hours (one day)"
+      ],
+      "explanation": "24 hours.",
+      "id": "general-gday-night-cycle-1",
+      "difficulty": 1,
+      "tags": [
+        "day-night-cycle"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why does the Sun seem to rise and set?",
+      "acceptedAnswers": [
+        "Because Earth is spinning"
+      ],
+      "explanation": "Earth's rotation.",
+      "id": "general-gday-night-cycle-2",
+      "difficulty": 1,
+      "tags": [
+        "day-night-cycle"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 24 hours - One full spin = 24 hours = one day.",
+      "answer": true,
+      "explanation": "One full spin = 24 hours = one day.",
+      "id": "general-gday-night-cycle-3",
+      "difficulty": 1,
+      "tags": [
+        "day-night-cycle"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Earth _____s once every 24 hours on its axis.",
+      "acceptedAnswers": [
+        "rotate"
+      ],
+      "explanation": "rotate: To spin around an axis.",
+      "id": "general-gday-night-cycle-4",
+      "difficulty": 1,
+      "tags": [
+        "day-night-cycle"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about why day and night happen is true?",
+      "options": [
+        "24 hours",
+        "Sun seems to move",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One full spin = 24 hours = one day.",
+      "id": "general-gday-night-cycle-5",
+      "difficulty": 1,
+      "tags": [
+        "day-night-cycle"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About how long is one cycle of Moon phases?",
+      "acceptedAnswers": [
+        "About 29.5 days"
+      ],
+      "explanation": "29.5 days (a lunar month).",
+      "id": "general-gmoon-phases-1",
+      "difficulty": 1,
+      "tags": [
+        "moon-phases"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where does the Moon's light come from?",
+      "acceptedAnswers": [
+        "Reflected sunlight"
+      ],
+      "explanation": "The Sun's light bounced off it.",
+      "id": "general-gmoon-phases-2",
+      "difficulty": 1,
+      "tags": [
+        "moon-phases"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 29.5 days - One lunar cycle is about 29.5 days.",
+      "answer": true,
+      "explanation": "One lunar cycle is about 29.5 days.",
+      "id": "general-gmoon-phases-3",
+      "difficulty": 1,
+      "tags": [
+        "moon-phases"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Moon's changing shape is known for: A stage of the Moon's appearance. The missing word is _____.",
+      "acceptedAnswers": [
+        "phase"
+      ],
+      "explanation": "phase: A stage of the Moon's appearance.",
+      "id": "general-gmoon-phases-4",
+      "difficulty": 1,
+      "tags": [
+        "moon-phases"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the moon's changing shape is true?",
+      "options": [
+        "29.5 days",
+        "Reflects sunlight",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "One lunar cycle is about 29.5 days.",
+      "id": "general-gmoon-phases-5",
+      "difficulty": 1,
+      "tags": [
+        "moon-phases"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many planets orbit the Sun?",
+      "acceptedAnswers": [
+        "Eight"
+      ],
+      "explanation": "Eight planets.",
+      "id": "general-gsolar-system-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "solar-system-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On which planet do humans live?",
+      "acceptedAnswers": [
+        "Earth"
+      ],
+      "explanation": "Earth.",
+      "id": "general-gsolar-system-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "solar-system-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eight planets - Mercury to Neptune.",
+      "answer": true,
+      "explanation": "Mercury to Neptune.",
+      "id": "general-gsolar-system-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "solar-system-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The eight _____s in order from the Sun: Mercury, Venus, Earth, Mars (rocky inner planets), then Jupiter, Saturn, Uranus, Neptune (gas/ice giants).",
+      "acceptedAnswers": [
+        "planet"
+      ],
+      "explanation": "planet: A large body orbiting a star.",
+      "id": "general-gsolar-system-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "solar-system-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the planets is true?",
+      "options": [
+        "Eight planets",
+        "Pluto",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mercury to Neptune.",
+      "id": "general-gsolar-system-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "solar-system-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is our Sun?",
+      "acceptedAnswers": [
+        "A star"
+      ],
+      "explanation": "The Sun is a star.",
+      "id": "general-gstars-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "stars-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a pattern of stars called?",
+      "acceptedAnswers": [
+        "A constellation"
+      ],
+      "explanation": "A constellation.",
+      "id": "general-gstars-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "stars-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sun is a star - Our nearest star.",
+      "answer": true,
+      "explanation": "Our nearest star.",
+      "id": "general-gstars-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "stars-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are huge glowing balls of gas - our Sun is a star.",
+      "acceptedAnswers": [
+        "star"
+      ],
+      "explanation": "star: A glowing ball of gas in space.",
+      "id": "general-gstars-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "stars-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about stars in the night sky is true?",
+      "options": [
+        "Sun is a star",
+        "Light-year",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Our nearest star.",
+      "id": "general-gstars-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "stars-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What heats Earth and drives the weather?",
+      "acceptedAnswers": [
+        "The Sun"
+      ],
+      "explanation": "The Sun.",
+      "id": "general-gweather-basics-1",
+      "difficulty": 1,
+      "tags": [
+        "weather-basics"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What measures wind speed?",
+      "acceptedAnswers": [
+        "An anemometer"
+      ],
+      "explanation": "An anemometer.",
+      "id": "general-gweather-basics-2",
+      "difficulty": 1,
+      "tags": [
+        "weather-basics"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sun drives weather - Uneven heating causes it.",
+      "answer": true,
+      "explanation": "Uneven heating causes it.",
+      "id": "general-gweather-basics-3",
+      "difficulty": 1,
+      "tags": [
+        "weather-basics"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s forecast it using satellites and computers.",
+      "acceptedAnswers": [
+        "meteorologist"
+      ],
+      "explanation": "meteorologist: A weather scientist.",
+      "id": "general-gweather-basics-4",
+      "difficulty": 1,
+      "tags": [
+        "weather-basics"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about weather basics is true?",
+      "options": [
+        "Sun drives weather",
+        "Instruments",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uneven heating causes it.",
+      "id": "general-gweather-basics-5",
+      "difficulty": 1,
+      "tags": [
+        "weather-basics"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is water turning into vapour called?",
+      "acceptedAnswers": [
+        "Evaporation"
+      ],
+      "explanation": "Evaporation.",
+      "id": "general-gwater-cycle-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "water-cycle-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is vapour cooling into droplets called?",
+      "acceptedAnswers": [
+        "Condensation"
+      ],
+      "explanation": "Condensation.",
+      "id": "general-gwater-cycle-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "water-cycle-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: evaporation - Water becomes vapour.",
+      "answer": true,
+      "explanation": "Water becomes vapour.",
+      "id": "general-gwater-cycle-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "water-cycle-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Sun _____s water from seas and lakes into invisible vapour.",
+      "acceptedAnswers": [
+        "evaporate"
+      ],
+      "explanation": "evaporate: To turn into vapour.",
+      "id": "general-gwater-cycle-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "water-cycle-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about where rain comes from is true?",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Water becomes vapour.",
+      "id": "general-gwater-cycle-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "water-cycle-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "List the five human senses?",
+      "acceptedAnswers": [
+        "Sight, hearing, smell, taste, touch"
+      ],
+      "explanation": "Those five.",
+      "id": "general-gfive-senses-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "five-senses-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which sense uses the tongue?",
+      "acceptedAnswers": [
+        "Taste"
+      ],
+      "explanation": "Taste.",
+      "id": "general-gfive-senses-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "five-senses-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: five senses - See, hear, smell, taste, touch.",
+      "answer": true,
+      "explanation": "See, hear, smell, taste, touch.",
+      "id": "general-gfive-senses-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "five-senses-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The five _____: sight (eyes detect light), hearing (ears detect sound), smell (nose detects chemicals), taste (tongue detects flavours - sweet, sour, salty, bitter), touch (skin detects pressure, temperature, pain).",
+      "acceptedAnswers": [
+        "senses"
+      ],
+      "explanation": "senses: Ways the body experiences the world.",
+      "id": "general-gfive-senses-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "five-senses-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the five senses explained is true?",
+      "options": [
+        "Five senses",
+        "Nerves to brain",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "See, hear, smell, taste, touch.",
+      "id": "general-gfive-senses-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "five-senses-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What metal do magnets attract?",
+      "acceptedAnswers": [
+        "Iron (also nickel, cobalt)"
+      ],
+      "explanation": "Iron.",
+      "id": "general-gmagnets-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "magnets-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens when like magnetic poles are brought together?",
+      "acceptedAnswers": [
+        "They repel (push apart)"
+      ],
+      "explanation": "Like poles repel.",
+      "id": "general-gmagnets-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "magnets-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two poles - North and south.",
+      "answer": true,
+      "explanation": "North and south.",
+      "id": "general-gmagnets-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "magnets-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Every magnet has a north and south _____; like poles repel, opposite poles attract.",
+      "acceptedAnswers": [
+        "pole"
+      ],
+      "explanation": "pole: The end of a magnet.",
+      "id": "general-gmagnets-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "magnets-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about magnets is true?",
+      "options": [
+        "Two poles",
+        "Earth is a magnet",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "North and south.",
+      "id": "general-gmagnets-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "magnets-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tiny particles flow in wires?",
+      "acceptedAnswers": [
+        "Electrons"
+      ],
+      "explanation": "Electrons.",
+      "id": "general-gelectricity-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "electricity-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why should you never touch sockets with wet hands?",
+      "acceptedAnswers": [
+        "Water conducts electricity - dangerous"
+      ],
+      "explanation": "Electric shock risk.",
+      "id": "general-gelectricity-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "electricity-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: closed circuit needed - Electricity needs a loop.",
+      "answer": true,
+      "explanation": "Electricity needs a loop.",
+      "id": "general-gelectricity-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "electricity-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Electricity is a flow of _____s through wires from power stations to homes.",
+      "acceptedAnswers": [
+        "electron"
+      ],
+      "explanation": "electron: A tiny charged particle.",
+      "id": "general-gelectricity-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "electricity-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about electricity at home is true?",
+      "options": [
+        "Closed circuit needed",
+        "Safety",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Electricity needs a loop.",
+      "id": "general-gelectricity-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "electricity-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the 3 Rs?",
+      "acceptedAnswers": [
+        "Reduce, reuse, recycle"
+      ],
+      "explanation": "The 3 Rs.",
+      "id": "general-grecycling-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "recycling-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do you call rotting food scraps into soil?",
+      "acceptedAnswers": [
+        "Composting"
+      ],
+      "explanation": "Composting.",
+      "id": "general-grecycling-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "recycling-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 3 Rs - Reduce, reuse, recycle.",
+      "answer": true,
+      "explanation": "Reduce, reuse, recycle.",
+      "id": "general-grecycling-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "recycling-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The 3 Rs: _____ (use less - say no to extra bags), Reuse (use things again - bottles, boxes), Recycle (turn old paper, plastic, glass and metal into new products).",
+      "acceptedAnswers": [
+        "reduce"
+      ],
+      "explanation": "reduce: Use less.",
+      "id": "general-grecycling-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "recycling-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each reduce, reuse, recycle word to its meaning:",
+      "pairs": [
+        {
+          "left": "reduce",
+          "right": "Use less."
+        },
+        {
+          "left": "reuse",
+          "right": "Use again."
+        },
+        {
+          "left": "recycle",
+          "right": "Make new from old."
+        },
+        {
+          "left": "compost",
+          "right": "Decayed matter for soil."
+        }
+      ],
+      "explanation": "reduce = Use less.; reuse = Use again.; recycle = Make new from old.; compost = Decayed matter for soil.",
+      "id": "general-grecycling-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "recycling-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How much sleep should a child get each night?",
+      "acceptedAnswers": [
+        "About 9 to 11 hours"
+      ],
+      "explanation": "9-11 hours.",
+      "id": "general-ghealthy-habits-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "healthy-habits-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What stops germs spreading?",
+      "acceptedAnswers": [
+        "Washing hands"
+      ],
+      "explanation": "Handwashing.",
+      "id": "general-ghealthy-habits-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "healthy-habits-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 9-11 hours sleep - Children need about 9-11 hours.",
+      "answer": true,
+      "explanation": "Children need about 9-11 hours.",
+      "id": "general-ghealthy-habits-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "healthy-habits-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Small daily _____s keep the body strong and the mind sharp.",
+      "acceptedAnswers": [
+        "habit"
+      ],
+      "explanation": "habit: Something you do regularly.",
+      "id": "general-ghealthy-habits-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "healthy-habits-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about healthy habits is true?",
+      "options": [
+        "9-11 hours sleep",
+        "Wash hands",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Children need about 9-11 hours.",
+      "id": "general-ghealthy-habits-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "healthy-habits-gk"
+      ],
+      "imageId": "five-senses"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Count the continents - how many are there?",
+      "acceptedAnswers": [
+        "Seven"
+      ],
+      "explanation": "Seven continents.",
+      "id": "general-gcontinents-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "continents-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which is the largest continent?",
+      "acceptedAnswers": [
+        "Asia"
+      ],
+      "explanation": "Asia.",
+      "id": "general-gcontinents-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "continents-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: asia largest - Asia is the biggest continent.",
+      "answer": true,
+      "explanation": "Asia is the biggest continent.",
+      "id": "general-gcontinents-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "continents-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The seven _____s are Asia (largest), Africa, North America, South America, Antarctica, Europe and Australia/Oceania.",
+      "acceptedAnswers": [
+        "continent"
+      ],
+      "explanation": "continent: One of the seven largest landmasses.",
+      "id": "general-gcontinents-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "continents-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the seven continents is true?",
+      "options": [
+        "Asia largest",
+        "Five oceans",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Asia is the biggest continent.",
+      "id": "general-gcontinents-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "continents-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What round model shows Earth?",
+      "acceptedAnswers": [
+        "A globe"
+      ],
+      "explanation": "A globe.",
+      "id": "general-gmaps-and-globes-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "maps-and-globes-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What explains a map's symbols?",
+      "acceptedAnswers": [
+        "The legend (key)"
+      ],
+      "explanation": "The legend.",
+      "id": "general-gmaps-and-globes-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "maps-and-globes-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: latitude/longitude - Grid lines finding any place.",
+      "answer": true,
+      "explanation": "Grid lines finding any place.",
+      "id": "general-gmaps-and-globes-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "maps-and-globes-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ shows Earth's true shape.",
+      "acceptedAnswers": [
+        "globe"
+      ],
+      "explanation": "globe: A spherical model of Earth.",
+      "id": "general-gmaps-and-globes-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "maps-and-globes-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about maps and globes is true?",
+      "options": [
+        "Latitude/longitude",
+        "GPS",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Grid lines finding any place.",
+      "id": "general-gmaps-and-globes-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "maps-and-globes-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What time zone is the UAE in?",
+      "acceptedAnswers": [
+        "UTC+4 (Gulf Standard Time)"
+      ],
+      "explanation": "UTC+4.",
+      "id": "general-gtime-zones-1",
+      "difficulty": 1,
+      "tags": [
+        "time-zones"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many main time zones are there?",
+      "acceptedAnswers": [
+        "About 24"
+      ],
+      "explanation": "24 zones.",
+      "id": "general-gtime-zones-2",
+      "difficulty": 1,
+      "tags": [
+        "time-zones"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: uTC+4 - UAE time is 4 hours ahead of UTC.",
+      "answer": true,
+      "explanation": "UAE time is 4 hours ahead of UTC.",
+      "id": "general-gtime-zones-3",
+      "difficulty": 1,
+      "tags": [
+        "time-zones"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Earth's 24-hour spin is divided into 24 _____s, each about 1 hour different.",
+      "acceptedAnswers": [
+        "time zone",
+        "time-zone"
+      ],
+      "explanation": "time zone: A region with the same standard time.",
+      "id": "general-gtime-zones-4",
+      "difficulty": 1,
+      "tags": [
+        "time-zones"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about time zones is true?",
+      "options": [
+        "UTC+4",
+        "24 zones",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "UAE time is 4 hours ahead of UTC.",
+      "id": "general-gtime-zones-5",
+      "difficulty": 1,
+      "tags": [
+        "time-zones"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many fils are in one dirham?",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "100 fils = 1 dirham.",
+      "id": "general-gmoney-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "money-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a plan for spending money called?",
+      "acceptedAnswers": [
+        "A budget"
+      ],
+      "explanation": "A budget.",
+      "id": "general-gmoney-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "money-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 100 fils = 1 dirham - UAE currency.",
+      "answer": true,
+      "explanation": "UAE currency.",
+      "id": "general-gmoney-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "money-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Every country has _____: UAE dirhams (AED) and fils (1 AED = 100 fils), US dollars ($), euros (€), British pounds (£), Japanese yen (¥).",
+      "acceptedAnswers": [
+        "currency"
+      ],
+      "explanation": "currency: A country's money system.",
+      "id": "general-gmoney-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "money-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about money and coins is true?",
+      "options": [
+        "100 fils = 1 dirham",
+        "Save in a bank",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "UAE currency.",
+      "id": "general-gmoney-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "money-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name four ways to travel?",
+      "acceptedAnswers": [
+        "Road, rail, water, air"
+      ],
+      "explanation": "Those four.",
+      "id": "general-gtransport-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "transport-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What safety strap do you wear in a car?",
+      "acceptedAnswers": [
+        "A seatbelt"
+      ],
+      "explanation": "A seatbelt.",
+      "id": "general-gtransport-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "transport-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four types - Road, rail, water, air.",
+      "answer": true,
+      "explanation": "Road, rail, water, air.",
+      "id": "general-gtransport-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "transport-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Each has pros and cons - walking and cycling are healthy and green; _____ reduces traffic; planes are fastest for long distances.",
+      "acceptedAnswers": [
+        "public transport",
+        "public-transport"
+      ],
+      "explanation": "public transport: Shared vehicles - buses, trains, metro.",
+      "id": "general-gtransport-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "transport-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about getting around is true?",
+      "options": [
+        "Four types",
+        "Safety gear",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Road, rail, water, air.",
+      "id": "general-gtransport-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "transport-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What lets us talk face-to-face over a screen from far away?",
+      "acceptedAnswers": [
+        "A video call"
+      ],
+      "explanation": "Video calls.",
+      "id": "general-gcommunication-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "communication-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who invented the telephone in 1876?",
+      "acceptedAnswers": [
+        "Alexander Graham Bell"
+      ],
+      "explanation": "Bell.",
+      "id": "general-gcommunication-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "communication-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: internet - Instant global messaging.",
+      "answer": true,
+      "explanation": "Instant global messaging.",
+      "id": "general-gcommunication-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "communication-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ evolved: speaking and gestures, then writing (letters, books), then telephone (1876), radio, TV, and today the internet - email, messages, video calls and social media.",
+      "acceptedAnswers": [
+        "communication"
+      ],
+      "explanation": "communication: Sharing information with others.",
+      "id": "general-gcommunication-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "communication-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how we communicate is true?",
+      "options": [
+        "Internet",
+        "Telephone 1876",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Instant global messaging.",
+      "id": "general-gcommunication-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "communication-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the orbiting space laboratory called?",
+      "acceptedAnswers": [
+        "The ISS (International Space Station)"
+      ],
+      "explanation": "The ISS.",
+      "id": "general-gspace-exploration-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "space-exploration-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which UAE probe reached Mars in 2021?",
+      "acceptedAnswers": [
+        "The Hope probe (Al Amal)"
+      ],
+      "explanation": "Hope / Al Amal.",
+      "id": "general-gspace-exploration-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "space-exploration-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: iSS orbits every 90 min - 16 sunrises a day up there!",
+      "answer": true,
+      "explanation": "16 sunrises a day up there!",
+      "id": "general-gspace-exploration-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "space-exploration-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Since Sputnik (1957) and the Moon landing (1969), humans have launched thousands of _____s for GPS, weather, TV and science.",
+      "acceptedAnswers": [
+        "satellite"
+      ],
+      "explanation": "satellite: An object orbiting Earth.",
+      "id": "general-gspace-exploration-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "space-exploration-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about humans in space is true?",
+      "options": [
+        "ISS orbits every 90 min",
+        "UAE Hope probe 2021",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "16 sunrises a day up there!",
+      "id": "general-gspace-exploration-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "space-exploration-gk"
+      ],
+      "imageId": "moon"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When did dinosaurs die out?",
+      "acceptedAnswers": [
+        "About 66 million years ago"
+      ],
+      "explanation": "66 million years ago.",
+      "id": "general-gdinosaurs-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "dinosaurs-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are birds descended from?",
+      "acceptedAnswers": [
+        "Dinosaurs"
+      ],
+      "explanation": "Birds evolved from dinosaurs.",
+      "id": "general-gdinosaurs-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "dinosaurs-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 66 million years ago - They died out then.",
+      "answer": true,
+      "explanation": "They died out then.",
+      "id": "general-gdinosaurs-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "dinosaurs-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s and bones tell us about them.",
+      "acceptedAnswers": [
+        "fossil"
+      ],
+      "explanation": "fossil: Preserved remains in rock.",
+      "id": "general-gdinosaurs-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "dinosaurs-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about dinosaurs is true?",
+      "options": [
+        "66 million years ago",
+        "Birds are dinosaurs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "They died out then.",
+      "id": "general-gdinosaurs-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "dinosaurs-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What percent of Earth do oceans cover?",
+      "acceptedAnswers": [
+        "About 71%"
+      ],
+      "explanation": "About 71%.",
+      "id": "general-goceans-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "oceans-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the deepest place in the ocean?",
+      "acceptedAnswers": [
+        "The Mariana Trench"
+      ],
+      "explanation": "The Mariana Trench, ~11 km.",
+      "id": "general-goceans-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "oceans-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 71% of Earth - Oceans cover most of the planet.",
+      "answer": true,
+      "explanation": "Oceans cover most of the planet.",
+      "id": "general-goceans-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "oceans-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "They regulate climate, produce much of our oxygen (phyto_____), and are home to whales, fish, coral reefs and the deepest place - the Mariana Trench (~11 km).",
+      "acceptedAnswers": [
+        "plankton"
+      ],
+      "explanation": "plankton: Tiny drifting sea organisms.",
+      "id": "general-goceans-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "oceans-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the oceans is true?",
+      "options": [
+        "71% of Earth",
+        "Mariana Trench",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Oceans cover most of the planet.",
+      "id": "general-goceans-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "oceans-gk"
+      ],
+      "imageId": "rain-cloud"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the world's highest mountain?",
+      "acceptedAnswers": [
+        "Mount Everest (8,849 m)"
+      ],
+      "explanation": "Everest, in the Himalayas.",
+      "id": "general-gmountains-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "mountains-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the UAE's highest mountain?",
+      "acceptedAnswers": [
+        "Jebel Jais"
+      ],
+      "explanation": "Jebel Jais in Ras Al Khaimah.",
+      "id": "general-gmountains-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "mountains-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: everest 8,849 m - The world's highest mountain.",
+      "answer": true,
+      "explanation": "The world's highest mountain.",
+      "id": "general-gmountains-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "mountains-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Himalayas in Asia include Mount Everest (8,849 m), the world's highest _____.",
+      "acceptedAnswers": [
+        "peak"
+      ],
+      "explanation": "peak: The top of a mountain.",
+      "id": "general-gmountains-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "mountains-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mountains is true?",
+      "options": [
+        "Everest 8,849 m",
+        "Jebel Jais",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The world's highest mountain.",
+      "id": "general-gmountains-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "mountains-gk"
+      ],
+      "imageId": "earth-seasons"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How much rain do deserts get yearly?",
+      "acceptedAnswers": [
+        "Less than 250 mm"
+      ],
+      "explanation": "Under 250 mm.",
+      "id": "general-gdeserts-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "deserts-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What fertile spot in a desert has water?",
+      "acceptedAnswers": [
+        "An oasis"
+      ],
+      "explanation": "An oasis.",
+      "id": "general-gdeserts-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "deserts-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: <250 mm rain - Very little rain.",
+      "answer": true,
+      "explanation": "Very little rain.",
+      "id": "general-gdeserts-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "deserts-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Deserts is known for: Very dry. The missing word is _____.",
+      "acceptedAnswers": [
+        "arid"
+      ],
+      "explanation": "arid: Very dry.",
+      "id": "general-gdeserts-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "deserts-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about deserts is true?",
+      "options": [
+        "<250 mm rain",
+        "Antarctica is a desert",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Very little rain.",
+      "id": "general-gdeserts-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "deserts-gk"
+      ],
+      "imageId": "sun"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is melted rock called when it reaches the surface?",
+      "acceptedAnswers": [
+        "Lava"
+      ],
+      "explanation": "Underground it is magma, and on the surface it is lava.",
+      "id": "general-gvolcanoes-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: magma and lava - Magma is melted rock underground and lava is the same rock at the surface.",
+      "answer": true,
+      "explanation": "Magma is melted rock underground and lava is the same rock at the surface.",
+      "id": "general-gvolcanoes-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The melted rock is called magma underground and _____ once it reaches the surface.",
+      "acceptedAnswers": [
+        "lava"
+      ],
+      "explanation": "lava: Melted rock that has reached the surface.",
+      "id": "general-gvolcanoes-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about volcanoes and lava is true?",
+      "options": [
+        "Magma and lava",
+        "Watching volcanoes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Magma is melted rock underground and lava is the same rock at the surface.",
+      "id": "general-gvolcanoes-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about volcanoes and lava is correct?",
+      "options": [
+        "Watching volcanoes",
+        "Magma and lava",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Around 1,300 volcanoes are monitored by scientists.",
+      "id": "general-gvolcanoes-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do rainbows appear in the afternoon?",
+      "acceptedAnswers": [
+        "They are opposite the Sun"
+      ],
+      "explanation": "A rainbow is always seen opposite the Sun, so it shows in the afternoon.",
+      "id": "general-grainbow-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "rainbow-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: seven colours - Red, orange, yellow, green, blue, indigo and violet make the rainbow.",
+      "answer": true,
+      "explanation": "Red, orange, yellow, green, blue, indigo and violet make the rainbow.",
+      "id": "general-grainbow-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "rainbow-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Rainbows is known for: The band of colours that light splits into. The missing word is _____.",
+      "acceptedAnswers": [
+        "spectrum"
+      ],
+      "explanation": "spectrum: The band of colours that light splits into.",
+      "id": "general-grainbow-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "rainbow-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rainbows is true?",
+      "options": [
+        "Seven colours",
+        "Full circle",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Red, orange, yellow, green, blue, indigo and violet make the rainbow.",
+      "id": "general-grainbow-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "rainbow-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about rainbows is correct?",
+      "options": [
+        "Full circle",
+        "Seven colours",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A rainbow is a complete circle, but we see only half of it.",
+      "id": "general-grainbow-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "rainbow-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why can astronauts jump so high on the Moon?",
+      "acceptedAnswers": [
+        "The Moon's gravity is much weaker"
+      ],
+      "explanation": "Gravity on the Moon is about one sixth of Earth's pull.",
+      "id": "general-ggravity-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "gravity-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one sixth - Gravity on the Moon is about one sixth of gravity on Earth.",
+      "answer": true,
+      "explanation": "Gravity on the Moon is about one sixth of gravity on Earth.",
+      "id": "general-ggravity-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "gravity-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is the force that pulls objects towards each other, and the Earth's gravity keeps us, our buildings and the Moon in place.",
+      "acceptedAnswers": [
+        "gravity"
+      ],
+      "explanation": "gravity: The force that pulls things towards each other.",
+      "id": "general-ggravity-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "gravity-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gravity on earth is true?",
+      "options": [
+        "One sixth",
+        "Pulls the ocean",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gravity on the Moon is about one sixth of gravity on Earth.",
+      "id": "general-ggravity-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "gravity-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about gravity on earth is correct?",
+      "options": [
+        "Pulls the ocean",
+        "One sixth",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Moon's gravity helps make the ocean tides.",
+      "id": "general-ggravity-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "gravity-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why can sound not travel in space?",
+      "acceptedAnswers": [
+        "There is nothing there to carry the vibrations"
+      ],
+      "explanation": "Sound needs air, water or a solid to travel through.",
+      "id": "general-gsound-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "sound-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sound needs a medium - In a vacuum, where there is no air, sound cannot travel.",
+      "answer": true,
+      "explanation": "In a vacuum, where there is no air, sound cannot travel.",
+      "id": "general-gsound-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "sound-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A sound starts when something vibrates, and the _____ pushes the air in waves that our ears pick up.",
+      "acceptedAnswers": [
+        "vibration"
+      ],
+      "explanation": "vibration: A shaking movement.",
+      "id": "general-gsound-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "sound-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how sound travels is true?",
+      "options": [
+        "Sound needs a medium",
+        "Faster in water",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In a vacuum, where there is no air, sound cannot travel.",
+      "id": "general-gsound-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "sound-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about how sound travels is correct?",
+      "options": [
+        "Faster in water",
+        "Sound needs a medium",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sound travels about four times faster in water than in air.",
+      "id": "general-gsound-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "sound-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens to ice when it is heated?",
+      "acceptedAnswers": [
+        "It melts into a liquid"
+      ],
+      "explanation": "Heating a solid turns it into a liquid.",
+      "id": "general-gstates-of-matter-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "states-of-matter-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: three states - Solid, liquid and gas are the three states of matter.",
+      "answer": true,
+      "explanation": "Solid, liquid and gas are the three states of matter.",
+      "id": "general-gstates-of-matter-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "states-of-matter-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Solids, Liquids and Gases is known for: Whether something is a solid, liquid or gas. The missing word is _____.",
+      "acceptedAnswers": [
+        "state of matter",
+        "state-of-matter"
+      ],
+      "explanation": "state of matter: Whether something is a solid, liquid or gas.",
+      "id": "general-gstates-of-matter-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "states-of-matter-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about solids, liquids and gases is true?",
+      "options": [
+        "Three states",
+        "Water does it too",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Solid, liquid and gas are the three states of matter.",
+      "id": "general-gstates-of-matter-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "states-of-matter-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about solids, liquids and gases is correct?",
+      "options": [
+        "Water does it too",
+        "Three states",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ice melts to water and water evaporates to vapour.",
+      "id": "general-gstates-of-matter-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "states-of-matter-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are most fossils formed from?",
+      "acceptedAnswers": [
+        "Body parts like bones and shells"
+      ],
+      "explanation": "Hard parts survive best and can turn into stone.",
+      "id": "general-gfossils-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "fossils-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: rock layers - Scientists read the age of fossils from the rock layers around them.",
+      "answer": true,
+      "explanation": "Scientists read the age of fossils from the rock layers around them.",
+      "id": "general-gfossils-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "fossils-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s form when an organism is buried quickly in mud or sand and hard parts such as bones, shells or teeth slowly turn into stone.",
+      "acceptedAnswers": [
+        "fossil"
+      ],
+      "explanation": "fossil: The preserved remains or traces of ancient life.",
+      "id": "general-gfossils-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "fossils-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how fossils form is true?",
+      "options": [
+        "Rock layers",
+        "Dinosaur clues",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scientists read the age of fossils from the rock layers around them.",
+      "id": "general-gfossils-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "fossils-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about how fossils form is correct?",
+      "options": [
+        "Dinosaur clues",
+        "Rock layers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fossils are the main evidence that dinosaurs existed.",
+      "id": "general-gfossils-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "fossils-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What green substance in leaves catches sunlight?",
+      "acceptedAnswers": [
+        "Chlorophyll"
+      ],
+      "explanation": "Chlorophyll lets plants trap light energy for making food.",
+      "id": "general-gplants-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "plants-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: chlorophyll - The green substance in leaves that traps sunlight.",
+      "answer": true,
+      "explanation": "The green substance in leaves that traps sunlight.",
+      "id": "general-gplants-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "plants-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Plants are green because of _____, a green substance in their leaves that catches sunlight.",
+      "acceptedAnswers": [
+        "chlorophyll"
+      ],
+      "explanation": "chlorophyll: The green colour in leaves that catches sunlight.",
+      "id": "general-gplants-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "plants-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about plants around us is true?",
+      "options": [
+        "Chlorophyll",
+        "Oxygen",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The green substance in leaves that traps sunlight.",
+      "id": "general-gplants-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "plants-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about plants around us is correct?",
+      "options": [
+        "Oxygen",
+        "Chlorophyll",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plants release the oxygen we breathe.",
+      "id": "general-gplants-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "plants-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens to energy in a solar panel?",
+      "acceptedAnswers": [
+        "Light energy becomes electricity"
+      ],
+      "explanation": "The panel changes one form of energy into another.",
+      "id": "general-genergy-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "energy-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: energy is never lost - It only changes from one form into another.",
+      "answer": true,
+      "explanation": "It only changes from one form into another.",
+      "id": "general-genergy-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "energy-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ comes in many forms: light from the Sun, heat from a fire, movement, sound and electricity.",
+      "acceptedAnswers": [
+        "energy"
+      ],
+      "explanation": "energy: The ability to make things happen.",
+      "id": "general-genergy-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "energy-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about energy around us is true?",
+      "options": [
+        "Energy is never lost",
+        "Solar panels",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It only changes from one form into another.",
+      "id": "general-genergy-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "energy-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about energy around us is correct?",
+      "options": [
+        "Solar panels",
+        "Energy is never lost",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "They turn sunlight into electricity.",
+      "id": "general-genergy-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "energy-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which force slows a bicycle down?",
+      "acceptedAnswers": [
+        "Friction"
+      ],
+      "explanation": "Friction acts between the tyres and the road.",
+      "id": "general-gforces-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "forces-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: push and pull - All forces are a push or a pull.",
+      "answer": true,
+      "explanation": "All forces are a push or a pull.",
+      "id": "general-gforces-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "forces-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a push or a pull, and forces change the speed, direction or shape of an object.",
+      "acceptedAnswers": [
+        "force"
+      ],
+      "explanation": "force: A push or a pull.",
+      "id": "general-gforces-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "forces-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about forces you cannot see is true?",
+      "options": [
+        "Push and pull",
+        "Friction wears things out",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "All forces are a push or a pull.",
+      "id": "general-gforces-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "forces-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about forces you cannot see is correct?",
+      "options": [
+        "Friction wears things out",
+        "Push and pull",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It slows sliding and wears out shoes and tyres.",
+      "id": "general-gforces-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "forces-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a habitat provide?",
+      "acceptedAnswers": [
+        "Food, water, shelter and space"
+      ],
+      "explanation": "Those four needs are what a habitat must supply.",
+      "id": "general-ghabitats-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "habitats-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four needs - A habitat must supply food, water, shelter and space.",
+      "answer": true,
+      "explanation": "A habitat must supply food, water, shelter and space.",
+      "id": "general-ghabitats-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "habitats-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ gives an animal everything it needs: food, water, shelter and space to breed.",
+      "acceptedAnswers": [
+        "habitat"
+      ],
+      "explanation": "habitat: The natural home of a plant or animal.",
+      "id": "general-ghabitats-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "habitats-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about habitats is true?",
+      "options": [
+        "Four needs",
+        "Specialised animals",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A habitat must supply food, water, shelter and space.",
+      "id": "general-ghabitats-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "habitats-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about habitats is correct?",
+      "options": [
+        "Specialised animals",
+        "Four needs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each habitat suits the species that live there.",
+      "id": "general-ghabitats-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "habitats-gk"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What starts every food chain?",
+      "acceptedAnswers": [
+        "A green plant"
+      ],
+      "explanation": "Plants are producers that make their own food.",
+      "id": "general-gfood-chain-basics-1",
+      "difficulty": 1,
+      "tags": [
+        "food-chain-basics"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: producers first - Green plants start every food chain.",
+      "answer": true,
+      "explanation": "Green plants start every food chain.",
+      "id": "general-gfood-chain-basics-2",
+      "difficulty": 1,
+      "tags": [
+        "food-chain-basics"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Every food chain begins with a _____, usually a green plant that makes its own food.",
+      "acceptedAnswers": [
+        "producer"
+      ],
+      "explanation": "producer: A living thing that makes its own food, like a plant.",
+      "id": "general-gfood-chain-basics-3",
+      "difficulty": 1,
+      "tags": [
+        "food-chain-basics"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about food chain basics is true?",
+      "options": [
+        "Producers first",
+        "Food webs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Green plants start every food chain.",
+      "id": "general-gfood-chain-basics-4",
+      "difficulty": 1,
+      "tags": [
+        "food-chain-basics"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about food chain basics is correct?",
+      "options": [
+        "Food webs",
+        "Producers first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Most animals eat several things, so chains join into webs.",
+      "id": "general-gfood-chain-basics-5",
+      "difficulty": 1,
+      "tags": [
+        "food-chain-basics"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do many desert animals avoid the heat?",
+      "acceptedAnswers": [
+        "They move about at night and rest in shade"
+      ],
+      "explanation": "Desert animals are active in the cool of the night.",
+      "id": "general-gdesert-animals-gk-1",
+      "difficulty": 1,
+      "tags": [
+        "desert-animals-gk"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: night hunters - Many desert animals move only after sunset.",
+      "answer": true,
+      "explanation": "Many desert animals move only after sunset.",
+      "id": "general-gdesert-animals-gk-2",
+      "difficulty": 1,
+      "tags": [
+        "desert-animals-gk"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In hot _____s animals survive by hiding in the shade during the day and moving at night.",
+      "acceptedAnswers": [
+        "desert"
+      ],
+      "explanation": "desert: A very dry place with little rain.",
+      "id": "general-gdesert-animals-gk-3",
+      "difficulty": 1,
+      "tags": [
+        "desert-animals-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about desert animals is true?",
+      "options": [
+        "Night hunters",
+        "Water from food",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many desert animals move only after sunset.",
+      "id": "general-gdesert-animals-gk-4",
+      "difficulty": 1,
+      "tags": [
+        "desert-animals-gk"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about desert animals is correct?",
+      "options": [
+        "Water from food",
+        "Night hunters",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Camel milk and desert plants give many animals their water.",
+      "id": "general-gdesert-animals-gk-5",
+      "difficulty": 1,
+      "tags": [
+        "desert-animals-gk"
+      ]
     }
   ],
   "assets": [
     {
       "id": "sun",
-      "full": "images/sun.webp",
-      "thumb": "images/sun.thumb.webp"
+      "full": "images/standardized/sun.webp",
+      "thumb": "images/standardized/sun.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "earth-seasons",
-      "full": "images/earth-seasons.webp",
-      "thumb": "images/earth-seasons.thumb.webp"
+      "full": "images/standardized/earth-seasons.webp",
+      "thumb": "images/standardized/earth-seasons.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "rain-cloud",
-      "full": "images/rain-cloud.webp",
-      "thumb": "images/rain-cloud.thumb.webp"
+      "full": "images/standardized/rain-cloud.webp",
+      "thumb": "images/standardized/rain-cloud.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "shadow",
-      "full": "images/shadow.webp",
-      "thumb": "images/shadow.thumb.webp"
+      "full": "images/standardized/shadow.webp",
+      "thumb": "images/standardized/shadow.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "clouds",
-      "full": "images/clouds.webp",
-      "thumb": "images/clouds.thumb.webp"
+      "full": "images/standardized/clouds.webp",
+      "thumb": "images/standardized/clouds.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "five-senses",
-      "full": "images/five-senses.webp",
-      "thumb": "images/five-senses.thumb.webp"
+      "full": "images/standardized/five-senses.webp",
+      "thumb": "images/standardized/five-senses.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "moon",
-      "full": "images/moon.webp",
-      "thumb": "images/moon.thumb.webp"
+      "full": "images/standardized/moon.webp",
+      "thumb": "images/standardized/moon.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "volcanoes-gk-steps",
+      "full": "images/general-knowledge/volcanoes-gk-steps.svg",
+      "thumb": "images/general-knowledge/volcanoes-gk-steps.svg",
+      "alt": "Inside a volcano"
+    },
+    {
+      "id": "rainbow-gk-steps",
+      "full": "images/general-knowledge/rainbow-gk-steps.svg",
+      "thumb": "images/general-knowledge/rainbow-gk-steps.svg",
+      "alt": "Making a rainbow"
+    },
+    {
+      "id": "gravity-gk-steps",
+      "full": "images/general-knowledge/gravity-gk-steps.svg",
+      "thumb": "images/general-knowledge/gravity-gk-steps.svg",
+      "alt": "What gravity does"
+    },
+    {
+      "id": "sound-gk-steps",
+      "full": "images/general-knowledge/sound-gk-steps.svg",
+      "thumb": "images/general-knowledge/sound-gk-steps.svg",
+      "alt": "How sound travels"
+    },
+    {
+      "id": "states-of-matter-gk-steps",
+      "full": "images/general-knowledge/states-of-matter-gk-steps.svg",
+      "thumb": "images/general-knowledge/states-of-matter-gk-steps.svg",
+      "alt": "Changing state"
+    },
+    {
+      "id": "fossils-gk-steps",
+      "full": "images/general-knowledge/fossils-gk-steps.svg",
+      "thumb": "images/general-knowledge/fossils-gk-steps.svg",
+      "alt": "How a fossil forms"
+    },
+    {
+      "id": "plants-gk-steps",
+      "full": "images/general-knowledge/plants-gk-steps.svg",
+      "thumb": "images/general-knowledge/plants-gk-steps.svg",
+      "alt": "How plants make food"
+    },
+    {
+      "id": "energy-gk-steps",
+      "full": "images/general-knowledge/energy-gk-steps.svg",
+      "thumb": "images/general-knowledge/energy-gk-steps.svg",
+      "alt": "Energy changes form"
+    },
+    {
+      "id": "forces-gk-steps",
+      "full": "images/general-knowledge/forces-gk-steps.svg",
+      "thumb": "images/general-knowledge/forces-gk-steps.svg",
+      "alt": "Forces at work"
+    },
+    {
+      "id": "habitats-gk-steps",
+      "full": "images/general-knowledge/habitats-gk-steps.svg",
+      "thumb": "images/general-knowledge/habitats-gk-steps.svg",
+      "alt": "A good habitat"
+    },
+    {
+      "id": "food-chain-basics-steps",
+      "full": "images/general-knowledge/food-chain-basics-steps.svg",
+      "thumb": "images/general-knowledge/food-chain-basics-steps.svg",
+      "alt": "A food chain"
+    },
+    {
+      "id": "desert-animals-gk-steps",
+      "full": "images/general-knowledge/desert-animals-gk-steps.svg",
+      "thumb": "images/general-knowledge/desert-animals-gk-steps.svg",
+      "alt": "Surviving the desert"
     }
   ],
   "attributions": {
@@ -791,6 +6528,114 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true
+    },
+    "volcanoes-gk-steps": {
+      "title": "Inside a volcano (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "rainbow-gk-steps": {
+      "title": "Making a rainbow (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "gravity-gk-steps": {
+      "title": "What gravity does (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "sound-gk-steps": {
+      "title": "How sound travels (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "states-of-matter-gk-steps": {
+      "title": "Changing state (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "fossils-gk-steps": {
+      "title": "How a fossil forms (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "plants-gk-steps": {
+      "title": "How plants make food (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "energy-gk-steps": {
+      "title": "Energy changes form (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "forces-gk-steps": {
+      "title": "Forces at work (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "habitats-gk-steps": {
+      "title": "A good habitat (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "food-chain-basics-steps": {
+      "title": "A food chain (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "desert-animals-gk-steps": {
+      "title": "Surviving the desert (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

@@ -1,0 +1,67 @@
+# Publishes the built media assets (dist/images/*) to Cloudflare R2.
+#
+# Required repository secrets (set once in GitHub -> Settings -> Secrets):
+#   CLOUDFLARE_API_TOKEN   API token with "R2 Storage:Edit" on the account
+#   CLOUDFLARE_ACCOUNT_ID  Cloudflare account id
+#   R2_BUCKET              bucket name, e.g. kdw-assets
+#
+# Run manually from Actions after `Publish the content library`, or wire it
+# to run after that workflow. Never put tokens in this file.
+name: Publish assets to R2
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  publish-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the content library
+        working-directory: content-repo
+        run: python tools/build_content.py
+
+      - name: Install wrangler
+        run: npm install --no-save wrangler
+
+      - name: Apply the bucket CORS rule
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          cat > cors.json <<'EOF'
+          [
+            {
+              "AllowedOrigins": ["https://afyjaslamvp-create.github.io"],
+              "AllowedMethods": ["GET", "HEAD"],
+              "AllowedHeaders": ["*"],
+              "ExposeHeaders": ["ETag"],
+              "MaxAgeSeconds": 86400
+            }
+          ]
+          EOF
+          npx wrangler r2 bucket cors put "${{ secrets.R2_BUCKET }}" --file cors.json
+
+      - name: Upload hashed assets (immutable cache)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        working-directory: content-repo
+        run: |
+          for f in dist/images/*; do
+            name="$(basename "$f")"
+            case "$name" in
+              *.webp) ct="image/webp" ;;
+              *.svg)  ct="image/svg+xml" ;;
+              *.png)  ct="image/png" ;;
+              *)      ct="application/octet-stream" ;;
+            esac
+            npx wrangler r2 object put "${{ secrets.R2_BUCKET }}/assets/$name" \
+              --file "$f" --content-type "$ct" \
+              --cache-control "public, max-age=31536000, immutable"
+          done

@@ -26,11 +26,21 @@ MANIFEST_SCHEMA_VERSION = 1
 # at least this app version.
 APP_VERSION_WITH_RICH_FIELDS = "1.1.0"
 
+# The first app version that understands fill-in-the-blank questions.
+APP_VERSION_WITH_FILL_BLANK = "1.2.0"
+
 PACK_ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$", re.IGNORECASE)
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
 
-QUESTION_TYPES = ("multiple-choice", "true-false", "short-answer", "matching", "ordering")
+QUESTION_TYPES = (
+    "multiple-choice",
+    "true-false",
+    "short-answer",
+    "fill-blank",
+    "matching",
+    "ordering",
+)
 
 # Entry fields that were added after the first release of the app.
 RICH_ENTRY_FIELDS = (
@@ -463,12 +473,14 @@ def _validate_question(question: Any, where: str, problems: list[str]) -> None:
     elif question_type == "true-false":
         if not isinstance(question.get("answer"), bool):
             problems.append(f"{where}: question.answer must be true or false")
-    elif question_type == "short-answer":
+    elif question_type in ("short-answer", "fill-blank"):
         accepted = question.get("acceptedAnswers")
         if not isinstance(accepted, list) or not accepted:
             problems.append(f"{where}: question.acceptedAnswers must hold at least one answer")
         elif any(not is_text(answer, maximum=200) for answer in accepted):
             problems.append(f"{where}: question.acceptedAnswers must only contain short text")
+        if question_type == "fill-blank" and "_____" not in str(question.get("prompt", "")):
+            problems.append(f"{where}: fill-blank prompt must contain a _____ blank marker")
     elif question_type == "matching":
         pairs = question.get("pairs")
         if not isinstance(pairs, list) or not 2 <= len(pairs) <= MAX_MATCHING_PAIRS:
@@ -676,6 +688,12 @@ def required_app_version(pack: Any) -> str | None:
     )
     if uses_rich_entry or uses_matching:
         return APP_VERSION_WITH_RICH_FIELDS
+    uses_fill_blank = any(
+        isinstance(question, dict) and question.get("type") == "fill-blank"
+        for question in questions
+    )
+    if uses_fill_blank:
+        return APP_VERSION_WITH_FILL_BLANK
     return None
 
 
@@ -779,6 +797,67 @@ def validate_library(packs: list[dict], *, content_dir: str | None = None) -> li
                         f"'{previous[0]}' and '{pack_id}'"
                     )
 
+    return problems
+
+
+def normalize_prompt(text: Any) -> str:
+    """Normalise a question prompt so near-duplicates are caught."""
+    if not isinstance(text, str):
+        return ""
+    return re.sub(r"\s+", " ", text.strip().lower())
+
+
+def validate_quality(packs: list[Any]) -> list[str]:
+    """Educational quality rules that go beyond structural validation.
+
+    These catch the things that make a library feel padded: duplicated
+    questions, duplicated topics, copy-pasted grade levels and questions
+    without an explanation.
+    """
+    problems: list[str] = []
+    seen_prompts: dict[str, str] = {}
+    for pack in packs:
+        if not isinstance(pack, dict):
+            continue
+        pack_id = pack.get("packId", "<unknown>")
+        titles: dict[str, str] = {}
+        for entry in pack.get("entries", []) or []:
+            if not isinstance(entry, dict):
+                continue
+            entry_id = entry.get("id", "<unknown>")
+            title = str(entry.get("title", "")).strip().lower()
+            if title:
+                if title in titles:
+                    problems.append(
+                        f"quality: pack '{pack_id}' has two topics titled "
+                        f"'{entry.get('title')}' ('{titles[title]}' and '{entry_id}')"
+                    )
+                titles[title] = entry_id
+            g1 = (entry.get("grade1") or {}).get("body") if isinstance(entry.get("grade1"), dict) else None
+            g2 = (entry.get("grade2") or {}).get("body") if isinstance(entry.get("grade2"), dict) else None
+            if g1 and g2 and g1.strip() == g2.strip():
+                problems.append(
+                    f"quality: entry '{entry_id}' has identical grade 1 and grade 2 text"
+                )
+            if (g1 or g2 or entry.get("sections")) and not (entry.get("keywords") or []):
+                problems.append(f"quality: entry '{entry_id}' has no keywords")
+            if (g1 or g2 or entry.get("sections")) and not entry.get("readMinutes"):
+                problems.append(f"quality: entry '{entry_id}' has no reading time")
+        for question in pack.get("questions", []) or []:
+            if not isinstance(question, dict):
+                continue
+            qid = question.get("id", "<unknown>")
+            if not str(question.get("explanation", "")).strip():
+                problems.append(f"quality: question '{qid}' in pack '{pack_id}' has no explanation")
+            key = normalize_prompt(question.get("prompt"))
+            if key:
+                if key in seen_prompts:
+                    problems.append(
+                        f"quality: question '{qid}' in pack '{pack_id}' repeats the prompt of "
+                        f"'{seen_prompts[key]}'"
+                    )
+                else:
+                    seen_prompts[key] = f"{pack_id}/{qid}"
     return problems
 
 

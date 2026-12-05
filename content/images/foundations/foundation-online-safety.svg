@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" role="img">
+<rect width="1280" height="960" fill="#edf3df"/>
+<rect x="70" y="70" width="1140" height="820" rx="45" fill="#ffffff"/>
+<g font-family="Verdana, sans-serif" fill="#244a36">
+<text x="130" y="145" font-size="22" letter-spacing="4">NOTICE • CONNECT • EXPLAIN</text>
+<text x="130" y="220" font-size="44" font-weight="bold">Staying safe online</text>
+<rect x="130" y="360" width="485" height="290" rx="24" fill="#e8f3ee"/>
+<text x="158" y="418" font-size="28" font-weight="bold">link</text>
+<text x="158" y="500" font-size="23">Something you can select to</text>
+<text x="158" y="532" font-size="23">open another page or</text>
+<text x="158" y="564" font-size="23">resource.</text>
+<rect x="665" y="360" width="485" height="290" rx="24" fill="#fff5dc"/>
+<text x="693" y="418" font-size="28" font-weight="bold">download</text>
+<text x="693" y="500" font-size="23">To copy information from</text>
+<text x="693" y="532" font-size="23">another computer to your</text>
+<text x="693" y="564" font-size="23">device.</text>
+<text x="130" y="735" font-size="25">What should you do when a screen makes you uncomfortable?</text>
+<text x="130" y="840" font-size="19" fill="#62746b">Word diagram • Explore the lesson to investigate</text>
+</g></svg>

@@ -1,6 +1,6 @@
 {
   "packId": "geography",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Geography",
   "description": "Rivers, mountains, deserts and our big planet.",
@@ -25,7 +25,68 @@
         "continent",
         "world"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "From biggest to smallest the continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
+        "keyWords": [
+          "continent",
+          "world"
+        ]
+      },
+      "grade2": {
+        "body": "From biggest to smallest the continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia. About 30 percent of the land is covered by deserts, forests and mountains. Asia is home to more than half the world's people. Antarctica is the coldest continent. Australia is the only continent that is also one country.",
+        "keyWords": [
+          "continent",
+          "world"
+        ]
+      },
+      "sections": [
+        {
+          "id": "continents-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "From biggest to smallest the continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+          ]
+        },
+        {
+          "id": "continents-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "From biggest to smallest the continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia. About 30 percent of the land is covered by deserts, forests and mountains. Asia is home to more than half the world's people. Antarctica is the coldest continent. Australia is the only continent that is also one country."
+          ]
+        },
+        {
+          "id": "continents-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Asia is home to more than half the world's people."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Antarctica is the coldest continent."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Australia is the only continent that is also one country."
+            }
+          ]
+        },
+        {
+          "id": "continents-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geo-q1"
+        }
+      ]
     },
     {
       "id": "rivers",
@@ -44,7 +105,68 @@
         "river",
         "water"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A river starts high up where water springs from the ground.",
+        "keyWords": [
+          "river",
+          "water"
+        ]
+      },
+      "grade2": {
+        "body": "A river starts high up where water springs from the ground. It joins other streams and grows wider as it travels. The longest river in the world is the Nile in Africa, and the Amazon carries more water than any other river. The Nile is about 6,650 kilometres long. Rivers carry soil downhill and make fertile farmland. The Amazon rainforest is named after the Amazon river.",
+        "keyWords": [
+          "river",
+          "water"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rivers-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A river starts high up where water springs from the ground."
+          ]
+        },
+        {
+          "id": "rivers-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A river starts high up where water springs from the ground. It joins other streams and grows wider as it travels. The longest river in the world is the Nile in Africa, and the Amazon carries more water than any other river. The Nile is about 6,650 kilometres long. Rivers carry soil downhill and make fertile farmland. The Amazon rainforest is named after the Amazon river."
+          ]
+        },
+        {
+          "id": "rivers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Nile is about 6,650 kilometres long."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Rivers carry soil downhill and make fertile farmland."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The Amazon rainforest is named after the Amazon river."
+            }
+          ]
+        },
+        {
+          "id": "rivers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-legacy-rivers"
+        }
+      ]
     },
     {
       "id": "mountains",
@@ -63,7 +185,68 @@
         "mountain",
         "peak"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Mountains form when the ground pushes up.",
+        "keyWords": [
+          "mountain",
+          "peak"
+        ]
+      },
+      "grade2": {
+        "body": "Mountains form when the ground pushes up. The tallest mountain above sea level is Mount Everest in the Himalayas. Mountains are called the roof of the world and they hold most of our fresh water in snow. Everest is nearly 9 kilometres tall. Snow on high mountains feeds rivers far away. The Andes are the longest mountain range on land.",
+        "keyWords": [
+          "mountain",
+          "peak"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mountains-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Mountains form when the ground pushes up."
+          ]
+        },
+        {
+          "id": "mountains-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Mountains form when the ground pushes up. The tallest mountain above sea level is Mount Everest in the Himalayas. Mountains are called the roof of the world and they hold most of our fresh water in snow. Everest is nearly 9 kilometres tall. Snow on high mountains feeds rivers far away. The Andes are the longest mountain range on land."
+          ]
+        },
+        {
+          "id": "mountains-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Everest is nearly 9 kilometres tall."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Snow on high mountains feeds rivers far away."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The Andes are the longest mountain range on land."
+            }
+          ]
+        },
+        {
+          "id": "mountains-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-legacy-mountains"
+        }
+      ]
     },
     {
       "id": "deserts",
@@ -82,7 +265,68 @@
         "desert",
         "sand"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The biggest hot desert is the Sahara in Africa.",
+        "keyWords": [
+          "desert",
+          "sand"
+        ]
+      },
+      "grade2": {
+        "body": "The biggest hot desert is the Sahara in Africa. Deserts look empty but they are full of life. Camels, snakes and spiders live there, and plants store water in their thick stems. The Sahara can be freezing at night and scorching in the day. Camels can drink very little water for a long time. About one third of the land on Earth is desert.",
+        "keyWords": [
+          "desert",
+          "sand"
+        ]
+      },
+      "sections": [
+        {
+          "id": "deserts-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The biggest hot desert is the Sahara in Africa."
+          ]
+        },
+        {
+          "id": "deserts-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The biggest hot desert is the Sahara in Africa. Deserts look empty but they are full of life. Camels, snakes and spiders live there, and plants store water in their thick stems. The Sahara can be freezing at night and scorching in the day. Camels can drink very little water for a long time. About one third of the land on Earth is desert."
+          ]
+        },
+        {
+          "id": "deserts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Sahara can be freezing at night and scorching in the day."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Camels can drink very little water for a long time."
+            },
+            {
+              "title": "Fact 3",
+              "text": "About one third of the land on Earth is desert."
+            }
+          ]
+        },
+        {
+          "id": "deserts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-legacy-deserts"
+        }
+      ]
     },
     {
       "id": "islands",
@@ -101,7 +345,68 @@
         "island",
         "sea"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "An island can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off.",
+        "keyWords": [
+          "island",
+          "sea"
+        ]
+      },
+      "grade2": {
+        "body": "An island can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off. Australia is the biggest island and the smallest continent. Greenland is the biggest island. Islands can be tiny like a rock in the sea. The Pacific Ocean has more islands than all the other oceans together. Islands can be joined by a bridge or a tunnel.",
+        "keyWords": [
+          "island",
+          "sea"
+        ]
+      },
+      "sections": [
+        {
+          "id": "islands-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "An island can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off."
+          ]
+        },
+        {
+          "id": "islands-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "An island can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off. Australia is the biggest island and the smallest continent. Greenland is the biggest island. Islands can be tiny like a rock in the sea. The Pacific Ocean has more islands than all the other oceans together. Islands can be joined by a bridge or a tunnel."
+          ]
+        },
+        {
+          "id": "islands-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Islands can be tiny like a rock in the sea."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The Pacific Ocean has more islands than all the other oceans together."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Islands can be joined by a bridge or a tunnel."
+            }
+          ]
+        },
+        {
+          "id": "islands-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-legacy-islands"
+        }
+      ]
     },
     {
       "id": "maps",
@@ -120,7 +425,2906 @@
         "map",
         "direction"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A map is a picture of a place drawn flat.",
+        "keyWords": [
+          "map",
+          "direction"
+        ]
+      },
+      "grade2": {
+        "body": "A map is a picture of a place drawn flat. Maps can show the whole world or just one street. Symbols and colours on a map stand for things like roads, rivers and towns. Green usually means forests or parks on a map. A globe is a map of the world on a ball. Compass points help you find north, south, east and west.",
+        "keyWords": [
+          "map",
+          "direction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "maps-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A map is a picture of a place drawn flat."
+          ]
+        },
+        {
+          "id": "maps-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A map is a picture of a place drawn flat. Maps can show the whole world or just one street. Symbols and colours on a map stand for things like roads, rivers and towns. Green usually means forests or parks on a map. A globe is a map of the world on a ball. Compass points help you find north, south, east and west."
+          ]
+        },
+        {
+          "id": "maps-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Green usually means forests or parks on a map."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A globe is a map of the world on a ball."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Compass points help you find north, south, east and west."
+            }
+          ]
+        },
+        {
+          "id": "maps-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-legacy-maps"
+        }
+      ]
+    },
+    {
+      "id": "oceans",
+      "title": "The Five Oceans",
+      "summary": "Huge bodies of salt water covering most of Earth.",
+      "grade1": {
+        "body": "Most of the Earth is covered by ocean - big salty seas. There are five oceans: the Pacific, Atlantic, Indian, Southern and Arctic.",
+        "keyWords": [
+          "ocean",
+          "trench",
+          "current",
+          "tide"
+        ]
+      },
+      "grade2": {
+        "body": "Oceans cover about 71% of Earth's surface and hold 97% of its water. The five oceans are the Pacific (largest and deepest), Atlantic, Indian, Southern (around Antarctica) and Arctic (smallest, around the North Pole). The deepest point is the Mariana Trench, about 11 km down.",
+        "keyWords": [
+          "current",
+          "tide"
+        ]
+      },
+      "sections": [
+        {
+          "id": "oceans-explanation",
+          "title": "How the five oceans works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Oceans cover about 71% of Earth's surface and hold 97% of its water. The five oceans are the Pacific (largest and deepest), Atlantic, Indian, Southern (around Antarctica) and Arctic (smallest, around the North Pole). The deepest point is the Mariana Trench, about 11 km down."
+          ]
+        },
+        {
+          "id": "oceans-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "71% of Earth",
+              "text": "Oceans cover about 71% of Earth's surface.",
+              "imageId": "map"
+            },
+            {
+              "title": "Deepest point",
+              "text": "The Mariana Trench is about 11 km deep."
+            },
+            {
+              "title": "Salty",
+              "text": "Ocean water is salty - about 3.5% salt."
+            }
+          ]
+        },
+        {
+          "id": "oceans-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "ocean",
+              "definition": "A huge body of salt water."
+            },
+            {
+              "term": "trench",
+              "definition": "A very deep valley in the ocean floor."
+            },
+            {
+              "term": "current",
+              "definition": "A river-like flow of water in the ocean."
+            },
+            {
+              "term": "tide",
+              "definition": "The rise and fall of the sea caused by the Moon."
+            }
+          ]
+        },
+        {
+          "id": "oceans-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-goceans-1"
+        }
+      ],
+      "imageIds": [
+        "map"
+      ],
+      "keywords": [
+        "ocean",
+        "water",
+        "Pacific"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "volcanoes",
+      "title": "Volcanoes",
+      "summary": "Mountains that can erupt with hot melted rock.",
+      "grade1": {
+        "body": "A volcano is a mountain with a hole at the top. Hot melted rock called lava can come out when it erupts.",
+        "keyWords": [
+          "magma",
+          "lava",
+          "crater",
+          "eruption"
+        ]
+      },
+      "grade2": {
+        "body": "A volcano forms where melted rock (magma) from deep underground rises through cracks in the crust. When pressure builds, it erupts, sending out lava, ash and gases. There are about 1,500 active volcanoes on Earth, mostly around the Pacific 'Ring of Fire'. Some volcanoes, like Mauna Loa in Hawaii, are huge but gentle.",
+        "keyWords": [
+          "crater",
+          "eruption"
+        ]
+      },
+      "sections": [
+        {
+          "id": "volcanoes-explanation",
+          "title": "How volcanoes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A volcano forms where melted rock (magma) from deep underground rises through cracks in the crust. When pressure builds, it erupts, sending out lava, ash and gases. There are about 1,500 active volcanoes on Earth, mostly around the Pacific 'Ring of Fire'. Some volcanoes, like Mauna Loa in Hawaii, are huge but gentle."
+          ]
+        },
+        {
+          "id": "volcanoes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Ring of Fire",
+              "text": "Most volcanoes are around the Pacific Ocean's Ring of Fire.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Magma vs lava",
+              "text": "Melted rock is magma underground and lava on the surface."
+            }
+          ]
+        },
+        {
+          "id": "volcanoes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "magma",
+              "definition": "Melted rock beneath the surface."
+            },
+            {
+              "term": "lava",
+              "definition": "Melted rock that reaches the surface."
+            },
+            {
+              "term": "crater",
+              "definition": "The bowl-shaped opening at a volcano's top."
+            },
+            {
+              "term": "eruption",
+              "definition": "When a volcano throws out lava, ash and gas."
+            }
+          ]
+        },
+        {
+          "id": "volcanoes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gvolcanoes-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "volcano",
+        "lava",
+        "eruption"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "valleys",
+      "title": "Valleys",
+      "summary": "Low land between hills or mountains, often with a river.",
+      "grade1": {
+        "body": "A valley is low ground between hills or mountains. Rivers often run through valleys.",
+        "keyWords": [
+          "valley",
+          "erosion",
+          "glacier"
+        ]
+      },
+      "grade2": {
+        "body": "Valleys are long low areas between uplands, usually formed by rivers eroding the land over millions of years (V-shaped valleys) or by glaciers (U-shaped valleys). Famous examples include the Grand Canyon in the USA and the Nile Valley in Egypt, where people have farmed beside the river for thousands of years.",
+        "keyWords": [
+          "glacier"
+        ]
+      },
+      "sections": [
+        {
+          "id": "valleys-explanation",
+          "title": "How valleys works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Valleys are long low areas between uplands, usually formed by rivers eroding the land over millions of years (V-shaped valleys) or by glaciers (U-shaped valleys). Famous examples include the Grand Canyon in the USA and the Nile Valley in Egypt, where people have farmed beside the river for thousands of years."
+          ]
+        },
+        {
+          "id": "valleys-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Grand Canyon",
+              "text": "The Grand Canyon in the USA was carved by the Colorado River.",
+              "imageId": "river"
+            },
+            {
+              "title": "River valleys",
+              "text": "Many of the world's first farms grew in river valleys."
+            }
+          ]
+        },
+        {
+          "id": "valleys-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "valley",
+              "definition": "Low land between hills or mountains."
+            },
+            {
+              "term": "erosion",
+              "definition": "Wearing away of rock and soil by water, wind or ice."
+            },
+            {
+              "term": "glacier",
+              "definition": "A slow-moving river of ice."
+            }
+          ]
+        },
+        {
+          "id": "valleys-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gvalleys-1"
+        }
+      ],
+      "imageIds": [
+        "river"
+      ],
+      "keywords": [
+        "valley",
+        "river",
+        "erosion"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "glaciers",
+      "title": "Glaciers",
+      "summary": "Slow rivers of ice that shape the land.",
+      "grade1": {
+        "body": "A glacier is a huge mass of ice that moves very slowly downhill, carving valleys as it goes.",
+        "keyWords": [
+          "glacier",
+          "ice sheet",
+          "iceberg"
+        ]
+      },
+      "grade2": {
+        "body": "Glaciers form where snow piles up and compresses into ice over many years. Gravity makes them flow slowly - a few metres a year - scraping and polishing rock beneath them and carving U-shaped valleys. When glaciers melt at the sea they can form icebergs. Ice sheets cover Antarctica and Greenland.",
+        "keyWords": [
+          "iceberg"
+        ]
+      },
+      "sections": [
+        {
+          "id": "glaciers-explanation",
+          "title": "How glaciers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Glaciers form where snow piles up and compresses into ice over many years. Gravity makes them flow slowly - a few metres a year - scraping and polishing rock beneath them and carving U-shaped valleys. When glaciers melt at the sea they can form icebergs. Ice sheets cover Antarctica and Greenland."
+          ]
+        },
+        {
+          "id": "glaciers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Antarctica",
+              "text": "Antarctica is covered by a huge ice sheet.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Icebergs",
+              "text": "Broken-off glacier ends floating in the sea are icebergs."
+            }
+          ]
+        },
+        {
+          "id": "glaciers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "glacier",
+              "definition": "A slow-moving river of ice."
+            },
+            {
+              "term": "ice sheet",
+              "definition": "A huge area of glacier ice covering land."
+            },
+            {
+              "term": "iceberg",
+              "definition": "A large floating chunk of ice from a glacier."
+            }
+          ]
+        },
+        {
+          "id": "glaciers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gglaciers-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "glacier",
+        "ice",
+        "cold"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "climate-zones",
+      "title": "Climate zones",
+      "summary": "Earth's belts of weather: tropical, temperate, polar.",
+      "grade1": {
+        "body": "Earth has different climate zones. Near the equator it is hot and wet; near the poles it is cold; in between it is temperate.",
+        "keyWords": [
+          "climate",
+          "tropical",
+          "temperate",
+          "polar"
+        ]
+      },
+      "grade2": {
+        "body": "Climate is the usual weather over many years. The main zones are tropical (hot, near the equator), temperate (mild, mid-latitudes like Europe and the USA), and polar (cold, near the poles), plus dry and mountain climates. The tilt of Earth's axis causes seasons within zones.",
+        "keyWords": [
+          "temperate",
+          "polar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "climate-zones-explanation",
+          "title": "How climate zones works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Climate is the usual weather over many years. The main zones are tropical (hot, near the equator), temperate (mild, mid-latitudes like Europe and the USA), and polar (cold, near the poles), plus dry and mountain climates. The tilt of Earth's axis causes seasons within zones."
+          ]
+        },
+        {
+          "id": "climate-zones-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Equator",
+              "text": "The equator is the hottest zone - the tropical belt.",
+              "imageId": "map"
+            },
+            {
+              "title": "Seasons",
+              "text": "Earth's tilt causes seasons."
+            }
+          ]
+        },
+        {
+          "id": "climate-zones-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "climate",
+              "definition": "Usual weather over many years."
+            },
+            {
+              "term": "tropical",
+              "definition": "Hot and near the equator."
+            },
+            {
+              "term": "temperate",
+              "definition": "Mild, with warm summers and cool winters."
+            },
+            {
+              "term": "polar",
+              "definition": "Very cold, near the poles."
+            }
+          ]
+        },
+        {
+          "id": "climate-zones-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gclimate-zones-1"
+        }
+      ],
+      "imageIds": [
+        "map"
+      ],
+      "keywords": [
+        "climate",
+        "zones",
+        "weather"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "compass-directions",
+      "title": "Directions and the compass",
+      "summary": "North, south, east and west help us find our way.",
+      "grade1": {
+        "body": "A compass points to north. The four main directions are north, south, east and west.",
+        "keyWords": [
+          "compass",
+          "cardinal directions",
+          "magnet"
+        ]
+      },
+      "grade2": {
+        "body": "The four cardinal directions are north, south, east and west; halfway between them are northeast, southeast, southwest and northwest. A compass needle is a magnet that points north because Earth itself is a giant magnet. The Sun rises in the east and sets in the west, which also helps us find directions.",
+        "keyWords": [
+          "magnet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "compass-directions-explanation",
+          "title": "How directions and the compass works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The four cardinal directions are north, south, east and west; halfway between them are northeast, southeast, southwest and northwest. A compass needle is a magnet that points north because Earth itself is a giant magnet. The Sun rises in the east and sets in the west, which also helps us find directions."
+          ]
+        },
+        {
+          "id": "compass-directions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Compass",
+              "text": "A compass needle points north.",
+              "imageId": "map"
+            },
+            {
+              "title": "Sun",
+              "text": "The Sun rises in the east and sets in the west."
+            }
+          ]
+        },
+        {
+          "id": "compass-directions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "compass",
+              "definition": "An instrument that shows direction, pointing north."
+            },
+            {
+              "term": "cardinal directions",
+              "definition": "North, south, east and west."
+            },
+            {
+              "term": "magnet",
+              "definition": "An object that attracts iron and points north-south."
+            }
+          ]
+        },
+        {
+          "id": "compass-directions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gcompass-directions-1"
+        }
+      ],
+      "imageIds": [
+        "map"
+      ],
+      "keywords": [
+        "compass",
+        "directions",
+        "north"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "countries-vs-continents",
+      "title": "Countries and continents",
+      "summary": "Continents are huge landmasses; countries are nations inside them.",
+      "grade1": {
+        "body": "A continent is a very big piece of land. A country is a nation with its own government, like the UAE or France.",
+        "keyWords": [
+          "continent",
+          "country",
+          "border"
+        ]
+      },
+      "grade2": {
+        "body": "The seven continents - Asia, Africa, North America, South America, Antarctica, Europe and Australia/Oceania - are the largest landmasses. There are about 195 countries in the world, each inside a continent. Some countries, like Russia, span two continents.",
+        "keyWords": [
+          "border"
+        ]
+      },
+      "sections": [
+        {
+          "id": "countries-vs-continents-explanation",
+          "title": "How countries and continents works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The seven continents - Asia, Africa, North America, South America, Antarctica, Europe and Australia/Oceania - are the largest landmasses. There are about 195 countries in the world, each inside a continent. Some countries, like Russia, span two continents."
+          ]
+        },
+        {
+          "id": "countries-vs-continents-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "195 countries",
+              "text": "There are about 195 countries in the world.",
+              "imageId": "continents"
+            },
+            {
+              "title": "Russia",
+              "text": "Russia spans Europe and Asia."
+            }
+          ]
+        },
+        {
+          "id": "countries-vs-continents-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "continent",
+              "definition": "One of the seven largest landmasses."
+            },
+            {
+              "term": "country",
+              "definition": "A nation with its own government and borders."
+            },
+            {
+              "term": "border",
+              "definition": "The line between two countries."
+            }
+          ]
+        },
+        {
+          "id": "countries-vs-continents-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gcountries-vs-continents-1"
+        }
+      ],
+      "imageIds": [
+        "continents"
+      ],
+      "keywords": [
+        "continents",
+        "countries",
+        "world"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "peninsulas",
+      "title": "Peninsulas",
+      "summary": "Land surrounded by water on three sides.",
+      "grade1": {
+        "body": "A peninsula is land that sticks out into the sea, with water on three sides.",
+        "keyWords": [
+          "peninsula",
+          "isthmus"
+        ]
+      },
+      "grade2": {
+        "body": "A peninsula is a piece of land surrounded by water on three sides but connected to the mainland on the fourth. The Arabian Peninsula, home of the UAE, Saudi Arabia and others, is the world's largest peninsula. Others include Italy and Florida in the USA.",
+        "keyWords": [
+          "peninsula",
+          "isthmus"
+        ]
+      },
+      "sections": [
+        {
+          "id": "peninsulas-explanation",
+          "title": "How peninsulas works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A peninsula is a piece of land surrounded by water on three sides but connected to the mainland on the fourth. The Arabian Peninsula, home of the UAE, Saudi Arabia and others, is the world's largest peninsula. Others include Italy and Florida in the USA."
+          ]
+        },
+        {
+          "id": "peninsulas-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Largest peninsula",
+              "text": "The Arabian Peninsula is the largest peninsula.",
+              "imageId": "island"
+            },
+            {
+              "title": "Italy",
+              "text": "Italy is a famous peninsula in Europe."
+            }
+          ]
+        },
+        {
+          "id": "peninsulas-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "peninsula",
+              "definition": "Land with water on three sides."
+            },
+            {
+              "term": "isthmus",
+              "definition": "A narrow strip of land joining two larger pieces - the opposite of a strait."
+            }
+          ]
+        },
+        {
+          "id": "peninsulas-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gpeninsulas-1"
+        }
+      ],
+      "imageIds": [
+        "island"
+      ],
+      "keywords": [
+        "peninsula",
+        "land",
+        "sea"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "waterfalls",
+      "title": "Waterfalls",
+      "summary": "Rivers falling from high cliffs.",
+      "grade1": {
+        "body": "A waterfall is where a river falls over a cliff. The falling water makes mist and noise.",
+        "keyWords": [
+          "waterfall",
+          "undercut"
+        ]
+      },
+      "grade2": {
+        "body": "A waterfall forms where a river flows over hard rock that resists erosion while softer rock below wears away, undercutting the hard layer until it collapses. Victoria Falls on the Zambezi River between Zambia and Zimbabwe is one of the largest, about 108 m high and 1.7 km wide.",
+        "keyWords": [
+          "waterfall",
+          "undercut"
+        ]
+      },
+      "sections": [
+        {
+          "id": "waterfalls-explanation",
+          "title": "How waterfalls works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A waterfall forms where a river flows over hard rock that resists erosion while softer rock below wears away, undercutting the hard layer until it collapses. Victoria Falls on the Zambezi River between Zambia and Zimbabwe is one of the largest, about 108 m high and 1.7 km wide."
+          ]
+        },
+        {
+          "id": "waterfalls-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Victoria Falls",
+              "text": "Victoria Falls is about 108 m high and 1.7 km wide.",
+              "imageId": "river"
+            },
+            {
+              "title": "Erosion",
+              "text": "Waterfalls grow as softer rock erodes."
+            }
+          ]
+        },
+        {
+          "id": "waterfalls-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "waterfall",
+              "definition": "Where a river falls from a height."
+            },
+            {
+              "term": "undercut",
+              "definition": "When softer rock erodes beneath harder rock."
+            }
+          ]
+        },
+        {
+          "id": "waterfalls-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gwaterfalls-1"
+        }
+      ],
+      "imageIds": [
+        "river"
+      ],
+      "keywords": [
+        "waterfall",
+        "river",
+        "erosion"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "plateaus",
+      "title": "Plateaus",
+      "summary": "High, flat-topped land.",
+      "grade1": {
+        "body": "A plateau is high land with a flat top, like a table made of rock.",
+        "keyWords": [
+          "plateau",
+          "lava"
+        ]
+      },
+      "grade2": {
+        "body": "A plateau is an area of high, flat land raised above the surrounding country, often with steep sides. They form when a whole region of land is lifted up, or when lava spreads out in flat layers. The Deccan Plateau in India is a huge example.",
+        "keyWords": [
+          "plateau",
+          "lava"
+        ]
+      },
+      "sections": [
+        {
+          "id": "plateaus-explanation",
+          "title": "How plateaus works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A plateau is an area of high, flat land raised above the surrounding country, often with steep sides. They form when a whole region of land is lifted up, or when lava spreads out in flat layers. The Deccan Plateau in India is a huge example."
+          ]
+        },
+        {
+          "id": "plateaus-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Table-like",
+              "text": "Plateaus look like flat-topped tables.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Deccan",
+              "text": "India's Deccan Plateau is one of the largest."
+            }
+          ]
+        },
+        {
+          "id": "plateaus-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "plateau",
+              "definition": "High, flat-topped land."
+            },
+            {
+              "term": "lava",
+              "definition": "Melted rock on the surface."
+            }
+          ]
+        },
+        {
+          "id": "plateaus-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gplateaus-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "plateau",
+        "high land",
+        "flat"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "weathering-erosion",
+      "title": "Weathering and erosion",
+      "summary": "How rocks break down and move.",
+      "grade1": {
+        "body": "Wind, rain and ice break rocks into smaller pieces. Rivers and glaciers carry the pieces away. This is erosion.",
+        "keyWords": [
+          "weathering",
+          "erosion",
+          "sediment"
+        ]
+      },
+      "grade2": {
+        "body": "Weathering breaks rocks in place (freeze-thaw, plant roots, chemicals). Erosion moves the broken pieces away by water, wind, ice or gravity. Together they shape mountains, valleys, caves and beaches over millions of years.",
+        "keyWords": [
+          "sediment"
+        ]
+      },
+      "sections": [
+        {
+          "id": "weathering-erosion-explanation",
+          "title": "How weathering and erosion works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Weathering breaks rocks in place (freeze-thaw, plant roots, chemicals). Erosion moves the broken pieces away by water, wind, ice or gravity. Together they shape mountains, valleys, caves and beaches over millions of years."
+          ]
+        },
+        {
+          "id": "weathering-erosion-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Freeze-thaw",
+              "text": "Water freezing in cracks splits rocks.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Beaches",
+              "text": "Sand on beaches comes from eroded rock."
+            }
+          ]
+        },
+        {
+          "id": "weathering-erosion-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "weathering",
+              "definition": "Breaking rocks down in place."
+            },
+            {
+              "term": "erosion",
+              "definition": "Moving broken rock and soil away."
+            },
+            {
+              "term": "sediment",
+              "definition": "Small pieces of rock and soil."
+            }
+          ]
+        },
+        {
+          "id": "weathering-erosion-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gweathering-erosion-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "weathering",
+        "erosion",
+        "rocks"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "earthquakes",
+      "title": "Earthquakes",
+      "summary": "The ground shakes when rock suddenly moves underground.",
+      "grade1": {
+        "body": "An earthquake is when the ground shakes. It happens when big pieces of rock under the ground suddenly move.",
+        "keyWords": [
+          "plate",
+          "seismic waves",
+          "epicentre"
+        ]
+      },
+      "grade2": {
+        "body": "Earth's crust is made of huge plates that slowly move. At their edges, rock can suddenly slip, releasing energy as seismic waves that shake the ground. The point underground is the focus; directly above it on the surface is the epicentre. Earthquakes are measured on the Richter scale.",
+        "keyWords": [
+          "epicentre"
+        ]
+      },
+      "sections": [
+        {
+          "id": "earthquakes-explanation",
+          "title": "How earthquakes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Earth's crust is made of huge plates that slowly move. At their edges, rock can suddenly slip, releasing energy as seismic waves that shake the ground. The point underground is the focus; directly above it on the surface is the epicentre. Earthquakes are measured on the Richter scale."
+          ]
+        },
+        {
+          "id": "earthquakes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Plates",
+              "text": "Earth's crust is split into moving plates.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Epicentre",
+              "text": "The point on the surface above the quake is the epicentre."
+            }
+          ]
+        },
+        {
+          "id": "earthquakes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "plate",
+              "definition": "A huge slab of Earth's crust."
+            },
+            {
+              "term": "seismic waves",
+              "definition": "Waves of energy that shake the ground."
+            },
+            {
+              "term": "epicentre",
+              "definition": "The surface point above an earthquake."
+            }
+          ]
+        },
+        {
+          "id": "earthquakes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gearthquakes-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "earthquake",
+        "plates",
+        "shake"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "the-atmosphere",
+      "title": "The atmosphere",
+      "summary": "The blanket of air around Earth.",
+      "grade1": {
+        "body": "The air around Earth is called the atmosphere. It protects us and gives us weather.",
+        "keyWords": [
+          "atmosphere",
+          "ozone layer",
+          "troposphere"
+        ]
+      },
+      "grade2": {
+        "body": "The atmosphere is a layer of gases around Earth, mostly nitrogen (78%) and oxygen (21%). It has layers - the troposphere (where weather happens), stratosphere (with the ozone layer that blocks harmful UV), and higher layers. It keeps Earth warm and burns up most meteors.",
+        "keyWords": [
+          "troposphere"
+        ]
+      },
+      "sections": [
+        {
+          "id": "the-atmosphere-explanation",
+          "title": "How the atmosphere works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The atmosphere is a layer of gases around Earth, mostly nitrogen (78%) and oxygen (21%). It has layers - the troposphere (where weather happens), stratosphere (with the ozone layer that blocks harmful UV), and higher layers. It keeps Earth warm and burns up most meteors."
+          ]
+        },
+        {
+          "id": "the-atmosphere-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "78% nitrogen",
+              "text": "The air is about 78% nitrogen and 21% oxygen.",
+              "imageId": "map"
+            },
+            {
+              "title": "Ozone layer",
+              "text": "The ozone layer in the stratosphere blocks harmful UV rays."
+            }
+          ]
+        },
+        {
+          "id": "the-atmosphere-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "atmosphere",
+              "definition": "The air around a planet."
+            },
+            {
+              "term": "ozone layer",
+              "definition": "A gas layer that blocks harmful sunlight."
+            },
+            {
+              "term": "troposphere",
+              "definition": "The lowest air layer, where weather happens."
+            }
+          ]
+        },
+        {
+          "id": "the-atmosphere-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gthe-atmosphere-1"
+        }
+      ],
+      "imageIds": [
+        "map"
+      ],
+      "keywords": [
+        "atmosphere",
+        "air",
+        "layers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gps-and-globes",
+      "title": "Globes and GPS",
+      "summary": "Tools that show where places are.",
+      "grade1": {
+        "body": "A globe is a round model of Earth. GPS on a phone tells you exactly where you are.",
+        "keyWords": [
+          "latitude",
+          "longitude",
+          "GPS"
+        ]
+      },
+      "grade2": {
+        "body": "A globe shows Earth's continents and oceans to scale. Maps project the round Earth onto flat paper using grids of latitude (horizontal) and longitude (vertical) lines. GPS uses signals from satellites orbiting Earth to calculate your position within a few metres.",
+        "keyWords": [
+          "GPS"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gps-and-globes-explanation",
+          "title": "How globes and gps works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A globe shows Earth's continents and oceans to scale. Maps project the round Earth onto flat paper using grids of latitude (horizontal) and longitude (vertical) lines. GPS uses signals from satellites orbiting Earth to calculate your position within a few metres."
+          ]
+        },
+        {
+          "id": "gps-and-globes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Latitude and longitude",
+              "text": "Lines on maps that pinpoint any place.",
+              "imageId": "map"
+            },
+            {
+              "title": "GPS satellites",
+              "text": "GPS uses over 24 satellites."
+            }
+          ]
+        },
+        {
+          "id": "gps-and-globes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "latitude",
+              "definition": "Imaginary lines running east-west around Earth."
+            },
+            {
+              "term": "longitude",
+              "definition": "Imaginary lines running north-south, pole to pole."
+            },
+            {
+              "term": "GPS",
+              "definition": "Global Positioning System - satellite navigation."
+            }
+          ]
+        },
+        {
+          "id": "gps-and-globes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-ggps-and-globes-1"
+        }
+      ],
+      "imageIds": [
+        "map"
+      ],
+      "keywords": [
+        "globe",
+        "GPS",
+        "maps"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "rain-shadow",
+      "title": "Rain shadows",
+      "summary": "Why one side of a mountain is wet and the other dry.",
+      "grade1": {
+        "body": "When wind pushes wet air up a mountain, rain falls on one side. The other side stays dry - a rain shadow.",
+        "keyWords": [
+          "rain shadow",
+          "windward",
+          "leeward"
+        ]
+      },
+      "grade2": {
+        "body": "Moist air rises over mountains, cools, and drops rain on the windward side. By the time the air crosses the top, it is dry and warms as it descends on the leeward side, creating a rain shadow desert - like the dry side of the Hajar Mountains.",
+        "keyWords": [
+          "leeward"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rain-shadow-explanation",
+          "title": "How rain shadows works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Moist air rises over mountains, cools, and drops rain on the windward side. By the time the air crosses the top, it is dry and warms as it descends on the leeward side, creating a rain shadow desert - like the dry side of the Hajar Mountains."
+          ]
+        },
+        {
+          "id": "rain-shadow-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Windward wet",
+              "text": "The side facing the wind gets rain.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Leeward dry",
+              "text": "The far side stays dry."
+            }
+          ]
+        },
+        {
+          "id": "rain-shadow-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rain shadow",
+              "definition": "The dry area behind a mountain."
+            },
+            {
+              "term": "windward",
+              "definition": "The side facing the wind."
+            },
+            {
+              "term": "leeward",
+              "definition": "The sheltered side."
+            }
+          ]
+        },
+        {
+          "id": "rain-shadow-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-grain-shadow-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "rain shadow",
+        "mountains",
+        "rain"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "estuaries",
+      "title": "Estuaries and deltas",
+      "summary": "Where rivers meet the sea.",
+      "grade1": {
+        "body": "Where a river meets the sea is an estuary. A delta is a fan of mud and sand at a river's mouth.",
+        "keyWords": [
+          "estuary",
+          "delta",
+          "sediment"
+        ]
+      },
+      "grade2": {
+        "body": "An estuary is the tidal mouth of a river where fresh and salt water mix - important nurseries for fish. A delta forms when a river deposits sediment at its mouth faster than the sea removes it, building a fan-shaped landmass like the Nile Delta in Egypt.",
+        "keyWords": [
+          "sediment"
+        ]
+      },
+      "sections": [
+        {
+          "id": "estuaries-explanation",
+          "title": "How estuaries and deltas works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An estuary is the tidal mouth of a river where fresh and salt water mix - important nurseries for fish. A delta forms when a river deposits sediment at its mouth faster than the sea removes it, building a fan-shaped landmass like the Nile Delta in Egypt."
+          ]
+        },
+        {
+          "id": "estuaries-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Nile Delta",
+              "text": "The Nile Delta in Egypt is a famous delta.",
+              "imageId": "river"
+            },
+            {
+              "title": "Mixing water",
+              "text": "Estuaries mix fresh and salt water."
+            }
+          ]
+        },
+        {
+          "id": "estuaries-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "estuary",
+              "definition": "The tidal mouth of a river."
+            },
+            {
+              "term": "delta",
+              "definition": "A fan of sediment at a river's mouth."
+            },
+            {
+              "term": "sediment",
+              "definition": "Sand, mud and silt carried by water."
+            }
+          ]
+        },
+        {
+          "id": "estuaries-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gestuaries-1"
+        }
+      ],
+      "imageIds": [
+        "river"
+      ],
+      "keywords": [
+        "estuary",
+        "delta",
+        "river mouth"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "caves",
+      "title": "Caves",
+      "summary": "Underground chambers carved by water.",
+      "grade1": {
+        "body": "A cave is a hole in the ground or in a cliff, often made by water over thousands of years.",
+        "keyWords": [
+          "stalactite",
+          "stalagmite",
+          "limestone"
+        ]
+      },
+      "grade2": {
+        "body": "Most caves form in limestone: slightly acidic rainwater dissolves the rock, slowly carving tunnels and chambers. Inside, dripping water deposits minerals forming stalactites (hanging from the ceiling) and stalagmites (rising from the floor). Some caves are formed by lava tubes or waves.",
+        "keyWords": [
+          "limestone"
+        ]
+      },
+      "sections": [
+        {
+          "id": "caves-explanation",
+          "title": "How caves works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Most caves form in limestone: slightly acidic rainwater dissolves the rock, slowly carving tunnels and chambers. Inside, dripping water deposits minerals forming stalactites (hanging from the ceiling) and stalagmites (rising from the floor). Some caves are formed by lava tubes or waves."
+          ]
+        },
+        {
+          "id": "caves-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Stalactites",
+              "text": "Mineral icicles hanging from cave ceilings.",
+              "imageId": "mountain"
+            },
+            {
+              "title": "Stalagmites",
+              "text": "Mineral pillars rising from cave floors."
+            }
+          ]
+        },
+        {
+          "id": "caves-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "stalactite",
+              "definition": "A mineral formation hanging from a cave roof."
+            },
+            {
+              "term": "stalagmite",
+              "definition": "A mineral formation rising from a cave floor."
+            },
+            {
+              "term": "limestone",
+              "definition": "A soft rock dissolved by acidic water."
+            }
+          ]
+        },
+        {
+          "id": "caves-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gcaves-1"
+        }
+      ],
+      "imageIds": [
+        "mountain"
+      ],
+      "keywords": [
+        "cave",
+        "stalactite",
+        "underground"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fjords",
+      "title": "Fjords",
+      "summary": "Deep, narrow sea inlets carved by glaciers.",
+      "grade1": {
+        "body": "A fjord is a long, deep, narrow inlet of the sea between high cliffs, made by a glacier.",
+        "keyWords": [
+          "fjord",
+          "inlet"
+        ]
+      },
+      "grade2": {
+        "body": "Fjords form when a glacier carves a deep U-shaped valley down to the sea; when the ice melts, the sea floods in. Norway's fjords are the most famous - some are over 1,000 m deep and surrounded by cliffs over 1,000 m high.",
+        "keyWords": [
+          "fjord",
+          "inlet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fjords-explanation",
+          "title": "How fjords works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Fjords form when a glacier carves a deep U-shaped valley down to the sea; when the ice melts, the sea floods in. Norway's fjords are the most famous - some are over 1,000 m deep and surrounded by cliffs over 1,000 m high."
+          ]
+        },
+        {
+          "id": "fjords-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Norway",
+              "text": "Norway has the world's most famous fjords.",
+              "imageId": "island"
+            },
+            {
+              "title": "Deep",
+              "text": "Fjords can be over 1,000 m deep."
+            }
+          ]
+        },
+        {
+          "id": "fjords-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fjord",
+              "definition": "A glacier-carved sea inlet with steep sides."
+            },
+            {
+              "term": "inlet",
+              "definition": "A narrow strip of water running into the land."
+            }
+          ]
+        },
+        {
+          "id": "fjords-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gfjords-1"
+        }
+      ],
+      "imageIds": [
+        "island"
+      ],
+      "keywords": [
+        "fjord",
+        "glacier",
+        "sea"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sand-dunes",
+      "title": "Sand dunes",
+      "summary": "Hills of sand shaped by the wind.",
+      "grade1": {
+        "body": "Sand dunes are hills of sand pushed into shapes by the wind, common in deserts.",
+        "keyWords": [
+          "dune",
+          "barchan"
+        ]
+      },
+      "grade2": {
+        "body": "Wind piles sand into dunes. Barchan dunes are crescent-shaped with tips pointing downwind; star dunes have several arms. Dunes can migrate - moving metres each year - and the biggest, like those in Rub' al Khali, can exceed 250 m high.",
+        "keyWords": [
+          "dune",
+          "barchan"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sand-dunes-explanation",
+          "title": "How sand dunes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Wind piles sand into dunes. Barchan dunes are crescent-shaped with tips pointing downwind; star dunes have several arms. Dunes can migrate - moving metres each year - and the biggest, like those in Rub' al Khali, can exceed 250 m high."
+          ]
+        },
+        {
+          "id": "sand-dunes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Moving dunes",
+              "text": "Dunes can slowly move across the desert.",
+              "imageId": "desert"
+            },
+            {
+              "title": "Tall dunes",
+              "text": "Some dunes are over 250 m high."
+            }
+          ]
+        },
+        {
+          "id": "sand-dunes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dune",
+              "definition": "A hill of wind-blown sand."
+            },
+            {
+              "term": "barchan",
+              "definition": "A crescent-shaped dune."
+            }
+          ]
+        },
+        {
+          "id": "sand-dunes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gsand-dunes-1"
+        }
+      ],
+      "imageIds": [
+        "desert"
+      ],
+      "keywords": [
+        "dunes",
+        "sand",
+        "wind"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "coral-atolls",
+      "title": "Coral atolls",
+      "summary": "Ring-shaped islands built by tiny sea creatures.",
+      "grade1": {
+        "body": "A coral atoll is a ring-shaped island made of coral, with a lagoon in the middle.",
+        "keyWords": [
+          "atoll",
+          "lagoon",
+          "reef"
+        ]
+      },
+      "grade2": {
+        "body": "Atolls form when a coral reef grows around a sinking volcanic island; the coral keeps growing upward as the volcano sinks, leaving a ring of reef and a central lagoon. The Maldives in the Indian Ocean is a famous chain of atolls.",
+        "keyWords": [
+          "reef"
+        ]
+      },
+      "sections": [
+        {
+          "id": "coral-atolls-explanation",
+          "title": "How coral atolls works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Atolls form when a coral reef grows around a sinking volcanic island; the coral keeps growing upward as the volcano sinks, leaving a ring of reef and a central lagoon. The Maldives in the Indian Ocean is a famous chain of atolls."
+          ]
+        },
+        {
+          "id": "coral-atolls-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Maldives",
+              "text": "The Maldives is a famous atoll nation.",
+              "imageId": "island"
+            },
+            {
+              "title": "Sinking volcano",
+              "text": "Atolls form around sinking volcanic islands."
+            }
+          ]
+        },
+        {
+          "id": "coral-atolls-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "atoll",
+              "definition": "A ring-shaped coral island with a lagoon."
+            },
+            {
+              "term": "lagoon",
+              "definition": "A shallow lake of seawater partly cut off by a reef."
+            },
+            {
+              "term": "reef",
+              "definition": "A ridge of rock or coral in the sea."
+            }
+          ]
+        },
+        {
+          "id": "coral-atolls-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gcoral-atolls-1"
+        }
+      ],
+      "imageIds": [
+        "island"
+      ],
+      "keywords": [
+        "atoll",
+        "coral",
+        "island"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lakes",
+      "title": "Lakes",
+      "summary": "Bodies of water that fill hollows in the land.",
+      "grade1": {
+        "body": "A lake is a big pool of water surrounded by land.",
+        "keyWords": [
+          "lake",
+          "glacier"
+        ]
+      },
+      "grade2": {
+        "body": "Lakes form when water collects in a hollow, whether a glacier carved it out, a volcano blocked a river, or a dam slowed the water down. Freshwater lakes hold most of the world's unfrozen fresh water, and the deepest, Lake Baikal in Russia, holds more water than all the Great Lakes together. Lakes also feed rivers, cool the air near them and give fish a place to live.",
+        "keyWords": [
+          "lake",
+          "glacier"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lakes-explanation",
+          "title": "How lakes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Lakes form when water collects in a hollow, whether a glacier carved it out, a volcano blocked a river, or a dam slowed the water down. Freshwater lakes hold most of the world's unfrozen fresh water, and the deepest, Lake Baikal in Russia, holds more water than all the Great Lakes together. Lakes also feed rivers, cool the air near them and give fish a place to live."
+          ]
+        },
+        {
+          "id": "lakes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fresh water store",
+              "text": "Lakes hold most of the world's unfrozen fresh water."
+            },
+            {
+              "title": "Deepest lake",
+              "text": "Lake Baikal in Russia is the deepest lake on Earth."
+            }
+          ]
+        },
+        {
+          "id": "lakes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lake",
+              "definition": "A large area of water surrounded by land."
+            },
+            {
+              "term": "glacier",
+              "definition": "A slow river of ice."
+            }
+          ]
+        },
+        {
+          "id": "lakes-diagram",
+          "title": "Lakes diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "lakes-diagram",
+              "imageId": "lakes-parts",
+              "caption": "Diagram of Lakes",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "lakes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-glakes-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "lakes",
+        "water",
+        "geography"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "river-deltas",
+      "title": "River Deltas",
+      "summary": "Where rivers spread out and drop their silt.",
+      "grade1": {
+        "body": "A river delta forms where a river meets the sea and spreads out.",
+        "keyWords": [
+          "delta",
+          "silt"
+        ]
+      },
+      "grade2": {
+        "body": "When a river slows down as it reaches the sea, it drops the sand and silt it carried, and this builds up flat land called a delta. The Nile Delta is a good example, and it is one of the most fertile farming areas in the world because river mud is full of minerals. Deltas change shape over time as the river shifts its path.",
+        "keyWords": [
+          "delta",
+          "silt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "river-deltas-explanation",
+          "title": "How river deltas works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "When a river slows down as it reaches the sea, it drops the sand and silt it carried, and this builds up flat land called a delta. The Nile Delta is a good example, and it is one of the most fertile farming areas in the world because river mud is full of minerals. Deltas change shape over time as the river shifts its path."
+          ]
+        },
+        {
+          "id": "river-deltas-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Silt builds land",
+              "text": "Deltas grow as a river drops the silt it carries."
+            },
+            {
+              "title": "Rich soil",
+              "text": "Delta soil is fertile, so many cities and farms are found there."
+            }
+          ]
+        },
+        {
+          "id": "river-deltas-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "delta",
+              "definition": "Flat land where a river splits and drops silt at the sea."
+            },
+            {
+              "term": "silt",
+              "definition": "Fine mud carried by a river."
+            }
+          ]
+        },
+        {
+          "id": "river-deltas-diagram",
+          "title": "River Deltas diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "river-deltas-diagram",
+              "imageId": "river-deltas-steps",
+              "caption": "Diagram of River Deltas",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "river-deltas-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-griver-deltas-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "deltas",
+        "rivers",
+        "silt"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tributaries",
+      "title": "Tributaries",
+      "summary": "Smaller streams that join a bigger river.",
+      "grade1": {
+        "body": "Tributaries are smaller streams that flow into a big river.",
+        "keyWords": [
+          "tributary",
+          "source"
+        ]
+      },
+      "grade2": {
+        "body": "A river grows as it travels because smaller streams called tributaries join it from the hills. The Nile, the world's longest river, is fed by tributaries such as the Blue Nile and the White Nile. Each time a tributary joins, the water becomes wider, deeper and carries more silt, so the river grows as it flows downhill.",
+        "keyWords": [
+          "tributary",
+          "source"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tributaries-explanation",
+          "title": "How tributaries works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A river grows as it travels because smaller streams called tributaries join it from the hills. The Nile, the world's longest river, is fed by tributaries such as the Blue Nile and the White Nile. Each time a tributary joins, the water becomes wider, deeper and carries more silt, so the river grows as it flows downhill."
+          ]
+        },
+        {
+          "id": "tributaries-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Rivers grow",
+              "text": "Every tributary makes the river bigger."
+            },
+            {
+              "title": "The Nile",
+              "text": "It is the longest river, and its tributaries feed it."
+            }
+          ]
+        },
+        {
+          "id": "tributaries-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tributary",
+              "definition": "A smaller stream that flows into a larger river."
+            },
+            {
+              "term": "source",
+              "definition": "Where a river begins."
+            }
+          ]
+        },
+        {
+          "id": "tributaries-diagram",
+          "title": "Tributaries diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tributaries-diagram",
+              "imageId": "tributaries-steps",
+              "caption": "Diagram of Tributaries",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tributaries-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gtributaries-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "tributaries",
+        "rivers",
+        "streams"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "coastlines",
+      "title": "Coastlines",
+      "summary": "The places where land meets the sea.",
+      "grade1": {
+        "body": "A coastline is where the land meets the sea.",
+        "keyWords": [
+          "coastline",
+          "beach"
+        ]
+      },
+      "grade2": {
+        "body": "Coasts are always changing. Waves and storms cut cliffs back, while rivers drop sand that builds up beaches and spits. Some coasts are made of rock and stay steep and rugged, others are flat sandy shores where the sea is shallow and good for swimming. Coral coasts are living reefs built by tiny animals, and they protect the shore from waves.",
+        "keyWords": [
+          "coastline",
+          "beach"
+        ]
+      },
+      "sections": [
+        {
+          "id": "coastlines-explanation",
+          "title": "How coastlines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Coasts are always changing. Waves and storms cut cliffs back, while rivers drop sand that builds up beaches and spits. Some coasts are made of rock and stay steep and rugged, others are flat sandy shores where the sea is shallow and good for swimming. Coral coasts are living reefs built by tiny animals, and they protect the shore from waves."
+          ]
+        },
+        {
+          "id": "coastlines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Always changing",
+              "text": "Waves wear away coasts and rivers build them up."
+            },
+            {
+              "title": "Living coral coasts",
+              "text": "Coral reefs are built by tiny sea animals."
+            }
+          ]
+        },
+        {
+          "id": "coastlines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "coastline",
+              "definition": "The edge where land meets the sea."
+            },
+            {
+              "term": "beach",
+              "definition": "A shore covered with sand or pebbles."
+            }
+          ]
+        },
+        {
+          "id": "coastlines-diagram",
+          "title": "Coastlines diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "coastlines-diagram",
+              "imageId": "coastlines-parts",
+              "caption": "Diagram of Coastlines",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "coastlines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gcoastlines-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "coastlines",
+        "beaches",
+        "sea"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "latitude-longitude",
+      "title": "Latitude and Longitude",
+      "summary": "The grid that helps us find a place.",
+      "grade1": {
+        "body": "Latitude and longitude are lines that help us find places on Earth.",
+        "keyWords": [
+          "latitude",
+          "longitude"
+        ]
+      },
+      "grade2": {
+        "body": "The Earth is wrapped in a grid of imaginary lines. Lines of latitude run east to west and tell you how far north or south you are, and the Equator is the widest one at 0 degrees. Lines of longitude run north to south, and all of them meet at the poles. Together they give every spot on Earth a precise address, which is how maps, ships and aircraft navigate.",
+        "keyWords": [
+          "latitude",
+          "longitude"
+        ]
+      },
+      "sections": [
+        {
+          "id": "latitude-longitude-explanation",
+          "title": "How latitude and longitude works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Earth is wrapped in a grid of imaginary lines. Lines of latitude run east to west and tell you how far north or south you are, and the Equator is the widest one at 0 degrees. Lines of longitude run north to south, and all of them meet at the poles. Together they give every spot on Earth a precise address, which is how maps, ships and aircraft navigate."
+          ]
+        },
+        {
+          "id": "latitude-longitude-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Equator",
+              "text": "The Equator at 0 degrees latitude is the widest line around the Earth."
+            },
+            {
+              "title": "Meeting at the poles",
+              "text": "All lines of longitude meet at the North and South Poles."
+            }
+          ]
+        },
+        {
+          "id": "latitude-longitude-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "latitude",
+              "definition": "A line that shows how far north or south you are."
+            },
+            {
+              "term": "longitude",
+              "definition": "A line that shows how far east or west you are."
+            }
+          ]
+        },
+        {
+          "id": "latitude-longitude-diagram",
+          "title": "Latitude and Longitude diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "latitude-longitude-diagram",
+              "imageId": "latitude-longitude-steps",
+              "caption": "Diagram of Latitude and Longitude",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "latitude-longitude-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-glatitude-longitude-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "latitude",
+        "longitude",
+        "maps"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "urban-rural",
+      "title": "Towns and Countryside",
+      "summary": "Where people live and work.",
+      "grade1": {
+        "body": "Cities are called urban, and the countryside is called rural.",
+        "keyWords": [
+          "urban",
+          "rural"
+        ]
+      },
+      "grade2": {
+        "body": "Urban areas are towns and cities where many people live close together, with shops, schools and offices nearby. Rural areas are the countryside, with farms, small villages and lots of open land. Many families move from the countryside to the city for work and schools, which is called urbanisation, and that growth needs careful planning of water, transport and housing.",
+        "keyWords": [
+          "urban",
+          "rural"
+        ]
+      },
+      "sections": [
+        {
+          "id": "urban-rural-explanation",
+          "title": "How towns and countryside works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Urban areas are towns and cities where many people live close together, with shops, schools and offices nearby. Rural areas are the countryside, with farms, small villages and lots of open land. Many families move from the countryside to the city for work and schools, which is called urbanisation, and that growth needs careful planning of water, transport and housing."
+          ]
+        },
+        {
+          "id": "urban-rural-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Urban growth",
+              "text": "Many people moving to cities is called urbanisation."
+            },
+            {
+              "title": "Rural life",
+              "text": "Farms and villages are the countryside."
+            }
+          ]
+        },
+        {
+          "id": "urban-rural-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "urban",
+              "definition": "Belonging to a town or city."
+            },
+            {
+              "term": "rural",
+              "definition": "Belonging to the countryside."
+            }
+          ]
+        },
+        {
+          "id": "urban-rural-diagram",
+          "title": "Towns and Countryside diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "urban-rural-diagram",
+              "imageId": "urban-rural-steps",
+              "caption": "Diagram of Towns and Countryside",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "urban-rural-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gurban-rural-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "urban rural",
+        "cities",
+        "villages"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "natural-resources",
+      "title": "Natural Resources",
+      "summary": "Useful things that come from the Earth.",
+      "grade1": {
+        "body": "Natural resources are things we take from the Earth to use.",
+        "keyWords": [
+          "resource",
+          "renewable"
+        ]
+      },
+      "grade2": {
+        "body": "Oil, water, soil, coal, wood and minerals are natural resources. Some, like wind, sunlight and tides, are renewable because they are always replaced, while oil and coal take millions of years to form and will run out. Using less of the ones that cannot be replaced, and recycling what we do use, helps the Earth keep working for everyone.",
+        "keyWords": [
+          "resource",
+          "renewable"
+        ]
+      },
+      "sections": [
+        {
+          "id": "natural-resources-explanation",
+          "title": "How natural resources works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Oil, water, soil, coal, wood and minerals are natural resources. Some, like wind, sunlight and tides, are renewable because they are always replaced, while oil and coal take millions of years to form and will run out. Using less of the ones that cannot be replaced, and recycling what we do use, helps the Earth keep working for everyone."
+          ]
+        },
+        {
+          "id": "natural-resources-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Renewable and finite",
+              "text": "Sunlight and wind never run out, but oil does."
+            },
+            {
+              "title": "Use them wisely",
+              "text": "Saving and recycling resources protects the planet."
+            }
+          ]
+        },
+        {
+          "id": "natural-resources-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "resource",
+              "definition": "Something from nature that people use."
+            },
+            {
+              "term": "renewable",
+              "definition": "A resource that is replaced naturally."
+            }
+          ]
+        },
+        {
+          "id": "natural-resources-diagram",
+          "title": "Natural Resources diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "natural-resources-diagram",
+              "imageId": "natural-resources-parts",
+              "caption": "Diagram of Natural Resources",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "natural-resources-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gnatural-resources-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "natural resources",
+        "oil water",
+        "planet"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tundra",
+      "title": "The Tundra",
+      "summary": "A frozen plain at the top of the world.",
+      "grade1": {
+        "body": "The tundra is a cold, treeless plain with frozen ground.",
+        "keyWords": [
+          "tundra",
+          "lichen"
+        ]
+      },
+      "grade2": {
+        "body": "The tundra is a wide, cold plain that rings the Arctic Ocean. Below the surface the ground stays frozen all year, so tree roots cannot grow deep and there are no tall trees, only mosses, lichens and small shrubs. Summer is short but bright, with millions of birds arriving to breed, and the treeless land is home to reindeer, arctic foxes and polar bears.",
+        "keyWords": [
+          "tundra",
+          "lichen"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tundra-explanation",
+          "title": "How the tundra works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The tundra is a wide, cold plain that rings the Arctic Ocean. Below the surface the ground stays frozen all year, so tree roots cannot grow deep and there are no tall trees, only mosses, lichens and small shrubs. Summer is short but bright, with millions of birds arriving to breed, and the treeless land is home to reindeer, arctic foxes and polar bears."
+          ]
+        },
+        {
+          "id": "tundra-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Frozen ground",
+              "text": "The soil under the tundra stays frozen all year."
+            },
+            {
+              "title": "Summer visitors",
+              "text": "Millions of birds come to the tundra to breed each summer."
+            }
+          ]
+        },
+        {
+          "id": "tundra-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tundra",
+              "definition": "A cold, treeless plain of the far north."
+            },
+            {
+              "term": "lichen",
+              "definition": "A tough grey-green plant that grows on rocks."
+            }
+          ]
+        },
+        {
+          "id": "tundra-diagram",
+          "title": "The Tundra diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tundra-diagram",
+              "imageId": "tundra-parts",
+              "caption": "Diagram of The Tundra",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tundra-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gtundra-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "tundra",
+        "arctic",
+        "frozen"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tropical-rainforests",
+      "title": "Tropical Rainforests",
+      "summary": "The hottest, wettest forests on Earth.",
+      "grade1": {
+        "body": "Rainforests are warm, wet forests with very tall trees.",
+        "keyWords": [
+          "rainforest",
+          "canopy"
+        ]
+      },
+      "grade2": {
+        "body": "Tropical rainforests grow near the Equator where it rains almost every day and the sun is high all year. The trees grow very tall so that they can reach the light, and there are layers of life from the dark forest floor up to the canopy. Only a small part of the world's land is rainforest, but they hold more than half of the Earth's species.",
+        "keyWords": [
+          "rainforest",
+          "canopy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tropical-rainforests-explanation",
+          "title": "How tropical rainforests works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Tropical rainforests grow near the Equator where it rains almost every day and the sun is high all year. The trees grow very tall so that they can reach the light, and there are layers of life from the dark forest floor up to the canopy. Only a small part of the world's land is rainforest, but they hold more than half of the Earth's species."
+          ]
+        },
+        {
+          "id": "tropical-rainforests-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Rain almost daily",
+              "text": "It rains almost every day in a tropical rainforest."
+            },
+            {
+              "title": "Most species",
+              "text": "Rainforests hold more than half of all the species on Earth."
+            }
+          ]
+        },
+        {
+          "id": "tropical-rainforests-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rainforest",
+              "definition": "A warm, wet forest with tall trees."
+            },
+            {
+              "term": "canopy",
+              "definition": "The high layer of leaves where animals live."
+            }
+          ]
+        },
+        {
+          "id": "tropical-rainforests-diagram",
+          "title": "Tropical Rainforests diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "tropical-rainforests-diagram",
+              "imageId": "tropical-rainforests-parts",
+              "caption": "Diagram of Tropical Rainforests",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "tropical-rainforests-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gtropical-rainforests-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "rainforest",
+        "canopy",
+        "equator"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "land-borders",
+      "title": "Borders Between Countries",
+      "summary": "The lines that split one country from another.",
+      "grade1": {
+        "body": "Borders are the lines that separate one country from another.",
+        "keyWords": [
+          "border",
+          "neighbour"
+        ]
+      },
+      "grade2": {
+        "body": "A border may be a mountain range, a river, a desert or a straight line drawn on a map. The USA and Canada share the longest international border, running for about 8,900 kilometres through forests and lakes, and it is the longest border between two countries in the world. Borders change over time: some countries have been formed, split or joined as history has moved along.",
+        "keyWords": [
+          "border",
+          "neighbour"
+        ]
+      },
+      "sections": [
+        {
+          "id": "land-borders-explanation",
+          "title": "How borders between countries works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A border may be a mountain range, a river, a desert or a straight line drawn on a map. The USA and Canada share the longest international border, running for about 8,900 kilometres through forests and lakes, and it is the longest border between two countries in the world. Borders change over time: some countries have been formed, split or joined as history has moved along."
+          ]
+        },
+        {
+          "id": "land-borders-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Longest border",
+              "text": "The border between Canada and the USA is about 8,900 km long."
+            },
+            {
+              "title": "Borders change",
+              "text": "Countries have been formed, split and joined over time."
+            }
+          ]
+        },
+        {
+          "id": "land-borders-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "border",
+              "definition": "The line where one country ends and another begins."
+            },
+            {
+              "term": "neighbour",
+              "definition": "A country or person living next to another."
+            }
+          ]
+        },
+        {
+          "id": "land-borders-diagram",
+          "title": "Borders Between Countries diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "land-borders-diagram",
+              "imageId": "land-borders-steps",
+              "caption": "Diagram of Borders Between Countries",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "land-borders-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gland-borders-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "borders",
+        "countries",
+        "neighbours"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "map-scale",
+      "title": "Map Scale",
+      "summary": "How a map shows the real size of things.",
+      "grade1": {
+        "body": "A map scale tells you how much smaller the map is than the real world.",
+        "keyWords": [
+          "scale",
+          "legend"
+        ]
+      },
+      "grade2": {
+        "body": "A map cannot show the real world at full size, so it is shrunk by a fixed amount called the scale. A scale of 1 to 50,000 means that one centimetre on the map is 50,000 centimetres, or 500 metres, in real life. Large-scale maps show small areas in detail, while small-scale maps show whole countries or the world.",
+        "keyWords": [
+          "scale",
+          "legend"
+        ]
+      },
+      "sections": [
+        {
+          "id": "map-scale-explanation",
+          "title": "How map scale works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A map cannot show the real world at full size, so it is shrunk by a fixed amount called the scale. A scale of 1 to 50,000 means that one centimetre on the map is 50,000 centimetres, or 500 metres, in real life. Large-scale maps show small areas in detail, while small-scale maps show whole countries or the world."
+          ]
+        },
+        {
+          "id": "map-scale-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Shrunk by a set amount",
+              "text": "Every map states its scale so you can judge distances."
+            },
+            {
+              "title": "Detail and size",
+              "text": "Big scales show small areas in detail."
+            }
+          ]
+        },
+        {
+          "id": "map-scale-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "scale",
+              "definition": "The ratio between map distance and real distance."
+            },
+            {
+              "term": "legend",
+              "definition": "The key that explains the map symbols."
+            }
+          ]
+        },
+        {
+          "id": "map-scale-diagram",
+          "title": "Map Scale diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "map-scale-diagram",
+              "imageId": "map-scale-steps",
+              "caption": "Diagram of Map Scale",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "map-scale-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-gmap-scale-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "map scale",
+        "maps",
+        "distance"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "hills-vs-mountains",
+      "title": "Hills and Mountains",
+      "summary": "Land that stands up above the ground.",
+      "grade1": {
+        "body": "Hills are small hills and mountains are very big hills.",
+        "keyWords": [
+          "mountain",
+          "erosion"
+        ]
+      },
+      "grade2": {
+        "body": "There is no single line between a hill and a mountain, but in geography a mountain is usually counted as more than 600 metres tall. Mountains are formed in three main ways: by the plates of the Earth pushing up, by volcanoes piling up lava, and by worn-down hills left after erosion. The Himalayas are the highest range, and Mount Everest is the tallest mountain at 8,849 metres.",
+        "keyWords": [
+          "mountain",
+          "erosion"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hills-vs-mountains-explanation",
+          "title": "How hills and mountains works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "There is no single line between a hill and a mountain, but in geography a mountain is usually counted as more than 600 metres tall. Mountains are formed in three main ways: by the plates of the Earth pushing up, by volcanoes piling up lava, and by worn-down hills left after erosion. The Himalayas are the highest range, and Mount Everest is the tallest mountain at 8,849 metres."
+          ]
+        },
+        {
+          "id": "hills-vs-mountains-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "About 600 metres",
+              "text": "Above roughly 600 metres a hill is usually called a mountain."
+            },
+            {
+              "title": "Everest",
+              "text": "Mount Everest is 8,849 metres, the highest mountain on Earth."
+            }
+          ]
+        },
+        {
+          "id": "hills-vs-mountains-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mountain",
+              "definition": "A very high hill, often over 600 metres."
+            },
+            {
+              "term": "erosion",
+              "definition": "Wearing away of rock by water and wind."
+            }
+          ]
+        },
+        {
+          "id": "hills-vs-mountains-diagram",
+          "title": "Hills and Mountains diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "hills-vs-mountains-diagram",
+              "imageId": "hills-vs-mountains-steps",
+              "caption": "Diagram of Hills and Mountains",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "hills-vs-mountains-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "geography-ghills-vs-mountains-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "hills",
+        "mountains",
+        "everest"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -261,38 +3465,2470 @@
       "imageId": "continents",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "geography-legacy-rivers",
+      "type": "fill-blank",
+      "prompt": "A _____ starts high up where water springs from the ground.",
+      "acceptedAnswers": [
+        "river"
+      ],
+      "explanation": "A river starts high up where water springs from the ground.",
+      "difficulty": 1,
+      "tags": [
+        "rivers"
+      ]
+    },
+    {
+      "id": "geography-legacy-mountains",
+      "type": "fill-blank",
+      "prompt": "The tallest _____ above sea level is Mount Everest in the Himalayas.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanation": "The tallest mountain above sea level is Mount Everest in the Himalayas.",
+      "difficulty": 1,
+      "tags": [
+        "mountains"
+      ]
+    },
+    {
+      "id": "geography-legacy-deserts",
+      "type": "fill-blank",
+      "prompt": "The biggest hot _____ is the Sahara in Africa.",
+      "acceptedAnswers": [
+        "desert"
+      ],
+      "explanation": "The biggest hot desert is the Sahara in Africa.",
+      "difficulty": 1,
+      "tags": [
+        "deserts"
+      ]
+    },
+    {
+      "id": "geography-legacy-islands",
+      "type": "fill-blank",
+      "prompt": "An _____ can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off.",
+      "acceptedAnswers": [
+        "island"
+      ],
+      "explanation": "An island can be a mountain that pokes out of the sea, or a piece of the mainland that the sea cut off.",
+      "difficulty": 1,
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geography-legacy-maps",
+      "type": "true-false",
+      "prompt": "True or false: green usually means forests or parks on a map.",
+      "answer": true,
+      "explanation": "Green usually means forests or parks on a map.",
+      "difficulty": 1,
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many oceans are there?",
+      "acceptedAnswers": [
+        "Five"
+      ],
+      "explanation": "There are five oceans: Pacific, Atlantic, Indian, Southern and Arctic.",
+      "id": "geography-goceans-1",
+      "difficulty": 1,
+      "tags": [
+        "oceans"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What covers about 71% of Earth's surface?",
+      "acceptedAnswers": [
+        "Oceans"
+      ],
+      "explanation": "Oceans cover about 71% of Earth.",
+      "id": "geography-goceans-2",
+      "difficulty": 1,
+      "tags": [
+        "oceans"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 71% of Earth - Oceans cover about 71% of Earth's surface.",
+      "answer": true,
+      "explanation": "Oceans cover about 71% of Earth's surface.",
+      "id": "geography-goceans-3",
+      "difficulty": 1,
+      "tags": [
+        "oceans"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s cover about 71% of Earth's surface and hold 97% of its water.",
+      "acceptedAnswers": [
+        "ocean"
+      ],
+      "explanation": "ocean: A huge body of salt water.",
+      "id": "geography-goceans-4",
+      "difficulty": 1,
+      "tags": [
+        "oceans"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each the five oceans word to its meaning:",
+      "pairs": [
+        {
+          "left": "ocean",
+          "right": "A huge body of salt water."
+        },
+        {
+          "left": "trench",
+          "right": "A very deep valley in the ocean floor."
+        },
+        {
+          "left": "current",
+          "right": "A river-like flow of water in the ocean."
+        },
+        {
+          "left": "tide",
+          "right": "The rise and fall of the sea caused by the Moon."
+        }
+      ],
+      "explanation": "ocean = A huge body of salt water.; trench = A very deep valley in the ocean floor.; current = A river-like flow of water in the ocean.; tide = The rise and fall of the sea caused by the Moon.",
+      "id": "geography-goceans-5",
+      "difficulty": 1,
+      "tags": [
+        "oceans"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is melted rock called underground?",
+      "acceptedAnswers": [
+        "Magma"
+      ],
+      "explanation": "Underground melted rock is magma; on the surface it is lava.",
+      "id": "geography-gvolcanoes-1",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is it called when a volcano erupts?",
+      "acceptedAnswers": [
+        "An eruption"
+      ],
+      "explanation": "A volcanic outburst is an eruption.",
+      "id": "geography-gvolcanoes-2",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ring of Fire - Most volcanoes are around the Pacific Ocean's Ring of Fire.",
+      "answer": true,
+      "explanation": "Most volcanoes are around the Pacific Ocean's Ring of Fire.",
+      "id": "geography-gvolcanoes-3",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A volcano forms where melted rock (_____) from deep underground rises through cracks in the crust.",
+      "acceptedAnswers": [
+        "magma"
+      ],
+      "explanation": "magma: Melted rock beneath the surface.",
+      "id": "geography-gvolcanoes-4",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each volcanoes word to its meaning:",
+      "pairs": [
+        {
+          "left": "magma",
+          "right": "Melted rock beneath the surface."
+        },
+        {
+          "left": "lava",
+          "right": "Melted rock that reaches the surface."
+        },
+        {
+          "left": "crater",
+          "right": "The bowl-shaped opening at a volcano's top."
+        },
+        {
+          "left": "eruption",
+          "right": "When a volcano throws out lava, ash and gas."
+        }
+      ],
+      "explanation": "magma = Melted rock beneath the surface.; lava = Melted rock that reaches the surface.; crater = The bowl-shaped opening at a volcano's top.; eruption = When a volcano throws out lava, ash and gas.",
+      "id": "geography-gvolcanoes-5",
+      "difficulty": 1,
+      "tags": [
+        "volcanoes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What often runs through a valley?",
+      "acceptedAnswers": [
+        "A river"
+      ],
+      "explanation": "Rivers commonly flow through valleys.",
+      "id": "geography-gvalleys-1",
+      "difficulty": 1,
+      "tags": [
+        "valleys"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What carved the Grand Canyon?",
+      "acceptedAnswers": [
+        "The Colorado River"
+      ],
+      "explanation": "The Colorado River carved the Grand Canyon over millions of years.",
+      "id": "geography-gvalleys-2",
+      "difficulty": 1,
+      "tags": [
+        "valleys"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: grand Canyon - The Grand Canyon in the USA was carved by the Colorado River.",
+      "answer": true,
+      "explanation": "The Grand Canyon in the USA was carved by the Colorado River.",
+      "id": "geography-gvalleys-3",
+      "difficulty": 1,
+      "tags": [
+        "valleys"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are long low areas between uplands, usually formed by rivers eroding the land over millions of years (V-shaped valleys) or by glaciers (U-shaped valleys).",
+      "acceptedAnswers": [
+        "valley"
+      ],
+      "explanation": "valley: Low land between hills or mountains.",
+      "id": "geography-gvalleys-4",
+      "difficulty": 1,
+      "tags": [
+        "valleys"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about valleys is true?",
+      "options": [
+        "Grand Canyon",
+        "River valleys",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Grand Canyon in the USA was carved by the Colorado River.",
+      "id": "geography-gvalleys-5",
+      "difficulty": 1,
+      "tags": [
+        "valleys"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a slow-moving river of ice called?",
+      "acceptedAnswers": [
+        "A glacier"
+      ],
+      "explanation": "A glacier is a slow river of ice.",
+      "id": "geography-gglaciers-1",
+      "difficulty": 1,
+      "tags": [
+        "glaciers"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What shape valley does a glacier carve?",
+      "acceptedAnswers": [
+        "U-shaped"
+      ],
+      "explanation": "Glaciers carve U-shaped valleys.",
+      "id": "geography-gglaciers-2",
+      "difficulty": 1,
+      "tags": [
+        "glaciers"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: antarctica - Antarctica is covered by a huge ice sheet.",
+      "answer": true,
+      "explanation": "Antarctica is covered by a huge ice sheet.",
+      "id": "geography-gglaciers-3",
+      "difficulty": 1,
+      "tags": [
+        "glaciers"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s form where snow piles up and compresses into ice over many years.",
+      "acceptedAnswers": [
+        "glacier"
+      ],
+      "explanation": "glacier: A slow-moving river of ice.",
+      "id": "geography-gglaciers-4",
+      "difficulty": 1,
+      "tags": [
+        "glaciers"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about glaciers is true?",
+      "options": [
+        "Antarctica",
+        "Icebergs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Antarctica is covered by a huge ice sheet.",
+      "id": "geography-gglaciers-5",
+      "difficulty": 1,
+      "tags": [
+        "glaciers"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which climate zone is near the equator?",
+      "acceptedAnswers": [
+        "Tropical"
+      ],
+      "explanation": "The tropical zone is near the equator.",
+      "id": "geography-gclimate-zones-1",
+      "difficulty": 1,
+      "tags": [
+        "climate-zones"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What causes seasons on Earth?",
+      "acceptedAnswers": [
+        "The tilt of Earth's axis"
+      ],
+      "explanation": "Earth's tilted axis causes the seasons.",
+      "id": "geography-gclimate-zones-2",
+      "difficulty": 1,
+      "tags": [
+        "climate-zones"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: equator - The equator is the hottest zone - the tropical belt.",
+      "answer": true,
+      "explanation": "The equator is the hottest zone - the tropical belt.",
+      "id": "geography-gclimate-zones-3",
+      "difficulty": 1,
+      "tags": [
+        "climate-zones"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is the usual weather over many years.",
+      "acceptedAnswers": [
+        "climate"
+      ],
+      "explanation": "climate: Usual weather over many years.",
+      "id": "geography-gclimate-zones-4",
+      "difficulty": 1,
+      "tags": [
+        "climate-zones"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each climate zones word to its meaning:",
+      "pairs": [
+        {
+          "left": "climate",
+          "right": "Usual weather over many years."
+        },
+        {
+          "left": "tropical",
+          "right": "Hot and near the equator."
+        },
+        {
+          "left": "temperate",
+          "right": "Mild, with warm summers and cool winters."
+        },
+        {
+          "left": "polar",
+          "right": "Very cold, near the poles."
+        }
+      ],
+      "explanation": "climate = Usual weather over many years.; tropical = Hot and near the equator.; temperate = Mild, with warm summers and cool winters.; polar = Very cold, near the poles.",
+      "id": "geography-gclimate-zones-5",
+      "difficulty": 1,
+      "tags": [
+        "climate-zones"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which direction does a compass needle point?",
+      "acceptedAnswers": [
+        "North"
+      ],
+      "explanation": "A compass points north.",
+      "id": "geography-gcompass-directions-1",
+      "difficulty": 1,
+      "tags": [
+        "compass-directions"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which direction does the Sun rise?",
+      "acceptedAnswers": [
+        "East"
+      ],
+      "explanation": "The Sun rises in the east.",
+      "id": "geography-gcompass-directions-2",
+      "difficulty": 1,
+      "tags": [
+        "compass-directions"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: compass - A compass needle points north.",
+      "answer": true,
+      "explanation": "A compass needle points north.",
+      "id": "geography-gcompass-directions-3",
+      "difficulty": 1,
+      "tags": [
+        "compass-directions"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ needle is a magnet that points north because Earth itself is a giant magnet.",
+      "acceptedAnswers": [
+        "compass"
+      ],
+      "explanation": "compass: An instrument that shows direction, pointing north.",
+      "id": "geography-gcompass-directions-4",
+      "difficulty": 1,
+      "tags": [
+        "compass-directions"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about directions and the compass is true?",
+      "options": [
+        "Compass",
+        "Sun",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A compass needle points north.",
+      "id": "geography-gcompass-directions-5",
+      "difficulty": 1,
+      "tags": [
+        "compass-directions"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many continents are there?",
+      "acceptedAnswers": [
+        "Seven"
+      ],
+      "explanation": "There are seven continents.",
+      "id": "geography-gcountries-vs-continents-1",
+      "difficulty": 1,
+      "tags": [
+        "countries-vs-continents"
+      ],
+      "imageId": "continents"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many countries are there roughly?",
+      "acceptedAnswers": [
+        "About 195"
+      ],
+      "explanation": "There are about 195 countries in the world.",
+      "id": "geography-gcountries-vs-continents-2",
+      "difficulty": 1,
+      "tags": [
+        "countries-vs-continents"
+      ],
+      "imageId": "continents"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 195 countries - There are about 195 countries in the world.",
+      "answer": true,
+      "explanation": "There are about 195 countries in the world.",
+      "id": "geography-gcountries-vs-continents-3",
+      "difficulty": 1,
+      "tags": [
+        "countries-vs-continents"
+      ],
+      "imageId": "continents"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The seven _____s - Asia, Africa, North America, South America, Antarctica, Europe and Australia/Oceania - are the largest landmasses.",
+      "acceptedAnswers": [
+        "continent"
+      ],
+      "explanation": "continent: One of the seven largest landmasses.",
+      "id": "geography-gcountries-vs-continents-4",
+      "difficulty": 1,
+      "tags": [
+        "countries-vs-continents"
+      ],
+      "imageId": "continents"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about countries and continents is true?",
+      "options": [
+        "195 countries",
+        "Russia",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "There are about 195 countries in the world.",
+      "id": "geography-gcountries-vs-continents-5",
+      "difficulty": 1,
+      "tags": [
+        "countries-vs-continents"
+      ],
+      "imageId": "continents"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is land with water on three sides called?",
+      "acceptedAnswers": [
+        "A peninsula"
+      ],
+      "explanation": "Land with water on three sides is a peninsula.",
+      "id": "geography-gpeninsulas-1",
+      "difficulty": 1,
+      "tags": [
+        "peninsulas"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the world's largest peninsula?",
+      "acceptedAnswers": [
+        "The Arabian Peninsula"
+      ],
+      "explanation": "The Arabian Peninsula is the largest.",
+      "id": "geography-gpeninsulas-2",
+      "difficulty": 1,
+      "tags": [
+        "peninsulas"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: largest peninsula - The Arabian Peninsula is the largest peninsula.",
+      "answer": true,
+      "explanation": "The Arabian Peninsula is the largest peninsula.",
+      "id": "geography-gpeninsulas-3",
+      "difficulty": 1,
+      "tags": [
+        "peninsulas"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a piece of land surrounded by water on three sides but connected to the mainland on the fourth.",
+      "acceptedAnswers": [
+        "peninsula"
+      ],
+      "explanation": "peninsula: Land with water on three sides.",
+      "id": "geography-gpeninsulas-4",
+      "difficulty": 1,
+      "tags": [
+        "peninsulas"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about peninsulas is true?",
+      "options": [
+        "Largest peninsula",
+        "Italy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Arabian Peninsula is the largest peninsula.",
+      "id": "geography-gpeninsulas-5",
+      "difficulty": 1,
+      "tags": [
+        "peninsulas"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What forms when a river flows over a cliff?",
+      "acceptedAnswers": [
+        "A waterfall"
+      ],
+      "explanation": "A river falling over a cliff makes a waterfall.",
+      "id": "geography-gwaterfalls-1",
+      "difficulty": 1,
+      "tags": [
+        "waterfalls"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name a famous waterfall on the Zambezi River?",
+      "acceptedAnswers": [
+        "Victoria Falls"
+      ],
+      "explanation": "Victoria Falls is on the Zambezi River.",
+      "id": "geography-gwaterfalls-2",
+      "difficulty": 1,
+      "tags": [
+        "waterfalls"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: victoria Falls - Victoria Falls is about 108 m high and 1.7 km wide.",
+      "answer": true,
+      "explanation": "Victoria Falls is about 108 m high and 1.7 km wide.",
+      "id": "geography-gwaterfalls-3",
+      "difficulty": 1,
+      "tags": [
+        "waterfalls"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ forms where a river flows over hard rock that resists erosion while softer rock below wears away, undercutting the hard layer until it collapses.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanation": "waterfall: Where a river falls from a height.",
+      "id": "geography-gwaterfalls-4",
+      "difficulty": 1,
+      "tags": [
+        "waterfalls"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about waterfalls is true?",
+      "options": [
+        "Victoria Falls",
+        "Erosion",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Victoria Falls is about 108 m high and 1.7 km wide.",
+      "id": "geography-gwaterfalls-5",
+      "difficulty": 1,
+      "tags": [
+        "waterfalls"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is high flat land called?",
+      "acceptedAnswers": [
+        "A plateau"
+      ],
+      "explanation": "High flat-topped land is a plateau.",
+      "id": "geography-gplateaus-1",
+      "difficulty": 1,
+      "tags": [
+        "plateaus"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do lava plateaus form?",
+      "acceptedAnswers": [
+        "From flat layers of lava"
+      ],
+      "explanation": "Lava spreading in flat layers can form plateaus.",
+      "id": "geography-gplateaus-2",
+      "difficulty": 1,
+      "tags": [
+        "plateaus"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: table-like - Plateaus look like flat-topped tables.",
+      "answer": true,
+      "explanation": "Plateaus look like flat-topped tables.",
+      "id": "geography-gplateaus-3",
+      "difficulty": 1,
+      "tags": [
+        "plateaus"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is an area of high, flat land raised above the surrounding country, often with steep sides.",
+      "acceptedAnswers": [
+        "plateau"
+      ],
+      "explanation": "plateau: High, flat-topped land.",
+      "id": "geography-gplateaus-4",
+      "difficulty": 1,
+      "tags": [
+        "plateaus"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about plateaus is true?",
+      "options": [
+        "Table-like",
+        "Deccan",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plateaus look like flat-topped tables.",
+      "id": "geography-gplateaus-5",
+      "difficulty": 1,
+      "tags": [
+        "plateaus"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is breaking rocks down called?",
+      "acceptedAnswers": [
+        "Weathering"
+      ],
+      "explanation": "Breaking rocks in place is weathering.",
+      "id": "geography-gweathering-erosion-1",
+      "difficulty": 1,
+      "tags": [
+        "weathering-erosion"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is moving broken rock away called?",
+      "acceptedAnswers": [
+        "Erosion"
+      ],
+      "explanation": "Moving rock and soil is erosion.",
+      "id": "geography-gweathering-erosion-2",
+      "difficulty": 1,
+      "tags": [
+        "weathering-erosion"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: freeze-thaw - Water freezing in cracks splits rocks.",
+      "answer": true,
+      "explanation": "Water freezing in cracks splits rocks.",
+      "id": "geography-gweathering-erosion-3",
+      "difficulty": 1,
+      "tags": [
+        "weathering-erosion"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ breaks rocks in place (freeze-thaw, plant roots, chemicals).",
+      "acceptedAnswers": [
+        "weathering"
+      ],
+      "explanation": "weathering: Breaking rocks down in place.",
+      "id": "geography-gweathering-erosion-4",
+      "difficulty": 1,
+      "tags": [
+        "weathering-erosion"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about weathering and erosion is true?",
+      "options": [
+        "Freeze-thaw",
+        "Beaches",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Water freezing in cracks splits rocks.",
+      "id": "geography-gweathering-erosion-5",
+      "difficulty": 1,
+      "tags": [
+        "weathering-erosion"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the huge moving slabs of Earth's crust called?",
+      "acceptedAnswers": [
+        "Plates"
+      ],
+      "explanation": "They are tectonic plates.",
+      "id": "geography-gearthquakes-1",
+      "difficulty": 1,
+      "tags": [
+        "earthquakes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the point on the surface above an earthquake called?",
+      "acceptedAnswers": [
+        "The epicentre"
+      ],
+      "explanation": "It is the epicentre.",
+      "id": "geography-gearthquakes-2",
+      "difficulty": 1,
+      "tags": [
+        "earthquakes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: plates - Earth's crust is split into moving plates.",
+      "answer": true,
+      "explanation": "Earth's crust is split into moving plates.",
+      "id": "geography-gearthquakes-3",
+      "difficulty": 1,
+      "tags": [
+        "earthquakes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Earth's crust is made of huge _____s that slowly move.",
+      "acceptedAnswers": [
+        "plate"
+      ],
+      "explanation": "plate: A huge slab of Earth's crust.",
+      "id": "geography-gearthquakes-4",
+      "difficulty": 1,
+      "tags": [
+        "earthquakes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about earthquakes is true?",
+      "options": [
+        "Plates",
+        "Epicentre",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Earth's crust is split into moving plates.",
+      "id": "geography-gearthquakes-5",
+      "difficulty": 1,
+      "tags": [
+        "earthquakes"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What gas makes up most of the air?",
+      "acceptedAnswers": [
+        "Nitrogen"
+      ],
+      "explanation": "Nitrogen is about 78% of the air.",
+      "id": "geography-gthe-atmosphere-1",
+      "difficulty": 1,
+      "tags": [
+        "the-atmosphere"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What layer blocks harmful UV rays?",
+      "acceptedAnswers": [
+        "The ozone layer"
+      ],
+      "explanation": "The ozone layer blocks UV.",
+      "id": "geography-gthe-atmosphere-2",
+      "difficulty": 1,
+      "tags": [
+        "the-atmosphere"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 78% nitrogen - The air is about 78% nitrogen and 21% oxygen.",
+      "answer": true,
+      "explanation": "The air is about 78% nitrogen and 21% oxygen.",
+      "id": "geography-gthe-atmosphere-3",
+      "difficulty": 1,
+      "tags": [
+        "the-atmosphere"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____ is a layer of gases around Earth, mostly nitrogen (78%) and oxygen (21%).",
+      "acceptedAnswers": [
+        "atmosphere"
+      ],
+      "explanation": "atmosphere: The air around a planet.",
+      "id": "geography-gthe-atmosphere-4",
+      "difficulty": 1,
+      "tags": [
+        "the-atmosphere"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the atmosphere is true?",
+      "options": [
+        "78% nitrogen",
+        "Ozone layer",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The air is about 78% nitrogen and 21% oxygen.",
+      "id": "geography-gthe-atmosphere-5",
+      "difficulty": 1,
+      "tags": [
+        "the-atmosphere"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What lines run east-west around Earth?",
+      "acceptedAnswers": [
+        "Latitude lines"
+      ],
+      "explanation": "Latitude runs east-west.",
+      "id": "geography-ggps-and-globes-1",
+      "difficulty": 1,
+      "tags": [
+        "gps-and-globes"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What uses satellites to find your position?",
+      "acceptedAnswers": [
+        "GPS"
+      ],
+      "explanation": "GPS uses satellites for navigation.",
+      "id": "geography-ggps-and-globes-2",
+      "difficulty": 1,
+      "tags": [
+        "gps-and-globes"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: latitude and longitude - Lines on maps that pinpoint any place.",
+      "answer": true,
+      "explanation": "Lines on maps that pinpoint any place.",
+      "id": "geography-ggps-and-globes-3",
+      "difficulty": 1,
+      "tags": [
+        "gps-and-globes"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Maps project the round Earth onto flat paper using grids of _____ (horizontal) and longitude (vertical) lines.",
+      "acceptedAnswers": [
+        "latitude"
+      ],
+      "explanation": "latitude: Imaginary lines running east-west around Earth.",
+      "id": "geography-ggps-and-globes-4",
+      "difficulty": 1,
+      "tags": [
+        "gps-and-globes"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about globes and gps is true?",
+      "options": [
+        "Latitude and longitude",
+        "GPS satellites",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lines on maps that pinpoint any place.",
+      "id": "geography-ggps-and-globes-5",
+      "difficulty": 1,
+      "tags": [
+        "gps-and-globes"
+      ],
+      "imageId": "map"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the dry side of a mountain called?",
+      "acceptedAnswers": [
+        "A rain shadow"
+      ],
+      "explanation": "The dry side is the rain shadow.",
+      "id": "geography-grain-shadow-1",
+      "difficulty": 1,
+      "tags": [
+        "rain-shadow"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which side of a mountain gets the rain?",
+      "acceptedAnswers": [
+        "The windward side"
+      ],
+      "explanation": "The wind-facing side gets rain.",
+      "id": "geography-grain-shadow-2",
+      "difficulty": 1,
+      "tags": [
+        "rain-shadow"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: windward wet - The side facing the wind gets rain.",
+      "answer": true,
+      "explanation": "The side facing the wind gets rain.",
+      "id": "geography-grain-shadow-3",
+      "difficulty": 1,
+      "tags": [
+        "rain-shadow"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "By the time the air crosses the top, it is dry and warms as it descends on the leeward side, creating a _____ desert - like the dry side of the Hajar Mountains.",
+      "acceptedAnswers": [
+        "rain shadow",
+        "rain-shadow"
+      ],
+      "explanation": "rain shadow: The dry area behind a mountain.",
+      "id": "geography-grain-shadow-4",
+      "difficulty": 1,
+      "tags": [
+        "rain-shadow"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rain shadows is true?",
+      "options": [
+        "Windward wet",
+        "Leeward dry",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The side facing the wind gets rain.",
+      "id": "geography-grain-shadow-5",
+      "difficulty": 1,
+      "tags": [
+        "rain-shadow"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the tidal mouth of a river called?",
+      "acceptedAnswers": [
+        "An estuary"
+      ],
+      "explanation": "It is an estuary.",
+      "id": "geography-gestuaries-1",
+      "difficulty": 1,
+      "tags": [
+        "estuaries"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What fan-shaped landform builds at a river's mouth?",
+      "acceptedAnswers": [
+        "A delta"
+      ],
+      "explanation": "A delta builds at the mouth.",
+      "id": "geography-gestuaries-2",
+      "difficulty": 1,
+      "tags": [
+        "estuaries"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: nile Delta - The Nile Delta in Egypt is a famous delta.",
+      "answer": true,
+      "explanation": "The Nile Delta in Egypt is a famous delta.",
+      "id": "geography-gestuaries-3",
+      "difficulty": 1,
+      "tags": [
+        "estuaries"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An _____ is the tidal mouth of a river where fresh and salt water mix - important nurseries for fish.",
+      "acceptedAnswers": [
+        "estuary"
+      ],
+      "explanation": "estuary: The tidal mouth of a river.",
+      "id": "geography-gestuaries-4",
+      "difficulty": 1,
+      "tags": [
+        "estuaries"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about estuaries and deltas is true?",
+      "options": [
+        "Nile Delta",
+        "Mixing water",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Nile Delta in Egypt is a famous delta.",
+      "id": "geography-gestuaries-5",
+      "difficulty": 1,
+      "tags": [
+        "estuaries"
+      ],
+      "imageId": "river"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What hangs from a cave ceiling?",
+      "acceptedAnswers": [
+        "A stalactite"
+      ],
+      "explanation": "Stalactites hang down.",
+      "id": "geography-gcaves-1",
+      "difficulty": 1,
+      "tags": [
+        "caves"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What rises from a cave floor?",
+      "acceptedAnswers": [
+        "A stalagmite"
+      ],
+      "explanation": "Stalagmites grow up.",
+      "id": "geography-gcaves-2",
+      "difficulty": 1,
+      "tags": [
+        "caves"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: stalactites - Mineral icicles hanging from cave ceilings.",
+      "answer": true,
+      "explanation": "Mineral icicles hanging from cave ceilings.",
+      "id": "geography-gcaves-3",
+      "difficulty": 1,
+      "tags": [
+        "caves"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Inside, dripping water deposits minerals forming _____s (hanging from the ceiling) and stalagmites (rising from the floor).",
+      "acceptedAnswers": [
+        "stalactite"
+      ],
+      "explanation": "stalactite: A mineral formation hanging from a cave roof.",
+      "id": "geography-gcaves-4",
+      "difficulty": 1,
+      "tags": [
+        "caves"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about caves is true?",
+      "options": [
+        "Stalactites",
+        "Stalagmites",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mineral icicles hanging from cave ceilings.",
+      "id": "geography-gcaves-5",
+      "difficulty": 1,
+      "tags": [
+        "caves"
+      ],
+      "imageId": "mountain"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a glacier-carved sea inlet called?",
+      "acceptedAnswers": [
+        "A fjord"
+      ],
+      "explanation": "It is a fjord.",
+      "id": "geography-gfjords-1",
+      "difficulty": 1,
+      "tags": [
+        "fjords"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which country is famous for fjords?",
+      "acceptedAnswers": [
+        "Norway"
+      ],
+      "explanation": "Norway's fjords are world famous.",
+      "id": "geography-gfjords-2",
+      "difficulty": 1,
+      "tags": [
+        "fjords"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: norway - Norway has the world's most famous fjords.",
+      "answer": true,
+      "explanation": "Norway has the world's most famous fjords.",
+      "id": "geography-gfjords-3",
+      "difficulty": 1,
+      "tags": [
+        "fjords"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s form when a glacier carves a deep U-shaped valley down to the sea; when the ice melts, the sea floods in.",
+      "acceptedAnswers": [
+        "fjord"
+      ],
+      "explanation": "fjord: A glacier-carved sea inlet with steep sides.",
+      "id": "geography-gfjords-4",
+      "difficulty": 1,
+      "tags": [
+        "fjords"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fjords is true?",
+      "options": [
+        "Norway",
+        "Deep",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Norway has the world's most famous fjords.",
+      "id": "geography-gfjords-5",
+      "difficulty": 1,
+      "tags": [
+        "fjords"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are hills of sand called?",
+      "acceptedAnswers": [
+        "Dunes"
+      ],
+      "explanation": "Hills of sand are dunes.",
+      "id": "geography-gsand-dunes-1",
+      "difficulty": 1,
+      "tags": [
+        "sand-dunes"
+      ],
+      "imageId": "desert"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What shapes sand dunes?",
+      "acceptedAnswers": [
+        "The wind"
+      ],
+      "explanation": "Wind shapes dunes.",
+      "id": "geography-gsand-dunes-2",
+      "difficulty": 1,
+      "tags": [
+        "sand-dunes"
+      ],
+      "imageId": "desert"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: moving dunes - Dunes can slowly move across the desert.",
+      "answer": true,
+      "explanation": "Dunes can slowly move across the desert.",
+      "id": "geography-gsand-dunes-3",
+      "difficulty": 1,
+      "tags": [
+        "sand-dunes"
+      ],
+      "imageId": "desert"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wind piles sand into _____s.",
+      "acceptedAnswers": [
+        "dune"
+      ],
+      "explanation": "dune: A hill of wind-blown sand.",
+      "id": "geography-gsand-dunes-4",
+      "difficulty": 1,
+      "tags": [
+        "sand-dunes"
+      ],
+      "imageId": "desert"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sand dunes is true?",
+      "options": [
+        "Moving dunes",
+        "Tall dunes",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dunes can slowly move across the desert.",
+      "id": "geography-gsand-dunes-5",
+      "difficulty": 1,
+      "tags": [
+        "sand-dunes"
+      ],
+      "imageId": "desert"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a ring-shaped coral island called?",
+      "acceptedAnswers": [
+        "An atoll"
+      ],
+      "explanation": "It is an atoll.",
+      "id": "geography-gcoral-atolls-1",
+      "difficulty": 1,
+      "tags": [
+        "coral-atolls"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which country is famous for atolls?",
+      "acceptedAnswers": [
+        "The Maldives"
+      ],
+      "explanation": "The Maldives is a chain of atolls.",
+      "id": "geography-gcoral-atolls-2",
+      "difficulty": 1,
+      "tags": [
+        "coral-atolls"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: maldives - The Maldives is a famous atoll nation.",
+      "answer": true,
+      "explanation": "The Maldives is a famous atoll nation.",
+      "id": "geography-gcoral-atolls-3",
+      "difficulty": 1,
+      "tags": [
+        "coral-atolls"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s form when a coral reef grows around a sinking volcanic island; the coral keeps growing upward as the volcano sinks, leaving a ring of reef and a central lagoon.",
+      "acceptedAnswers": [
+        "atoll"
+      ],
+      "explanation": "atoll: A ring-shaped coral island with a lagoon.",
+      "id": "geography-gcoral-atolls-4",
+      "difficulty": 1,
+      "tags": [
+        "coral-atolls"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about coral atolls is true?",
+      "options": [
+        "Maldives",
+        "Sinking volcano",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Maldives is a famous atoll nation.",
+      "id": "geography-gcoral-atolls-5",
+      "difficulty": 1,
+      "tags": [
+        "coral-atolls"
+      ],
+      "imageId": "island"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do many lakes form?",
+      "acceptedAnswers": [
+        "When water collects in a hollow in the land"
+      ],
+      "explanation": "Ice, volcanoes and dams can all make a lake.",
+      "id": "geography-glakes-1",
+      "difficulty": 1,
+      "tags": [
+        "lakes"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fresh water store - Lakes hold most of the world's unfrozen fresh water.",
+      "answer": true,
+      "explanation": "Lakes hold most of the world's unfrozen fresh water.",
+      "id": "geography-glakes-2",
+      "difficulty": 1,
+      "tags": [
+        "lakes"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s form when water collects in a hollow, whether a glacier carved it out, a volcano blocked a river, or a dam slowed the water down.",
+      "acceptedAnswers": [
+        "lake"
+      ],
+      "explanation": "lake: A large area of water surrounded by land.",
+      "id": "geography-glakes-3",
+      "difficulty": 1,
+      "tags": [
+        "lakes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about lakes is true?",
+      "options": [
+        "Fresh water store",
+        "Deepest lake",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lakes hold most of the world's unfrozen fresh water.",
+      "id": "geography-glakes-4",
+      "difficulty": 1,
+      "tags": [
+        "lakes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about lakes is correct?",
+      "options": [
+        "Deepest lake",
+        "Fresh water store",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lake Baikal in Russia is the deepest lake on Earth.",
+      "id": "geography-glakes-5",
+      "difficulty": 1,
+      "tags": [
+        "lakes"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why does a delta form?",
+      "acceptedAnswers": [
+        "The river slows down and drops its silt"
+      ],
+      "explanation": "Slower water cannot carry the mud, so it settles.",
+      "id": "geography-griver-deltas-1",
+      "difficulty": 1,
+      "tags": [
+        "river-deltas"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: silt builds land - Deltas grow as a river drops the silt it carries.",
+      "answer": true,
+      "explanation": "Deltas grow as a river drops the silt it carries.",
+      "id": "geography-griver-deltas-2",
+      "difficulty": 1,
+      "tags": [
+        "river-deltas"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "When a river slows down as it reaches the sea, it drops the sand and silt it carried, and this builds up flat land called a _____.",
+      "acceptedAnswers": [
+        "delta"
+      ],
+      "explanation": "delta: Flat land where a river splits and drops silt at the sea.",
+      "id": "geography-griver-deltas-3",
+      "difficulty": 1,
+      "tags": [
+        "river-deltas"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about river deltas is true?",
+      "options": [
+        "Silt builds land",
+        "Rich soil",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deltas grow as a river drops the silt it carries.",
+      "id": "geography-griver-deltas-4",
+      "difficulty": 1,
+      "tags": [
+        "river-deltas"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about river deltas is correct?",
+      "options": [
+        "Rich soil",
+        "Silt builds land",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Delta soil is fertile, so many cities and farms are found there.",
+      "id": "geography-griver-deltas-5",
+      "difficulty": 1,
+      "tags": [
+        "river-deltas"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a tributary?",
+      "acceptedAnswers": [
+        "A smaller stream that joins a bigger river"
+      ],
+      "explanation": "Tributaries join a river and add to its flow.",
+      "id": "geography-gtributaries-1",
+      "difficulty": 1,
+      "tags": [
+        "tributaries"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: rivers grow - Every tributary makes the river bigger.",
+      "answer": true,
+      "explanation": "Every tributary makes the river bigger.",
+      "id": "geography-gtributaries-2",
+      "difficulty": 1,
+      "tags": [
+        "tributaries"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Each time a _____ joins, the water becomes wider, deeper and carries more silt, so the river grows as it flows downhill.",
+      "acceptedAnswers": [
+        "tributary"
+      ],
+      "explanation": "tributary: A smaller stream that flows into a larger river.",
+      "id": "geography-gtributaries-3",
+      "difficulty": 1,
+      "tags": [
+        "tributaries"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tributaries is true?",
+      "options": [
+        "Rivers grow",
+        "The Nile",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Every tributary makes the river bigger.",
+      "id": "geography-gtributaries-4",
+      "difficulty": 1,
+      "tags": [
+        "tributaries"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about tributaries is correct?",
+      "options": [
+        "The Nile",
+        "Rivers grow",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is the longest river, and its tributaries feed it.",
+      "id": "geography-gtributaries-5",
+      "difficulty": 1,
+      "tags": [
+        "tributaries"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What builds up beaches?",
+      "acceptedAnswers": [
+        "Sand carried by rivers and the sea"
+      ],
+      "explanation": "Rivers drop sand at the coast, and waves move it along the shore.",
+      "id": "geography-gcoastlines-1",
+      "difficulty": 1,
+      "tags": [
+        "coastlines"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: always changing - Waves wear away coasts and rivers build them up.",
+      "answer": true,
+      "explanation": "Waves wear away coasts and rivers build them up.",
+      "id": "geography-gcoastlines-2",
+      "difficulty": 1,
+      "tags": [
+        "coastlines"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s is known for: The edge where land meets the sea.",
+      "acceptedAnswers": [
+        "coastline"
+      ],
+      "explanation": "coastline: The edge where land meets the sea.",
+      "id": "geography-gcoastlines-3",
+      "difficulty": 1,
+      "tags": [
+        "coastlines"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about coastlines is true?",
+      "options": [
+        "Always changing",
+        "Living coral coasts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Waves wear away coasts and rivers build them up.",
+      "id": "geography-gcoastlines-4",
+      "difficulty": 1,
+      "tags": [
+        "coastlines"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about coastlines is correct?",
+      "options": [
+        "Living coral coasts",
+        "Always changing",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Coral reefs are built by tiny sea animals.",
+      "id": "geography-gcoastlines-5",
+      "difficulty": 1,
+      "tags": [
+        "coastlines"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which line of latitude is the widest?",
+      "acceptedAnswers": [
+        "The Equator"
+      ],
+      "explanation": "The Equator is 0 degrees and goes right around the middle of the Earth.",
+      "id": "geography-glatitude-longitude-1",
+      "difficulty": 1,
+      "tags": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: equator - The Equator at 0 degrees latitude is the widest line around the Earth.",
+      "answer": true,
+      "explanation": "The Equator at 0 degrees latitude is the widest line around the Earth.",
+      "id": "geography-glatitude-longitude-2",
+      "difficulty": 1,
+      "tags": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Lines of _____ run east to west and tell you how far north or south you are, and the Equator is the widest one at 0 degrees.",
+      "acceptedAnswers": [
+        "latitude"
+      ],
+      "explanation": "latitude: A line that shows how far north or south you are.",
+      "id": "geography-glatitude-longitude-3",
+      "difficulty": 1,
+      "tags": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about latitude and longitude is true?",
+      "options": [
+        "Equator",
+        "Meeting at the poles",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Equator at 0 degrees latitude is the widest line around the Earth.",
+      "id": "geography-glatitude-longitude-4",
+      "difficulty": 1,
+      "tags": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about latitude and longitude is correct?",
+      "options": [
+        "Meeting at the poles",
+        "Equator",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "All lines of longitude meet at the North and South Poles.",
+      "id": "geography-glatitude-longitude-5",
+      "difficulty": 1,
+      "tags": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the movement from countryside to city called?",
+      "acceptedAnswers": [
+        "Urbanisation"
+      ],
+      "explanation": "Urbanisation is the growth of towns and cities.",
+      "id": "geography-gurban-rural-1",
+      "difficulty": 1,
+      "tags": [
+        "urban-rural"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: urban growth - Many people moving to cities is called urbanisation.",
+      "answer": true,
+      "explanation": "Many people moving to cities is called urbanisation.",
+      "id": "geography-gurban-rural-2",
+      "difficulty": 1,
+      "tags": [
+        "urban-rural"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ areas are towns and cities where many people live close together, with shops, schools and offices nearby.",
+      "acceptedAnswers": [
+        "urban"
+      ],
+      "explanation": "urban: Belonging to a town or city.",
+      "id": "geography-gurban-rural-3",
+      "difficulty": 1,
+      "tags": [
+        "urban-rural"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about towns and countryside is true?",
+      "options": [
+        "Urban growth",
+        "Rural life",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many people moving to cities is called urbanisation.",
+      "id": "geography-gurban-rural-4",
+      "difficulty": 1,
+      "tags": [
+        "urban-rural"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about towns and countryside is correct?",
+      "options": [
+        "Rural life",
+        "Urban growth",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Farms and villages are the countryside.",
+      "id": "geography-gurban-rural-5",
+      "difficulty": 1,
+      "tags": [
+        "urban-rural"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which of these is a renewable resource?",
+      "acceptedAnswers": [
+        "Sunlight"
+      ],
+      "explanation": "Sunlight, wind and water are replaced naturally.",
+      "id": "geography-gnatural-resources-1",
+      "difficulty": 1,
+      "tags": [
+        "natural-resources"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: renewable and finite - Sunlight and wind never run out, but oil does.",
+      "answer": true,
+      "explanation": "Sunlight and wind never run out, but oil does.",
+      "id": "geography-gnatural-resources-2",
+      "difficulty": 1,
+      "tags": [
+        "natural-resources"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Oil, water, soil, coal, wood and minerals are natural _____s.",
+      "acceptedAnswers": [
+        "resource"
+      ],
+      "explanation": "resource: Something from nature that people use.",
+      "id": "geography-gnatural-resources-3",
+      "difficulty": 1,
+      "tags": [
+        "natural-resources"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about natural resources is true?",
+      "options": [
+        "Renewable and finite",
+        "Use them wisely",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sunlight and wind never run out, but oil does.",
+      "id": "geography-gnatural-resources-4",
+      "difficulty": 1,
+      "tags": [
+        "natural-resources"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about natural resources is correct?",
+      "options": [
+        "Use them wisely",
+        "Renewable and finite",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Saving and recycling resources protects the planet.",
+      "id": "geography-gnatural-resources-5",
+      "difficulty": 1,
+      "tags": [
+        "natural-resources"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are there no tall trees in the tundra?",
+      "acceptedAnswers": [
+        "The ground below stays frozen"
+      ],
+      "explanation": "Frozen soil stops tree roots from growing deep enough.",
+      "id": "geography-gtundra-1",
+      "difficulty": 1,
+      "tags": [
+        "tundra"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: frozen ground - The soil under the tundra stays frozen all year.",
+      "answer": true,
+      "explanation": "The soil under the tundra stays frozen all year.",
+      "id": "geography-gtundra-2",
+      "difficulty": 1,
+      "tags": [
+        "tundra"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____ is a wide, cold plain that rings the Arctic Ocean.",
+      "acceptedAnswers": [
+        "tundra"
+      ],
+      "explanation": "tundra: A cold, treeless plain of the far north.",
+      "id": "geography-gtundra-3",
+      "difficulty": 1,
+      "tags": [
+        "tundra"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the tundra is true?",
+      "options": [
+        "Frozen ground",
+        "Summer visitors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The soil under the tundra stays frozen all year.",
+      "id": "geography-gtundra-4",
+      "difficulty": 1,
+      "tags": [
+        "tundra"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the tundra is correct?",
+      "options": [
+        "Summer visitors",
+        "Frozen ground",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Millions of birds come to the tundra to breed each summer.",
+      "id": "geography-gtundra-5",
+      "difficulty": 1,
+      "tags": [
+        "tundra"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do rainforest trees grow so tall?",
+      "acceptedAnswers": [
+        "To reach the sunlight above"
+      ],
+      "explanation": "Trees grow up to reach the light in the canopy.",
+      "id": "geography-gtropical-rainforests-1",
+      "difficulty": 1,
+      "tags": [
+        "tropical-rainforests"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: rain almost daily - It rains almost every day in a tropical rainforest.",
+      "answer": true,
+      "explanation": "It rains almost every day in a tropical rainforest.",
+      "id": "geography-gtropical-rainforests-2",
+      "difficulty": 1,
+      "tags": [
+        "tropical-rainforests"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Tropical _____s grow near the Equator where it rains almost every day and the sun is high all year.",
+      "acceptedAnswers": [
+        "rainforest"
+      ],
+      "explanation": "rainforest: A warm, wet forest with tall trees.",
+      "id": "geography-gtropical-rainforests-3",
+      "difficulty": 1,
+      "tags": [
+        "tropical-rainforests"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about tropical rainforests is true?",
+      "options": [
+        "Rain almost daily",
+        "Most species",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It rains almost every day in a tropical rainforest.",
+      "id": "geography-gtropical-rainforests-4",
+      "difficulty": 1,
+      "tags": [
+        "tropical-rainforests"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about tropical rainforests is correct?",
+      "options": [
+        "Most species",
+        "Rain almost daily",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rainforests hold more than half of all the species on Earth.",
+      "id": "geography-gtropical-rainforests-5",
+      "difficulty": 1,
+      "tags": [
+        "tropical-rainforests"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which two countries share the longest border?",
+      "acceptedAnswers": [
+        "Canada and the USA"
+      ],
+      "explanation": "Their border runs about 8,900 kilometres.",
+      "id": "geography-gland-borders-1",
+      "difficulty": 1,
+      "tags": [
+        "land-borders"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: longest border - The border between Canada and the USA is about 8,900 km long.",
+      "answer": true,
+      "explanation": "The border between Canada and the USA is about 8,900 km long.",
+      "id": "geography-gland-borders-2",
+      "difficulty": 1,
+      "tags": [
+        "land-borders"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ may be a mountain range, a river, a desert or a straight line drawn on a map.",
+      "acceptedAnswers": [
+        "border"
+      ],
+      "explanation": "border: The line where one country ends and another begins.",
+      "id": "geography-gland-borders-3",
+      "difficulty": 1,
+      "tags": [
+        "land-borders"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about borders between countries is true?",
+      "options": [
+        "Longest border",
+        "Borders change",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The border between Canada and the USA is about 8,900 km long.",
+      "id": "geography-gland-borders-4",
+      "difficulty": 1,
+      "tags": [
+        "land-borders"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about borders between countries is correct?",
+      "options": [
+        "Borders change",
+        "Longest border",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Countries have been formed, split and joined over time.",
+      "id": "geography-gland-borders-5",
+      "difficulty": 1,
+      "tags": [
+        "land-borders"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On a map with a 1 to 50,000 scale, what is 1 cm on the map?",
+      "acceptedAnswers": [
+        "500 metres in real life"
+      ],
+      "explanation": "50,000 centimetres is 500 metres.",
+      "id": "geography-gmap-scale-1",
+      "difficulty": 1,
+      "tags": [
+        "map-scale"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: shrunk by a set amount - Every map states its scale so you can judge distances.",
+      "answer": true,
+      "explanation": "Every map states its scale so you can judge distances.",
+      "id": "geography-gmap-scale-2",
+      "difficulty": 1,
+      "tags": [
+        "map-scale"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A map cannot show the real world at full size, so it is shrunk by a fixed amount called the _____.",
+      "acceptedAnswers": [
+        "scale"
+      ],
+      "explanation": "scale: The ratio between map distance and real distance.",
+      "id": "geography-gmap-scale-3",
+      "difficulty": 1,
+      "tags": [
+        "map-scale"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about map scale is true?",
+      "options": [
+        "Shrunk by a set amount",
+        "Detail and size",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Every map states its scale so you can judge distances.",
+      "id": "geography-gmap-scale-4",
+      "difficulty": 1,
+      "tags": [
+        "map-scale"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about map scale is correct?",
+      "options": [
+        "Detail and size",
+        "Shrunk by a set amount",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Big scales show small areas in detail.",
+      "id": "geography-gmap-scale-5",
+      "difficulty": 1,
+      "tags": [
+        "map-scale"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How tall is Mount Everest?",
+      "acceptedAnswers": [
+        "8,849 metres"
+      ],
+      "explanation": "It is the highest mountain above sea level.",
+      "id": "geography-ghills-vs-mountains-1",
+      "difficulty": 1,
+      "tags": [
+        "hills-vs-mountains"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: about 600 metres - Above roughly 600 metres a hill is usually called a mountain.",
+      "answer": true,
+      "explanation": "Above roughly 600 metres a hill is usually called a mountain.",
+      "id": "geography-ghills-vs-mountains-2",
+      "difficulty": 1,
+      "tags": [
+        "hills-vs-mountains"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "There is no single line between a hill and a _____, but in geography a mountain is usually counted as more than 600 metres tall.",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "explanation": "mountain: A very high hill, often over 600 metres.",
+      "id": "geography-ghills-vs-mountains-3",
+      "difficulty": 1,
+      "tags": [
+        "hills-vs-mountains"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about hills and mountains is true?",
+      "options": [
+        "About 600 metres",
+        "Everest",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Above roughly 600 metres a hill is usually called a mountain.",
+      "id": "geography-ghills-vs-mountains-4",
+      "difficulty": 1,
+      "tags": [
+        "hills-vs-mountains"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about hills and mountains is correct?",
+      "options": [
+        "Everest",
+        "About 600 metres",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mount Everest is 8,849 metres, the highest mountain on Earth.",
+      "id": "geography-ghills-vs-mountains-5",
+      "difficulty": 1,
+      "tags": [
+        "hills-vs-mountains"
+      ]
     }
   ],
   "assets": [
     {
       "id": "continents",
-      "full": "images/continents.webp",
-      "thumb": "images/continents.thumb.webp"
+      "full": "images/standardized/continents.webp",
+      "thumb": "images/standardized/continents.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "river",
-      "full": "images/river.webp",
-      "thumb": "images/river.thumb.webp"
+      "full": "images/standardized/river.webp",
+      "thumb": "images/standardized/river.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "mountain",
-      "full": "images/mountain.webp",
-      "thumb": "images/mountain.thumb.webp"
+      "full": "images/standardized/mountain.webp",
+      "thumb": "images/standardized/mountain.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "desert",
-      "full": "images/desert.webp",
-      "thumb": "images/desert.thumb.webp"
+      "full": "images/standardized/desert.webp",
+      "thumb": "images/standardized/desert.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "island",
-      "full": "images/island.webp",
-      "thumb": "images/island.thumb.webp"
+      "full": "images/standardized/island.webp",
+      "thumb": "images/standardized/island.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "map",
-      "full": "images/map.webp",
-      "thumb": "images/map.thumb.webp"
+      "full": "images/standardized/map.webp",
+      "thumb": "images/standardized/map.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "lakes-parts",
+      "full": "images/geography/lakes-parts.svg",
+      "thumb": "images/geography/lakes-parts.svg",
+      "alt": "A lake"
+    },
+    {
+      "id": "river-deltas-steps",
+      "full": "images/geography/river-deltas-steps.svg",
+      "thumb": "images/geography/river-deltas-steps.svg",
+      "alt": "How a delta forms"
+    },
+    {
+      "id": "tributaries-steps",
+      "full": "images/geography/tributaries-steps.svg",
+      "thumb": "images/geography/tributaries-steps.svg",
+      "alt": "A river and its tributaries"
+    },
+    {
+      "id": "coastlines-parts",
+      "full": "images/geography/coastlines-parts.svg",
+      "thumb": "images/geography/coastlines-parts.svg",
+      "alt": "Coast features"
+    },
+    {
+      "id": "latitude-longitude-steps",
+      "full": "images/geography/latitude-longitude-steps.svg",
+      "thumb": "images/geography/latitude-longitude-steps.svg",
+      "alt": "The grid on Earth"
+    },
+    {
+      "id": "urban-rural-steps",
+      "full": "images/geography/urban-rural-steps.svg",
+      "thumb": "images/geography/urban-rural-steps.svg",
+      "alt": "Where people live"
+    },
+    {
+      "id": "natural-resources-parts",
+      "full": "images/geography/natural-resources-parts.svg",
+      "thumb": "images/geography/natural-resources-parts.svg",
+      "alt": "Natural resources"
+    },
+    {
+      "id": "tundra-parts",
+      "full": "images/geography/tundra-parts.svg",
+      "thumb": "images/geography/tundra-parts.svg",
+      "alt": "The tundra"
+    },
+    {
+      "id": "tropical-rainforests-parts",
+      "full": "images/geography/tropical-rainforests-parts.svg",
+      "thumb": "images/geography/tropical-rainforests-parts.svg",
+      "alt": "Rainforest layers"
+    },
+    {
+      "id": "land-borders-steps",
+      "full": "images/geography/land-borders-steps.svg",
+      "thumb": "images/geography/land-borders-steps.svg",
+      "alt": "Sharing a border"
+    },
+    {
+      "id": "map-scale-steps",
+      "full": "images/geography/map-scale-steps.svg",
+      "thumb": "images/geography/map-scale-steps.svg",
+      "alt": "Using a map scale"
+    },
+    {
+      "id": "hills-vs-mountains-steps",
+      "full": "images/geography/hills-vs-mountains-steps.svg",
+      "thumb": "images/geography/hills-vs-mountains-steps.svg",
+      "alt": "Land heights"
     }
   ],
   "attributions": {
@@ -337,6 +5973,114 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques.jpg",
       "attributionRequired": true
+    },
+    "lakes-parts": {
+      "title": "A lake (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "river-deltas-steps": {
+      "title": "How a delta forms (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tributaries-steps": {
+      "title": "A river and its tributaries (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "coastlines-parts": {
+      "title": "Coast features (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "latitude-longitude-steps": {
+      "title": "The grid on Earth (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "urban-rural-steps": {
+      "title": "Where people live (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "natural-resources-parts": {
+      "title": "Natural resources (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tundra-parts": {
+      "title": "The tundra (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "tropical-rainforests-parts": {
+      "title": "Rainforest layers (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "land-borders-steps": {
+      "title": "Sharing a border (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "map-scale-steps": {
+      "title": "Using a map scale (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "hills-vs-mountains-steps": {
+      "title": "Land heights (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

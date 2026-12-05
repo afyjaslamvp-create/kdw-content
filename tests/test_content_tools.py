@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 
@@ -23,6 +24,7 @@ from content_lib import (  # noqa: E402
     validate_library,
     validate_pack,
 )
+from build_content import collect_packs
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(ROOT, "content")
@@ -173,6 +175,18 @@ dup["packId"] = "demo"
 check("duplicate pack id rejected", bool(validate_library([base_pack(), dup])))
 
 # -------------------------------------------------------------- end-to-end build
+with tempfile.TemporaryDirectory(prefix="kdw-draft-test-") as draft_dir:
+    draft_path = Path(draft_dir) / 'packs/demo/demo.src.json'
+    draft_path.parent.mkdir(parents=True)
+    draft_path.write_text(json.dumps({'unexpected': 'broken'}), encoding='utf-8')
+    _, problems = collect_packs(draft_dir)
+    check('malformed empty pack is rejected', bool(problems))
+    draft = base_pack()
+    draft.update(entries=[], questions=[], assets=[], attributions={})
+    draft_path.write_text(json.dumps(draft), encoding='utf-8')
+    released, problems = collect_packs(draft_dir)
+    check('valid empty draft is withheld', not released and not problems)
+
 tmp = tempfile.mkdtemp(prefix="kdw-tools-test-")
 try:
     tmp_content = os.path.join(tmp, "content")
@@ -205,7 +219,9 @@ try:
 
     manifest = json.load(open(os.path.join(tmp_dist, "manifest.json"), encoding="utf-8"))
     report = json.load(open(os.path.join(tmp_dist, "build-report.json"), encoding="utf-8"))
-    check("manifest has 25 packs", len(manifest["packs"]) == 25)
+    authored = [json.loads(path.read_text(encoding='utf-8')) for path in Path(CONTENT_DIR).glob('packs/*/*.src.json')]
+    expected_ids = {pack['packId'] for pack in authored if pack.get('entries') or pack.get('questions')}
+    check("manifest includes every active subject and excludes empty drafts", {pack['id'] for pack in manifest['packs']} == expected_ids)
     check("previous build recorded as none", report["previousBuild"] == "none")
 
     result = subprocess.run(

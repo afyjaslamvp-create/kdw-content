@@ -1,6 +1,6 @@
 {
   "packId": "world-landmarks",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "World Landmarks",
   "description": "Famous places to look at and learn about.",
@@ -25,7 +25,68 @@
         "landmarks",
         "france"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Eiffel Tower was built in 1889 for the World's Fair.",
+        "keyWords": [
+          "landmarks",
+          "france"
+        ]
+      },
+      "grade2": {
+        "body": "The Eiffel Tower was built in 1889 for the World's Fair. It is made of iron and weighs about 10,000 tonnes. It was the tallest building in the world for 41 years. It is painted every seven years. About 7 million people visit it each year. It can grow about 15 centimetres in hot weather.",
+        "keyWords": [
+          "landmarks",
+          "france"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eiffel-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Eiffel Tower was built in 1889 for the World's Fair."
+          ]
+        },
+        {
+          "id": "eiffel-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Eiffel Tower was built in 1889 for the World's Fair. It is made of iron and weighs about 10,000 tonnes. It was the tallest building in the world for 41 years. It is painted every seven years. About 7 million people visit it each year. It can grow about 15 centimetres in hot weather."
+          ]
+        },
+        {
+          "id": "eiffel-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "It is painted every seven years."
+            },
+            {
+              "title": "Fact 2",
+              "text": "About 7 million people visit it each year."
+            },
+            {
+              "title": "Fact 3",
+              "text": "It can grow about 15 centimetres in hot weather."
+            }
+          ]
+        },
+        {
+          "id": "eiffel-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-eiffel"
+        }
+      ]
     },
     {
       "id": "pyramid-landmark",
@@ -44,7 +105,68 @@
         "landmarks",
         "egypt"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The three Great Pyramids were built as tombs for kings of Egypt about 4,500 years ago.",
+        "keyWords": [
+          "landmarks",
+          "egypt"
+        ]
+      },
+      "grade2": {
+        "body": "The three Great Pyramids were built as tombs for kings of Egypt about 4,500 years ago. The Great Pyramid is made of around 2.3 million stone blocks that were floated down the Nile and cut on site. The Great Pyramid was the tallest building for 3,800 years. The blocks were carried down the river on boats. The pyramids are still standing after 4,500 years.",
+        "keyWords": [
+          "landmarks",
+          "egypt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pyramid-landmark-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The three Great Pyramids were built as tombs for kings of Egypt about 4,500 years ago."
+          ]
+        },
+        {
+          "id": "pyramid-landmark-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The three Great Pyramids were built as tombs for kings of Egypt about 4,500 years ago. The Great Pyramid is made of around 2.3 million stone blocks that were floated down the Nile and cut on site. The Great Pyramid was the tallest building for 3,800 years. The blocks were carried down the river on boats. The pyramids are still standing after 4,500 years."
+          ]
+        },
+        {
+          "id": "pyramid-landmark-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Great Pyramid was the tallest building for 3,800 years."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The blocks were carried down the river on boats."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The pyramids are still standing after 4,500 years."
+            }
+          ]
+        },
+        {
+          "id": "pyramid-landmark-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-pyramid-landmark"
+        }
+      ]
     },
     {
       "id": "taj",
@@ -63,7 +185,68 @@
         "landmarks",
         "india"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Taj Mahal was built by the emperor Shah Jahan for his wife Mumtaz Mahal.",
+        "keyWords": [
+          "landmarks",
+          "india"
+        ]
+      },
+      "grade2": {
+        "body": "The Taj Mahal was built by the emperor Shah Jahan for his wife Mumtaz Mahal. It took about 20 years and thousands of workers. It is called the 'pearl of India'. It is made of white marble. It was built as a tomb for Mumtaz Mahal. It is UNESCO World Heritage Site number 252.",
+        "keyWords": [
+          "landmarks",
+          "india"
+        ]
+      },
+      "sections": [
+        {
+          "id": "taj-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Taj Mahal was built by the emperor Shah Jahan for his wife Mumtaz Mahal."
+          ]
+        },
+        {
+          "id": "taj-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Taj Mahal was built by the emperor Shah Jahan for his wife Mumtaz Mahal. It took about 20 years and thousands of workers. It is called the 'pearl of India'. It is made of white marble. It was built as a tomb for Mumtaz Mahal. It is UNESCO World Heritage Site number 252."
+          ]
+        },
+        {
+          "id": "taj-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "It is made of white marble."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It was built as a tomb for Mumtaz Mahal."
+            },
+            {
+              "title": "Fact 3",
+              "text": "It is UNESCO World Heritage Site number 252."
+            }
+          ]
+        },
+        {
+          "id": "taj-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-taj"
+        }
+      ]
     },
     {
       "id": "kualalumpur",
@@ -82,7 +265,68 @@
         "landmarks",
         "malaysia"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Petronas Towers were finished in 1998 and were the tallest buildings in the world for a while.",
+        "keyWords": [
+          "landmarks",
+          "malaysia"
+        ]
+      },
+      "grade2": {
+        "body": "The Petronas Towers were finished in 1998 and were the tallest buildings in the world for a while. They are joined by a skybridge on the 41st and 42nd floors. The design is based on Islamic patterns. The towers are joined by a skybridge. Their shape comes from Islamic geometric patterns. They stand in Kuala Lumpur, Malaysia.",
+        "keyWords": [
+          "landmarks",
+          "malaysia"
+        ]
+      },
+      "sections": [
+        {
+          "id": "kualalumpur-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Petronas Towers were finished in 1998 and were the tallest buildings in the world for a while."
+          ]
+        },
+        {
+          "id": "kualalumpur-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Petronas Towers were finished in 1998 and were the tallest buildings in the world for a while. They are joined by a skybridge on the 41st and 42nd floors. The design is based on Islamic patterns. The towers are joined by a skybridge. Their shape comes from Islamic geometric patterns. They stand in Kuala Lumpur, Malaysia."
+          ]
+        },
+        {
+          "id": "kualalumpur-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The towers are joined by a skybridge."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Their shape comes from Islamic geometric patterns."
+            },
+            {
+              "title": "Fact 3",
+              "text": "They stand in Kuala Lumpur, Malaysia."
+            }
+          ]
+        },
+        {
+          "id": "kualalumpur-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-kualalumpur"
+        }
+      ]
     },
     {
       "id": "machu",
@@ -101,7 +345,68 @@
         "landmarks",
         "peru"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Machu Picchu was built by the Inca people about 600 years ago, high in the Andes mountains.",
+        "keyWords": [
+          "landmarks",
+          "peru"
+        ]
+      },
+      "grade2": {
+        "body": "Machu Picchu was built by the Inca people about 600 years ago, high in the Andes mountains. It was never found by Spanish explorers, so it stayed a secret for a long time. Machu Picchu is about 2,430 metres above sea level. It was built by the Inca people. It was hidden from the Spanish for centuries.",
+        "keyWords": [
+          "landmarks",
+          "peru"
+        ]
+      },
+      "sections": [
+        {
+          "id": "machu-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Machu Picchu was built by the Inca people about 600 years ago, high in the Andes mountains."
+          ]
+        },
+        {
+          "id": "machu-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Machu Picchu was built by the Inca people about 600 years ago, high in the Andes mountains. It was never found by Spanish explorers, so it stayed a secret for a long time. Machu Picchu is about 2,430 metres above sea level. It was built by the Inca people. It was hidden from the Spanish for centuries."
+          ]
+        },
+        {
+          "id": "machu-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Machu Picchu is about 2,430 metres above sea level."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It was built by the Inca people."
+            },
+            {
+              "title": "Fact 3",
+              "text": "It was hidden from the Spanish for centuries."
+            }
+          ]
+        },
+        {
+          "id": "machu-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-machu"
+        }
+      ]
     },
     {
       "id": "burj-landmark",
@@ -120,7 +425,1748 @@
         "landmarks",
         "uae"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Burj Khalifa was finished in 2010. It is more than 828 metres tall and has 163 floors.",
+        "keyWords": [
+          "landmarks",
+          "uae"
+        ]
+      },
+      "grade2": {
+        "body": "The Burj Khalifa was finished in 2010. It is more than 828 metres tall and has 163 floors. Its shape is inspired by a desert flower called a Hymenocallis. It is over 828 metres tall. Its shape is inspired by a desert flower. It is in Dubai, in the United Arab Emirates.",
+        "keyWords": [
+          "landmarks",
+          "uae"
+        ]
+      },
+      "sections": [
+        {
+          "id": "burj-landmark-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Burj Khalifa was finished in 2010. It is more than 828 metres tall and has 163 floors."
+          ]
+        },
+        {
+          "id": "burj-landmark-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Burj Khalifa was finished in 2010. It is more than 828 metres tall and has 163 floors. Its shape is inspired by a desert flower called a Hymenocallis. It is over 828 metres tall. Its shape is inspired by a desert flower. It is in Dubai, in the United Arab Emirates."
+          ]
+        },
+        {
+          "id": "burj-landmark-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "It is over 828 metres tall."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Its shape is inspired by a desert flower."
+            },
+            {
+              "title": "Fact 3",
+              "text": "It is in Dubai, in the United Arab Emirates."
+            }
+          ]
+        },
+        {
+          "id": "burj-landmark-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-legacy-burj-landmark"
+        }
+      ]
+    },
+    {
+      "id": "eiffel-tower",
+      "title": "Eiffel Tower at night",
+      "summary": "Paris's iron tower, built in 1889.",
+      "grade1": {
+        "body": "The Eiffel Tower is a tall iron tower in Paris, France. It is about 330 metres high.",
+        "keyWords": [
+          "wrought iron",
+          "landmark"
+        ]
+      },
+      "grade2": {
+        "body": "The Eiffel Tower in Paris was built for the 1889 World's Fair by Gustave Eiffel's company. It is 330 m tall, made of wrought iron, and was the world's tallest structure until 1930. About 7 million people visit each year, and it sparkles with lights every evening.",
+        "keyWords": [
+          "wrought iron",
+          "landmark"
+        ]
+      },
+      "sections": [
+        {
+          "id": "eiffel-tower-explanation",
+          "title": "How eiffel tower at night works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Eiffel Tower in Paris was built for the 1889 World's Fair by Gustave Eiffel's company. It is 330 m tall, made of wrought iron, and was the world's tallest structure until 1930. About 7 million people visit each year, and it sparkles with lights every evening."
+          ]
+        },
+        {
+          "id": "eiffel-tower-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "330 m tall",
+              "text": "The tower is about 330 m high.",
+              "imageId": "eiffel-tower"
+            },
+            {
+              "title": "1889",
+              "text": "It was built in 1889."
+            }
+          ]
+        },
+        {
+          "id": "eiffel-tower-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "wrought iron",
+              "definition": "A strong form of iron used in the tower."
+            },
+            {
+              "term": "landmark",
+              "definition": "A famous, recognisable structure."
+            }
+          ]
+        },
+        {
+          "id": "eiffel-tower-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-geiffel-tower-1"
+        }
+      ],
+      "imageIds": [
+        "eiffel-tower"
+      ],
+      "keywords": [
+        "Eiffel Tower",
+        "Paris",
+        "landmark"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pyramids-giza",
+      "title": "Pyramids and the Sphinx",
+      "summary": "Ancient tombs of Egyptian pharaohs.",
+      "grade1": {
+        "body": "The pyramids at Giza in Egypt are huge stone tombs built over 4,500 years ago.",
+        "keyWords": [
+          "pharaoh",
+          "tomb",
+          "Sphinx"
+        ]
+      },
+      "grade2": {
+        "body": "The Great Pyramid of Giza was built around 2560 BC as the tomb of Pharaoh Khufu. It was the tallest human-made structure for over 3,800 years, originally about 146 m high, built from about 2.3 million stone blocks. The Sphinx stands nearby. The pyramids are one of the Seven Wonders of the Ancient World - the only one still standing.",
+        "keyWords": [
+          "Sphinx"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pyramids-giza-explanation",
+          "title": "How pyramids and the sphinx works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Great Pyramid of Giza was built around 2560 BC as the tomb of Pharaoh Khufu. It was the tallest human-made structure for over 3,800 years, originally about 146 m high, built from about 2.3 million stone blocks. The Sphinx stands nearby. The pyramids are one of the Seven Wonders of the Ancient World - the only one still standing."
+          ]
+        },
+        {
+          "id": "pyramids-giza-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2.3 million blocks",
+              "text": "The Great Pyramid used about 2.3 million stone blocks.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Only surviving wonder",
+              "text": "It is the only ancient wonder still standing."
+            }
+          ]
+        },
+        {
+          "id": "pyramids-giza-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pharaoh",
+              "definition": "A king of ancient Egypt."
+            },
+            {
+              "term": "tomb",
+              "definition": "A burial place."
+            },
+            {
+              "term": "Sphinx",
+              "definition": "The lion-bodied statue near the pyramids."
+            }
+          ]
+        },
+        {
+          "id": "pyramids-giza-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gpyramids-giza-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "pyramids",
+        "Egypt",
+        "ancient"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "taj-mahal",
+      "title": "Taj Mahal, jewel of India",
+      "summary": "A white marble tomb in Agra, India.",
+      "grade1": {
+        "body": "The Taj Mahal is a beautiful white marble building in India, built as a tomb for a queen.",
+        "keyWords": [
+          "minaret",
+          "inlaid",
+          "UNESCO"
+        ]
+      },
+      "grade2": {
+        "body": "The Taj Mahal in Agra, India, was built between 1632 and 1653 by Emperor Shah Jahan as a tomb for his wife Mumtaz Mahal. It is made of white marble inlaid with semi-precious stones, with four minarets and a large dome. It is a UNESCO World Heritage site and a symbol of love.",
+        "keyWords": [
+          "UNESCO"
+        ]
+      },
+      "sections": [
+        {
+          "id": "taj-mahal-explanation",
+          "title": "How taj mahal, jewel of india works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Taj Mahal in Agra, India, was built between 1632 and 1653 by Emperor Shah Jahan as a tomb for his wife Mumtaz Mahal. It is made of white marble inlaid with semi-precious stones, with four minarets and a large dome. It is a UNESCO World Heritage site and a symbol of love."
+          ]
+        },
+        {
+          "id": "taj-mahal-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "White marble",
+              "text": "It is made of white marble.",
+              "imageId": "taj-mahal"
+            },
+            {
+              "title": "Symbol of love",
+              "text": "It was built as a tomb for the emperor's wife."
+            }
+          ]
+        },
+        {
+          "id": "taj-mahal-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "minaret",
+              "definition": "A tall tower at a mosque/tomb."
+            },
+            {
+              "term": "inlaid",
+              "definition": "Decorated with pieces set into the surface."
+            },
+            {
+              "term": "UNESCO",
+              "definition": "The UN organisation protecting world heritage sites."
+            }
+          ]
+        },
+        {
+          "id": "taj-mahal-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gtaj-mahal-1"
+        }
+      ],
+      "imageIds": [
+        "taj-mahal"
+      ],
+      "keywords": [
+        "Taj Mahal",
+        "India",
+        "marble"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "petronas-towers",
+      "title": "Petronas Towers skybridge",
+      "summary": "Twin skyscrapers in Kuala Lumpur, Malaysia.",
+      "grade1": {
+        "body": "The Petronas Towers in Malaysia are two matching tall towers joined by a skybridge.",
+        "keyWords": [
+          "skyscraper",
+          "skybridge",
+          "twin towers"
+        ]
+      },
+      "grade2": {
+        "body": "The Petronas Towers in Kuala Lumpur were the world's tallest buildings from 1998 to 2004, at 452 m with 88 floors each. They are joined by a double-decker skybridge. They remain the tallest twin towers in the world and a famous landmark of Malaysia.",
+        "keyWords": [
+          "twin towers"
+        ]
+      },
+      "sections": [
+        {
+          "id": "petronas-towers-explanation",
+          "title": "How petronas towers skybridge works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Petronas Towers in Kuala Lumpur were the world's tallest buildings from 1998 to 2004, at 452 m with 88 floors each. They are joined by a double-decker skybridge. They remain the tallest twin towers in the world and a famous landmark of Malaysia."
+          ]
+        },
+        {
+          "id": "petronas-towers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "452 m",
+              "text": "Each tower is 452 m tall.",
+              "imageId": "petronas-towers"
+            },
+            {
+              "title": "Twin towers",
+              "text": "They are the world's tallest twin towers."
+            }
+          ]
+        },
+        {
+          "id": "petronas-towers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "skyscraper",
+              "definition": "A very tall building."
+            },
+            {
+              "term": "skybridge",
+              "definition": "A bridge linking two towers."
+            },
+            {
+              "term": "twin towers",
+              "definition": "Two matching towers."
+            }
+          ]
+        },
+        {
+          "id": "petronas-towers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gpetronas-towers-1"
+        }
+      ],
+      "imageIds": [
+        "petronas-towers"
+      ],
+      "keywords": [
+        "Petronas Towers",
+        "Kuala Lumpur",
+        "skyscraper"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "machu-picchu",
+      "title": "Machu Picchu mountain city",
+      "summary": "An ancient Inca city high in the Andes mountains.",
+      "grade1": {
+        "body": "Machu Picchu is an old stone city on a mountain in Peru, built by the Inca long ago.",
+        "keyWords": [
+          "Inca",
+          "terrace",
+          "mortar"
+        ]
+      },
+      "grade2": {
+        "body": "Machu Picchu in Peru was built by the Inca around 1450 AD on a ridge 2,430 m high in the Andes. It has temples, terraces and houses of precisely cut stone - no mortar. Abandoned and hidden for centuries, it was rediscovered in 1911 and is now a UNESCO site and one of the New Seven Wonders of the World.",
+        "keyWords": [
+          "mortar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "machu-picchu-explanation",
+          "title": "How machu picchu mountain city works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Machu Picchu in Peru was built by the Inca around 1450 AD on a ridge 2,430 m high in the Andes. It has temples, terraces and houses of precisely cut stone - no mortar. Abandoned and hidden for centuries, it was rediscovered in 1911 and is now a UNESCO site and one of the New Seven Wonders of the World."
+          ]
+        },
+        {
+          "id": "machu-picchu-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2,430 m high",
+              "text": "It sits about 2,430 m above sea level.",
+              "imageId": "machu-picchu"
+            },
+            {
+              "title": "New Seven Wonders",
+              "text": "It is one of the New Seven Wonders."
+            }
+          ]
+        },
+        {
+          "id": "machu-picchu-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Inca",
+              "definition": "The ancient civilisation of the Andes."
+            },
+            {
+              "term": "terrace",
+              "definition": "A flat step cut into a hillside for farming."
+            },
+            {
+              "term": "mortar",
+              "definition": "Cement used to join stones - the Inca did not need it."
+            }
+          ]
+        },
+        {
+          "id": "machu-picchu-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gmachu-picchu-1"
+        }
+      ],
+      "imageIds": [
+        "machu-picchu"
+      ],
+      "keywords": [
+        "Machu Picchu",
+        "Inca",
+        "Andes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "burj-khalifa-landmark",
+      "title": "Burj Khalifa views",
+      "summary": "The world's tallest building, in Dubai.",
+      "grade1": {
+        "body": "The Burj Khalifa in Dubai is the tallest building on Earth - about 828 metres.",
+        "keyWords": [
+          "observation deck",
+          "structure"
+        ]
+      },
+      "grade2": {
+        "body": "The Burj Khalifa in Dubai is 828 m tall with 163 floors, completed in 2010 - the tallest building and structure in the world. Its design is inspired by the desert flower Hymenocallis. It has the world's highest observation deck (floor 148) and hosts a fountain show at its base.",
+        "keyWords": [
+          "observation deck",
+          "structure"
+        ]
+      },
+      "sections": [
+        {
+          "id": "burj-khalifa-landmark-explanation",
+          "title": "How burj khalifa views works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Burj Khalifa in Dubai is 828 m tall with 163 floors, completed in 2010 - the tallest building and structure in the world. Its design is inspired by the desert flower Hymenocallis. It has the world's highest observation deck (floor 148) and hosts a fountain show at its base."
+          ]
+        },
+        {
+          "id": "burj-khalifa-landmark-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "828 m, 163 floors",
+              "text": "828 m and 163 floors.",
+              "imageId": "burj-khalifa"
+            },
+            {
+              "title": "World's tallest",
+              "text": "It is the tallest building in the world."
+            }
+          ]
+        },
+        {
+          "id": "burj-khalifa-landmark-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "observation deck",
+              "definition": "A high viewing floor."
+            },
+            {
+              "term": "structure",
+              "definition": "Anything built - buildings, towers."
+            }
+          ]
+        },
+        {
+          "id": "burj-khalifa-landmark-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gburj-khalifa-landmark-1"
+        }
+      ],
+      "imageIds": [
+        "burj-khalifa"
+      ],
+      "keywords": [
+        "Burj Khalifa",
+        "Dubai",
+        "tallest"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "great-wall-china",
+      "title": "The Great Wall of China",
+      "summary": "A huge wall winding over mountains.",
+      "grade1": {
+        "body": "The Great Wall of China is a very long wall built to protect ancient China - visible from space.",
+        "keyWords": [
+          "dynasty",
+          "watchtower"
+        ]
+      },
+      "grade2": {
+        "body": "The Great Wall of China stretches over 21,000 km (with all its branches) across northern China, built over many dynasties, mostly starting around 7th century BC and famously rebuilt by the Ming. It is up to 8 m high and 7 m wide in places, with watchtowers. It is a UNESCO site and one of the New Seven Wonders.",
+        "keyWords": [
+          "dynasty",
+          "watchtower"
+        ]
+      },
+      "sections": [
+        {
+          "id": "great-wall-china-explanation",
+          "title": "How the great wall of china works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Great Wall of China stretches over 21,000 km (with all its branches) across northern China, built over many dynasties, mostly starting around 7th century BC and famously rebuilt by the Ming. It is up to 8 m high and 7 m wide in places, with watchtowers. It is a UNESCO site and one of the New Seven Wonders."
+          ]
+        },
+        {
+          "id": "great-wall-china-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "21,000 km",
+              "text": "With branches, the wall is over 21,000 km long.",
+              "imageId": "machu-picchu"
+            },
+            {
+              "title": "Watchtowers",
+              "text": "Towers along the wall signalled danger."
+            }
+          ]
+        },
+        {
+          "id": "great-wall-china-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dynasty",
+              "definition": "A line of rulers from one family."
+            },
+            {
+              "term": "watchtower",
+              "definition": "A tower for lookouts along the wall."
+            }
+          ]
+        },
+        {
+          "id": "great-wall-china-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-ggreat-wall-china-1"
+        }
+      ],
+      "imageIds": [
+        "machu-picchu"
+      ],
+      "keywords": [
+        "Great Wall",
+        "China",
+        "ancient"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "colosseum",
+      "title": "The Colosseum",
+      "summary": "Rome's giant ancient amphitheatre.",
+      "grade1": {
+        "body": "The Colosseum in Rome, Italy, was a huge arena where gladiators fought 2,000 years ago.",
+        "keyWords": [
+          "amphitheatre",
+          "gladiator",
+          "arena"
+        ]
+      },
+      "grade2": {
+        "body": "The Colosseum in Rome was completed around 80 AD and could hold about 50,000-80,000 spectators. It had 80 entrances, a retractable awning, and even flooded the arena for mock sea battles. Gladiator fights and animal hunts took place there. It is one of the New Seven Wonders and the largest ancient amphitheatre ever built.",
+        "keyWords": [
+          "arena"
+        ]
+      },
+      "sections": [
+        {
+          "id": "colosseum-explanation",
+          "title": "How the colosseum works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Colosseum in Rome was completed around 80 AD and could hold about 50,000-80,000 spectators. It had 80 entrances, a retractable awning, and even flooded the arena for mock sea battles. Gladiator fights and animal hunts took place there. It is one of the New Seven Wonders and the largest ancient amphitheatre ever built."
+          ]
+        },
+        {
+          "id": "colosseum-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "50,000+ spectators",
+              "text": "It held tens of thousands.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "80 AD",
+              "text": "Completed around 80 AD."
+            }
+          ]
+        },
+        {
+          "id": "colosseum-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "amphitheatre",
+              "definition": "A round open-air arena with rising seats."
+            },
+            {
+              "term": "gladiator",
+              "definition": "A fighter in ancient Roman games."
+            },
+            {
+              "term": "arena",
+              "definition": "The central fighting floor."
+            }
+          ]
+        },
+        {
+          "id": "colosseum-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gcolosseum-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "Colosseum",
+        "Rome",
+        "ancient"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "statue-of-liberty",
+      "title": "The Statue of Liberty",
+      "summary": "New York's copper statue holding a torch.",
+      "grade1": {
+        "body": "The Statue of Liberty stands in New York Harbour, USA - a gift from France.",
+        "keyWords": [
+          "copper",
+          "pedestal",
+          "torch"
+        ]
+      },
+      "grade2": {
+        "body": "The Statue of Liberty on Liberty Island, New York, was a gift from France, dedicated in 1886. Designed by Frédéric Bartholdi with an iron frame by Gustave Eiffel, she is 93 m tall including the pedestal, made of copper plates that turned green. She holds a torch and a tablet and welcomes visitors to the USA - a symbol of freedom.",
+        "keyWords": [
+          "torch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "statue-of-liberty-explanation",
+          "title": "How the statue of liberty works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Statue of Liberty on Liberty Island, New York, was a gift from France, dedicated in 1886. Designed by Frédéric Bartholdi with an iron frame by Gustave Eiffel, she is 93 m tall including the pedestal, made of copper plates that turned green. She holds a torch and a tablet and welcomes visitors to the USA - a symbol of freedom."
+          ]
+        },
+        {
+          "id": "statue-of-liberty-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Gift from France",
+              "text": "France gave it to the USA in 1886.",
+              "imageId": "eiffel-tower"
+            },
+            {
+              "title": "93 m",
+              "text": "93 m tall with the pedestal."
+            }
+          ]
+        },
+        {
+          "id": "statue-of-liberty-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "copper",
+              "definition": "The metal of the statue - it turned green."
+            },
+            {
+              "term": "pedestal",
+              "definition": "The base the statue stands on."
+            },
+            {
+              "term": "torch",
+              "definition": "The flame she holds aloft."
+            }
+          ]
+        },
+        {
+          "id": "statue-of-liberty-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gstatue-of-liberty-1"
+        }
+      ],
+      "imageIds": [
+        "eiffel-tower"
+      ],
+      "keywords": [
+        "Statue of Liberty",
+        "New York",
+        "freedom"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sydney-opera-house",
+      "title": "Sydney Opera House",
+      "summary": "Australia's sail-shaped concert hall.",
+      "grade1": {
+        "body": "The Sydney Opera House in Australia looks like white sails on the harbour.",
+        "keyWords": [
+          "harbour",
+          "UNESCO"
+        ]
+      },
+      "grade2": {
+        "body": "The Sydney Opera House, opened in 1973, is famous for its roof of large white shell-like 'sails'. Designed by Danish architect Jørn Utzon, it sits on Sydney Harbour and hosts concerts, opera and theatre. It is a UNESCO World Heritage site and one of the most recognisable buildings of the 20th century.",
+        "keyWords": [
+          "harbour",
+          "UNESCO"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sydney-opera-house-explanation",
+          "title": "How sydney opera house works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Sydney Opera House, opened in 1973, is famous for its roof of large white shell-like 'sails'. Designed by Danish architect Jørn Utzon, it sits on Sydney Harbour and hosts concerts, opera and theatre. It is a UNESCO World Heritage site and one of the most recognisable buildings of the 20th century."
+          ]
+        },
+        {
+          "id": "sydney-opera-house-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1973",
+              "text": "Opened in 1973.",
+              "imageId": "eiffel-tower"
+            },
+            {
+              "title": "Shell roof",
+              "text": "Its roof looks like sails/shells."
+            }
+          ]
+        },
+        {
+          "id": "sydney-opera-house-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "harbour",
+              "definition": "A sheltered body of water for ships."
+            },
+            {
+              "term": "UNESCO",
+              "definition": "UN world heritage protector."
+            }
+          ]
+        },
+        {
+          "id": "sydney-opera-house-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gsydney-opera-house-1"
+        }
+      ],
+      "imageIds": [
+        "eiffel-tower"
+      ],
+      "keywords": [
+        "Opera House",
+        "Sydney",
+        "landmark"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "christ-redeemer",
+      "title": "Christ the Redeemer",
+      "summary": "A giant Jesus statue overlooking Rio de Janeiro.",
+      "grade1": {
+        "body": "Christ the Redeemer is a huge statue of Jesus on a mountain above Rio, Brazil.",
+        "keyWords": [
+          "Corcovado",
+          "soapstone"
+        ]
+      },
+      "grade2": {
+        "body": "Christ the Redeemer stands 38 m tall (including its 8 m pedestal) atop Corcovado mountain, 710 m above Rio de Janeiro, Brazil. Built of reinforced concrete and soapstone, it was completed in 1931 with arms 28 m wide. It is one of the New Seven Wonders of the Modern World and a symbol of Christianity.",
+        "keyWords": [
+          "Corcovado",
+          "soapstone"
+        ]
+      },
+      "sections": [
+        {
+          "id": "christ-redeemer-explanation",
+          "title": "How christ the redeemer works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Christ the Redeemer stands 38 m tall (including its 8 m pedestal) atop Corcovado mountain, 710 m above Rio de Janeiro, Brazil. Built of reinforced concrete and soapstone, it was completed in 1931 with arms 28 m wide. It is one of the New Seven Wonders of the Modern World and a symbol of Christianity."
+          ]
+        },
+        {
+          "id": "christ-redeemer-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "38 m tall",
+              "text": "The statue is 38 m tall.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "New Seven Wonders",
+              "text": "A modern world wonder."
+            }
+          ]
+        },
+        {
+          "id": "christ-redeemer-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Corcovado",
+              "definition": "The mountain above Rio."
+            },
+            {
+              "term": "soapstone",
+              "definition": "A soft stone used for the outer layer."
+            }
+          ]
+        },
+        {
+          "id": "christ-redeemer-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gchrist-redeemer-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "Christ the Redeemer",
+        "Rio",
+        "statue"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "angkor-wat",
+      "title": "Angkor Wat",
+      "summary": "A huge temple complex in Cambodia.",
+      "grade1": {
+        "body": "Angkor Wat in Cambodia is the largest religious monument in the world.",
+        "keyWords": [
+          "temple",
+          "gallery"
+        ]
+      },
+      "grade2": {
+        "body": "Angkor Wat in Cambodia was built in the early 12th century as a Hindu temple, later Buddhist. Covering about 162 hectares, its five lotus-shaped towers rise from concentric galleries. The whole Angkor complex has over 1,000 temples. It appears on Cambodia's flag - the only national flag with a building on it.",
+        "keyWords": [
+          "temple",
+          "gallery"
+        ]
+      },
+      "sections": [
+        {
+          "id": "angkor-wat-explanation",
+          "title": "How angkor wat works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Angkor Wat in Cambodia was built in the early 12th century as a Hindu temple, later Buddhist. Covering about 162 hectares, its five lotus-shaped towers rise from concentric galleries. The whole Angkor complex has over 1,000 temples. It appears on Cambodia's flag - the only national flag with a building on it."
+          ]
+        },
+        {
+          "id": "angkor-wat-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Largest religious monument",
+              "text": "Angkor Wat is the world's largest religious monument.",
+              "imageId": "taj-mahal"
+            },
+            {
+              "title": "On the flag",
+              "text": "Cambodia's flag shows Angkor Wat."
+            }
+          ]
+        },
+        {
+          "id": "angkor-wat-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "temple",
+              "definition": "A place of worship."
+            },
+            {
+              "term": "gallery",
+              "definition": "A covered passageway."
+            }
+          ]
+        },
+        {
+          "id": "angkor-wat-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gangkor-wat-1"
+        }
+      ],
+      "imageIds": [
+        "taj-mahal"
+      ],
+      "keywords": [
+        "Angkor Wat",
+        "Cambodia",
+        "temple"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "stonehenge",
+      "title": "Stonehenge",
+      "summary": "A ring of giant stones in England.",
+      "grade1": {
+        "body": "Stonehenge in England is a circle of huge standing stones built thousands of years ago.",
+        "keyWords": [
+          "sarsen stone",
+          "solstice",
+          "archaeologist"
+        ]
+      },
+      "grade2": {
+        "body": "Stonehenge on Salisbury Plain, England, was built in stages from about 3000 BC to 2000 BC. Its massive sarsen stones (up to 9 m tall, 25 tonnes) form circles and horseshoes, aligned with the sunrise on the summer solstice. Its exact purpose - a temple, observatory or burial site - is still debated by archaeologists.",
+        "keyWords": [
+          "archaeologist"
+        ]
+      },
+      "sections": [
+        {
+          "id": "stonehenge-explanation",
+          "title": "How stonehenge works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stonehenge on Salisbury Plain, England, was built in stages from about 3000 BC to 2000 BC. Its massive sarsen stones (up to 9 m tall, 25 tonnes) form circles and horseshoes, aligned with the sunrise on the summer solstice. Its exact purpose - a temple, observatory or burial site - is still debated by archaeologists."
+          ]
+        },
+        {
+          "id": "stonehenge-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "3000 BC",
+              "text": "Building began around 3000 BC.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Solstice alignment",
+              "text": "Stones align with the summer sunrise."
+            }
+          ]
+        },
+        {
+          "id": "stonehenge-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sarsen stone",
+              "definition": "The huge sandstone blocks used."
+            },
+            {
+              "term": "solstice",
+              "definition": "The longest/shortest day of the year."
+            },
+            {
+              "term": "archaeologist",
+              "definition": "A scientist studying ancient remains."
+            }
+          ]
+        },
+        {
+          "id": "stonehenge-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gstonehenge-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "Stonehenge",
+        "England",
+        "ancient stones"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mount-rushmore",
+      "title": "Mount Rushmore",
+      "summary": "Four presidents carved into a mountain in the USA.",
+      "grade1": {
+        "body": "Mount Rushmore in the USA has the faces of four presidents carved into a granite mountain.",
+        "keyWords": [
+          "granite",
+          "monument"
+        ]
+      },
+      "grade2": {
+        "body": "Mount Rushmore in South Dakota, USA, has 18 m-high carved heads of George Washington, Thomas Jefferson, Theodore Roosevelt and Abraham Lincoln, sculpted between 1927 and 1941 by Gutzon Borglum. The monument celebrates the founding, growth and preservation of the United States.",
+        "keyWords": [
+          "granite",
+          "monument"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mount-rushmore-explanation",
+          "title": "How mount rushmore works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Mount Rushmore in South Dakota, USA, has 18 m-high carved heads of George Washington, Thomas Jefferson, Theodore Roosevelt and Abraham Lincoln, sculpted between 1927 and 1941 by Gutzon Borglum. The monument celebrates the founding, growth and preservation of the United States."
+          ]
+        },
+        {
+          "id": "mount-rushmore-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four presidents",
+              "text": "Washington, Jefferson, Roosevelt, Lincoln.",
+              "imageId": "machu-picchu"
+            },
+            {
+              "title": "18 m heads",
+              "text": "Each face is about 18 m high."
+            }
+          ]
+        },
+        {
+          "id": "mount-rushmore-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "granite",
+              "definition": "A hard igneous rock."
+            },
+            {
+              "term": "monument",
+              "definition": "A structure commemorating people/events."
+            }
+          ]
+        },
+        {
+          "id": "mount-rushmore-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gmount-rushmore-1"
+        }
+      ],
+      "imageIds": [
+        "machu-picchu"
+      ],
+      "keywords": [
+        "Mount Rushmore",
+        "USA",
+        "presidents"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "great-barrier-reef",
+      "title": "The Great Barrier Reef",
+      "summary": "The world's largest coral reef, off Australia.",
+      "grade1": {
+        "body": "The Great Barrier Reef is a huge coral reef off Australia - the biggest living structure on Earth.",
+        "keyWords": [
+          "bleaching",
+          "UNESCO"
+        ]
+      },
+      "grade2": {
+        "body": "The Great Barrier Reef off Queensland, Australia, is about 2,300 km long and visible from space. It is made of billions of coral polyps and hosts thousands of species - fish, turtles, sharks, dolphins. It is a UNESCO site; warming seas and coral bleaching threaten it, so protection efforts are vital.",
+        "keyWords": [
+          "bleaching",
+          "UNESCO"
+        ]
+      },
+      "sections": [
+        {
+          "id": "great-barrier-reef-explanation",
+          "title": "How the great barrier reef works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Great Barrier Reef off Queensland, Australia, is about 2,300 km long and visible from space. It is made of billions of coral polyps and hosts thousands of species - fish, turtles, sharks, dolphins. It is a UNESCO site; warming seas and coral bleaching threaten it, so protection efforts are vital."
+          ]
+        },
+        {
+          "id": "great-barrier-reef-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2,300 km long",
+              "text": "About 2,300 km of reef.",
+              "imageId": "burj-khalifa"
+            },
+            {
+              "title": "Visible from space",
+              "text": "It can be seen from space."
+            }
+          ]
+        },
+        {
+          "id": "great-barrier-reef-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "bleaching",
+              "definition": "When stressed coral loses its colour and algae."
+            },
+            {
+              "term": "UNESCO",
+              "definition": "UN heritage organisation."
+            }
+          ]
+        },
+        {
+          "id": "great-barrier-reef-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-ggreat-barrier-reef-1"
+        }
+      ],
+      "imageIds": [
+        "burj-khalifa"
+      ],
+      "keywords": [
+        "Great Barrier Reef",
+        "Australia",
+        "coral"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "niagara-falls",
+      "title": "Niagara Falls",
+      "summary": "Huge waterfalls on the USA-Canada border.",
+      "grade1": {
+        "body": "Niagara Falls is a giant waterfall between the USA and Canada.",
+        "keyWords": [
+          "waterfall",
+          "border"
+        ]
+      },
+      "grade2": {
+        "body": "Niagara Falls on the Niagara River between New York State (USA) and Ontario (Canada) has three waterfalls - Horseshoe Falls (the biggest, about 51 m high and 820 m wide), American Falls and Bridal Veil Falls. About 3,000 tonnes of water pour over every second. Boats take visitors right up to the mist.",
+        "keyWords": [
+          "waterfall",
+          "border"
+        ]
+      },
+      "sections": [
+        {
+          "id": "niagara-falls-explanation",
+          "title": "How niagara falls works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Niagara Falls on the Niagara River between New York State (USA) and Ontario (Canada) has three waterfalls - Horseshoe Falls (the biggest, about 51 m high and 820 m wide), American Falls and Bridal Veil Falls. About 3,000 tonnes of water pour over every second. Boats take visitors right up to the mist."
+          ]
+        },
+        {
+          "id": "niagara-falls-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "3,000 tonnes a second",
+              "text": "About 3,000 tonnes of water per second.",
+              "imageId": "eiffel-tower"
+            },
+            {
+              "title": "Horseshoe Falls",
+              "text": "The biggest falls, about 51 m high."
+            }
+          ]
+        },
+        {
+          "id": "niagara-falls-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "waterfall",
+              "definition": "Where a river falls from a height."
+            },
+            {
+              "term": "border",
+              "definition": "The line between two countries."
+            }
+          ]
+        },
+        {
+          "id": "niagara-falls-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gniagara-falls-1"
+        }
+      ],
+      "imageIds": [
+        "eiffel-tower"
+      ],
+      "keywords": [
+        "Niagara Falls",
+        "waterfall",
+        "USA Canada"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "petra",
+      "title": "Petra",
+      "summary": "A city carved into rose-red rock in Jordan.",
+      "grade1": {
+        "body": "Petra in Jordan is an ancient city carved into pink cliffs - famous for its Treasury facade.",
+        "keyWords": [
+          "Nabataeans",
+          "facade",
+          "gorge"
+        ]
+      },
+      "grade2": {
+        "body": "Petra in Jordan was built by the Nabataeans over 2,000 years ago, carved directly into rose-red sandstone cliffs. Its most famous building is Al-Khazneh (the Treasury), with a 40 m-high facade. A narrow gorge (the Siq) leads into the hidden city, which was a major trading hub. It is a UNESCO site and one of the New Seven Wonders.",
+        "keyWords": [
+          "gorge"
+        ]
+      },
+      "sections": [
+        {
+          "id": "petra-explanation",
+          "title": "How petra works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Petra in Jordan was built by the Nabataeans over 2,000 years ago, carved directly into rose-red sandstone cliffs. Its most famous building is Al-Khazneh (the Treasury), with a 40 m-high facade. A narrow gorge (the Siq) leads into the hidden city, which was a major trading hub. It is a UNESCO site and one of the New Seven Wonders."
+          ]
+        },
+        {
+          "id": "petra-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Rose-red rock",
+              "text": "The city is carved into pink sandstone.",
+              "imageId": "machu-picchu"
+            },
+            {
+              "title": "The Siq",
+              "text": "A narrow gorge leads into Petra."
+            }
+          ]
+        },
+        {
+          "id": "petra-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Nabataeans",
+              "definition": "The ancient people who built Petra."
+            },
+            {
+              "term": "facade",
+              "definition": "The front face of a building."
+            },
+            {
+              "term": "gorge",
+              "definition": "A narrow valley with steep sides."
+            }
+          ]
+        },
+        {
+          "id": "petra-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gpetra-1"
+        }
+      ],
+      "imageIds": [
+        "machu-picchu"
+      ],
+      "keywords": [
+        "Petra",
+        "Jordan",
+        "carved city"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sagrada-familia",
+      "title": "Sagrada Família",
+      "summary": "Gaudí's unfinished basilica in Barcelona.",
+      "grade1": {
+        "body": "The Sagrada Família in Barcelona, Spain, is a huge church still being built since 1882.",
+        "keyWords": [
+          "basilica",
+          "Art Nouveau (modernista)"
+        ]
+      },
+      "grade2": {
+        "body": "The Sagrada Família in Barcelona was designed by Antoni Gaudí and has been under construction since 1882, funded by donations - expected to finish in the 2030s. Its towers will reach 172 m, and its facades tell Bible stories in sculpture. It combines Gothic and Art Nouveau (modernista) styles and is a UNESCO site.",
+        "keyWords": [
+          "basilica",
+          "Art Nouveau (modernista)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sagrada-familia-explanation",
+          "title": "How sagrada família works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Sagrada Família in Barcelona was designed by Antoni Gaudí and has been under construction since 1882, funded by donations - expected to finish in the 2030s. Its towers will reach 172 m, and its facades tell Bible stories in sculpture. It combines Gothic and Art Nouveau (modernista) styles and is a UNESCO site."
+          ]
+        },
+        {
+          "id": "sagrada-familia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Since 1882",
+              "text": "Under construction since 1882.",
+              "imageId": "taj-mahal"
+            },
+            {
+              "title": "Gaudí",
+              "text": "Designed by Antoni Gaudí."
+            }
+          ]
+        },
+        {
+          "id": "sagrada-familia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "basilica",
+              "definition": "A large important church."
+            },
+            {
+              "term": "Art Nouveau (modernista)",
+              "definition": "A decorative early-1900s style."
+            }
+          ]
+        },
+        {
+          "id": "sagrada-familia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gsagrada-familia-1"
+        }
+      ],
+      "imageIds": [
+        "taj-mahal"
+      ],
+      "keywords": [
+        "Sagrada Familia",
+        "Barcelona",
+        "church"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "kremlin",
+      "title": "The Kremlin",
+      "summary": "A walled fortress with red stars in Moscow.",
+      "grade1": {
+        "body": "The Kremlin in Moscow, Russia, is a huge walled fortress with towers and red stars.",
+        "keyWords": [
+          "fortress",
+          "cathedral",
+          "onion dome"
+        ]
+      },
+      "grade2": {
+        "body": "The Moscow Kremlin is a fortified complex on the Moskva River, with 20 towers (five topped with red stars) and famous cathedrals and palaces inside. It has been the centre of Russian government for centuries and is a UNESCO World Heritage site. Red Square and St Basil's Cathedral (with onion domes) stand beside it.",
+        "keyWords": [
+          "onion dome"
+        ]
+      },
+      "sections": [
+        {
+          "id": "kremlin-explanation",
+          "title": "How the kremlin works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Moscow Kremlin is a fortified complex on the Moskva River, with 20 towers (five topped with red stars) and famous cathedrals and palaces inside. It has been the centre of Russian government for centuries and is a UNESCO World Heritage site. Red Square and St Basil's Cathedral (with onion domes) stand beside it."
+          ]
+        },
+        {
+          "id": "kremlin-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "20 towers",
+              "text": "The Kremlin has 20 towers.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Red stars",
+              "text": "Five towers wear red stars."
+            }
+          ]
+        },
+        {
+          "id": "kremlin-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fortress",
+              "definition": "A stronghold protecting a city."
+            },
+            {
+              "term": "cathedral",
+              "definition": "A large important church."
+            },
+            {
+              "term": "onion dome",
+              "definition": "The bulb-shaped domes of Russian churches."
+            }
+          ]
+        },
+        {
+          "id": "kremlin-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-gkremlin-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "Kremlin",
+        "Moscow",
+        "fortress"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "landmarks-purpose",
+      "title": "Why we build landmarks",
+      "summary": "Monuments remember people and events.",
+      "grade1": {
+        "body": "Landmarks are built to remember important people, events or ideas - like statues and memorials.",
+        "keyWords": [
+          "landmark",
+          "commemorate",
+          "heritage"
+        ]
+      },
+      "grade2": {
+        "body": "Landmarks commemorate history (Mount Rushmore), love (Taj Mahal), faith (Sagrada Família), freedom (Statue of Liberty) or nature (Great Barrier Reef protections). They teach us about the past, attract visitors and create pride. Preserving them (UNESCO helps) keeps history alive for future generations.",
+        "keyWords": [
+          "heritage"
+        ]
+      },
+      "sections": [
+        {
+          "id": "landmarks-purpose-explanation",
+          "title": "How why we build landmarks works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Landmarks commemorate history (Mount Rushmore), love (Taj Mahal), faith (Sagrada Família), freedom (Statue of Liberty) or nature (Great Barrier Reef protections). They teach us about the past, attract visitors and create pride. Preserving them (UNESCO helps) keeps history alive for future generations."
+          ]
+        },
+        {
+          "id": "landmarks-purpose-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Remember",
+              "text": "Landmarks remember people/events.",
+              "imageId": "burj-khalifa"
+            },
+            {
+              "title": "UNESCO",
+              "text": "UNESCO protects world heritage."
+            }
+          ]
+        },
+        {
+          "id": "landmarks-purpose-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "landmark",
+              "definition": "A famous or important place/structure."
+            },
+            {
+              "term": "commemorate",
+              "definition": "To honour and remember."
+            },
+            {
+              "term": "heritage",
+              "definition": "What the past leaves us."
+            }
+          ]
+        },
+        {
+          "id": "landmarks-purpose-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "world-glandmarks-purpose-1"
+        }
+      ],
+      "imageIds": [
+        "burj-khalifa"
+      ],
+      "keywords": [
+        "landmarks",
+        "heritage",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -266,38 +2312,1543 @@
       "imageId": "burj-khalifa",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "world-legacy-eiffel",
+      "type": "true-false",
+      "prompt": "True or false: it is painted every seven years.",
+      "answer": true,
+      "explanation": "It is painted every seven years.",
+      "difficulty": 1,
+      "tags": [
+        "eiffel"
+      ]
+    },
+    {
+      "id": "world-legacy-pyramid-landmark",
+      "type": "fill-blank",
+      "prompt": "The three Great Pyramids were built as tombs for kings of _____ about 4,500 years ago.",
+      "acceptedAnswers": [
+        "egypt"
+      ],
+      "explanation": "The three Great Pyramids were built as tombs for kings of Egypt about 4,500 years ago.",
+      "difficulty": 1,
+      "tags": [
+        "pyramid-landmark"
+      ]
+    },
+    {
+      "id": "world-legacy-taj",
+      "type": "fill-blank",
+      "prompt": "It is called the 'pearl of _____'.",
+      "acceptedAnswers": [
+        "india"
+      ],
+      "explanation": "It is called the 'pearl of India'.",
+      "difficulty": 1,
+      "tags": [
+        "taj"
+      ]
+    },
+    {
+      "id": "world-legacy-kualalumpur",
+      "type": "true-false",
+      "prompt": "True or false: the towers are joined by a skybridge.",
+      "answer": true,
+      "explanation": "The towers are joined by a skybridge.",
+      "difficulty": 1,
+      "tags": [
+        "kualalumpur"
+      ]
+    },
+    {
+      "id": "world-legacy-machu",
+      "type": "true-false",
+      "prompt": "True or false: machu Picchu is about 2,430 metres above sea level.",
+      "answer": true,
+      "explanation": "Machu Picchu is about 2,430 metres above sea level.",
+      "difficulty": 1,
+      "tags": [
+        "machu"
+      ]
+    },
+    {
+      "id": "world-legacy-burj-landmark",
+      "type": "true-false",
+      "prompt": "True or false: it is over 828 metres tall.",
+      "answer": true,
+      "explanation": "It is over 828 metres tall.",
+      "difficulty": 1,
+      "tags": [
+        "burj-landmark"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city is the Eiffel Tower?",
+      "acceptedAnswers": [
+        "Paris, France"
+      ],
+      "explanation": "The Eiffel Tower is in Paris.",
+      "id": "world-geiffel-tower-1",
+      "difficulty": 1,
+      "tags": [
+        "eiffel-tower"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About how tall is the Eiffel Tower?",
+      "acceptedAnswers": [
+        "About 330 metres"
+      ],
+      "explanation": "It is about 330 m tall.",
+      "id": "world-geiffel-tower-2",
+      "difficulty": 1,
+      "tags": [
+        "eiffel-tower"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 330 m tall - The tower is about 330 m high.",
+      "answer": true,
+      "explanation": "The tower is about 330 m high.",
+      "id": "world-geiffel-tower-3",
+      "difficulty": 1,
+      "tags": [
+        "eiffel-tower"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It is 330 m tall, made of _____, and was the world's tallest structure until 1930.",
+      "acceptedAnswers": [
+        "wrought iron",
+        "wrought-iron"
+      ],
+      "explanation": "wrought iron: A strong form of iron used in the tower.",
+      "id": "world-geiffel-tower-4",
+      "difficulty": 1,
+      "tags": [
+        "eiffel-tower"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about eiffel tower at night is true?",
+      "options": [
+        "330 m tall",
+        "1889",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The tower is about 330 m high.",
+      "id": "world-geiffel-tower-5",
+      "difficulty": 1,
+      "tags": [
+        "eiffel-tower"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where are the Great Pyramids?",
+      "acceptedAnswers": [
+        "Giza, Egypt"
+      ],
+      "explanation": "They are at Giza near Cairo, Egypt.",
+      "id": "world-gpyramids-giza-1",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-giza"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About how many stone blocks made the Great Pyramid?",
+      "acceptedAnswers": [
+        "About 2.3 million"
+      ],
+      "explanation": "Around 2.3 million blocks.",
+      "id": "world-gpyramids-giza-2",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-giza"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2.3 million blocks - The Great Pyramid used about 2.3 million stone blocks.",
+      "answer": true,
+      "explanation": "The Great Pyramid used about 2.3 million stone blocks.",
+      "id": "world-gpyramids-giza-3",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-giza"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Great Pyramid of Giza was built around 2560 BC as the tomb of _____ Khufu.",
+      "acceptedAnswers": [
+        "pharaoh"
+      ],
+      "explanation": "pharaoh: A king of ancient Egypt.",
+      "id": "world-gpyramids-giza-4",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-giza"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pyramids and the sphinx is true?",
+      "options": [
+        "2.3 million blocks",
+        "Only surviving wonder",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Great Pyramid used about 2.3 million stone blocks.",
+      "id": "world-gpyramids-giza-5",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-giza"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which Indian city has the Taj Mahal?",
+      "acceptedAnswers": [
+        "Agra, India"
+      ],
+      "explanation": "The Taj Mahal is in Agra, India.",
+      "id": "world-gtaj-mahal-1",
+      "difficulty": 1,
+      "tags": [
+        "taj-mahal"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What precious decoration covers the Taj Mahal?",
+      "acceptedAnswers": [
+        "Semi-precious stones inlaid in marble"
+      ],
+      "explanation": "The marble is inlaid with semi-precious stones.",
+      "id": "world-gtaj-mahal-2",
+      "difficulty": 1,
+      "tags": [
+        "taj-mahal"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: white marble - It is made of white marble.",
+      "answer": true,
+      "explanation": "It is made of white marble.",
+      "id": "world-gtaj-mahal-3",
+      "difficulty": 1,
+      "tags": [
+        "taj-mahal"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It is made of white marble inlaid with semi-precious stones, with four _____s and a large dome.",
+      "acceptedAnswers": [
+        "minaret"
+      ],
+      "explanation": "minaret: A tall tower at a mosque/tomb.",
+      "id": "world-gtaj-mahal-4",
+      "difficulty": 1,
+      "tags": [
+        "taj-mahal"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about taj mahal, jewel of india is true?",
+      "options": [
+        "White marble",
+        "Symbol of love",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is made of white marble.",
+      "id": "world-gtaj-mahal-5",
+      "difficulty": 1,
+      "tags": [
+        "taj-mahal"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city are the Petronas Towers?",
+      "acceptedAnswers": [
+        "Kuala Lumpur, Malaysia"
+      ],
+      "explanation": "They are in Kuala Lumpur.",
+      "id": "world-gpetronas-towers-1",
+      "difficulty": 1,
+      "tags": [
+        "petronas-towers"
+      ],
+      "imageId": "petronas-towers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How tall are the Petronas Towers?",
+      "acceptedAnswers": [
+        "452 metres"
+      ],
+      "explanation": "Each tower is 452 m.",
+      "id": "world-gpetronas-towers-2",
+      "difficulty": 1,
+      "tags": [
+        "petronas-towers"
+      ],
+      "imageId": "petronas-towers"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 452 m - Each tower is 452 m tall.",
+      "answer": true,
+      "explanation": "Each tower is 452 m tall.",
+      "id": "world-gpetronas-towers-3",
+      "difficulty": 1,
+      "tags": [
+        "petronas-towers"
+      ],
+      "imageId": "petronas-towers"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Petronas Towers skybridge is known for: A very tall building. The missing word is _____.",
+      "acceptedAnswers": [
+        "skyscraper"
+      ],
+      "explanation": "skyscraper: A very tall building.",
+      "id": "world-gpetronas-towers-4",
+      "difficulty": 1,
+      "tags": [
+        "petronas-towers"
+      ],
+      "imageId": "petronas-towers"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about petronas towers skybridge is true?",
+      "options": [
+        "452 m",
+        "Twin towers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each tower is 452 m tall.",
+      "id": "world-gpetronas-towers-5",
+      "difficulty": 1,
+      "tags": [
+        "petronas-towers"
+      ],
+      "imageId": "petronas-towers"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "On which continent is Machu Picchu?",
+      "acceptedAnswers": [
+        "South America (Peru)"
+      ],
+      "explanation": "Machu Picchu is in Peru, South America.",
+      "id": "world-gmachu-picchu-1",
+      "difficulty": 1,
+      "tags": [
+        "machu-picchu"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How high above sea level is Machu Picchu?",
+      "acceptedAnswers": [
+        "About 2,430 metres"
+      ],
+      "explanation": "Around 2,430 m.",
+      "id": "world-gmachu-picchu-2",
+      "difficulty": 1,
+      "tags": [
+        "machu-picchu"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2,430 m high - It sits about 2,430 m above sea level.",
+      "answer": true,
+      "explanation": "It sits about 2,430 m above sea level.",
+      "id": "world-gmachu-picchu-3",
+      "difficulty": 1,
+      "tags": [
+        "machu-picchu"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Machu Picchu in Peru was built by the _____ around 1450 AD on a ridge 2,430 m high in the Andes.",
+      "acceptedAnswers": [
+        "inca"
+      ],
+      "explanation": "Inca: The ancient civilisation of the Andes.",
+      "id": "world-gmachu-picchu-4",
+      "difficulty": 1,
+      "tags": [
+        "machu-picchu"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about machu picchu mountain city is true?",
+      "options": [
+        "2,430 m high",
+        "New Seven Wonders",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It sits about 2,430 m above sea level.",
+      "id": "world-gmachu-picchu-5",
+      "difficulty": 1,
+      "tags": [
+        "machu-picchu"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which building holds the world height record?",
+      "acceptedAnswers": [
+        "The Burj Khalifa in Dubai"
+      ],
+      "explanation": "The Burj Khalifa, 828 m, is the tallest.",
+      "id": "world-gburj-khalifa-landmark-1",
+      "difficulty": 1,
+      "tags": [
+        "burj-khalifa-landmark"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Count the floors of the world's tallest tower?",
+      "acceptedAnswers": [
+        "163"
+      ],
+      "explanation": "The Burj Khalifa has 163 floors.",
+      "id": "world-gburj-khalifa-landmark-2",
+      "difficulty": 1,
+      "tags": [
+        "burj-khalifa-landmark"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 828 m, 163 floors - 828 m and 163 floors.",
+      "answer": true,
+      "explanation": "828 m and 163 floors.",
+      "id": "world-gburj-khalifa-landmark-3",
+      "difficulty": 1,
+      "tags": [
+        "burj-khalifa-landmark"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It has the world's highest _____ (floor 148) and hosts a fountain show at its base.",
+      "acceptedAnswers": [
+        "observation deck",
+        "observation-deck"
+      ],
+      "explanation": "observation deck: A high viewing floor.",
+      "id": "world-gburj-khalifa-landmark-4",
+      "difficulty": 1,
+      "tags": [
+        "burj-khalifa-landmark"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about burj khalifa views is true?",
+      "options": [
+        "828 m, 163 floors",
+        "World's tallest",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "828 m and 163 floors.",
+      "id": "world-gburj-khalifa-landmark-5",
+      "difficulty": 1,
+      "tags": [
+        "burj-khalifa-landmark"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long is the Great Wall with all its branches?",
+      "acceptedAnswers": [
+        "Over 21,000 km"
+      ],
+      "explanation": "Over 21,000 km.",
+      "id": "world-ggreat-wall-china-1",
+      "difficulty": 1,
+      "tags": [
+        "great-wall-china"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What were the towers along the wall for?",
+      "acceptedAnswers": [
+        "Watching for danger and signalling"
+      ],
+      "explanation": "Watchtowers guarded the wall.",
+      "id": "world-ggreat-wall-china-2",
+      "difficulty": 1,
+      "tags": [
+        "great-wall-china"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 21,000 km - With branches, the wall is over 21,000 km long.",
+      "answer": true,
+      "explanation": "With branches, the wall is over 21,000 km long.",
+      "id": "world-ggreat-wall-china-3",
+      "difficulty": 1,
+      "tags": [
+        "great-wall-china"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Great Wall of China is known for: A line of rulers from one family. The missing word is _____.",
+      "acceptedAnswers": [
+        "dynasty"
+      ],
+      "explanation": "dynasty: A line of rulers from one family.",
+      "id": "world-ggreat-wall-china-4",
+      "difficulty": 1,
+      "tags": [
+        "great-wall-china"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the great wall of china is true?",
+      "options": [
+        "21,000 km",
+        "Watchtowers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "With branches, the wall is over 21,000 km long.",
+      "id": "world-ggreat-wall-china-5",
+      "difficulty": 1,
+      "tags": [
+        "great-wall-china"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city is the Colosseum?",
+      "acceptedAnswers": [
+        "Rome, Italy"
+      ],
+      "explanation": "The Colosseum is in Rome.",
+      "id": "world-gcolosseum-1",
+      "difficulty": 1,
+      "tags": [
+        "colosseum"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What were the fighters in the Colosseum called?",
+      "acceptedAnswers": [
+        "Gladiators"
+      ],
+      "explanation": "They were gladiators.",
+      "id": "world-gcolosseum-2",
+      "difficulty": 1,
+      "tags": [
+        "colosseum"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 50,000+ spectators - It held tens of thousands.",
+      "answer": true,
+      "explanation": "It held tens of thousands.",
+      "id": "world-gcolosseum-3",
+      "difficulty": 1,
+      "tags": [
+        "colosseum"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It is one of the New Seven Wonders and the largest ancient _____ ever built.",
+      "acceptedAnswers": [
+        "amphitheatre"
+      ],
+      "explanation": "amphitheatre: A round open-air arena with rising seats.",
+      "id": "world-gcolosseum-4",
+      "difficulty": 1,
+      "tags": [
+        "colosseum"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the colosseum is true?",
+      "options": [
+        "50,000+ spectators",
+        "80 AD",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It held tens of thousands.",
+      "id": "world-gcolosseum-5",
+      "difficulty": 1,
+      "tags": [
+        "colosseum"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which country gave the Statue of Liberty to the USA?",
+      "acceptedAnswers": [
+        "France"
+      ],
+      "explanation": "France gifted it in 1886.",
+      "id": "world-gstatue-of-liberty-1",
+      "difficulty": 1,
+      "tags": [
+        "statue-of-liberty"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is the statue green?",
+      "acceptedAnswers": [
+        "Copper weathers to green"
+      ],
+      "explanation": "The copper turned green over time.",
+      "id": "world-gstatue-of-liberty-2",
+      "difficulty": 1,
+      "tags": [
+        "statue-of-liberty"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: gift from France - France gave it to the USA in 1886.",
+      "answer": true,
+      "explanation": "France gave it to the USA in 1886.",
+      "id": "world-gstatue-of-liberty-3",
+      "difficulty": 1,
+      "tags": [
+        "statue-of-liberty"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Designed by Frédéric Bartholdi with an iron frame by Gustave Eiffel, she is 93 m tall including the pedestal, made of _____ plates that turned green.",
+      "acceptedAnswers": [
+        "copper"
+      ],
+      "explanation": "copper: The metal of the statue - it turned green.",
+      "id": "world-gstatue-of-liberty-4",
+      "difficulty": 1,
+      "tags": [
+        "statue-of-liberty"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the statue of liberty is true?",
+      "options": [
+        "Gift from France",
+        "93 m",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "France gave it to the USA in 1886.",
+      "id": "world-gstatue-of-liberty-5",
+      "difficulty": 1,
+      "tags": [
+        "statue-of-liberty"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city is the Sydney Opera House?",
+      "acceptedAnswers": [
+        "Sydney, Australia"
+      ],
+      "explanation": "It is in Sydney Harbour.",
+      "id": "world-gsydney-opera-house-1",
+      "difficulty": 1,
+      "tags": [
+        "sydney-opera-house"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the roof of the Opera House look like?",
+      "acceptedAnswers": [
+        "White sails or shells"
+      ],
+      "explanation": "Its roof is shell/sail-shaped.",
+      "id": "world-gsydney-opera-house-2",
+      "difficulty": 1,
+      "tags": [
+        "sydney-opera-house"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1973 - Opened in 1973.",
+      "answer": true,
+      "explanation": "Opened in 1973.",
+      "id": "world-gsydney-opera-house-3",
+      "difficulty": 1,
+      "tags": [
+        "sydney-opera-house"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Designed by Danish architect Jørn Utzon, it sits on Sydney _____ and hosts concerts, opera and theatre.",
+      "acceptedAnswers": [
+        "harbour"
+      ],
+      "explanation": "harbour: A sheltered body of water for ships.",
+      "id": "world-gsydney-opera-house-4",
+      "difficulty": 1,
+      "tags": [
+        "sydney-opera-house"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sydney opera house is true?",
+      "options": [
+        "1973",
+        "Shell roof",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Opened in 1973.",
+      "id": "world-gsydney-opera-house-5",
+      "difficulty": 1,
+      "tags": [
+        "sydney-opera-house"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city does Christ the Redeemer stand?",
+      "acceptedAnswers": [
+        "Rio de Janeiro, Brazil"
+      ],
+      "explanation": "It overlooks Rio.",
+      "id": "world-gchrist-redeemer-1",
+      "difficulty": 1,
+      "tags": [
+        "christ-redeemer"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How tall is Christ the Redeemer?",
+      "acceptedAnswers": [
+        "38 metres"
+      ],
+      "explanation": "The statue is 38 m tall.",
+      "id": "world-gchrist-redeemer-2",
+      "difficulty": 1,
+      "tags": [
+        "christ-redeemer"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 38 m tall - The statue is 38 m tall.",
+      "answer": true,
+      "explanation": "The statue is 38 m tall.",
+      "id": "world-gchrist-redeemer-3",
+      "difficulty": 1,
+      "tags": [
+        "christ-redeemer"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Christ the Redeemer stands 38 m tall (including its 8 m pedestal) atop _____ mountain, 710 m above Rio de Janeiro, Brazil.",
+      "acceptedAnswers": [
+        "corcovado"
+      ],
+      "explanation": "Corcovado: The mountain above Rio.",
+      "id": "world-gchrist-redeemer-4",
+      "difficulty": 1,
+      "tags": [
+        "christ-redeemer"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about christ the redeemer is true?",
+      "options": [
+        "38 m tall",
+        "New Seven Wonders",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The statue is 38 m tall.",
+      "id": "world-gchrist-redeemer-5",
+      "difficulty": 1,
+      "tags": [
+        "christ-redeemer"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country is Angkor Wat?",
+      "acceptedAnswers": [
+        "Cambodia"
+      ],
+      "explanation": "Angkor Wat is in Cambodia.",
+      "id": "world-gangkor-wat-1",
+      "difficulty": 1,
+      "tags": [
+        "angkor-wat"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is on Cambodia's national flag?",
+      "acceptedAnswers": [
+        "Angkor Wat"
+      ],
+      "explanation": "The flag shows the temple.",
+      "id": "world-gangkor-wat-2",
+      "difficulty": 1,
+      "tags": [
+        "angkor-wat"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: largest religious monument - Angkor Wat is the world's largest religious monument.",
+      "answer": true,
+      "explanation": "Angkor Wat is the world's largest religious monument.",
+      "id": "world-gangkor-wat-3",
+      "difficulty": 1,
+      "tags": [
+        "angkor-wat"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Angkor Wat in Cambodia was built in the early 12th century as a Hindu _____, later Buddhist.",
+      "acceptedAnswers": [
+        "temple"
+      ],
+      "explanation": "temple: A place of worship.",
+      "id": "world-gangkor-wat-4",
+      "difficulty": 1,
+      "tags": [
+        "angkor-wat"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about angkor wat is true?",
+      "options": [
+        "Largest religious monument",
+        "On the flag",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Angkor Wat is the world's largest religious monument.",
+      "id": "world-gangkor-wat-5",
+      "difficulty": 1,
+      "tags": [
+        "angkor-wat"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country is Stonehenge?",
+      "acceptedAnswers": [
+        "England, UK"
+      ],
+      "explanation": "Stonehenge is in England.",
+      "id": "world-gstonehenge-1",
+      "difficulty": 1,
+      "tags": [
+        "stonehenge"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do the stones align with on the summer solstice?",
+      "acceptedAnswers": [
+        "The sunrise"
+      ],
+      "explanation": "They align with the summer sunrise.",
+      "id": "world-gstonehenge-2",
+      "difficulty": 1,
+      "tags": [
+        "stonehenge"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 3000 BC - Building began around 3000 BC.",
+      "answer": true,
+      "explanation": "Building began around 3000 BC.",
+      "id": "world-gstonehenge-3",
+      "difficulty": 1,
+      "tags": [
+        "stonehenge"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Its massive _____s (up to 9 m tall, 25 tonnes) form circles and horseshoes, aligned with the sunrise on the summer solstice.",
+      "acceptedAnswers": [
+        "sarsen stone",
+        "sarsen-stone"
+      ],
+      "explanation": "sarsen stone: The huge sandstone blocks used.",
+      "id": "world-gstonehenge-4",
+      "difficulty": 1,
+      "tags": [
+        "stonehenge"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about stonehenge is true?",
+      "options": [
+        "3000 BC",
+        "Solstice alignment",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Building began around 3000 BC.",
+      "id": "world-gstonehenge-5",
+      "difficulty": 1,
+      "tags": [
+        "stonehenge"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which four US presidents are carved on Mount Rushmore?",
+      "acceptedAnswers": [
+        "Washington, Jefferson, Roosevelt, Lincoln"
+      ],
+      "explanation": "Those four presidents.",
+      "id": "world-gmount-rushmore-1",
+      "difficulty": 1,
+      "tags": [
+        "mount-rushmore"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How high are the carved faces?",
+      "acceptedAnswers": [
+        "About 18 metres"
+      ],
+      "explanation": "Each head is about 18 m.",
+      "id": "world-gmount-rushmore-2",
+      "difficulty": 1,
+      "tags": [
+        "mount-rushmore"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four presidents - Washington, Jefferson, Roosevelt, Lincoln.",
+      "answer": true,
+      "explanation": "Washington, Jefferson, Roosevelt, Lincoln.",
+      "id": "world-gmount-rushmore-3",
+      "difficulty": 1,
+      "tags": [
+        "mount-rushmore"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Mount Rushmore is known for: A hard igneous rock. The missing word is _____.",
+      "acceptedAnswers": [
+        "granite"
+      ],
+      "explanation": "granite: A hard igneous rock.",
+      "id": "world-gmount-rushmore-4",
+      "difficulty": 1,
+      "tags": [
+        "mount-rushmore"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mount rushmore is true?",
+      "options": [
+        "Four presidents",
+        "18 m heads",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Washington, Jefferson, Roosevelt, Lincoln.",
+      "id": "world-gmount-rushmore-5",
+      "difficulty": 1,
+      "tags": [
+        "mount-rushmore"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where is the Great Barrier Reef?",
+      "acceptedAnswers": [
+        "Off the coast of Australia"
+      ],
+      "explanation": "It is off Queensland, Australia.",
+      "id": "world-ggreat-barrier-reef-1",
+      "difficulty": 1,
+      "tags": [
+        "great-barrier-reef"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long is the Great Barrier Reef?",
+      "acceptedAnswers": [
+        "About 2,300 km"
+      ],
+      "explanation": "Around 2,300 km long.",
+      "id": "world-ggreat-barrier-reef-2",
+      "difficulty": 1,
+      "tags": [
+        "great-barrier-reef"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2,300 km long - About 2,300 km of reef.",
+      "answer": true,
+      "explanation": "About 2,300 km of reef.",
+      "id": "world-ggreat-barrier-reef-3",
+      "difficulty": 1,
+      "tags": [
+        "great-barrier-reef"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It is a UNESCO site; warming seas and coral _____ threaten it, so protection efforts are vital.",
+      "acceptedAnswers": [
+        "bleaching"
+      ],
+      "explanation": "bleaching: When stressed coral loses its colour and algae.",
+      "id": "world-ggreat-barrier-reef-4",
+      "difficulty": 1,
+      "tags": [
+        "great-barrier-reef"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the great barrier reef is true?",
+      "options": [
+        "2,300 km long",
+        "Visible from space",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "About 2,300 km of reef.",
+      "id": "world-ggreat-barrier-reef-5",
+      "difficulty": 1,
+      "tags": [
+        "great-barrier-reef"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Between which two countries is Niagara Falls?",
+      "acceptedAnswers": [
+        "USA and Canada"
+      ],
+      "explanation": "It is on the USA-Canada border.",
+      "id": "world-gniagara-falls-1",
+      "difficulty": 1,
+      "tags": [
+        "niagara-falls"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About how much water flows over Niagara Falls each second?",
+      "acceptedAnswers": [
+        "About 3,000 tonnes"
+      ],
+      "explanation": "Around 3,000 tonnes per second.",
+      "id": "world-gniagara-falls-2",
+      "difficulty": 1,
+      "tags": [
+        "niagara-falls"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 3,000 tonnes a second - About 3,000 tonnes of water per second.",
+      "answer": true,
+      "explanation": "About 3,000 tonnes of water per second.",
+      "id": "world-gniagara-falls-3",
+      "difficulty": 1,
+      "tags": [
+        "niagara-falls"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Niagara Falls on the Niagara River between New York State (USA) and Ontario (Canada) has three _____s - Horseshoe Falls (the biggest, about 51 m high and 820 m wide), American Falls and Bridal Veil Falls.",
+      "acceptedAnswers": [
+        "waterfall"
+      ],
+      "explanation": "waterfall: Where a river falls from a height.",
+      "id": "world-gniagara-falls-4",
+      "difficulty": 1,
+      "tags": [
+        "niagara-falls"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about niagara falls is true?",
+      "options": [
+        "3,000 tonnes a second",
+        "Horseshoe Falls",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "About 3,000 tonnes of water per second.",
+      "id": "world-gniagara-falls-5",
+      "difficulty": 1,
+      "tags": [
+        "niagara-falls"
+      ],
+      "imageId": "eiffel-tower"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which country is Petra?",
+      "acceptedAnswers": [
+        "Jordan"
+      ],
+      "explanation": "Petra is in Jordan.",
+      "id": "world-gpetra-1",
+      "difficulty": 1,
+      "tags": [
+        "petra"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What colour is the rock at Petra?",
+      "acceptedAnswers": [
+        "Rose-red / pink"
+      ],
+      "explanation": "The cliffs are rose-red sandstone.",
+      "id": "world-gpetra-2",
+      "difficulty": 1,
+      "tags": [
+        "petra"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: rose-red rock - The city is carved into pink sandstone.",
+      "answer": true,
+      "explanation": "The city is carved into pink sandstone.",
+      "id": "world-gpetra-3",
+      "difficulty": 1,
+      "tags": [
+        "petra"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Petra in Jordan was built by the _____ over 2,000 years ago, carved directly into rose-red sandstone cliffs.",
+      "acceptedAnswers": [
+        "nabataeans"
+      ],
+      "explanation": "Nabataeans: The ancient people who built Petra.",
+      "id": "world-gpetra-4",
+      "difficulty": 1,
+      "tags": [
+        "petra"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about petra is true?",
+      "options": [
+        "Rose-red rock",
+        "The Siq",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The city is carved into pink sandstone.",
+      "id": "world-gpetra-5",
+      "difficulty": 1,
+      "tags": [
+        "petra"
+      ],
+      "imageId": "machu-picchu"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city is the Sagrada Família?",
+      "acceptedAnswers": [
+        "Barcelona, Spain"
+      ],
+      "explanation": "It is in Barcelona.",
+      "id": "world-gsagrada-familia-1",
+      "difficulty": 1,
+      "tags": [
+        "sagrada-familia"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who designed the Sagrada Família?",
+      "acceptedAnswers": [
+        "Antoni Gaudí"
+      ],
+      "explanation": "Gaudí designed it.",
+      "id": "world-gsagrada-familia-2",
+      "difficulty": 1,
+      "tags": [
+        "sagrada-familia"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: since 1882 - Under construction since 1882.",
+      "answer": true,
+      "explanation": "Under construction since 1882.",
+      "id": "world-gsagrada-familia-3",
+      "difficulty": 1,
+      "tags": [
+        "sagrada-familia"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sagrada Família is known for: A large important church. The missing word is _____.",
+      "acceptedAnswers": [
+        "basilica"
+      ],
+      "explanation": "basilica: A large important church.",
+      "id": "world-gsagrada-familia-4",
+      "difficulty": 1,
+      "tags": [
+        "sagrada-familia"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sagrada família is true?",
+      "options": [
+        "Since 1882",
+        "Gaudí",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Under construction since 1882.",
+      "id": "world-gsagrada-familia-5",
+      "difficulty": 1,
+      "tags": [
+        "sagrada-familia"
+      ],
+      "imageId": "taj-mahal"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which city is the Kremlin?",
+      "acceptedAnswers": [
+        "Moscow, Russia"
+      ],
+      "explanation": "The Kremlin is in Moscow.",
+      "id": "world-gkremlin-1",
+      "difficulty": 1,
+      "tags": [
+        "kremlin"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many towers does the Kremlin wall have?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "It has 20 towers.",
+      "id": "world-gkremlin-2",
+      "difficulty": 1,
+      "tags": [
+        "kremlin"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 20 towers - The Kremlin has 20 towers.",
+      "answer": true,
+      "explanation": "The Kremlin has 20 towers.",
+      "id": "world-gkremlin-3",
+      "difficulty": 1,
+      "tags": [
+        "kremlin"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Kremlin is known for: A stronghold protecting a city. The missing word is _____.",
+      "acceptedAnswers": [
+        "fortress"
+      ],
+      "explanation": "fortress: A stronghold protecting a city.",
+      "id": "world-gkremlin-4",
+      "difficulty": 1,
+      "tags": [
+        "kremlin"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the kremlin is true?",
+      "options": [
+        "20 towers",
+        "Red stars",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Kremlin has 20 towers.",
+      "id": "world-gkremlin-5",
+      "difficulty": 1,
+      "tags": [
+        "kremlin"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do landmarks help us do?",
+      "acceptedAnswers": [
+        "Remember important people and events"
+      ],
+      "explanation": "They commemorate the past.",
+      "id": "world-glandmarks-purpose-1",
+      "difficulty": 1,
+      "tags": [
+        "landmarks-purpose"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which organisation protects world heritage sites?",
+      "acceptedAnswers": [
+        "UNESCO"
+      ],
+      "explanation": "UNESCO protects them.",
+      "id": "world-glandmarks-purpose-2",
+      "difficulty": 1,
+      "tags": [
+        "landmarks-purpose"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: remember - Landmarks remember people/events.",
+      "answer": true,
+      "explanation": "Landmarks remember people/events.",
+      "id": "world-glandmarks-purpose-3",
+      "difficulty": 1,
+      "tags": [
+        "landmarks-purpose"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s commemorate history (Mount Rushmore), love (Taj Mahal), faith (Sagrada Família), freedom (Statue of Liberty) or nature (Great Barrier Reef protections).",
+      "acceptedAnswers": [
+        "landmark"
+      ],
+      "explanation": "landmark: A famous or important place/structure.",
+      "id": "world-glandmarks-purpose-4",
+      "difficulty": 1,
+      "tags": [
+        "landmarks-purpose"
+      ],
+      "imageId": "burj-khalifa"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about why we build landmarks is true?",
+      "options": [
+        "Remember",
+        "UNESCO",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Landmarks remember people/events.",
+      "id": "world-glandmarks-purpose-5",
+      "difficulty": 1,
+      "tags": [
+        "landmarks-purpose"
+      ],
+      "imageId": "burj-khalifa"
     }
   ],
   "assets": [
     {
       "id": "eiffel-tower",
-      "full": "images/eiffel-tower.webp",
-      "thumb": "images/eiffel-tower.thumb.webp"
+      "full": "images/standardized/eiffel-tower.webp",
+      "thumb": "images/standardized/eiffel-tower.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "pyramid",
-      "full": "images/pyramid.webp",
-      "thumb": "images/pyramid.thumb.webp"
+      "full": "images/standardized/pyramid.webp",
+      "thumb": "images/standardized/pyramid.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "taj-mahal",
-      "full": "images/taj-mahal.webp",
-      "thumb": "images/taj-mahal.thumb.webp"
+      "full": "images/standardized/taj-mahal.webp",
+      "thumb": "images/standardized/taj-mahal.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "petronas-towers",
-      "full": "images/petronas-towers.webp",
-      "thumb": "images/petronas-towers.thumb.webp"
+      "full": "images/standardized/petronas-towers.webp",
+      "thumb": "images/standardized/petronas-towers.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "machu-picchu",
-      "full": "images/machu-picchu.webp",
-      "thumb": "images/machu-picchu.thumb.webp"
+      "full": "images/standardized/machu-picchu.webp",
+      "thumb": "images/standardized/machu-picchu.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "burj-khalifa",
-      "full": "images/burj-khalifa.webp",
-      "thumb": "images/burj-khalifa.thumb.webp"
+      "full": "images/standardized/burj-khalifa.webp",
+      "thumb": "images/standardized/burj-khalifa.thumb.webp",
+      "width": 1280,
+      "height": 960
     }
   ],
   "attributions": {

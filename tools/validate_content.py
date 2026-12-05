@@ -27,6 +27,7 @@ from content_lib import (  # noqa: E402
     required_app_version,
     validate_library,
     validate_pack,
+    validate_quality,
 )
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,6 +63,13 @@ def main() -> int:
             total_problems += 1
             continue
 
+        if isinstance(pack, dict) and not pack.get('entries') and not pack.get('questions'):
+            draft_problems = validate_pack(pack, source=relative)
+            total_problems += len(draft_problems)
+            for problem in draft_problems:
+                print(f"FAIL {relative}: {problem}")
+            print(f"draft {relative}: no lessons yet; excluded from release")
+            continue
         packs.append(pack)
         problems = validate_pack(pack, source=relative)
         if isinstance(pack, dict):
@@ -88,6 +96,14 @@ def main() -> int:
         print(f"FAIL library: {problem}")
     if not library_problems:
         print("ok   pack ids are unique and picture files all exist")
+
+    # Educational quality: duplicates, missing explanations, copy-pasted grades.
+    quality_problems = validate_quality(packs)
+    for problem in quality_problems:
+        total_problems += 1
+        print(f"FAIL {problem}")
+    if not quality_problems:
+        print("ok   no duplicate questions or topics, every question has an explanation")
 
     # Licence details: every picture must carry them, and the app shows them
     # to the child, so it is worth knowing how many need an on screen credit.
@@ -175,7 +191,7 @@ def main() -> int:
 
     print()
     print(
-        f"{len(pack_files)} pack(s), {total_entries} topics, "
+        f"{len(packs)} published pack(s), {total_entries} topics, "
         f"{total_questions} questions, {total_assets} pictures"
     )
     if total_problems:

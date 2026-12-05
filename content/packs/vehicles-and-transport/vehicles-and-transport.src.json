@@ -1,6 +1,6 @@
 {
   "packId": "vehicles-and-transport",
-  "packVersion": "1.0.0",
+  "packVersion": "1.10.1",
   "schemaVersion": 1,
   "title": "Vehicles and Transport",
   "description": "How we move around the world.",
@@ -25,7 +25,68 @@
         "transport",
         "car"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A car needs fuel or electricity to move.",
+        "keyWords": [
+          "transport",
+          "car"
+        ]
+      },
+      "grade2": {
+        "body": "A car needs fuel or electricity to move. The engine turns that energy into turning wheels. Inside, pedals and a steering wheel let the driver control speed and direction. Cars also need brakes, tyres, mirrors and lights to be safe. Brakes slow a car down and stop it. Tyres grip the road; smooth tyres are dangerous. Seat belts keep passengers safe if the car stops suddenly.",
+        "keyWords": [
+          "transport",
+          "car"
+        ]
+      },
+      "sections": [
+        {
+          "id": "car-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A car needs fuel or electricity to move."
+          ]
+        },
+        {
+          "id": "car-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A car needs fuel or electricity to move. The engine turns that energy into turning wheels. Inside, pedals and a steering wheel let the driver control speed and direction. Cars also need brakes, tyres, mirrors and lights to be safe. Brakes slow a car down and stop it. Tyres grip the road; smooth tyres are dangerous. Seat belts keep passengers safe if the car stops suddenly."
+          ]
+        },
+        {
+          "id": "car-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Brakes slow a car down and stop it."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Tyres grip the road; smooth tyres are dangerous."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Seat belts keep passengers safe if the car stops suddenly."
+            }
+          ]
+        },
+        {
+          "id": "car-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vt-q1"
+        }
+      ]
     },
     {
       "id": "train",
@@ -44,7 +105,68 @@
         "transport",
         "train"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A train is pulled along by an engine, and it can be very long.",
+        "keyWords": [
+          "transport",
+          "train"
+        ]
+      },
+      "grade2": {
+        "body": "A train is pulled along by an engine, and it can be very long. Because the wheels run on fixed rails, trains use much less energy per passenger than cars. Many big cities have underground trains called the metro or tube. Trains are one of the safest ways to travel. Some trains are powered by electricity from overhead wires. A train can carry hundreds of people.",
+        "keyWords": [
+          "transport",
+          "train"
+        ]
+      },
+      "sections": [
+        {
+          "id": "train-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A train is pulled along by an engine, and it can be very long."
+          ]
+        },
+        {
+          "id": "train-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A train is pulled along by an engine, and it can be very long. Because the wheels run on fixed rails, trains use much less energy per passenger than cars. Many big cities have underground trains called the metro or tube. Trains are one of the safest ways to travel. Some trains are powered by electricity from overhead wires. A train can carry hundreds of people."
+          ]
+        },
+        {
+          "id": "train-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Trains are one of the safest ways to travel."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Some trains are powered by electricity from overhead wires."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A train can carry hundreds of people."
+            }
+          ]
+        },
+        {
+          "id": "train-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vt-q2"
+        }
+      ]
     },
     {
       "id": "boat",
@@ -63,7 +185,68 @@
         "transport",
         "boat"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A boat floats because the water pushes up under it.",
+        "keyWords": [
+          "transport",
+          "boat"
+        ]
+      },
+      "grade2": {
+        "body": "A boat floats because the water pushes up under it. Big ships are made of metal but they are hollow inside, so they still float. Cargo ships carry goods between countries and ferries carry people across water. Ships float because they are hollow inside. Sailboats use the wind to move. Submarines can dive under the water.",
+        "keyWords": [
+          "transport",
+          "boat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "boat-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A boat floats because the water pushes up under it."
+          ]
+        },
+        {
+          "id": "boat-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A boat floats because the water pushes up under it. Big ships are made of metal but they are hollow inside, so they still float. Cargo ships carry goods between countries and ferries carry people across water. Ships float because they are hollow inside. Sailboats use the wind to move. Submarines can dive under the water."
+          ]
+        },
+        {
+          "id": "boat-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Ships float because they are hollow inside."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Sailboats use the wind to move."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Submarines can dive under the water."
+            }
+          ]
+        },
+        {
+          "id": "boat-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-legacy-boat"
+        }
+      ]
     },
     {
       "id": "plane",
@@ -82,7 +265,68 @@
         "transport",
         "plane"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "An aeroplane's wings are shaped so that air moving past them lifts the plane up.",
+        "keyWords": [
+          "transport",
+          "plane"
+        ]
+      },
+      "grade2": {
+        "body": "An aeroplane's wings are shaped so that air moving past them lifts the plane up. Engines push the plane forward and the wings lift it. Aeroplanes can cross oceans in a few hours. An aeroplane's wings create lift. Aeroplanes fly higher than mountains and above most clouds. Pilots check many instruments during a flight.",
+        "keyWords": [
+          "transport",
+          "plane"
+        ]
+      },
+      "sections": [
+        {
+          "id": "plane-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "An aeroplane's wings are shaped so that air moving past them lifts the plane up."
+          ]
+        },
+        {
+          "id": "plane-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "An aeroplane's wings are shaped so that air moving past them lifts the plane up. Engines push the plane forward and the wings lift it. Aeroplanes can cross oceans in a few hours. An aeroplane's wings create lift. Aeroplanes fly higher than mountains and above most clouds. Pilots check many instruments during a flight."
+          ]
+        },
+        {
+          "id": "plane-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "An aeroplane's wings create lift."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Aeroplanes fly higher than mountains and above most clouds."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Pilots check many instruments during a flight."
+            }
+          ]
+        },
+        {
+          "id": "plane-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-legacy-plane"
+        }
+      ]
     },
     {
       "id": "bicycle",
@@ -101,7 +345,68 @@
         "transport",
         "bicycle"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A bicycle uses gears, levers and wheels - all simple machines.",
+        "keyWords": [
+          "transport",
+          "bicycle"
+        ]
+      },
+      "grade2": {
+        "body": "A bicycle uses gears, levers and wheels - all simple machines. Gears make pedalling easier on hills. A bicycle needs no fuel and gives great exercise, which is why many cities now have bike lanes. Bicycle gears make climbing hills easier. Bicycles are powered by the rider's legs. Bicycles cause no pollution while you ride them.",
+        "keyWords": [
+          "transport",
+          "bicycle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "bicycle-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A bicycle uses gears, levers and wheels - all simple machines."
+          ]
+        },
+        {
+          "id": "bicycle-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A bicycle uses gears, levers and wheels - all simple machines. Gears make pedalling easier on hills. A bicycle needs no fuel and gives great exercise, which is why many cities now have bike lanes. Bicycle gears make climbing hills easier. Bicycles are powered by the rider's legs. Bicycles cause no pollution while you ride them."
+          ]
+        },
+        {
+          "id": "bicycle-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Bicycle gears make climbing hills easier."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Bicycles are powered by the rider's legs."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Bicycles cause no pollution while you ride them."
+            }
+          ]
+        },
+        {
+          "id": "bicycle-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vt-q5"
+        }
+      ]
     },
     {
       "id": "safety-travel",
@@ -120,7 +425,1800 @@
         "transport",
         "safety"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "In a car everyone should wear a seat belt and children should sit in the back seat.",
+        "keyWords": [
+          "transport",
+          "safety"
+        ]
+      },
+      "grade2": {
+        "body": "In a car everyone should wear a seat belt and children should sit in the back seat. On a bus or train you hold a rail and stay seated. When you cross a road you should stop, look both ways and listen. Stop, look and listen before crossing a road. Children should sit in the back seat of a car. Seat belts keep you safe if the car stops suddenly.",
+        "keyWords": [
+          "transport",
+          "safety"
+        ]
+      },
+      "sections": [
+        {
+          "id": "safety-travel-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "In a car everyone should wear a seat belt and children should sit in the back seat."
+          ]
+        },
+        {
+          "id": "safety-travel-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "In a car everyone should wear a seat belt and children should sit in the back seat. On a bus or train you hold a rail and stay seated. When you cross a road you should stop, look both ways and listen. Stop, look and listen before crossing a road. Children should sit in the back seat of a car. Seat belts keep you safe if the car stops suddenly."
+          ]
+        },
+        {
+          "id": "safety-travel-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Stop, look and listen before crossing a road."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Children should sit in the back seat of a car."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Seat belts keep you safe if the car stops suddenly."
+            }
+          ]
+        },
+        {
+          "id": "safety-travel-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-legacy-safety-travel"
+        }
+      ]
+    },
+    {
+      "id": "how-cars-work",
+      "title": "How a car works",
+      "summary": "Engine, wheels, brakes and steering.",
+      "grade1": {
+        "body": "A car has an engine that makes the wheels turn, brakes to stop, and a steering wheel to turn.",
+        "keyWords": [
+          "gearbox",
+          "brake",
+          "airbag"
+        ]
+      },
+      "grade2": {
+        "body": "A car's engine (petrol, diesel or electric motor) produces power sent through the gearbox to the wheels. The steering turns the front wheels; brakes use friction pads to slow the wheels. Safety features include seatbelts, airbags, ABS brakes and reversing cameras. Regular servicing keeps a car safe.",
+        "keyWords": [
+          "airbag"
+        ]
+      },
+      "sections": [
+        {
+          "id": "how-cars-work-explanation",
+          "title": "How how a car works works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A car's engine (petrol, diesel or electric motor) produces power sent through the gearbox to the wheels. The steering turns the front wheels; brakes use friction pads to slow the wheels. Safety features include seatbelts, airbags, ABS brakes and reversing cameras. Regular servicing keeps a car safe."
+          ]
+        },
+        {
+          "id": "how-cars-work-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Seatbelts",
+              "text": "Seatbelts save lives in crashes.",
+              "imageId": "car"
+            },
+            {
+              "title": "Airbags",
+              "text": "Airbags cushion passengers in a crash."
+            }
+          ]
+        },
+        {
+          "id": "how-cars-work-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gearbox",
+              "definition": "Changes gears to match speed and power."
+            },
+            {
+              "term": "brake",
+              "definition": "Uses friction to slow the wheels."
+            },
+            {
+              "term": "airbag",
+              "definition": "A cushion that inflates in a crash."
+            }
+          ]
+        },
+        {
+          "id": "how-cars-work-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-ghow-cars-work-1"
+        }
+      ],
+      "imageIds": [
+        "car"
+      ],
+      "keywords": [
+        "car",
+        "engine",
+        "brakes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "buses-and-trams",
+      "title": "Buses and trams",
+      "summary": "Public transport on roads and rails.",
+      "grade1": {
+        "body": "Buses carry many people on roads; trams run on rails in cities. Both help reduce traffic.",
+        "keyWords": [
+          "tram",
+          "double-decker",
+          "public transport"
+        ]
+      },
+      "grade2": {
+        "body": "Buses run on roads with rubber tyres, powered by diesel, electric or hydrogen. Trams (streetcars) run on fixed rails and draw power from overhead wires. Double-decker buses carry more passengers. Public transport reduces congestion and pollution - one bus can replace dozens of cars.",
+        "keyWords": [
+          "public transport"
+        ]
+      },
+      "sections": [
+        {
+          "id": "buses-and-trams-explanation",
+          "title": "How buses and trams works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Buses run on roads with rubber tyres, powered by diesel, electric or hydrogen. Trams (streetcars) run on fixed rails and draw power from overhead wires. Double-decker buses carry more passengers. Public transport reduces congestion and pollution - one bus can replace dozens of cars."
+          ]
+        },
+        {
+          "id": "buses-and-trams-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One bus many cars",
+              "text": "A bus can replace many cars on the road.",
+              "imageId": "car"
+            },
+            {
+              "title": "Overhead wires",
+              "text": "Trams draw power from overhead lines."
+            }
+          ]
+        },
+        {
+          "id": "buses-and-trams-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tram",
+              "definition": "A rail vehicle running in city streets."
+            },
+            {
+              "term": "double-decker",
+              "definition": "A bus with two floors."
+            },
+            {
+              "term": "public transport",
+              "definition": "Shared vehicles like buses and trains."
+            }
+          ]
+        },
+        {
+          "id": "buses-and-trams-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gbuses-and-trams-1"
+        }
+      ],
+      "imageIds": [
+        "car"
+      ],
+      "keywords": [
+        "bus",
+        "tram",
+        "public transport"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ships-and-boats",
+      "title": "Ships and boats",
+      "summary": "Floating vehicles for sea and rivers.",
+      "grade1": {
+        "body": "Ships float on water and carry people and goods across seas and oceans.",
+        "keyWords": [
+          "hull",
+          "buoyancy",
+          "propeller",
+          "ferry"
+        ]
+      },
+      "grade2": {
+        "body": "Ships are held up by buoyancy - the hull displaces water, and the upward buoyant force equals the weight of displaced water. Types: cargo ships carry containers, tankers carry oil, cruise ships carry passengers, ferries cross short distances, submarines dive. Propellers push water backward to move forward.",
+        "keyWords": [
+          "propeller",
+          "ferry"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ships-and-boats-explanation",
+          "title": "How ships and boats works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ships are held up by buoyancy - the hull displaces water, and the upward buoyant force equals the weight of displaced water. Types: cargo ships carry containers, tankers carry oil, cruise ships carry passengers, ferries cross short distances, submarines dive. Propellers push water backward to move forward."
+          ]
+        },
+        {
+          "id": "ships-and-boats-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Buoyancy",
+              "text": "Ships float because they displace water.",
+              "imageId": "ship"
+            },
+            {
+              "title": "Containers",
+              "text": "Cargo ships carry shipping containers."
+            }
+          ]
+        },
+        {
+          "id": "ships-and-boats-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "hull",
+              "definition": "The body of a ship."
+            },
+            {
+              "term": "buoyancy",
+              "definition": "The upward force of water on a floating object."
+            },
+            {
+              "term": "propeller",
+              "definition": "Spinning blades that push water to move a ship."
+            },
+            {
+              "term": "ferry",
+              "definition": "A boat carrying people across water regularly."
+            }
+          ]
+        },
+        {
+          "id": "ships-and-boats-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gships-and-boats-1"
+        }
+      ],
+      "imageIds": [
+        "ship"
+      ],
+      "keywords": [
+        "ship",
+        "boat",
+        "sea"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "aeroplanes-flight",
+      "title": "How aeroplanes fly",
+      "summary": "Wings, engines and controls.",
+      "grade1": {
+        "body": "An aeroplane's wings are curved on top, so air moves faster over the top and lifts the plane up.",
+        "keyWords": [
+          "lift",
+          "thrust",
+          "rudder / elevators / ailerons"
+        ]
+      },
+      "grade2": {
+        "body": "A wing's curved upper surface makes air travel faster above it, lowering pressure on top - Bernoulli's principle creates lift. Engines (jets) provide thrust. The tail's rudder yaws (left/right), elevators pitch (up/down), and ailerons roll the wings. At cruising altitude planes fly about 900 km/h.",
+        "keyWords": [
+          "rudder / elevators / ailerons"
+        ]
+      },
+      "sections": [
+        {
+          "id": "aeroplanes-flight-explanation",
+          "title": "How how aeroplanes fly works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A wing's curved upper surface makes air travel faster above it, lowering pressure on top - Bernoulli's principle creates lift. Engines (jets) provide thrust. The tail's rudder yaws (left/right), elevators pitch (up/down), and ailerons roll the wings. At cruising altitude planes fly about 900 km/h."
+          ]
+        },
+        {
+          "id": "aeroplanes-flight-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Lift",
+              "text": "Faster air above the wing lifts the plane.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "900 km/h",
+              "text": "Airliners cruise around 900 km/h."
+            }
+          ]
+        },
+        {
+          "id": "aeroplanes-flight-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lift",
+              "definition": "The upward force on a wing."
+            },
+            {
+              "term": "thrust",
+              "definition": "Forward force from engines."
+            },
+            {
+              "term": "rudder / elevators / ailerons",
+              "definition": "Tail and wing controls for direction."
+            }
+          ]
+        },
+        {
+          "id": "aeroplanes-flight-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gaeroplanes-flight-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "aeroplane",
+        "wing",
+        "lift"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "helicopters",
+      "title": "Helicopters",
+      "summary": "Aircraft with spinning blades on top.",
+      "grade1": {
+        "body": "A helicopter has big spinning blades on top that lift it straight up - no runway needed.",
+        "keyWords": [
+          "rotor",
+          "hover",
+          "tail rotor"
+        ]
+      },
+      "grade2": {
+        "body": "A helicopter's main rotor blades act like rotating wings, creating lift; tilting the rotor disc steers it. The tail rotor stops the body spinning the other way. Helicopters can hover, fly backwards and land in small spaces - used for rescue, news and tourism.",
+        "keyWords": [
+          "tail rotor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "helicopters-explanation",
+          "title": "How helicopters works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A helicopter's main rotor blades act like rotating wings, creating lift; tilting the rotor disc steers it. The tail rotor stops the body spinning the other way. Helicopters can hover, fly backwards and land in small spaces - used for rescue, news and tourism."
+          ]
+        },
+        {
+          "id": "helicopters-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hover",
+              "text": "Helicopters can hover in place.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Tail rotor",
+              "text": "It stops the body from spinning."
+            }
+          ]
+        },
+        {
+          "id": "helicopters-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rotor",
+              "definition": "The spinning blades."
+            },
+            {
+              "term": "hover",
+              "definition": "Staying in one place in the air."
+            },
+            {
+              "term": "tail rotor",
+              "definition": "Small rear propeller for balance."
+            }
+          ]
+        },
+        {
+          "id": "helicopters-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-ghelicopters-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "helicopter",
+        "rotor",
+        "hover"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "bicycles-physics",
+      "title": "How bicycles work",
+      "summary": "Pedals, chain and gears.",
+      "grade1": {
+        "body": "Pedalling turns the chain, which turns the back wheel. Gears make pedalling easier or faster.",
+        "keyWords": [
+          "chain",
+          "gear",
+          "helmet"
+        ]
+      },
+      "grade2": {
+        "body": "A bicycle is a lever-and-wheel machine: pedals turn the chainring, the chain drives the rear cog, and the wheel rolls. Lower gears (big rear cog) make pedalling easier uphill; higher gears go faster on flat ground. Brakes squeeze the wheel rims or discs. Helmets protect riders - always wear one!",
+        "keyWords": [
+          "helmet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "bicycles-physics-explanation",
+          "title": "How how bicycles work works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A bicycle is a lever-and-wheel machine: pedals turn the chainring, the chain drives the rear cog, and the wheel rolls. Lower gears (big rear cog) make pedalling easier uphill; higher gears go faster on flat ground. Brakes squeeze the wheel rims or discs. Helmets protect riders - always wear one!"
+          ]
+        },
+        {
+          "id": "bicycles-physics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Chain drive",
+              "text": "The chain connects pedals to the wheel.",
+              "imageId": "bicycle"
+            },
+            {
+              "title": "Gears",
+              "text": "Gears trade speed for easier pedalling."
+            }
+          ]
+        },
+        {
+          "id": "bicycles-physics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "chain",
+              "definition": "The loop connecting pedals to the rear wheel."
+            },
+            {
+              "term": "gear",
+              "definition": "Different cog sizes changing speed/effort."
+            },
+            {
+              "term": "helmet",
+              "definition": "Head protection for cyclists."
+            }
+          ]
+        },
+        {
+          "id": "bicycles-physics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gbicycles-physics-1"
+        }
+      ],
+      "imageIds": [
+        "bicycle"
+      ],
+      "keywords": [
+        "bicycle",
+        "chain",
+        "gears"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "road-safety",
+      "title": "Road safety",
+      "summary": "Crossing safely and being seen.",
+      "grade1": {
+        "body": "Stop, look and listen before crossing. Wear bright clothes so drivers can see you.",
+        "keyWords": [
+          "zebra crossing",
+          "reflective",
+          "seatbelt"
+        ]
+      },
+      "grade2": {
+        "body": "Road safety rules: use crossings (zebra, pelican, footbridges); look right-left-right (in the UAE traffic drives on the right); make eye contact with drivers; wear bright/reflective clothing at night; never run into the road; hold an adult's hand. Helmets for bikes and scooters; seatbelts in cars - always.",
+        "keyWords": [
+          "seatbelt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "road-safety-explanation",
+          "title": "How road safety works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Road safety rules: use crossings (zebra, pelican, footbridges); look right-left-right (in the UAE traffic drives on the right); make eye contact with drivers; wear bright/reflective clothing at night; never run into the road; hold an adult's hand. Helmets for bikes and scooters; seatbelts in cars - always."
+          ]
+        },
+        {
+          "id": "road-safety-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Look both ways",
+              "text": "Look left and right before crossing.",
+              "imageId": "crossing"
+            },
+            {
+              "title": "Seatbelts",
+              "text": "Always buckle up in a car."
+            }
+          ]
+        },
+        {
+          "id": "road-safety-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "zebra crossing",
+              "definition": "A striped crossing for pedestrians."
+            },
+            {
+              "term": "reflective",
+              "definition": "Material that shines in headlights."
+            },
+            {
+              "term": "seatbelt",
+              "definition": "A strap holding you safely in a seat."
+            }
+          ]
+        },
+        {
+          "id": "road-safety-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-groad-safety-1"
+        }
+      ],
+      "imageIds": [
+        "crossing"
+      ],
+      "keywords": [
+        "road safety",
+        "crossing",
+        "seatbelt"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "water-safety",
+      "title": "Water safety",
+      "summary": "Life jackets and safe swimming.",
+      "grade1": {
+        "body": "Always wear a life jacket on a boat and swim only where a lifeguard is watching.",
+        "keyWords": [
+          "life jacket",
+          "lifeguard",
+          "rip current"
+        ]
+      },
+      "grade2": {
+        "body": "Water safety: swim only in supervised areas; wear a life jacket on boats (never swim in clothes); never dive into unknown shallow water; stay close to shore; know rip currents - swim parallel to shore to escape; never swim alone. In the UAE, summer sea temperatures are warm but strong currents and heat need respect.",
+        "keyWords": [
+          "rip current"
+        ]
+      },
+      "sections": [
+        {
+          "id": "water-safety-explanation",
+          "title": "How water safety works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Water safety: swim only in supervised areas; wear a life jacket on boats (never swim in clothes); never dive into unknown shallow water; stay close to shore; know rip currents - swim parallel to shore to escape; never swim alone. In the UAE, summer sea temperatures are warm but strong currents and heat need respect."
+          ]
+        },
+        {
+          "id": "water-safety-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Life jacket",
+              "text": "Wear one on boats.",
+              "imageId": "crossing"
+            },
+            {
+              "title": "Rip current",
+              "text": "Swim parallel to shore to escape."
+            }
+          ]
+        },
+        {
+          "id": "water-safety-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "life jacket",
+              "definition": "A flotation vest."
+            },
+            {
+              "term": "lifeguard",
+              "definition": "A trained person watching swimmers."
+            },
+            {
+              "term": "rip current",
+              "definition": "A strong current flowing out to sea."
+            }
+          ]
+        },
+        {
+          "id": "water-safety-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gwater-safety-1"
+        }
+      ],
+      "imageIds": [
+        "crossing"
+      ],
+      "keywords": [
+        "water safety",
+        "life jacket",
+        "swimming"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "airports",
+      "title": "Airports",
+      "summary": "Where planes take off and land.",
+      "grade1": {
+        "body": "An airport has runways for planes, terminals for passengers and control towers.",
+        "keyWords": [
+          "runway",
+          "control tower",
+          "terminal"
+        ]
+      },
+      "grade2": {
+        "body": "Airports have long runways for takeoff/landing, taxiways, a control tower directing aircraft, and terminals with check-in, security, shops and gates. Planes are guided by radar and GPS. Dubai International is one of the world's busiest airports for international passengers. Security checks keep flying safe.",
+        "keyWords": [
+          "terminal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "airports-explanation",
+          "title": "How airports works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Airports have long runways for takeoff/landing, taxiways, a control tower directing aircraft, and terminals with check-in, security, shops and gates. Planes are guided by radar and GPS. Dubai International is one of the world's busiest airports for international passengers. Security checks keep flying safe."
+          ]
+        },
+        {
+          "id": "airports-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Control tower",
+              "text": "Directs planes on the ground and in the air.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Dubai airport",
+              "text": "DXB is among the world's busiest."
+            }
+          ]
+        },
+        {
+          "id": "airports-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "runway",
+              "definition": "A long strip for takeoff and landing."
+            },
+            {
+              "term": "control tower",
+              "definition": "The tower directing aircraft."
+            },
+            {
+              "term": "terminal",
+              "definition": "The passenger building."
+            }
+          ]
+        },
+        {
+          "id": "airports-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gairports-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "airport",
+        "runway",
+        "planes"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "space-vehicles",
+      "title": "Rockets and spacecraft",
+      "summary": "Vehicles that escape Earth's gravity.",
+      "grade1": {
+        "body": "Rockets carry astronauts and satellites into space by pushing hot gases downward.",
+        "keyWords": [
+          "rocket",
+          "thrust",
+          "payload"
+        ]
+      },
+      "grade2": {
+        "body": "Rockets work by Newton's third law: they push hot exhaust gases down, and the gases push the rocket up (thrust). Multi-stage rockets drop empty fuel tanks to get lighter. Satellites orbit Earth for GPS, weather and TV; space probes visit other planets; the ISS is a crewed space laboratory.",
+        "keyWords": [
+          "payload"
+        ]
+      },
+      "sections": [
+        {
+          "id": "space-vehicles-explanation",
+          "title": "How rockets and spacecraft works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Rockets work by Newton's third law: they push hot exhaust gases down, and the gases push the rocket up (thrust). Multi-stage rockets drop empty fuel tanks to get lighter. Satellites orbit Earth for GPS, weather and TV; space probes visit other planets; the ISS is a crewed space laboratory."
+          ]
+        },
+        {
+          "id": "space-vehicles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Third law",
+              "text": "Action-reaction pushes rockets up.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Stages",
+              "text": "Rockets drop empty stages."
+            }
+          ]
+        },
+        {
+          "id": "space-vehicles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rocket",
+              "definition": "A vehicle propelled by exhaust gases."
+            },
+            {
+              "term": "thrust",
+              "definition": "The upward push from exhaust."
+            },
+            {
+              "term": "payload",
+              "definition": "The cargo a rocket carries - satellites, astronauts."
+            }
+          ]
+        },
+        {
+          "id": "space-vehicles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gspace-vehicles-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "rocket",
+        "space",
+        "thrust"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "electric-vehicles",
+      "title": "Electric cars",
+      "summary": "Cars powered by batteries, not petrol.",
+      "grade1": {
+        "body": "An electric car runs on a big battery instead of petrol - no exhaust fumes!",
+        "keyWords": [
+          "electric vehicle (EV)",
+          "charging station",
+          "battery pack"
+        ]
+      },
+      "grade2": {
+        "body": "Electric vehicles (EVs) use a battery pack and electric motor instead of a fuel engine. They charge at home or at charging stations. Benefits: no exhaust pollution, quieter, cheaper to run, and less maintenance (no oil changes). Challenges: charging time and building enough charging points. Many countries plan to sell mostly EVs in the coming years.",
+        "keyWords": [
+          "battery pack"
+        ]
+      },
+      "sections": [
+        {
+          "id": "electric-vehicles-explanation",
+          "title": "How electric cars works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Electric vehicles (EVs) use a battery pack and electric motor instead of a fuel engine. They charge at home or at charging stations. Benefits: no exhaust pollution, quieter, cheaper to run, and less maintenance (no oil changes). Challenges: charging time and building enough charging points. Many countries plan to sell mostly EVs in the coming years."
+          ]
+        },
+        {
+          "id": "electric-vehicles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "No exhaust",
+              "text": "EVs produce no exhaust fumes.",
+              "imageId": "car"
+            },
+            {
+              "title": "Charging",
+              "text": "EVs plug in to charge."
+            }
+          ]
+        },
+        {
+          "id": "electric-vehicles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "electric vehicle (EV)",
+              "definition": "A vehicle run by an electric motor and battery."
+            },
+            {
+              "term": "charging station",
+              "definition": "Where EVs recharge."
+            },
+            {
+              "term": "battery pack",
+              "definition": "The large battery powering an EV."
+            }
+          ]
+        },
+        {
+          "id": "electric-vehicles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gelectric-vehicles-1"
+        }
+      ],
+      "imageIds": [
+        "car"
+      ],
+      "keywords": [
+        "electric car",
+        "EV",
+        "battery"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "trains-vehicles",
+      "title": "Rail travel",
+      "summary": "Long vehicles on rails carrying many people or goods.",
+      "grade1": {
+        "body": "Trains are long vehicles on rails. Metro trains carry people quickly around cities.",
+        "keyWords": [
+          "locomotive",
+          "metro",
+          "freight train"
+        ]
+      },
+      "grade2": {
+        "body": "Trains have an engine (locomotive) or self-powered carriages (metro) running on steel rails - very low friction, so they use less energy per passenger than cars. High-speed trains (Shinkansen, TGV) exceed 300 km/h. Freight trains haul containers between ports and cities. Metro systems (like Dubai Metro, driverless) move millions daily underground or elevated.",
+        "keyWords": [
+          "freight train"
+        ]
+      },
+      "sections": [
+        {
+          "id": "trains-vehicles-explanation",
+          "title": "How rail travel works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Trains have an engine (locomotive) or self-powered carriages (metro) running on steel rails - very low friction, so they use less energy per passenger than cars. High-speed trains (Shinkansen, TGV) exceed 300 km/h. Freight trains haul containers between ports and cities. Metro systems (like Dubai Metro, driverless) move millions daily underground or elevated."
+          ]
+        },
+        {
+          "id": "trains-vehicles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Low friction",
+              "text": "Steel wheels on rails are efficient.",
+              "imageId": "train"
+            },
+            {
+              "title": "Dubai Metro",
+              "text": "Dubai Metro is driverless."
+            }
+          ]
+        },
+        {
+          "id": "trains-vehicles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "locomotive",
+              "definition": "The engine pulling the train."
+            },
+            {
+              "term": "metro",
+              "definition": "City rail system."
+            },
+            {
+              "term": "freight train",
+              "definition": "A goods train."
+            }
+          ]
+        },
+        {
+          "id": "trains-vehicles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gtrains-vehicles-1"
+        }
+      ],
+      "imageIds": [
+        "train"
+      ],
+      "keywords": [
+        "train",
+        "metro",
+        "rails"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ships-logistics",
+      "title": "Shipping goods",
+      "summary": "How products travel around the world by sea.",
+      "grade1": {
+        "body": "Most things you buy travelled by ship in a big container across the ocean.",
+        "keyWords": [
+          "container",
+          "crane",
+          "logistics"
+        ]
+      },
+      "grade2": {
+        "body": "About 90% of world trade travels by sea in container ships - the most efficient way to move goods. A large container ship carries over 20,000 containers. Ports like Jebel Ali in Dubai load and unload them with giant cranes, then trucks and trains carry goods onward. This 'logistics' keeps shops stocked worldwide.",
+        "keyWords": [
+          "logistics"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ships-logistics-explanation",
+          "title": "How shipping goods works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "About 90% of world trade travels by sea in container ships - the most efficient way to move goods. A large container ship carries over 20,000 containers. Ports like Jebel Ali in Dubai load and unload them with giant cranes, then trucks and trains carry goods onward. This 'logistics' keeps shops stocked worldwide."
+          ]
+        },
+        {
+          "id": "ships-logistics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "90% by sea",
+              "text": "About 90% of world trade goes by ship.",
+              "imageId": "ship"
+            },
+            {
+              "title": "20,000 containers",
+              "text": "Big ships carry over 20,000 containers."
+            }
+          ]
+        },
+        {
+          "id": "ships-logistics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "container",
+              "definition": "A standard metal box for cargo."
+            },
+            {
+              "term": "crane",
+              "definition": "A machine lifting heavy containers."
+            },
+            {
+              "term": "logistics",
+              "definition": "Organising the movement of goods."
+            }
+          ]
+        },
+        {
+          "id": "ships-logistics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gships-logistics-1"
+        }
+      ],
+      "imageIds": [
+        "ship"
+      ],
+      "keywords": [
+        "shipping",
+        "containers",
+        "trade"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ambulances-fire-engines",
+      "title": "Emergency vehicles",
+      "summary": "Special vehicles that help in emergencies.",
+      "grade1": {
+        "body": "Ambulances carry sick people to hospital; fire engines carry water and ladders to fires.",
+        "keyWords": [
+          "ambulance",
+          "paramedic",
+          "ladder"
+        ]
+      },
+      "grade2": {
+        "body": "Emergency vehicles use sirens and flashing lights to clear the way. Ambulances have stretchers, oxygen and medical kits, staffed by paramedics. Fire engines carry water tanks, hoses, ladders and foam; firefighters wear protective suits and breathing apparatus. Police cars patrol and respond. In the UAE, dial 999 for emergencies.",
+        "keyWords": [
+          "ladder"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ambulances-fire-engines-explanation",
+          "title": "How emergency vehicles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Emergency vehicles use sirens and flashing lights to clear the way. Ambulances have stretchers, oxygen and medical kits, staffed by paramedics. Fire engines carry water tanks, hoses, ladders and foam; firefighters wear protective suits and breathing apparatus. Police cars patrol and respond. In the UAE, dial 999 for emergencies."
+          ]
+        },
+        {
+          "id": "ambulances-fire-engines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "999",
+              "text": "UAE emergency number is 999.",
+              "imageId": "car"
+            },
+            {
+              "title": "Sirens",
+              "text": "Sirens and lights clear traffic."
+            }
+          ]
+        },
+        {
+          "id": "ambulances-fire-engines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "ambulance",
+              "definition": "A vehicle carrying sick/injured people to hospital."
+            },
+            {
+              "term": "paramedic",
+              "definition": "A medical responder in an ambulance."
+            },
+            {
+              "term": "ladder",
+              "definition": "A tall extendable ladder on a fire engine."
+            }
+          ]
+        },
+        {
+          "id": "ambulances-fire-engines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gambulances-fire-engines-1"
+        }
+      ],
+      "imageIds": [
+        "car"
+      ],
+      "keywords": [
+        "emergency",
+        "ambulance",
+        "fire engine"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "tractors-and-diggers",
+      "title": "Farm and construction machines",
+      "summary": "Powerful machines for fields and building sites.",
+      "grade1": {
+        "body": "Tractors pull ploughs on farms; diggers scoop earth on building sites.",
+        "keyWords": [
+          "tractor",
+          "excavator / digger",
+          "hydraulics",
+          "bulldozer"
+        ]
+      },
+      "grade2": {
+        "body": "A tractor has a powerful engine and big rear wheels for grip; it pulls ploughs, trailers and seeders. An excavator (digger) has a boom, arm and bucket on a rotating cab, driven by hydraulics - it digs foundations and loads trucks. Bulldozers push earth with a front blade. These machines do heavy work safely and fast - operators need training and machines need guards.",
+        "keyWords": [
+          "hydraulics",
+          "bulldozer"
+        ]
+      },
+      "sections": [
+        {
+          "id": "tractors-and-diggers-explanation",
+          "title": "How farm and construction machines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A tractor has a powerful engine and big rear wheels for grip; it pulls ploughs, trailers and seeders. An excavator (digger) has a boom, arm and bucket on a rotating cab, driven by hydraulics - it digs foundations and loads trucks. Bulldozers push earth with a front blade. These machines do heavy work safely and fast - operators need training and machines need guards."
+          ]
+        },
+        {
+          "id": "tractors-and-diggers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hydraulics",
+              "text": "Diggers use pressurised fluid to move the arm.",
+              "imageId": "car"
+            },
+            {
+              "title": "Big wheels",
+              "text": "Tractors have large rear wheels for grip."
+            }
+          ]
+        },
+        {
+          "id": "tractors-and-diggers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "tractor",
+              "definition": "A farm vehicle pulling equipment."
+            },
+            {
+              "term": "excavator / digger",
+              "definition": "A digging machine with a bucket arm."
+            },
+            {
+              "term": "hydraulics",
+              "definition": "Power from pressurised liquid."
+            },
+            {
+              "term": "bulldozer",
+              "definition": "A machine with a front blade for pushing earth."
+            }
+          ]
+        },
+        {
+          "id": "tractors-and-diggers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gtractors-and-diggers-1"
+        }
+      ],
+      "imageIds": [
+        "car"
+      ],
+      "keywords": [
+        "tractor",
+        "excavator",
+        "construction"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "signs-and-signals",
+      "title": "Road signs and signals",
+      "summary": "Signs that tell drivers and pedestrians what to do.",
+      "grade1": {
+        "body": "Road signs use shapes and colours: a red circle means stop or no entry; a triangle warns.",
+        "keyWords": [
+          "prohibition sign",
+          "warning sign",
+          "traffic light"
+        ]
+      },
+      "grade2": {
+        "body": "Signs: red circle = prohibition (no entry, no parking); blue circle = must do (e.g. cycle lane); red triangle = warning (bend ahead); green/blue rectangles = information (hospital, parking). Traffic lights: red = stop, amber = get ready, green = go. Hand signals and indicators tell others your intentions. Learn them before walking or cycling on roads.",
+        "keyWords": [
+          "traffic light"
+        ]
+      },
+      "sections": [
+        {
+          "id": "signs-and-signals-explanation",
+          "title": "How road signs and signals works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Signs: red circle = prohibition (no entry, no parking); blue circle = must do (e.g. cycle lane); red triangle = warning (bend ahead); green/blue rectangles = information (hospital, parking). Traffic lights: red = stop, amber = get ready, green = go. Hand signals and indicators tell others your intentions. Learn them before walking or cycling on roads."
+          ]
+        },
+        {
+          "id": "signs-and-signals-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Red circle",
+              "text": "Means 'no' - prohibited.",
+              "imageId": "crossing"
+            },
+            {
+              "title": "Traffic lights",
+              "text": "Red stop, amber ready, green go."
+            }
+          ]
+        },
+        {
+          "id": "signs-and-signals-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "prohibition sign",
+              "definition": "A sign forbidding something."
+            },
+            {
+              "term": "warning sign",
+              "definition": "A sign alerting to danger."
+            },
+            {
+              "term": "traffic light",
+              "definition": "Red/amber/green signals."
+            }
+          ]
+        },
+        {
+          "id": "signs-and-signals-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gsigns-and-signals-1"
+        }
+      ],
+      "imageIds": [
+        "crossing"
+      ],
+      "keywords": [
+        "road signs",
+        "traffic lights",
+        "safety"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gps-navigation",
+      "title": "GPS and navigation",
+      "summary": "Satellite maps that show your way.",
+      "grade1": {
+        "body": "GPS on a phone uses satellites to show exactly where you are and the best route.",
+        "keyWords": [
+          "GPS",
+          "satellite",
+          "route"
+        ]
+      },
+      "grade2": {
+        "body": "GPS (Global Positioning System) uses signals from over 24 satellites orbiting Earth. Your device calculates its distance from several satellites to pinpoint your location within metres. Navigation apps combine GPS with maps to plan routes, estimate arrival times and avoid traffic - useful for drivers, cyclists and pedestrians alike.",
+        "keyWords": [
+          "route"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gps-navigation-explanation",
+          "title": "How gps and navigation works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "GPS (Global Positioning System) uses signals from over 24 satellites orbiting Earth. Your device calculates its distance from several satellites to pinpoint your location within metres. Navigation apps combine GPS with maps to plan routes, estimate arrival times and avoid traffic - useful for drivers, cyclists and pedestrians alike."
+          ]
+        },
+        {
+          "id": "gps-navigation-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "24+ satellites",
+              "text": "GPS uses over 24 satellites.",
+              "imageId": "crossing"
+            },
+            {
+              "title": "Metres accuracy",
+              "text": "GPS locates you within a few metres."
+            }
+          ]
+        },
+        {
+          "id": "gps-navigation-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "GPS",
+              "definition": "Global Positioning System - satellite navigation."
+            },
+            {
+              "term": "satellite",
+              "definition": "An object orbiting Earth."
+            },
+            {
+              "term": "route",
+              "definition": "The planned path of a journey."
+            }
+          ]
+        },
+        {
+          "id": "gps-navigation-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-ggps-navigation-1"
+        }
+      ],
+      "imageIds": [
+        "crossing"
+      ],
+      "keywords": [
+        "GPS",
+        "navigation",
+        "satellites"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "future-transport",
+      "title": "Transport of the future",
+      "summary": "Flying cars? Hyperloops? Electric everything.",
+      "grade1": {
+        "body": "Future transport may include flying taxis, super-fast vacuum trains and more electric vehicles.",
+        "keyWords": [
+          "hyperloop",
+          "autonomous",
+          "hydrogen fuel"
+        ]
+      },
+      "grade2": {
+        "body": "Engineers are developing electric vertical take-off aircraft (flying taxis), hyperloop pods travelling in vacuum tubes at over 1,000 km/h, autonomous (self-driving) cars and trucks, and hydrogen-powered trains and ships. The goals: faster, cleaner, safer travel with less pollution. Some ideas are being tested now in the UAE and around the world.",
+        "keyWords": [
+          "hydrogen fuel"
+        ]
+      },
+      "sections": [
+        {
+          "id": "future-transport-explanation",
+          "title": "How transport of the future works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Engineers are developing electric vertical take-off aircraft (flying taxis), hyperloop pods travelling in vacuum tubes at over 1,000 km/h, autonomous (self-driving) cars and trucks, and hydrogen-powered trains and ships. The goals: faster, cleaner, safer travel with less pollution. Some ideas are being tested now in the UAE and around the world."
+          ]
+        },
+        {
+          "id": "future-transport-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hyperloop",
+              "text": "Vacuum-tube pods could exceed 1,000 km/h.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Flying taxis",
+              "text": "Electric air taxis are being tested."
+            }
+          ]
+        },
+        {
+          "id": "future-transport-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "hyperloop",
+              "definition": "A pod system in vacuum tubes for very high speed."
+            },
+            {
+              "term": "autonomous",
+              "definition": "Self-driving - no human driver."
+            },
+            {
+              "term": "hydrogen fuel",
+              "definition": "Clean fuel producing only water as exhaust."
+            }
+          ]
+        },
+        {
+          "id": "future-transport-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gfuture-transport-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "future transport",
+        "hyperloop",
+        "autonomous"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "boats-history",
+      "title": "Boats through history",
+      "summary": "From dugout canoes to huge ships.",
+      "grade1": {
+        "body": "People have sailed for thousands of years - from small canoes to giant sailing ships.",
+        "keyWords": [
+          "dhow",
+          "lateen sail",
+          "steamship"
+        ]
+      },
+      "grade2": {
+        "body": "Boat history: dugout canoes (hollowed logs) → reed boats in Egypt → wooden sailing ships with sails (like Arabian dhows) → steamships (1800s) → motor ships and huge container ships today. Sails use wind power; the dhow, with its triangular lateen sail, traded across the Indian Ocean for centuries.",
+        "keyWords": [
+          "steamship"
+        ]
+      },
+      "sections": [
+        {
+          "id": "boats-history-explanation",
+          "title": "How boats through history works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Boat history: dugout canoes (hollowed logs) → reed boats in Egypt → wooden sailing ships with sails (like Arabian dhows) → steamships (1800s) → motor ships and huge container ships today. Sails use wind power; the dhow, with its triangular lateen sail, traded across the Indian Ocean for centuries."
+          ]
+        },
+        {
+          "id": "boats-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Dhows",
+              "text": "Traditional Arabian sailing ships with lateen sails.",
+              "imageId": "ship"
+            },
+            {
+              "title": "Steamships",
+              "text": "Steam power changed sea travel in the 1800s."
+            }
+          ]
+        },
+        {
+          "id": "boats-history-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dhow",
+              "definition": "A traditional wooden sailing boat of the Arabian Gulf."
+            },
+            {
+              "term": "lateen sail",
+              "definition": "The triangular sail of a dhow."
+            },
+            {
+              "term": "steamship",
+              "definition": "A ship powered by a steam engine."
+            }
+          ]
+        },
+        {
+          "id": "boats-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gboats-history-1"
+        }
+      ],
+      "imageIds": [
+        "ship"
+      ],
+      "keywords": [
+        "boats",
+        "history",
+        "dhow"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cycling-safety-gear",
+      "title": "Cycling gear",
+      "summary": "Helmets, lights and reflective clothing.",
+      "grade1": {
+        "body": "Before cycling, wear a helmet, check brakes and tyres, and use lights at night.",
+        "keyWords": [
+          "reflector",
+          "hand signal",
+          "cycle lane"
+        ]
+      },
+      "grade2": {
+        "body": "Cycling safety gear: a properly fitted helmet (fastened!), working brakes and inflated tyres, front white and rear red lights plus reflectors at night, bright or reflective clothing, and a bell or horn to warn pedestrians. Hand signals show turns. Follow traffic rules and use cycle lanes where provided.",
+        "keyWords": [
+          "cycle lane"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cycling-safety-gear-explanation",
+          "title": "How cycling gear works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Cycling safety gear: a properly fitted helmet (fastened!), working brakes and inflated tyres, front white and rear red lights plus reflectors at night, bright or reflective clothing, and a bell or horn to warn pedestrians. Hand signals show turns. Follow traffic rules and use cycle lanes where provided."
+          ]
+        },
+        {
+          "id": "cycling-safety-gear-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Helmet",
+              "text": "Always wear a fastened helmet.",
+              "imageId": "bicycle"
+            },
+            {
+              "title": "Lights",
+              "text": "White front, red rear at night."
+            }
+          ]
+        },
+        {
+          "id": "cycling-safety-gear-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "reflector",
+              "definition": "A device reflecting light back."
+            },
+            {
+              "term": "hand signal",
+              "definition": "Using your arm to show a turn."
+            },
+            {
+              "term": "cycle lane",
+              "definition": "A road lane marked for bicycles."
+            }
+          ]
+        },
+        {
+          "id": "cycling-safety-gear-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "vehicles-gcycling-safety-gear-1"
+        }
+      ],
+      "imageIds": [
+        "bicycle"
+      ],
+      "keywords": [
+        "cycling",
+        "helmet",
+        "safety gear"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -270,38 +2368,1535 @@
       "imageId": "bicycle",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "vehicles-legacy-boat",
+      "type": "fill-blank",
+      "prompt": "A _____ floats because the water pushes up under it.",
+      "acceptedAnswers": [
+        "boat"
+      ],
+      "explanation": "A boat floats because the water pushes up under it.",
+      "difficulty": 1,
+      "tags": [
+        "boat"
+      ]
+    },
+    {
+      "id": "vehicles-legacy-plane",
+      "type": "fill-blank",
+      "prompt": "An aeroplane's wings are shaped so that air moving past them lifts the _____ up.",
+      "acceptedAnswers": [
+        "plane"
+      ],
+      "explanation": "An aeroplane's wings are shaped so that air moving past them lifts the plane up.",
+      "difficulty": 1,
+      "tags": [
+        "plane"
+      ]
+    },
+    {
+      "id": "vehicles-legacy-safety-travel",
+      "type": "true-false",
+      "prompt": "True or false: stop, look and listen before crossing a road.",
+      "answer": true,
+      "explanation": "Stop, look and listen before crossing a road.",
+      "difficulty": 1,
+      "tags": [
+        "safety-travel"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What slows a car down?",
+      "acceptedAnswers": [
+        "The brakes"
+      ],
+      "explanation": "Brakes use friction to stop.",
+      "id": "vehicles-ghow-cars-work-1",
+      "difficulty": 1,
+      "tags": [
+        "how-cars-work"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What safety device inflates in a crash?",
+      "acceptedAnswers": [
+        "An airbag"
+      ],
+      "explanation": "Airbags inflate to protect passengers.",
+      "id": "vehicles-ghow-cars-work-2",
+      "difficulty": 1,
+      "tags": [
+        "how-cars-work"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: seatbelts - Seatbelts save lives in crashes.",
+      "answer": true,
+      "explanation": "Seatbelts save lives in crashes.",
+      "id": "vehicles-ghow-cars-work-3",
+      "difficulty": 1,
+      "tags": [
+        "how-cars-work"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A car's engine (petrol, diesel or electric motor) produces power sent through the _____ to the wheels.",
+      "acceptedAnswers": [
+        "gearbox"
+      ],
+      "explanation": "gearbox: Changes gears to match speed and power.",
+      "id": "vehicles-ghow-cars-work-4",
+      "difficulty": 1,
+      "tags": [
+        "how-cars-work"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how a car works is true?",
+      "options": [
+        "Seatbelts",
+        "Airbags",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Seatbelts save lives in crashes.",
+      "id": "vehicles-ghow-cars-work-5",
+      "difficulty": 1,
+      "tags": [
+        "how-cars-work"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do trams run on?",
+      "acceptedAnswers": [
+        "Rails"
+      ],
+      "explanation": "Trams run on rails.",
+      "id": "vehicles-gbuses-and-trams-1",
+      "difficulty": 1,
+      "tags": [
+        "buses-and-trams"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How can one bus help the environment?",
+      "acceptedAnswers": [
+        "It replaces many car trips"
+      ],
+      "explanation": "Fewer cars = less pollution.",
+      "id": "vehicles-gbuses-and-trams-2",
+      "difficulty": 1,
+      "tags": [
+        "buses-and-trams"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one bus many cars - A bus can replace many cars on the road.",
+      "answer": true,
+      "explanation": "A bus can replace many cars on the road.",
+      "id": "vehicles-gbuses-and-trams-3",
+      "difficulty": 1,
+      "tags": [
+        "buses-and-trams"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s (streetcars) run on fixed rails and draw power from overhead wires.",
+      "acceptedAnswers": [
+        "tram"
+      ],
+      "explanation": "tram: A rail vehicle running in city streets.",
+      "id": "vehicles-gbuses-and-trams-4",
+      "difficulty": 1,
+      "tags": [
+        "buses-and-trams"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about buses and trams is true?",
+      "options": [
+        "One bus many cars",
+        "Overhead wires",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A bus can replace many cars on the road.",
+      "id": "vehicles-gbuses-and-trams-5",
+      "difficulty": 1,
+      "tags": [
+        "buses-and-trams"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why does a ship float?",
+      "acceptedAnswers": [
+        "Buoyancy - it displaces water"
+      ],
+      "explanation": "Displaced water pushes it up.",
+      "id": "vehicles-gships-and-boats-1",
+      "difficulty": 1,
+      "tags": [
+        "ships-and-boats"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What pushes a ship forward?",
+      "acceptedAnswers": [
+        "Its propeller pushing water backward"
+      ],
+      "explanation": "The propeller drives it.",
+      "id": "vehicles-gships-and-boats-2",
+      "difficulty": 1,
+      "tags": [
+        "ships-and-boats"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: buoyancy - Ships float because they displace water.",
+      "answer": true,
+      "explanation": "Ships float because they displace water.",
+      "id": "vehicles-gships-and-boats-3",
+      "difficulty": 1,
+      "tags": [
+        "ships-and-boats"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ships are held up by buoyancy - the _____ displaces water, and the upward buoyant force equals the weight of displaced water.",
+      "acceptedAnswers": [
+        "hull"
+      ],
+      "explanation": "hull: The body of a ship.",
+      "id": "vehicles-gships-and-boats-4",
+      "difficulty": 1,
+      "tags": [
+        "ships-and-boats"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each ships and boats word to its meaning:",
+      "pairs": [
+        {
+          "left": "hull",
+          "right": "The body of a ship."
+        },
+        {
+          "left": "buoyancy",
+          "right": "The upward force of water on a floating object."
+        },
+        {
+          "left": "propeller",
+          "right": "Spinning blades that push water to move a ship."
+        },
+        {
+          "left": "ferry",
+          "right": "A boat carrying people across water regularly."
+        }
+      ],
+      "explanation": "hull = The body of a ship.; buoyancy = The upward force of water on a floating object.; propeller = Spinning blades that push water to move a ship.; ferry = A boat carrying people across water regularly.",
+      "id": "vehicles-gships-and-boats-5",
+      "difficulty": 1,
+      "tags": [
+        "ships-and-boats"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What force lifts an aeroplane?",
+      "acceptedAnswers": [
+        "Lift from the wings"
+      ],
+      "explanation": "Wings create lift.",
+      "id": "vehicles-gaeroplanes-flight-1",
+      "difficulty": 1,
+      "tags": [
+        "aeroplanes-flight"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What provides the forward push?",
+      "acceptedAnswers": [
+        "Thrust from the engines"
+      ],
+      "explanation": "Engines provide thrust.",
+      "id": "vehicles-gaeroplanes-flight-2",
+      "difficulty": 1,
+      "tags": [
+        "aeroplanes-flight"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: lift - Faster air above the wing lifts the plane.",
+      "answer": true,
+      "explanation": "Faster air above the wing lifts the plane.",
+      "id": "vehicles-gaeroplanes-flight-3",
+      "difficulty": 1,
+      "tags": [
+        "aeroplanes-flight"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A wing's curved upper surface makes air travel faster above it, lowering pressure on top - Bernoulli's principle creates _____.",
+      "acceptedAnswers": [
+        "lift"
+      ],
+      "explanation": "lift: The upward force on a wing.",
+      "id": "vehicles-gaeroplanes-flight-4",
+      "difficulty": 1,
+      "tags": [
+        "aeroplanes-flight"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how aeroplanes fly is true?",
+      "options": [
+        "Lift",
+        "900 km/h",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Faster air above the wing lifts the plane.",
+      "id": "vehicles-gaeroplanes-flight-5",
+      "difficulty": 1,
+      "tags": [
+        "aeroplanes-flight"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Can a helicopter hover?",
+      "acceptedAnswers": [
+        "Yes"
+      ],
+      "explanation": "Helicopters can hover.",
+      "id": "vehicles-ghelicopters-1",
+      "difficulty": 1,
+      "tags": [
+        "helicopters"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the tail rotor do?",
+      "acceptedAnswers": [
+        "Stops the body spinning the other way"
+      ],
+      "explanation": "It provides balance.",
+      "id": "vehicles-ghelicopters-2",
+      "difficulty": 1,
+      "tags": [
+        "helicopters"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hover - Helicopters can hover in place.",
+      "answer": true,
+      "explanation": "Helicopters can hover in place.",
+      "id": "vehicles-ghelicopters-3",
+      "difficulty": 1,
+      "tags": [
+        "helicopters"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A helicopter's main _____ blades act like rotating wings, creating lift; tilting the rotor disc steers it.",
+      "acceptedAnswers": [
+        "rotor"
+      ],
+      "explanation": "rotor: The spinning blades.",
+      "id": "vehicles-ghelicopters-4",
+      "difficulty": 1,
+      "tags": [
+        "helicopters"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about helicopters is true?",
+      "options": [
+        "Hover",
+        "Tail rotor",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Helicopters can hover in place.",
+      "id": "vehicles-ghelicopters-5",
+      "difficulty": 1,
+      "tags": [
+        "helicopters"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What connects the pedals to the back wheel?",
+      "acceptedAnswers": [
+        "The chain"
+      ],
+      "explanation": "The chain drives the wheel.",
+      "id": "vehicles-gbicycles-physics-1",
+      "difficulty": 1,
+      "tags": [
+        "bicycles-physics"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you always wear when cycling?",
+      "acceptedAnswers": [
+        "A helmet"
+      ],
+      "explanation": "Always wear a helmet.",
+      "id": "vehicles-gbicycles-physics-2",
+      "difficulty": 1,
+      "tags": [
+        "bicycles-physics"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: chain drive - The chain connects pedals to the wheel.",
+      "answer": true,
+      "explanation": "The chain connects pedals to the wheel.",
+      "id": "vehicles-gbicycles-physics-3",
+      "difficulty": 1,
+      "tags": [
+        "bicycles-physics"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A bicycle is a lever-and-wheel machine: pedals turn the _____ring, the chain drives the rear cog, and the wheel rolls.",
+      "acceptedAnswers": [
+        "chain"
+      ],
+      "explanation": "chain: The loop connecting pedals to the rear wheel.",
+      "id": "vehicles-gbicycles-physics-4",
+      "difficulty": 1,
+      "tags": [
+        "bicycles-physics"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how bicycles work is true?",
+      "options": [
+        "Chain drive",
+        "Gears",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The chain connects pedals to the wheel.",
+      "id": "vehicles-gbicycles-physics-5",
+      "difficulty": 1,
+      "tags": [
+        "bicycles-physics"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do before crossing the road?",
+      "acceptedAnswers": [
+        "Stop, look and listen"
+      ],
+      "explanation": "Stop, look both ways, listen.",
+      "id": "vehicles-groad-safety-1",
+      "difficulty": 1,
+      "tags": [
+        "road-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What must you wear in a car?",
+      "acceptedAnswers": [
+        "A seatbelt"
+      ],
+      "explanation": "Always wear a seatbelt.",
+      "id": "vehicles-groad-safety-2",
+      "difficulty": 1,
+      "tags": [
+        "road-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: look both ways - Look left and right before crossing.",
+      "answer": true,
+      "explanation": "Look left and right before crossing.",
+      "id": "vehicles-groad-safety-3",
+      "difficulty": 1,
+      "tags": [
+        "road-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Road safety is known for: A striped crossing for pedestrians. The missing word is _____.",
+      "acceptedAnswers": [
+        "zebra crossing",
+        "zebra-crossing"
+      ],
+      "explanation": "zebra crossing: A striped crossing for pedestrians.",
+      "id": "vehicles-groad-safety-4",
+      "difficulty": 1,
+      "tags": [
+        "road-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about road safety is true?",
+      "options": [
+        "Look both ways",
+        "Seatbelts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Look left and right before crossing.",
+      "id": "vehicles-groad-safety-5",
+      "difficulty": 1,
+      "tags": [
+        "road-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you wear on a boat?",
+      "acceptedAnswers": [
+        "A life jacket"
+      ],
+      "explanation": "Always wear a life jacket.",
+      "id": "vehicles-gwater-safety-1",
+      "difficulty": 1,
+      "tags": [
+        "water-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How do you escape a rip current?",
+      "acceptedAnswers": [
+        "Swim parallel to the shore"
+      ],
+      "explanation": "Swim sideways, then back to shore.",
+      "id": "vehicles-gwater-safety-2",
+      "difficulty": 1,
+      "tags": [
+        "water-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: life jacket - Wear one on boats.",
+      "answer": true,
+      "explanation": "Wear one on boats.",
+      "id": "vehicles-gwater-safety-3",
+      "difficulty": 1,
+      "tags": [
+        "water-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Water safety: swim only in supervised areas; wear a _____ on boats (never swim in clothes); never dive into unknown shallow water; stay close to shore; know rip currents - swim parallel to shore to escape; never swim alone.",
+      "acceptedAnswers": [
+        "life jacket",
+        "life-jacket"
+      ],
+      "explanation": "life jacket: A flotation vest.",
+      "id": "vehicles-gwater-safety-4",
+      "difficulty": 1,
+      "tags": [
+        "water-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about water safety is true?",
+      "options": [
+        "Life jacket",
+        "Rip current",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wear one on boats.",
+      "id": "vehicles-gwater-safety-5",
+      "difficulty": 1,
+      "tags": [
+        "water-safety"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where do planes take off and land?",
+      "acceptedAnswers": [
+        "On the runway"
+      ],
+      "explanation": "Runways are for takeoff/landing.",
+      "id": "vehicles-gairports-1",
+      "difficulty": 1,
+      "tags": [
+        "airports"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who directs planes at an airport?",
+      "acceptedAnswers": [
+        "The control tower"
+      ],
+      "explanation": "The tower directs aircraft.",
+      "id": "vehicles-gairports-2",
+      "difficulty": 1,
+      "tags": [
+        "airports"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: control tower - Directs planes on the ground and in the air.",
+      "answer": true,
+      "explanation": "Directs planes on the ground and in the air.",
+      "id": "vehicles-gairports-3",
+      "difficulty": 1,
+      "tags": [
+        "airports"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Airports have long _____s for takeoff/landing, taxiways, a control tower directing aircraft, and terminals with check-in, security, shops and gates.",
+      "acceptedAnswers": [
+        "runway"
+      ],
+      "explanation": "runway: A long strip for takeoff and landing.",
+      "id": "vehicles-gairports-4",
+      "difficulty": 1,
+      "tags": [
+        "airports"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about airports is true?",
+      "options": [
+        "Control tower",
+        "Dubai airport",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Directs planes on the ground and in the air.",
+      "id": "vehicles-gairports-5",
+      "difficulty": 1,
+      "tags": [
+        "airports"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What pushes a rocket upward?",
+      "acceptedAnswers": [
+        "Hot gases pushed downward (thrust)"
+      ],
+      "explanation": "Exhaust down, rocket up.",
+      "id": "vehicles-gspace-vehicles-1",
+      "difficulty": 1,
+      "tags": [
+        "space-vehicles"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What carries satellites and astronauts into space?",
+      "acceptedAnswers": [
+        "A rocket"
+      ],
+      "explanation": "Rockets carry payloads.",
+      "id": "vehicles-gspace-vehicles-2",
+      "difficulty": 1,
+      "tags": [
+        "space-vehicles"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: third law - Action-reaction pushes rockets up.",
+      "answer": true,
+      "explanation": "Action-reaction pushes rockets up.",
+      "id": "vehicles-gspace-vehicles-3",
+      "difficulty": 1,
+      "tags": [
+        "space-vehicles"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s work by Newton's third law: they push hot exhaust gases down, and the gases push the rocket up (thrust).",
+      "acceptedAnswers": [
+        "rocket"
+      ],
+      "explanation": "rocket: A vehicle propelled by exhaust gases.",
+      "id": "vehicles-gspace-vehicles-4",
+      "difficulty": 1,
+      "tags": [
+        "space-vehicles"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rockets and spacecraft is true?",
+      "options": [
+        "Third law",
+        "Stages",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Action-reaction pushes rockets up.",
+      "id": "vehicles-gspace-vehicles-5",
+      "difficulty": 1,
+      "tags": [
+        "space-vehicles"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What powers an electric car instead of petrol?",
+      "acceptedAnswers": [
+        "A battery and electric motor"
+      ],
+      "explanation": "EVs use batteries.",
+      "id": "vehicles-gelectric-vehicles-1",
+      "difficulty": 1,
+      "tags": [
+        "electric-vehicles"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Do electric cars have exhaust fumes?",
+      "acceptedAnswers": [
+        "No"
+      ],
+      "explanation": "EVs produce no exhaust.",
+      "id": "vehicles-gelectric-vehicles-2",
+      "difficulty": 1,
+      "tags": [
+        "electric-vehicles"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: no exhaust - EVs produce no exhaust fumes.",
+      "answer": true,
+      "explanation": "EVs produce no exhaust fumes.",
+      "id": "vehicles-gelectric-vehicles-3",
+      "difficulty": 1,
+      "tags": [
+        "electric-vehicles"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Electric cars is known for: A vehicle run by an electric motor and battery. The missing word is _____.",
+      "acceptedAnswers": [
+        "electric vehicle (ev)",
+        "electric-vehicle-(ev)"
+      ],
+      "explanation": "electric vehicle (EV): A vehicle run by an electric motor and battery.",
+      "id": "vehicles-gelectric-vehicles-4",
+      "difficulty": 1,
+      "tags": [
+        "electric-vehicles"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about electric cars is true?",
+      "options": [
+        "No exhaust",
+        "Charging",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "EVs produce no exhaust fumes.",
+      "id": "vehicles-gelectric-vehicles-5",
+      "difficulty": 1,
+      "tags": [
+        "electric-vehicles"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of wheels do trains have?",
+      "acceptedAnswers": [
+        "Steel wheels on steel rails"
+      ],
+      "explanation": "Trains run on rails.",
+      "id": "vehicles-gtrains-vehicles-1",
+      "difficulty": 1,
+      "tags": [
+        "trains-vehicles"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is the Dubai Metro driverless?",
+      "acceptedAnswers": [
+        "Yes"
+      ],
+      "explanation": "Dubai Metro trains drive themselves.",
+      "id": "vehicles-gtrains-vehicles-2",
+      "difficulty": 1,
+      "tags": [
+        "trains-vehicles"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: low friction - Steel wheels on rails are efficient.",
+      "answer": true,
+      "explanation": "Steel wheels on rails are efficient.",
+      "id": "vehicles-gtrains-vehicles-3",
+      "difficulty": 1,
+      "tags": [
+        "trains-vehicles"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Trains have an engine (_____) or self-powered carriages (metro) running on steel rails - very low friction, so they use less energy per passenger than cars.",
+      "acceptedAnswers": [
+        "locomotive"
+      ],
+      "explanation": "locomotive: The engine pulling the train.",
+      "id": "vehicles-gtrains-vehicles-4",
+      "difficulty": 1,
+      "tags": [
+        "trains-vehicles"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rail travel is true?",
+      "options": [
+        "Low friction",
+        "Dubai Metro",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Steel wheels on rails are efficient.",
+      "id": "vehicles-gtrains-vehicles-5",
+      "difficulty": 1,
+      "tags": [
+        "trains-vehicles"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About what fraction of world trade travels by sea?",
+      "acceptedAnswers": [
+        "About 90%"
+      ],
+      "explanation": "Around 90% of trade is by ship.",
+      "id": "vehicles-gships-logistics-1",
+      "difficulty": 1,
+      "tags": [
+        "ships-logistics"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What big metal box carries cargo on ships?",
+      "acceptedAnswers": [
+        "A container"
+      ],
+      "explanation": "Cargo travels in containers.",
+      "id": "vehicles-gships-logistics-2",
+      "difficulty": 1,
+      "tags": [
+        "ships-logistics"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 90% by sea - About 90% of world trade goes by ship.",
+      "answer": true,
+      "explanation": "About 90% of world trade goes by ship.",
+      "id": "vehicles-gships-logistics-3",
+      "difficulty": 1,
+      "tags": [
+        "ships-logistics"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "About 90% of world trade travels by sea in _____ ships - the most efficient way to move goods.",
+      "acceptedAnswers": [
+        "container"
+      ],
+      "explanation": "container: A standard metal box for cargo.",
+      "id": "vehicles-gships-logistics-4",
+      "difficulty": 1,
+      "tags": [
+        "ships-logistics"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about shipping goods is true?",
+      "options": [
+        "90% by sea",
+        "20,000 containers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "About 90% of world trade goes by ship.",
+      "id": "vehicles-gships-logistics-5",
+      "difficulty": 1,
+      "tags": [
+        "ships-logistics"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What number do you call for emergencies in the UAE?",
+      "acceptedAnswers": [
+        "999"
+      ],
+      "explanation": "Dial 999 in the UAE.",
+      "id": "vehicles-gambulances-fire-engines-1",
+      "difficulty": 1,
+      "tags": [
+        "ambulances-fire-engines"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does an ambulance carry to help sick people?",
+      "acceptedAnswers": [
+        "A stretcher, oxygen and medical kits"
+      ],
+      "explanation": "Ambulances are equipped for urgent care.",
+      "id": "vehicles-gambulances-fire-engines-2",
+      "difficulty": 1,
+      "tags": [
+        "ambulances-fire-engines"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 999 - UAE emergency number is 999.",
+      "answer": true,
+      "explanation": "UAE emergency number is 999.",
+      "id": "vehicles-gambulances-fire-engines-3",
+      "difficulty": 1,
+      "tags": [
+        "ambulances-fire-engines"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s have stretchers, oxygen and medical kits, staffed by paramedics.",
+      "acceptedAnswers": [
+        "ambulance"
+      ],
+      "explanation": "ambulance: A vehicle carrying sick/injured people to hospital.",
+      "id": "vehicles-gambulances-fire-engines-4",
+      "difficulty": 1,
+      "tags": [
+        "ambulances-fire-engines"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about emergency vehicles is true?",
+      "options": [
+        "999",
+        "Sirens",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "UAE emergency number is 999.",
+      "id": "vehicles-gambulances-fire-engines-5",
+      "difficulty": 1,
+      "tags": [
+        "ambulances-fire-engines"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What farm machine pulls ploughs and trailers?",
+      "acceptedAnswers": [
+        "A tractor"
+      ],
+      "explanation": "Tractors pull farm equipment.",
+      "id": "vehicles-gtractors-and-diggers-1",
+      "difficulty": 1,
+      "tags": [
+        "tractors-and-diggers"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What uses pressurised fluid to move its arm?",
+      "acceptedAnswers": [
+        "An excavator (hydraulics)"
+      ],
+      "explanation": "Hydraulics power diggers.",
+      "id": "vehicles-gtractors-and-diggers-2",
+      "difficulty": 1,
+      "tags": [
+        "tractors-and-diggers"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hydraulics - Diggers use pressurised fluid to move the arm.",
+      "answer": true,
+      "explanation": "Diggers use pressurised fluid to move the arm.",
+      "id": "vehicles-gtractors-and-diggers-3",
+      "difficulty": 1,
+      "tags": [
+        "tractors-and-diggers"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ has a powerful engine and big rear wheels for grip; it pulls ploughs, trailers and seeders.",
+      "acceptedAnswers": [
+        "tractor"
+      ],
+      "explanation": "tractor: A farm vehicle pulling equipment.",
+      "id": "vehicles-gtractors-and-diggers-4",
+      "difficulty": 1,
+      "tags": [
+        "tractors-and-diggers"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each farm and construction machines word to its meaning:",
+      "pairs": [
+        {
+          "left": "tractor",
+          "right": "A farm vehicle pulling equipment."
+        },
+        {
+          "left": "excavator / digger",
+          "right": "A digging machine with a bucket arm."
+        },
+        {
+          "left": "hydraulics",
+          "right": "Power from pressurised liquid."
+        },
+        {
+          "left": "bulldozer",
+          "right": "A machine with a front blade for pushing earth."
+        }
+      ],
+      "explanation": "tractor = A farm vehicle pulling equipment.; excavator / digger = A digging machine with a bucket arm.; hydraulics = Power from pressurised liquid.; bulldozer = A machine with a front blade for pushing earth.",
+      "id": "vehicles-gtractors-and-diggers-5",
+      "difficulty": 1,
+      "tags": [
+        "tractors-and-diggers"
+      ],
+      "imageId": "car"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a red circular sign mean?",
+      "acceptedAnswers": [
+        "Prohibited - not allowed"
+      ],
+      "explanation": "Red circle = 'no'.",
+      "id": "vehicles-gsigns-and-signals-1",
+      "difficulty": 1,
+      "tags": [
+        "signs-and-signals"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What colour traffic light means go?",
+      "acceptedAnswers": [
+        "Green"
+      ],
+      "explanation": "Green = go.",
+      "id": "vehicles-gsigns-and-signals-2",
+      "difficulty": 1,
+      "tags": [
+        "signs-and-signals"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: red circle - Means 'no' - prohibited.",
+      "answer": true,
+      "explanation": "Means 'no' - prohibited.",
+      "id": "vehicles-gsigns-and-signals-3",
+      "difficulty": 1,
+      "tags": [
+        "signs-and-signals"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Road signs and signals is known for: A sign forbidding something. The missing word is _____.",
+      "acceptedAnswers": [
+        "prohibition sign",
+        "prohibition-sign"
+      ],
+      "explanation": "prohibition sign: A sign forbidding something.",
+      "id": "vehicles-gsigns-and-signals-4",
+      "difficulty": 1,
+      "tags": [
+        "signs-and-signals"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about road signs and signals is true?",
+      "options": [
+        "Red circle",
+        "Traffic lights",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Means 'no' - prohibited.",
+      "id": "vehicles-gsigns-and-signals-5",
+      "difficulty": 1,
+      "tags": [
+        "signs-and-signals"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What system uses satellites to find your location?",
+      "acceptedAnswers": [
+        "GPS"
+      ],
+      "explanation": "GPS uses satellites.",
+      "id": "vehicles-ggps-navigation-1",
+      "difficulty": 1,
+      "tags": [
+        "gps-navigation"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many satellites does GPS use?",
+      "acceptedAnswers": [
+        "Over 24"
+      ],
+      "explanation": "More than 24 satellites.",
+      "id": "vehicles-ggps-navigation-2",
+      "difficulty": 1,
+      "tags": [
+        "gps-navigation"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 24+ satellites - GPS uses over 24 satellites.",
+      "answer": true,
+      "explanation": "GPS uses over 24 satellites.",
+      "id": "vehicles-ggps-navigation-3",
+      "difficulty": 1,
+      "tags": [
+        "gps-navigation"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ (Global Positioning System) uses signals from over 24 satellites orbiting Earth.",
+      "acceptedAnswers": [
+        "gps"
+      ],
+      "explanation": "GPS: Global Positioning System - satellite navigation.",
+      "id": "vehicles-ggps-navigation-4",
+      "difficulty": 1,
+      "tags": [
+        "gps-navigation"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about gps and navigation is true?",
+      "options": [
+        "24+ satellites",
+        "Metres accuracy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "GPS uses over 24 satellites.",
+      "id": "vehicles-ggps-navigation-5",
+      "difficulty": 1,
+      "tags": [
+        "gps-navigation"
+      ],
+      "imageId": "crossing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What proposed system could travel over 1,000 km/h in a vacuum tube?",
+      "acceptedAnswers": [
+        "The hyperloop"
+      ],
+      "explanation": "Hyperloop pods in vacuum tubes.",
+      "id": "vehicles-gfuture-transport-1",
+      "difficulty": 1,
+      "tags": [
+        "future-transport"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does 'autonomous' mean for a vehicle?",
+      "acceptedAnswers": [
+        "Self-driving, no driver needed"
+      ],
+      "explanation": "Autonomous = self-driving.",
+      "id": "vehicles-gfuture-transport-2",
+      "difficulty": 1,
+      "tags": [
+        "future-transport"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hyperloop - Vacuum-tube pods could exceed 1,000 km/h.",
+      "answer": true,
+      "explanation": "Vacuum-tube pods could exceed 1,000 km/h.",
+      "id": "vehicles-gfuture-transport-3",
+      "difficulty": 1,
+      "tags": [
+        "future-transport"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Engineers are developing electric vertical take-off aircraft (flying taxis), _____ pods travelling in vacuum tubes at over 1,000 km/h, autonomous (self-driving) cars and trucks, and hydrogen-powered trains and ships.",
+      "acceptedAnswers": [
+        "hyperloop"
+      ],
+      "explanation": "hyperloop: A pod system in vacuum tubes for very high speed.",
+      "id": "vehicles-gfuture-transport-4",
+      "difficulty": 1,
+      "tags": [
+        "future-transport"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about transport of the future is true?",
+      "options": [
+        "Hyperloop",
+        "Flying taxis",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vacuum-tube pods could exceed 1,000 km/h.",
+      "id": "vehicles-gfuture-transport-5",
+      "difficulty": 1,
+      "tags": [
+        "future-transport"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What traditional Gulf sailing ship has a triangular sail?",
+      "acceptedAnswers": [
+        "The dhow"
+      ],
+      "explanation": "The dhow has a lateen sail.",
+      "id": "vehicles-gboats-history-1",
+      "difficulty": 1,
+      "tags": [
+        "boats-history"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What power replaced sails on ships in the 1800s?",
+      "acceptedAnswers": [
+        "Steam"
+      ],
+      "explanation": "Steamships appeared in the 1800s.",
+      "id": "vehicles-gboats-history-2",
+      "difficulty": 1,
+      "tags": [
+        "boats-history"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: dhows - Traditional Arabian sailing ships with lateen sails.",
+      "answer": true,
+      "explanation": "Traditional Arabian sailing ships with lateen sails.",
+      "id": "vehicles-gboats-history-3",
+      "difficulty": 1,
+      "tags": [
+        "boats-history"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Boat history: dugout canoes (hollowed logs) → reed boats in Egypt → wooden sailing ships with sails (like Arabian _____s) → steamships (1800s) → motor ships and huge container ships today.",
+      "acceptedAnswers": [
+        "dhow"
+      ],
+      "explanation": "dhow: A traditional wooden sailing boat of the Arabian Gulf.",
+      "id": "vehicles-gboats-history-4",
+      "difficulty": 1,
+      "tags": [
+        "boats-history"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about boats through history is true?",
+      "options": [
+        "Dhows",
+        "Steamships",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Traditional Arabian sailing ships with lateen sails.",
+      "id": "vehicles-gboats-history-5",
+      "difficulty": 1,
+      "tags": [
+        "boats-history"
+      ],
+      "imageId": "ship"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What must you wear on your head when cycling?",
+      "acceptedAnswers": [
+        "A helmet"
+      ],
+      "explanation": "Always wear a helmet.",
+      "id": "vehicles-gcycling-safety-gear-1",
+      "difficulty": 1,
+      "tags": [
+        "cycling-safety-gear"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What light colours are needed at night on a bike?",
+      "acceptedAnswers": [
+        "White front, red rear"
+      ],
+      "explanation": "White in front, red behind.",
+      "id": "vehicles-gcycling-safety-gear-2",
+      "difficulty": 1,
+      "tags": [
+        "cycling-safety-gear"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: helmet - Always wear a fastened helmet.",
+      "answer": true,
+      "explanation": "Always wear a fastened helmet.",
+      "id": "vehicles-gcycling-safety-gear-3",
+      "difficulty": 1,
+      "tags": [
+        "cycling-safety-gear"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Cycling safety gear: a properly fitted helmet (fastened!), working brakes and inflated tyres, front white and rear red lights plus _____s at night, bright or reflective clothing, and a bell or horn to warn pedestrians.",
+      "acceptedAnswers": [
+        "reflector"
+      ],
+      "explanation": "reflector: A device reflecting light back.",
+      "id": "vehicles-gcycling-safety-gear-4",
+      "difficulty": 1,
+      "tags": [
+        "cycling-safety-gear"
+      ],
+      "imageId": "bicycle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about cycling gear is true?",
+      "options": [
+        "Helmet",
+        "Lights",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Always wear a fastened helmet.",
+      "id": "vehicles-gcycling-safety-gear-5",
+      "difficulty": 1,
+      "tags": [
+        "cycling-safety-gear"
+      ],
+      "imageId": "bicycle"
     }
   ],
   "assets": [
     {
       "id": "car",
-      "full": "images/car.webp",
-      "thumb": "images/car.thumb.webp"
+      "full": "images/standardized/car.webp",
+      "thumb": "images/standardized/car.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "train",
-      "full": "images/train.webp",
-      "thumb": "images/train.thumb.webp"
+      "full": "images/standardized/train.webp",
+      "thumb": "images/standardized/train.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "ship",
-      "full": "images/ship.webp",
-      "thumb": "images/ship.thumb.webp"
+      "full": "images/standardized/ship.webp",
+      "thumb": "images/standardized/ship.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "aeroplane",
-      "full": "images/aeroplane.webp",
-      "thumb": "images/aeroplane.thumb.webp"
+      "full": "images/standardized/aeroplane.webp",
+      "thumb": "images/standardized/aeroplane.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "bicycle",
-      "full": "images/bicycle.webp",
-      "thumb": "images/bicycle.thumb.webp"
+      "full": "images/standardized/bicycle.webp",
+      "thumb": "images/standardized/bicycle.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "crossing",
-      "full": "images/crossing.webp",
-      "thumb": "images/crossing.thumb.webp"
+      "full": "images/standardized/crossing.webp",
+      "thumb": "images/standardized/crossing.thumb.webp",
+      "width": 1280,
+      "height": 960
     }
   ],
   "attributions": {

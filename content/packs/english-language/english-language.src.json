@@ -1,6 +1,6 @@
 {
   "packId": "english-language",
-  "packVersion": "1.0.0",
+  "packVersion": "1.10.1",
   "schemaVersion": 1,
   "title": "English Language",
   "description": "Letters, words, sounds and stories.",
@@ -25,7 +25,68 @@
         "english",
         "letters"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Letters are the building blocks of words.",
+        "keyWords": [
+          "english",
+          "letters"
+        ]
+      },
+      "grade2": {
+        "body": "Letters are the building blocks of words. The letters A to Z are the alphabet. A capital letter is the big one and a small letter is the little one. Some letters look the same but say different things, like C and K. English has 26 letters. The letters Q and X are the ones children use least. Some words begin with a silent letter, like 'know'.",
+        "keyWords": [
+          "english",
+          "letters"
+        ]
+      },
+      "sections": [
+        {
+          "id": "alphabet-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Letters are the building blocks of words."
+          ]
+        },
+        {
+          "id": "alphabet-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Letters are the building blocks of words. The letters A to Z are the alphabet. A capital letter is the big one and a small letter is the little one. Some letters look the same but say different things, like C and K. English has 26 letters. The letters Q and X are the ones children use least. Some words begin with a silent letter, like 'know'."
+          ]
+        },
+        {
+          "id": "alphabet-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "English has 26 letters."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The letters Q and X are the ones children use least."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Some words begin with a silent letter, like 'know'."
+            }
+          ]
+        },
+        {
+          "id": "alphabet-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "el-q1"
+        }
+      ]
     },
     {
       "id": "vowels",
@@ -44,7 +105,68 @@
         "english",
         "letters"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A, E, I, O and U are the vowel letters. The rest of the letters are consonants.",
+        "keyWords": [
+          "english",
+          "letters"
+        ]
+      },
+      "grade2": {
+        "body": "A, E, I, O and U are the vowel letters. The rest of the letters are consonants. Vowels make the words sing - try saying 'a' for a long time and your throat keeps going. There are five vowel letters. The letter Y can act as a vowel, as in 'yes'. Most words have more consonants than vowels.",
+        "keyWords": [
+          "english",
+          "letters"
+        ]
+      },
+      "sections": [
+        {
+          "id": "vowels-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A, E, I, O and U are the vowel letters. The rest of the letters are consonants."
+          ]
+        },
+        {
+          "id": "vowels-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A, E, I, O and U are the vowel letters. The rest of the letters are consonants. Vowels make the words sing - try saying 'a' for a long time and your throat keeps going. There are five vowel letters. The letter Y can act as a vowel, as in 'yes'. Most words have more consonants than vowels."
+          ]
+        },
+        {
+          "id": "vowels-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "There are five vowel letters."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The letter Y can act as a vowel, as in 'yes'."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Most words have more consonants than vowels."
+            }
+          ]
+        },
+        {
+          "id": "vowels-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-legacy-vowels"
+        }
+      ]
     },
     {
       "id": "punctuation",
@@ -63,7 +185,68 @@
         "english",
         "writing"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A full stop says a sentence has finished.",
+        "keyWords": [
+          "english",
+          "writing"
+        ]
+      },
+      "grade2": {
+        "body": "A full stop says a sentence has finished. A comma shows a small pause. A question mark asks a question and an exclamation mark shows excitement. A capital letter always starts a sentence and a name. A question needs a question mark. The capital letter is always the bigger one. An exclamation mark shows a strong feeling.",
+        "keyWords": [
+          "english",
+          "writing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "punctuation-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A full stop says a sentence has finished."
+          ]
+        },
+        {
+          "id": "punctuation-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A full stop says a sentence has finished. A comma shows a small pause. A question mark asks a question and an exclamation mark shows excitement. A capital letter always starts a sentence and a name. A question needs a question mark. The capital letter is always the bigger one. An exclamation mark shows a strong feeling."
+          ]
+        },
+        {
+          "id": "punctuation-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A question needs a question mark."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The capital letter is always the bigger one."
+            },
+            {
+              "title": "Fact 3",
+              "text": "An exclamation mark shows a strong feeling."
+            }
+          ]
+        },
+        {
+          "id": "punctuation-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "el-q2"
+        }
+      ]
     },
     {
       "id": "rhymes",
@@ -82,7 +265,68 @@
         "english",
         "poems"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Cat and hat rhyme. Moon and spoon rhyme.",
+        "keyWords": [
+          "english",
+          "poems"
+        ]
+      },
+      "grade2": {
+        "body": "Cat and hat rhyme. Moon and spoon rhyme. Rhyming words are used in poems and songs because they make the language feel musical. Poets have used rhyme for thousands of years. Rhyming words end with the same sound. Rhyme makes poems and songs easy to remember. 'Orange' has no perfect rhyming word in English.",
+        "keyWords": [
+          "english",
+          "poems"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rhymes-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Cat and hat rhyme. Moon and spoon rhyme."
+          ]
+        },
+        {
+          "id": "rhymes-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Cat and hat rhyme. Moon and spoon rhyme. Rhyming words are used in poems and songs because they make the language feel musical. Poets have used rhyme for thousands of years. Rhyming words end with the same sound. Rhyme makes poems and songs easy to remember. 'Orange' has no perfect rhyming word in English."
+          ]
+        },
+        {
+          "id": "rhymes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Rhyming words end with the same sound."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Rhyme makes poems and songs easy to remember."
+            },
+            {
+              "title": "Fact 3",
+              "text": "'Orange' has no perfect rhyming word in English."
+            }
+          ]
+        },
+        {
+          "id": "rhymes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-legacy-rhymes"
+        }
+      ]
     },
     {
       "id": "story-parts",
@@ -101,7 +345,68 @@
         "english",
         "stories"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Every story has characters - the people or animals in it.",
+        "keyWords": [
+          "english",
+          "stories"
+        ]
+      },
+      "grade2": {
+        "body": "Every story has characters - the people or animals in it. The setting is where and when the story happens. The problem is what goes wrong, and the solution fixes it. The setting tells us where a story happens. The characters are the people or animals in the story. A story usually has a problem and a solution.",
+        "keyWords": [
+          "english",
+          "stories"
+        ]
+      },
+      "sections": [
+        {
+          "id": "story-parts-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Every story has characters - the people or animals in it."
+          ]
+        },
+        {
+          "id": "story-parts-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Every story has characters - the people or animals in it. The setting is where and when the story happens. The problem is what goes wrong, and the solution fixes it. The setting tells us where a story happens. The characters are the people or animals in the story. A story usually has a problem and a solution."
+          ]
+        },
+        {
+          "id": "story-parts-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The setting tells us where a story happens."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The characters are the people or animals in the story."
+            },
+            {
+              "title": "Fact 3",
+              "text": "A story usually has a problem and a solution."
+            }
+          ]
+        },
+        {
+          "id": "story-parts-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-legacy-story-parts"
+        }
+      ]
     },
     {
       "id": "describing",
@@ -120,7 +425,3068 @@
         "english",
         "writing"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "When you describe something you can talk about how it looks, sounds, smells, feels or tastes.",
+        "keyWords": [
+          "english",
+          "writing"
+        ]
+      },
+      "grade2": {
+        "body": "When you describe something you can talk about how it looks, sounds, smells, feels or tastes. 'A rough, shiny, green leaf' tells us much more than 'a leaf'. Using the five senses makes descriptions stronger. Adjectives describe, like 'soft' or 'bright'. Similes use 'like' or 'as', as in 'as fast as a cheetah'.",
+        "keyWords": [
+          "english",
+          "writing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "describing-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "When you describe something you can talk about how it looks, sounds, smells, feels or tastes."
+          ]
+        },
+        {
+          "id": "describing-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "When you describe something you can talk about how it looks, sounds, smells, feels or tastes. 'A rough, shiny, green leaf' tells us much more than 'a leaf'. Using the five senses makes descriptions stronger. Adjectives describe, like 'soft' or 'bright'. Similes use 'like' or 'as', as in 'as fast as a cheetah'."
+          ]
+        },
+        {
+          "id": "describing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Using the five senses makes descriptions stronger."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Adjectives describe, like 'soft' or 'bright'."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Similes use 'like' or 'as', as in 'as fast as a cheetah'."
+            }
+          ]
+        },
+        {
+          "id": "describing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "el-q7"
+        }
+      ]
+    },
+    {
+      "id": "phonics",
+      "title": "Phonics - sounds of letters",
+      "summary": "Each letter (or pair) makes a sound.",
+      "grade1": {
+        "body": "Phonics teaches that letters make sounds: 'c' says /k/, 'a' says /a/, so 'cat' says /kat/.",
+        "keyWords": [
+          "phonics",
+          "sound (phoneme)",
+          "blend"
+        ]
+      },
+      "grade2": {
+        "body": "Phonics links letters (graphemes) to sounds (phonemes). Simple sounds: c-a-t = /k/ /a/ /t/. Blends like 'st' or 'bl' are two sounds together. Learning phonics helps children read and spell new words.",
+        "keyWords": [
+          "blend"
+        ]
+      },
+      "sections": [
+        {
+          "id": "phonics-explanation",
+          "title": "How phonics - sounds of letters works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Phonics links letters (graphemes) to sounds (phonemes). Simple sounds: c-a-t = /k/ /a/ /t/. Blends like 'st' or 'bl' are two sounds together. Learning phonics helps children read and spell new words."
+          ]
+        },
+        {
+          "id": "phonics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Letters to sounds",
+              "text": "c says /k/, a says /a/.",
+              "imageId": "alphabet"
+            },
+            {
+              "title": "Blends",
+              "text": "'st', 'bl' are two sounds together."
+            }
+          ]
+        },
+        {
+          "id": "phonics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "phonics",
+              "definition": "Learning letter sounds."
+            },
+            {
+              "term": "sound (phoneme)",
+              "definition": "A single speech sound."
+            },
+            {
+              "term": "blend",
+              "definition": "Two consonant sounds together, like 'st'."
+            }
+          ]
+        },
+        {
+          "id": "phonics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gphonics-1"
+        }
+      ],
+      "imageIds": [
+        "alphabet"
+      ],
+      "keywords": [
+        "phonics",
+        "sounds",
+        "reading"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "syllables",
+      "title": "Syllables",
+      "summary": "Beats in a word.",
+      "grade1": {
+        "body": "A syllable is a beat in a word. 'Ba-na-na' has three syllables - clap them!",
+        "keyWords": [
+          "syllable",
+          "vowel sound"
+        ]
+      },
+      "grade2": {
+        "body": "A syllable is a word part with one vowel sound - 'butter' has two (but-ter), 'elephant' has three (el-e-phant). Clapping syllables helps read and spell long words. Every syllable needs a vowel sound.",
+        "keyWords": [
+          "syllable",
+          "vowel sound"
+        ]
+      },
+      "sections": [
+        {
+          "id": "syllables-explanation",
+          "title": "How syllables works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A syllable is a word part with one vowel sound - 'butter' has two (but-ter), 'elephant' has three (el-e-phant). Clapping syllables helps read and spell long words. Every syllable needs a vowel sound."
+          ]
+        },
+        {
+          "id": "syllables-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One vowel sound each",
+              "text": "Each syllable has one vowel sound.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Clap them",
+              "text": "Clap to count syllables."
+            }
+          ]
+        },
+        {
+          "id": "syllables-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "syllable",
+              "definition": "A beat of a word with one vowel sound."
+            },
+            {
+              "term": "vowel sound",
+              "definition": "A sound made with an open airway - a, e, i, o, u."
+            }
+          ]
+        },
+        {
+          "id": "syllables-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gsyllables-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "syllables",
+        "words",
+        "reading"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "nouns",
+      "title": "Nouns - naming words",
+      "summary": "Words that name people, places, things and animals.",
+      "grade1": {
+        "body": "A noun is a naming word - 'dog', 'school', 'teacher' and 'happiness' are all nouns.",
+        "keyWords": [
+          "noun",
+          "proper noun",
+          "common noun"
+        ]
+      },
+      "grade2": {
+        "body": "Nouns name: people (teacher), places (Dubai), things (book), animals (cat), and ideas/feelings (happiness, courage). Proper nouns name specific ones and start with a capital: 'Aisha', 'UAE', 'Monday'. Common nouns don't: 'girl', 'country'.",
+        "keyWords": [
+          "common noun"
+        ]
+      },
+      "sections": [
+        {
+          "id": "nouns-explanation",
+          "title": "How nouns - naming words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Nouns name: people (teacher), places (Dubai), things (book), animals (cat), and ideas/feelings (happiness, courage). Proper nouns name specific ones and start with a capital: 'Aisha', 'UAE', 'Monday'. Common nouns don't: 'girl', 'country'."
+          ]
+        },
+        {
+          "id": "nouns-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Naming words",
+              "text": "Nouns name things.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Proper nouns capitalised",
+              "text": "'Aisha' and 'UAE' start with capitals."
+            }
+          ]
+        },
+        {
+          "id": "nouns-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "noun",
+              "definition": "A naming word."
+            },
+            {
+              "term": "proper noun",
+              "definition": "A specific name - always capitalised."
+            },
+            {
+              "term": "common noun",
+              "definition": "A general name - no capital."
+            }
+          ]
+        },
+        {
+          "id": "nouns-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gnouns-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "nouns",
+        "naming words",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "verbs",
+      "title": "Verbs - action words",
+      "summary": "Words that show action or being.",
+      "grade1": {
+        "body": "A verb is an action word - run, jump, think. Some verbs show being: is, am, are.",
+        "keyWords": [
+          "verb",
+          "tense",
+          "helping verb"
+        ]
+      },
+      "grade2": {
+        "body": "Verbs show action (run, write, sing) or state of being (is, am, are, was, feel). Every sentence needs a verb. Verbs change with tense: 'play' (now), 'played' (past), 'will play' (future). Helping verbs like 'can', 'is' join with main verbs: 'can swim'.",
+        "keyWords": [
+          "helping verb"
+        ]
+      },
+      "sections": [
+        {
+          "id": "verbs-explanation",
+          "title": "How verbs - action words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Verbs show action (run, write, sing) or state of being (is, am, are, was, feel). Every sentence needs a verb. Verbs change with tense: 'play' (now), 'played' (past), 'will play' (future). Helping verbs like 'can', 'is' join with main verbs: 'can swim'."
+          ]
+        },
+        {
+          "id": "verbs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Action words",
+              "text": "Run, jump, write.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Tenses",
+              "text": "Play / played / will play."
+            }
+          ]
+        },
+        {
+          "id": "verbs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "verb",
+              "definition": "An action or being word."
+            },
+            {
+              "term": "tense",
+              "definition": "When the action happens - past, present, future."
+            },
+            {
+              "term": "helping verb",
+              "definition": "Helps the main verb, like 'can', 'is'."
+            }
+          ]
+        },
+        {
+          "id": "verbs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gverbs-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "verbs",
+        "action words",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "adjectives",
+      "title": "Adjectives - describing words",
+      "summary": "Words that describe nouns.",
+      "grade1": {
+        "body": "An adjective describes a noun: 'The big red ball' - big and red are adjectives.",
+        "keyWords": [
+          "adjective",
+          "compare"
+        ]
+      },
+      "grade2": {
+        "body": "Adjectives describe nouns - size (big), colour (blue), feeling (happy), number (three). They usually come before the noun ('a tall tree') or after 'is' ('the tree is tall'). Comparing: tall, taller, tallest.",
+        "keyWords": [
+          "adjective",
+          "compare"
+        ]
+      },
+      "sections": [
+        {
+          "id": "adjectives-explanation",
+          "title": "How adjectives - describing words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Adjectives describe nouns - size (big), colour (blue), feeling (happy), number (three). They usually come before the noun ('a tall tree') or after 'is' ('the tree is tall'). Comparing: tall, taller, tallest."
+          ]
+        },
+        {
+          "id": "adjectives-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Describe nouns",
+              "text": "Big, blue, happy describe.",
+              "imageId": "describing"
+            },
+            {
+              "title": "Comparing",
+              "text": "Tall, taller, tallest."
+            }
+          ]
+        },
+        {
+          "id": "adjectives-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "adjective",
+              "definition": "A describing word."
+            },
+            {
+              "term": "compare",
+              "definition": "Taller / more beautiful / tallest."
+            }
+          ]
+        },
+        {
+          "id": "adjectives-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gadjectives-1"
+        }
+      ],
+      "imageIds": [
+        "describing"
+      ],
+      "keywords": [
+        "adjectives",
+        "describing",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "adverbs",
+      "title": "Adverbs",
+      "summary": "Words that describe verbs.",
+      "grade1": {
+        "body": "An adverb tells how, when or where something happens: 'She sings sweetly.'",
+        "keyWords": [
+          "adverb",
+          "-ly"
+        ]
+      },
+      "grade2": {
+        "body": "Adverbs often end in -ly and describe verbs (ran quickly), adjectives (very tall) or other adverbs. They answer how? (slowly), when? (tomorrow), where? (here), how much? (very).",
+        "keyWords": [
+          "adverb",
+          "-ly"
+        ]
+      },
+      "sections": [
+        {
+          "id": "adverbs-explanation",
+          "title": "How adverbs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Adverbs often end in -ly and describe verbs (ran quickly), adjectives (very tall) or other adverbs. They answer how? (slowly), when? (tomorrow), where? (here), how much? (very)."
+          ]
+        },
+        {
+          "id": "adverbs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Often end in -ly",
+              "text": "Quickly, slowly, happily.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Answer how/when/where",
+              "text": "Adverbs tell more."
+            }
+          ]
+        },
+        {
+          "id": "adverbs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "adverb",
+              "definition": "Describes a verb, adjective or adverb."
+            },
+            {
+              "term": "-ly",
+              "definition": "Common adverb ending."
+            }
+          ]
+        },
+        {
+          "id": "adverbs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gadverbs-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "adverbs",
+        "grammar",
+        "describing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions",
+      "summary": "Small words showing position: in, on, under, between.",
+      "grade1": {
+        "body": "Prepositions are little words that show where something is: in, on, under, behind, next to.",
+        "keyWords": [
+          "preposition",
+          "object of preposition"
+        ]
+      },
+      "grade2": {
+        "body": "Prepositions show relationships of place (under the table), time (after lunch), and direction (into the room). Common ones: in, on, at, by, with, from, to, between, behind, under, over, through.",
+        "keyWords": [
+          "preposition",
+          "object of preposition"
+        ]
+      },
+      "sections": [
+        {
+          "id": "prepositions-explanation",
+          "title": "How prepositions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Prepositions show relationships of place (under the table), time (after lunch), and direction (into the room). Common ones: in, on, at, by, with, from, to, between, behind, under, over, through."
+          ]
+        },
+        {
+          "id": "prepositions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Position words",
+              "text": "In, on, under, behind.",
+              "imageId": "punctuation"
+            },
+            {
+              "title": "Time words",
+              "text": "After, before, during."
+            }
+          ]
+        },
+        {
+          "id": "prepositions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "preposition",
+              "definition": "A word showing position or relationship."
+            },
+            {
+              "term": "object of preposition",
+              "definition": "The noun after it: 'under the table' - table."
+            }
+          ]
+        },
+        {
+          "id": "prepositions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gprepositions-1"
+        }
+      ],
+      "imageIds": [
+        "punctuation"
+      ],
+      "keywords": [
+        "prepositions",
+        "position words",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "conjunctions",
+      "title": "Conjunctions - joining words",
+      "summary": "And, but, because, or.",
+      "grade1": {
+        "body": "Conjunctions join words and sentences: 'I like tea AND juice. She stayed home BECAUSE it rained.'",
+        "keyWords": [
+          "conjunction",
+          "FANBOYS"
+        ]
+      },
+      "grade2": {
+        "body": "Conjunctions connect words, phrases or sentences. Coordinating conjunctions: for, and, nor, but, or, yet, so (FANBOYS). Subordinating: because, although, while, since, if. They help make longer, interesting sentences.",
+        "keyWords": [
+          "conjunction",
+          "FANBOYS"
+        ]
+      },
+      "sections": [
+        {
+          "id": "conjunctions-explanation",
+          "title": "How conjunctions - joining words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Conjunctions connect words, phrases or sentences. Coordinating conjunctions: for, and, nor, but, or, yet, so (FANBOYS). Subordinating: because, although, while, since, if. They help make longer, interesting sentences."
+          ]
+        },
+        {
+          "id": "conjunctions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "FANBOYS",
+              "text": "For, and, nor, but, or, yet, so.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Because",
+              "text": "Explains why."
+            }
+          ]
+        },
+        {
+          "id": "conjunctions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "conjunction",
+              "definition": "A joining word."
+            },
+            {
+              "term": "FANBOYS",
+              "definition": "The seven coordinating conjunctions."
+            }
+          ]
+        },
+        {
+          "id": "conjunctions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gconjunctions-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "conjunctions",
+        "joining words",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sentence-types",
+      "title": "Types of sentences",
+      "summary": "Statements, questions, commands and exclamations.",
+      "grade1": {
+        "body": "Sentences come in four types: a statement tells, a question asks, a command tells you to do something, an exclamation shows strong feeling.",
+        "keyWords": [
+          "statement",
+          "question",
+          "command",
+          "exclamation"
+        ]
+      },
+      "grade2": {
+        "body": "Four sentence types: declarative (statement - ends with .), interrogative (question - ends with ?), imperative (command - 'Sit down.'), exclamatory (strong feeling - ends with !). Each has a different job and punctuation.",
+        "keyWords": [
+          "command",
+          "exclamation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sentence-types-explanation",
+          "title": "How types of sentences works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Four sentence types: declarative (statement - ends with .), interrogative (question - ends with ?), imperative (command - 'Sit down.'), exclamatory (strong feeling - ends with !). Each has a different job and punctuation."
+          ]
+        },
+        {
+          "id": "sentence-types-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four types",
+              "text": "Statement, question, command, exclamation.",
+              "imageId": "punctuation"
+            },
+            {
+              "title": "Punctuation",
+              "text": "? for questions, ! for exclamations."
+            }
+          ]
+        },
+        {
+          "id": "sentence-types-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "statement",
+              "definition": "A telling sentence."
+            },
+            {
+              "term": "question",
+              "definition": "An asking sentence ending in ?."
+            },
+            {
+              "term": "command",
+              "definition": "A sentence telling someone to do something."
+            },
+            {
+              "term": "exclamation",
+              "definition": "A sentence with strong feeling, ending in !"
+            }
+          ]
+        },
+        {
+          "id": "sentence-types-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gsentence-types-1"
+        }
+      ],
+      "imageIds": [
+        "punctuation"
+      ],
+      "keywords": [
+        "sentences",
+        "types",
+        "punctuation"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "synonyms-antonyms",
+      "title": "Synonyms and antonyms",
+      "summary": "Words with similar and opposite meanings.",
+      "grade1": {
+        "body": "Synonyms are words with the same meaning (big/large). Antonyms are opposites (hot/cold).",
+        "keyWords": [
+          "synonym",
+          "antonym"
+        ]
+      },
+      "grade2": {
+        "body": "Synonyms mean nearly the same: happy/joyful, big/large. Antonyms mean the opposite: hot/cold, fast/slow, happy/sad. Learning them makes your writing richer - instead of 'good' you can use 'great', 'fantastic', 'brilliant'.",
+        "keyWords": [
+          "synonym",
+          "antonym"
+        ]
+      },
+      "sections": [
+        {
+          "id": "synonyms-antonyms-explanation",
+          "title": "How synonyms and antonyms works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Synonyms mean nearly the same: happy/joyful, big/large. Antonyms mean the opposite: hot/cold, fast/slow, happy/sad. Learning them makes your writing richer - instead of 'good' you can use 'great', 'fantastic', 'brilliant'."
+          ]
+        },
+        {
+          "id": "synonyms-antonyms-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Synonyms same",
+              "text": "Big = large.",
+              "imageId": "rhyme"
+            },
+            {
+              "title": "Antonyms opposite",
+              "text": "Hot = cold."
+            }
+          ]
+        },
+        {
+          "id": "synonyms-antonyms-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "synonym",
+              "definition": "A word with a similar meaning."
+            },
+            {
+              "term": "antonym",
+              "definition": "A word with the opposite meaning."
+            }
+          ]
+        },
+        {
+          "id": "synonyms-antonyms-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gsynonyms-antonyms-1"
+        }
+      ],
+      "imageIds": [
+        "rhyme"
+      ],
+      "keywords": [
+        "synonyms",
+        "antonyms",
+        "vocabulary"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "homophones",
+      "title": "Homophones",
+      "summary": "Words that sound the same but mean different things.",
+      "grade1": {
+        "body": "Homophones sound the same but are spelled differently: 'see' and 'sea', 'two', 'to' and 'too'.",
+        "keyWords": [
+          "homophone",
+          "context"
+        ]
+      },
+      "grade2": {
+        "body": "Homophones sound identical but have different meanings and spellings: see/sea, two/to/too, there/their/they're, flour/flower. Context tells which word is meant. Learning homophones helps spelling.",
+        "keyWords": [
+          "homophone",
+          "context"
+        ]
+      },
+      "sections": [
+        {
+          "id": "homophones-explanation",
+          "title": "How homophones works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Homophones sound identical but have different meanings and spellings: see/sea, two/to/too, there/their/they're, flour/flower. Context tells which word is meant. Learning homophones helps spelling."
+          ]
+        },
+        {
+          "id": "homophones-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "See/sea",
+              "text": "Same sound, different spelling.",
+              "imageId": "rhyme"
+            },
+            {
+              "title": "Two/to/too",
+              "text": "Three homophones!"
+            }
+          ]
+        },
+        {
+          "id": "homophones-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "homophone",
+              "definition": "Words sounding the same with different meanings."
+            },
+            {
+              "term": "context",
+              "definition": "The words around that give clues."
+            }
+          ]
+        },
+        {
+          "id": "homophones-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-ghomophones-1"
+        }
+      ],
+      "imageIds": [
+        "rhyme"
+      ],
+      "keywords": [
+        "homophones",
+        "spelling",
+        "words"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "reading-strategies",
+      "title": "Reading strategies",
+      "summary": "Tips to understand a book better.",
+      "grade1": {
+        "body": "Before reading, look at the cover and pictures. While reading, ask yourself questions.",
+        "keyWords": [
+          "predict",
+          "summarise",
+          "visualise"
+        ]
+      },
+      "grade2": {
+        "body": "Good readers: preview the cover and pictures, make predictions (what will happen?), connect to their own life, visualise scenes, and ask questions. After reading, summarise the main events and think about the message. These strategies help understanding.",
+        "keyWords": [
+          "visualise"
+        ]
+      },
+      "sections": [
+        {
+          "id": "reading-strategies-explanation",
+          "title": "How reading strategies works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Good readers: preview the cover and pictures, make predictions (what will happen?), connect to their own life, visualise scenes, and ask questions. After reading, summarise the main events and think about the message. These strategies help understanding."
+          ]
+        },
+        {
+          "id": "reading-strategies-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Predict",
+              "text": "Guess what happens next.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Summarise",
+              "text": "Retell the main points."
+            }
+          ]
+        },
+        {
+          "id": "reading-strategies-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "predict",
+              "definition": "To guess what will happen."
+            },
+            {
+              "term": "summarise",
+              "definition": "To tell the main ideas briefly."
+            },
+            {
+              "term": "visualise",
+              "definition": "To picture in your mind."
+            }
+          ]
+        },
+        {
+          "id": "reading-strategies-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-greading-strategies-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "reading",
+        "strategies",
+        "comprehension"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "genres",
+      "title": "Book genres",
+      "summary": "Different kinds of books.",
+      "grade1": {
+        "body": "Books come in genres: stories (fiction), real-life books (non-fiction), poetry and plays.",
+        "keyWords": [
+          "genre",
+          "fiction",
+          "non-fiction"
+        ]
+      },
+      "grade2": {
+        "body": "Genres are book categories: fiction (made-up stories - fantasy, mystery, adventure), non-fiction (true information - biographies, science), poetry, drama (plays), and reference (encyclopaedias, atlases). Knowing genres helps you choose books you'll enjoy.",
+        "keyWords": [
+          "non-fiction"
+        ]
+      },
+      "sections": [
+        {
+          "id": "genres-explanation",
+          "title": "How book genres works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Genres are book categories: fiction (made-up stories - fantasy, mystery, adventure), non-fiction (true information - biographies, science), poetry, drama (plays), and reference (encyclopaedias, atlases). Knowing genres helps you choose books you'll enjoy."
+          ]
+        },
+        {
+          "id": "genres-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fiction vs non-fiction",
+              "text": "Made-up vs true.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Poetry and plays",
+              "text": "Other genres."
+            }
+          ]
+        },
+        {
+          "id": "genres-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "genre",
+              "definition": "A category of book."
+            },
+            {
+              "term": "fiction",
+              "definition": "Imagined stories."
+            },
+            {
+              "term": "non-fiction",
+              "definition": "Factual books."
+            }
+          ]
+        },
+        {
+          "id": "genres-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-ggenres-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "genres",
+        "books",
+        "reading"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "story-elements",
+      "title": "Elements of a story",
+      "summary": "Characters, setting, plot and theme.",
+      "grade1": {
+        "body": "Every story has characters (who), a setting (where/when), a plot (what happens) and a problem and solution.",
+        "keyWords": [
+          "plot",
+          "conflict",
+          "resolution",
+          "theme"
+        ]
+      },
+      "grade2": {
+        "body": "Story elements: characters (people/animals), setting (time and place), plot (the events - beginning, middle, end), conflict (the problem) and resolution (how it's solved), and theme (the message or lesson). Identifying these helps you understand and write stories.",
+        "keyWords": [
+          "resolution",
+          "theme"
+        ]
+      },
+      "sections": [
+        {
+          "id": "story-elements-explanation",
+          "title": "How elements of a story works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Story elements: characters (people/animals), setting (time and place), plot (the events - beginning, middle, end), conflict (the problem) and resolution (how it's solved), and theme (the message or lesson). Identifying these helps you understand and write stories."
+          ]
+        },
+        {
+          "id": "story-elements-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Plot",
+              "text": "The sequence of events.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Theme",
+              "text": "The story's message."
+            }
+          ]
+        },
+        {
+          "id": "story-elements-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "plot",
+              "definition": "What happens in the story."
+            },
+            {
+              "term": "conflict",
+              "definition": "The problem characters face."
+            },
+            {
+              "term": "resolution",
+              "definition": "How the problem is solved."
+            },
+            {
+              "term": "theme",
+              "definition": "The central message."
+            }
+          ]
+        },
+        {
+          "id": "story-elements-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gstory-elements-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "story elements",
+        "plot",
+        "writing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "writing-process",
+      "title": "The writing process",
+      "summary": "Plan, draft, revise, edit, publish.",
+      "grade1": {
+        "body": "Good writing takes steps: plan your ideas, write a draft, then fix and improve it.",
+        "keyWords": [
+          "draft",
+          "revise",
+          "edit",
+          "publish"
+        ]
+      },
+      "grade2": {
+        "body": "The writing process: 1) prewrite (brainstorm ideas), 2) draft (get ideas down), 3) revise (improve content and order), 4) edit (fix spelling, grammar, punctuation), 5) publish (share the final copy). Writers loop back - revising often makes writing much better.",
+        "keyWords": [
+          "edit",
+          "publish"
+        ]
+      },
+      "sections": [
+        {
+          "id": "writing-process-explanation",
+          "title": "How the writing process works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The writing process: 1) prewrite (brainstorm ideas), 2) draft (get ideas down), 3) revise (improve content and order), 4) edit (fix spelling, grammar, punctuation), 5) publish (share the final copy). Writers loop back - revising often makes writing much better."
+          ]
+        },
+        {
+          "id": "writing-process-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Five steps",
+              "text": "Plan, draft, revise, edit, publish.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Revise improves",
+              "text": "Fix and improve the draft."
+            }
+          ]
+        },
+        {
+          "id": "writing-process-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "draft",
+              "definition": "The first version of writing."
+            },
+            {
+              "term": "revise",
+              "definition": "To improve the content."
+            },
+            {
+              "term": "edit",
+              "definition": "To fix mistakes."
+            },
+            {
+              "term": "publish",
+              "definition": "To share the final version."
+            }
+          ]
+        },
+        {
+          "id": "writing-process-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gwriting-process-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "writing",
+        "process",
+        "draft"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "figurative-language",
+      "title": "Figurative language",
+      "summary": "Similes, metaphors and personification.",
+      "grade1": {
+        "body": "Figurative language makes writing colourful: 'The sun is a big orange' is a metaphor.",
+        "keyWords": [
+          "simile",
+          "metaphor",
+          "personification"
+        ]
+      },
+      "grade2": {
+        "body": "Figurative language goes beyond literal meaning: a simile compares with like/as ('brave as a lion'), a metaphor says something IS something ('time is money'), personification gives human traits to non-humans ('the wind whispered'). It makes writing vivid and fun.",
+        "keyWords": [
+          "personification"
+        ]
+      },
+      "sections": [
+        {
+          "id": "figurative-language-explanation",
+          "title": "How figurative language works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Figurative language goes beyond literal meaning: a simile compares with like/as ('brave as a lion'), a metaphor says something IS something ('time is money'), personification gives human traits to non-humans ('the wind whispered'). It makes writing vivid and fun."
+          ]
+        },
+        {
+          "id": "figurative-language-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Simile",
+              "text": "Like/as comparison.",
+              "imageId": "rhyme"
+            },
+            {
+              "title": "Metaphor",
+              "text": "IS comparison."
+            }
+          ]
+        },
+        {
+          "id": "figurative-language-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "simile",
+              "definition": "Comparison using 'like' or 'as'."
+            },
+            {
+              "term": "metaphor",
+              "definition": "Saying one thing IS another."
+            },
+            {
+              "term": "personification",
+              "definition": "Giving human qualities to objects/animals."
+            }
+          ]
+        },
+        {
+          "id": "figurative-language-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gfigurative-language-1"
+        }
+      ],
+      "imageIds": [
+        "rhyme"
+      ],
+      "keywords": [
+        "figurative language",
+        "simile",
+        "metaphor"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "poetry-forms",
+      "title": "Forms of poetry",
+      "summary": "Rhyming poems, haiku and free verse.",
+      "grade1": {
+        "body": "Poems come in forms: rhyming poems, haiku (3 lines, 5-7-5 syllables) and free verse.",
+        "keyWords": [
+          "haiku",
+          "couplet",
+          "free verse",
+          "imagery"
+        ]
+      },
+      "grade2": {
+        "body": "Poetry forms: a rhyming couplet (two lines that rhyme, AABB), a haiku (Japanese 3-line poem, 5-7-5 syllables, often about nature), limericks (funny 5-line AABBA), and free verse (no rhyme needed). Poems use rhythm, rhyme and imagery.",
+        "keyWords": [
+          "free verse",
+          "imagery"
+        ]
+      },
+      "sections": [
+        {
+          "id": "poetry-forms-explanation",
+          "title": "How forms of poetry works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Poetry forms: a rhyming couplet (two lines that rhyme, AABB), a haiku (Japanese 3-line poem, 5-7-5 syllables, often about nature), limericks (funny 5-line AABBA), and free verse (no rhyme needed). Poems use rhythm, rhyme and imagery."
+          ]
+        },
+        {
+          "id": "poetry-forms-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Haiku 5-7-5",
+              "text": "Three lines, 5-7-5 syllables.",
+              "imageId": "rhyme"
+            },
+            {
+              "title": "Limerick AABBA",
+              "text": "Funny five-liner."
+            }
+          ]
+        },
+        {
+          "id": "poetry-forms-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "haiku",
+              "definition": "A 3-line 5-7-5 Japanese poem."
+            },
+            {
+              "term": "couplet",
+              "definition": "Two rhyming lines."
+            },
+            {
+              "term": "free verse",
+              "definition": "Poetry without rhyme."
+            },
+            {
+              "term": "imagery",
+              "definition": "Words that paint pictures."
+            }
+          ]
+        },
+        {
+          "id": "poetry-forms-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gpoetry-forms-1"
+        }
+      ],
+      "imageIds": [
+        "rhyme"
+      ],
+      "keywords": [
+        "poetry",
+        "haiku",
+        "rhyme"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "vocabulary-building",
+      "title": "Building vocabulary",
+      "summary": "Learning new words every day.",
+      "grade1": {
+        "body": "The more words you know, the better you can read and write. Learn a new word daily!",
+        "keyWords": [
+          "vocabulary",
+          "context clues",
+          "thesaurus"
+        ]
+      },
+      "grade2": {
+        "body": "Build vocabulary by: reading widely, using a dictionary/thesaurus, learning word roots (e.g. 'bio' = life), keeping a word journal, and using new words in sentences. Context clues (surrounding words) help guess meanings. A rich vocabulary helps in every subject.",
+        "keyWords": [
+          "thesaurus"
+        ]
+      },
+      "sections": [
+        {
+          "id": "vocabulary-building-explanation",
+          "title": "How building vocabulary works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Build vocabulary by: reading widely, using a dictionary/thesaurus, learning word roots (e.g. 'bio' = life), keeping a word journal, and using new words in sentences. Context clues (surrounding words) help guess meanings. A rich vocabulary helps in every subject."
+          ]
+        },
+        {
+          "id": "vocabulary-building-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Context clues",
+              "text": "Nearby words hint at meaning.",
+              "imageId": "alphabet"
+            },
+            {
+              "title": "Word roots",
+              "text": "Parts like 'bio' = life."
+            }
+          ]
+        },
+        {
+          "id": "vocabulary-building-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vocabulary",
+              "definition": "The words you know."
+            },
+            {
+              "term": "context clues",
+              "definition": "Hints from surrounding words."
+            },
+            {
+              "term": "thesaurus",
+              "definition": "A book of synonyms/antonyms."
+            }
+          ]
+        },
+        {
+          "id": "vocabulary-building-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gvocabulary-building-1"
+        }
+      ],
+      "imageIds": [
+        "alphabet"
+      ],
+      "keywords": [
+        "vocabulary",
+        "words",
+        "learning"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "speaking-listening",
+      "title": "Speaking and listening skills",
+      "summary": "Talking clearly and listening well.",
+      "grade1": {
+        "body": "Good speakers speak clearly and look at listeners. Good listeners pay attention and ask questions.",
+        "keyWords": [
+          "presentation",
+          "eye contact",
+          "debate"
+        ]
+      },
+      "grade2": {
+        "body": "Speaking skills: speak clearly and loudly enough, use complete sentences, and make eye contact. Listening skills: focus, don't interrupt, ask questions and summarise what you heard. These skills help in class presentations, debates and everyday conversations.",
+        "keyWords": [
+          "debate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "speaking-listening-explanation",
+          "title": "How speaking and listening skills works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Speaking skills: speak clearly and loudly enough, use complete sentences, and make eye contact. Listening skills: focus, don't interrupt, ask questions and summarise what you heard. These skills help in class presentations, debates and everyday conversations."
+          ]
+        },
+        {
+          "id": "speaking-listening-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Eye contact",
+              "text": "Look at the listener.",
+              "imageId": "letters"
+            },
+            {
+              "title": "Don't interrupt",
+              "text": "Wait your turn."
+            }
+          ]
+        },
+        {
+          "id": "speaking-listening-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "presentation",
+              "definition": "Speaking to a group."
+            },
+            {
+              "term": "eye contact",
+              "definition": "Looking at the person you're talking to."
+            },
+            {
+              "term": "debate",
+              "definition": "A structured discussion of two sides."
+            }
+          ]
+        },
+        {
+          "id": "speaking-listening-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gspeaking-listening-1"
+        }
+      ],
+      "imageIds": [
+        "letters"
+      ],
+      "keywords": [
+        "speaking",
+        "listening",
+        "communication"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "spelling-rules",
+      "title": "Spelling rules",
+      "summary": "i before e, double consonants and more.",
+      "grade1": {
+        "body": "'I before e except after c' is a famous spelling rule: receive, but science!",
+        "keyWords": [
+          "spelling rule",
+          "exception"
+        ]
+      },
+      "grade2": {
+        "body": "Useful spelling rules: i before e except after c (receive, ceiling, but science, weird); double the consonant when adding -ing/-ed to short words (run → running, hop → hopped); drop the silent e before adding -ing (make → making); change y to i before -es (happy → happier). There are exceptions - check a dictionary!",
+        "keyWords": [
+          "spelling rule",
+          "exception"
+        ]
+      },
+      "sections": [
+        {
+          "id": "spelling-rules-explanation",
+          "title": "How spelling rules works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Useful spelling rules: i before e except after c (receive, ceiling, but science, weird); double the consonant when adding -ing/-ed to short words (run → running, hop → hopped); drop the silent e before adding -ing (make → making); change y to i before -es (happy → happier). There are exceptions - check a dictionary!"
+          ]
+        },
+        {
+          "id": "spelling-rules-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "I before e",
+              "text": "...except after c.",
+              "imageId": "punctuation"
+            },
+            {
+              "title": "Double consonants",
+              "text": "Run → running."
+            }
+          ]
+        },
+        {
+          "id": "spelling-rules-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "spelling rule",
+              "definition": "A pattern to spell correctly."
+            },
+            {
+              "term": "exception",
+              "definition": "A case that breaks the rule."
+            }
+          ]
+        },
+        {
+          "id": "spelling-rules-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gspelling-rules-1"
+        }
+      ],
+      "imageIds": [
+        "punctuation"
+      ],
+      "keywords": [
+        "spelling",
+        "rules",
+        "writing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "dictionary-skills",
+      "title": "Using a dictionary",
+      "summary": "Finding words, meanings and pronunciations.",
+      "grade1": {
+        "body": "A dictionary lists words alphabetically with meanings and pronunciations.",
+        "keyWords": [
+          "dictionary",
+          "guide word",
+          "definition"
+        ]
+      },
+      "grade2": {
+        "body": "Dictionaries list words in alphabetical order with meanings (definitions), pronunciation (how to say it, e.g. /ˈbʊtər/), word type (noun, verb) and example sentences. Guide words at the top of each page help find your word. Online dictionaries also let you hear the word.",
+        "keyWords": [
+          "definition"
+        ]
+      },
+      "sections": [
+        {
+          "id": "dictionary-skills-explanation",
+          "title": "How using a dictionary works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Dictionaries list words in alphabetical order with meanings (definitions), pronunciation (how to say it, e.g. /ˈbʊtər/), word type (noun, verb) and example sentences. Guide words at the top of each page help find your word. Online dictionaries also let you hear the word."
+          ]
+        },
+        {
+          "id": "dictionary-skills-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Alphabetical order",
+              "text": "Words are in A-Z order.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Guide words",
+              "text": "Top-of-page helper words."
+            }
+          ]
+        },
+        {
+          "id": "dictionary-skills-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "dictionary",
+              "definition": "A reference book of words and meanings."
+            },
+            {
+              "term": "guide word",
+              "definition": "A word at the top of a dictionary page."
+            },
+            {
+              "term": "definition",
+              "definition": "A word's meaning."
+            }
+          ]
+        },
+        {
+          "id": "dictionary-skills-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gdictionary-skills-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "dictionary",
+        "words",
+        "reference"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "summarising",
+      "title": "Summarising texts",
+      "summary": "Telling the main points briefly.",
+      "grade1": {
+        "body": "A summary is a short version of a text - just the main points, not every detail.",
+        "keyWords": [
+          "summary",
+          "main idea",
+          "key detail"
+        ]
+      },
+      "grade2": {
+        "body": "To summarise: read the whole text, find the main idea (what it's mostly about), pick 2-3 key details, and write them in your own words - much shorter than the original. A good summary keeps the most important information.",
+        "keyWords": [
+          "key detail"
+        ]
+      },
+      "sections": [
+        {
+          "id": "summarising-explanation",
+          "title": "How summarising texts works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "To summarise: read the whole text, find the main idea (what it's mostly about), pick 2-3 key details, and write them in your own words - much shorter than the original. A good summary keeps the most important information."
+          ]
+        },
+        {
+          "id": "summarising-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Own words",
+              "text": "Don't copy sentences.",
+              "imageId": "storybook"
+            },
+            {
+              "title": "Much shorter",
+              "text": "Only main points."
+            }
+          ]
+        },
+        {
+          "id": "summarising-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "summary",
+              "definition": "A brief retelling of main points."
+            },
+            {
+              "term": "main idea",
+              "definition": "What the text is mostly about."
+            },
+            {
+              "term": "key detail",
+              "definition": "An important supporting fact."
+            }
+          ]
+        },
+        {
+          "id": "summarising-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gsummarising-1"
+        }
+      ],
+      "imageIds": [
+        "storybook"
+      ],
+      "keywords": [
+        "summarising",
+        "main idea",
+        "reading"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronouns",
+      "summary": "Words that take the place of names.",
+      "grade1": {
+        "body": "Pronouns are words like he, she and they that replace names.",
+        "keyWords": [
+          "pronoun",
+          "noun"
+        ]
+      },
+      "grade2": {
+        "body": "Pronouns take the place of a noun so you do not repeat it. Personal pronouns such as I, you, he, she, it, we and they change form depending on who or how many people are talking about. Using pronouns clearly stops sentences becoming long and confusing.",
+        "keyWords": [
+          "pronoun",
+          "noun"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pronouns-explanation",
+          "title": "How pronouns works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Pronouns take the place of a noun so you do not repeat it. Personal pronouns such as I, you, he, she, it, we and they change form depending on who or how many people are talking about. Using pronouns clearly stops sentences becoming long and confusing."
+          ]
+        },
+        {
+          "id": "pronouns-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Personal pronouns",
+              "text": "I, you, he, she, it, we and they are personal pronouns."
+            },
+            {
+              "title": "Clearer writing",
+              "text": "Replacing names with pronouns keeps writing tidy."
+            }
+          ]
+        },
+        {
+          "id": "pronouns-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pronoun",
+              "definition": "A word used instead of a name."
+            },
+            {
+              "term": "noun",
+              "definition": "A word that names a person, place or thing."
+            }
+          ]
+        },
+        {
+          "id": "pronouns-diagram",
+          "title": "Pronouns diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pronouns-diagram",
+              "imageId": "pronouns-steps",
+              "caption": "Diagram of Pronouns",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pronouns-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gpronouns-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pronouns",
+        "grammar",
+        "words"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "interjections",
+      "title": "Interjections",
+      "summary": "Little words that show feelings.",
+      "grade1": {
+        "body": "Interjections are small words like ouch, wow and ah that show how you feel.",
+        "keyWords": [
+          "interjection",
+          "surprise"
+        ]
+      },
+      "grade2": {
+        "body": "An interjection is a short sound that shows a feeling: ouch for pain, wow for surprise, hooray for joy, and uh-oh for worry. They are used in speech much more than in careful writing, and in stories they help the reader feel what a character is feeling straight away.",
+        "keyWords": [
+          "interjection",
+          "surprise"
+        ]
+      },
+      "sections": [
+        {
+          "id": "interjections-explanation",
+          "title": "How interjections works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An interjection is a short sound that shows a feeling: ouch for pain, wow for surprise, hooray for joy, and uh-oh for worry. They are used in speech much more than in careful writing, and in stories they help the reader feel what a character is feeling straight away."
+          ]
+        },
+        {
+          "id": "interjections-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Feelings in words",
+              "text": "Interjections show feelings in a flash."
+            },
+            {
+              "title": "More used in speech",
+              "text": "People say interjections much more than they write them."
+            }
+          ]
+        },
+        {
+          "id": "interjections-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "interjection",
+              "definition": "A small word that shows a feeling."
+            },
+            {
+              "term": "surprise",
+              "definition": "A feeling of shock or wonder."
+            }
+          ]
+        },
+        {
+          "id": "interjections-diagram",
+          "title": "Interjections diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "interjections-diagram",
+              "imageId": "interjections-steps",
+              "caption": "Diagram of Interjections",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "interjections-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-ginterjections-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "interjections",
+        "feelings",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "question-words",
+      "title": "Question Words",
+      "summary": "The words that start questions.",
+      "grade1": {
+        "body": "Who, what, when, where, why and how start most questions.",
+        "keyWords": [
+          "who",
+          "why"
+        ]
+      },
+      "grade2": {
+        "body": "Question words help us ask for the exact piece of information we want. Who asks about a person, what about a thing, when about time, where about a place, why about a reason and how about a way or a method. Asking the right question word makes it much easier to get a useful answer.",
+        "keyWords": [
+          "who",
+          "why"
+        ]
+      },
+      "sections": [
+        {
+          "id": "question-words-explanation",
+          "title": "How question words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Question words help us ask for the exact piece of information we want. Who asks about a person, what about a thing, when about time, where about a place, why about a reason and how about a way or a method. Asking the right question word makes it much easier to get a useful answer."
+          ]
+        },
+        {
+          "id": "question-words-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Six helpers",
+              "text": "Who, what, when, where, why and how are the main question words."
+            },
+            {
+              "title": "Clear answers",
+              "text": "The right question word gives a much more useful answer."
+            }
+          ]
+        },
+        {
+          "id": "question-words-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "who",
+              "definition": "Asks about a person."
+            },
+            {
+              "term": "why",
+              "definition": "Asks about a reason."
+            }
+          ]
+        },
+        {
+          "id": "question-words-diagram",
+          "title": "Question Words diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "question-words-diagram",
+              "imageId": "question-words-steps",
+              "caption": "Diagram of Question Words",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "question-words-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gquestion-words-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "question words",
+        "who what when",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "articles",
+      "title": "Articles",
+      "summary": "The little words a and an.",
+      "grade1": {
+        "body": "We use a or an before a noun we have not named yet.",
+        "keyWords": [
+          "article",
+          "specific"
+        ]
+      },
+      "grade2": {
+        "body": "Articles are the words a, an and the. We use a or an for something that is not specific, like a book or an apple, and the for something both people already know, like the sun or the door. We use an before a vowel sound, so an apple and a university.",
+        "keyWords": [
+          "article",
+          "specific"
+        ]
+      },
+      "sections": [
+        {
+          "id": "articles-explanation",
+          "title": "How articles works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Articles are the words a, an and the. We use a or an for something that is not specific, like a book or an apple, and the for something both people already know, like the sun or the door. We use an before a vowel sound, so an apple and a university."
+          ]
+        },
+        {
+          "id": "articles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "A and an",
+              "text": "We use a and an when a thing is not specific."
+            },
+            {
+              "title": "An before a vowel sound",
+              "text": "We say an apple but a university."
+            }
+          ]
+        },
+        {
+          "id": "articles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "article",
+              "definition": "The word a, an or the before a noun."
+            },
+            {
+              "term": "specific",
+              "definition": "Exactly one known thing."
+            }
+          ]
+        },
+        {
+          "id": "articles-diagram",
+          "title": "Articles diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "articles-diagram",
+              "imageId": "articles-steps",
+              "caption": "Diagram of Articles",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "articles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-garticles-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "articles",
+        "a an the",
+        "grammar"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "prefixes",
+      "title": "Prefixes",
+      "summary": "Word beginnings that change the meaning.",
+      "grade1": {
+        "body": "A prefix at the start of a word changes what it means.",
+        "keyWords": [
+          "prefix",
+          "meaning"
+        ]
+      },
+      "grade2": {
+        "body": "A prefix is a group of letters added to the front of a word that changes its meaning. The prefix un- means not, as in unhappy, and re- means again, as in retell. Learning common prefixes helps you work out new words without needing a dictionary every time.",
+        "keyWords": [
+          "prefix",
+          "meaning"
+        ]
+      },
+      "sections": [
+        {
+          "id": "prefixes-explanation",
+          "title": "How prefixes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A prefix is a group of letters added to the front of a word that changes its meaning. The prefix un- means not, as in unhappy, and re- means again, as in retell. Learning common prefixes helps you work out new words without needing a dictionary every time."
+          ]
+        },
+        {
+          "id": "prefixes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Un- means not",
+              "text": "Unhappy means not happy."
+            },
+            {
+              "title": "Re- means again",
+              "text": "Retell means to tell again."
+            }
+          ]
+        },
+        {
+          "id": "prefixes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "prefix",
+              "definition": "Letters added to the front of a word."
+            },
+            {
+              "term": "meaning",
+              "definition": "What a word means."
+            }
+          ]
+        },
+        {
+          "id": "prefixes-diagram",
+          "title": "Prefixes diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "prefixes-diagram",
+              "imageId": "prefixes-steps",
+              "caption": "Diagram of Prefixes",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "prefixes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gprefixes-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "prefixes",
+        "word parts",
+        "spelling"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "suffixes",
+      "title": "Suffixes",
+      "summary": "Word endings that change the meaning.",
+      "grade1": {
+        "body": "A suffix at the end of a word changes what it means.",
+        "keyWords": [
+          "suffix",
+          "root word"
+        ]
+      },
+      "grade2": {
+        "body": "A suffix is added to the end of a word and changes its meaning or word class. The suffix -er often makes a comparison, as in taller, and -ful means full of, as in joyful. Together with prefixes, suffixes let you build many words from one root word.",
+        "keyWords": [
+          "suffix",
+          "root word"
+        ]
+      },
+      "sections": [
+        {
+          "id": "suffixes-explanation",
+          "title": "How suffixes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A suffix is added to the end of a word and changes its meaning or word class. The suffix -er often makes a comparison, as in taller, and -ful means full of, as in joyful. Together with prefixes, suffixes let you build many words from one root word."
+          ]
+        },
+        {
+          "id": "suffixes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "-er compares",
+              "text": "Taller compares two things."
+            },
+            {
+              "title": "-ful means full of",
+              "text": "Joyful means full of joy."
+            }
+          ]
+        },
+        {
+          "id": "suffixes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "suffix",
+              "definition": "Letters added to the end of a word."
+            },
+            {
+              "term": "root word",
+              "definition": "The main part of a word that carries its meaning."
+            }
+          ]
+        },
+        {
+          "id": "suffixes-diagram",
+          "title": "Suffixes diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "suffixes-diagram",
+              "imageId": "suffixes-steps",
+              "caption": "Diagram of Suffixes",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "suffixes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gsuffixes-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "suffixes",
+        "word parts",
+        "spelling"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "compound-words",
+      "title": "Compound Words",
+      "summary": "Two words joined to make one word.",
+      "grade1": {
+        "body": "Compound words are made by joining two words together.",
+        "keyWords": [
+          "compound word",
+          "hyphen"
+        ]
+      },
+      "grade2": {
+        "body": "A compound word is made by joining two smaller words: a sunflower is a sun and a flower, a bookshelf is a book and a shelf, and a cupboard is a cup and a board. Compound words can be written as one word, as two words, or with a hyphen, and English uses all three ways.",
+        "keyWords": [
+          "compound word",
+          "hyphen"
+        ]
+      },
+      "sections": [
+        {
+          "id": "compound-words-explanation",
+          "title": "How compound words works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A compound word is made by joining two smaller words: a sunflower is a sun and a flower, a bookshelf is a book and a shelf, and a cupboard is a cup and a board. Compound words can be written as one word, as two words, or with a hyphen, and English uses all three ways."
+          ]
+        },
+        {
+          "id": "compound-words-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two words, one meaning",
+              "text": "A sunflower is a sun and a flower together."
+            },
+            {
+              "title": "Three ways to write",
+              "text": "Compound words can be joined, spaced or hyphenated."
+            }
+          ]
+        },
+        {
+          "id": "compound-words-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "compound word",
+              "definition": "A word made of two words joined together."
+            },
+            {
+              "term": "hyphen",
+              "definition": "A short dash used to join words."
+            }
+          ]
+        },
+        {
+          "id": "compound-words-diagram",
+          "title": "Compound Words diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "compound-words-diagram",
+              "imageId": "compound-words-steps",
+              "caption": "Diagram of Compound Words",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "compound-words-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gcompound-words-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "compound words",
+        "spelling",
+        "vocabulary"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "idioms",
+      "title": "Idioms",
+      "summary": "Phrases that mean something different.",
+      "grade1": {
+        "body": "An idiom is a phrase where the words together mean something else.",
+        "keyWords": [
+          "idiom",
+          "literal"
+        ]
+      },
+      "grade2": {
+        "body": "An idiom is a group of words whose meaning is not simply the sum of the words: it is raining cats and dogs means it is raining heavily, and break the ice means to make people feel more comfortable. Idioms are part of everyday speech, and learning them makes stories and jokes easier to follow.",
+        "keyWords": [
+          "idiom",
+          "literal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "idioms-explanation",
+          "title": "How idioms works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An idiom is a group of words whose meaning is not simply the sum of the words: it is raining cats and dogs means it is raining heavily, and break the ice means to make people feel more comfortable. Idioms are part of everyday speech, and learning them makes stories and jokes easier to follow."
+          ]
+        },
+        {
+          "id": "idioms-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Not literal",
+              "text": "It is raining cats and dogs does not mean animals are falling."
+            },
+            {
+              "title": "Used in stories",
+              "text": "Idioms make writing sound natural and lively."
+            }
+          ]
+        },
+        {
+          "id": "idioms-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "idiom",
+              "definition": "A phrase with a meaning that is not literal."
+            },
+            {
+              "term": "literal",
+              "definition": "The plain, exact meaning."
+            }
+          ]
+        },
+        {
+          "id": "idioms-diagram",
+          "title": "Idioms diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "idioms-diagram",
+              "imageId": "idioms-steps",
+              "caption": "Diagram of Idioms",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "idioms-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gidioms-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "idioms",
+        "phrases",
+        "vocabulary"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "proverbs",
+      "title": "Proverbs",
+      "summary": "Short sayings with a lesson inside.",
+      "grade1": {
+        "body": "A proverb is a short saying that teaches a lesson.",
+        "keyWords": [
+          "proverb",
+          "advice"
+        ]
+      },
+      "grade2": {
+        "body": "Proverbs are wise sayings that pass from generation to generation, such as actions speak louder than words or better late than never. Many come from farming or everyday life, which is why they talk about patience, kindness and hard work. They are often used as advice, and many are found in every language around the world.",
+        "keyWords": [
+          "proverb",
+          "advice"
+        ]
+      },
+      "sections": [
+        {
+          "id": "proverbs-explanation",
+          "title": "How proverbs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Proverbs are wise sayings that pass from generation to generation, such as actions speak louder than words or better late than never. Many come from farming or everyday life, which is why they talk about patience, kindness and hard work. They are often used as advice, and many are found in every language around the world."
+          ]
+        },
+        {
+          "id": "proverbs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Old advice",
+              "text": "Many proverbs were first used by farmers and families."
+            },
+            {
+              "title": "Every language has them",
+              "text": "Different cultures have their own versions of the same sayings."
+            }
+          ]
+        },
+        {
+          "id": "proverbs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "proverb",
+              "definition": "A short traditional saying with a lesson."
+            },
+            {
+              "term": "advice",
+              "definition": "Helpful words about what to do."
+            }
+          ]
+        },
+        {
+          "id": "proverbs-diagram",
+          "title": "Proverbs diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "proverbs-diagram",
+              "imageId": "proverbs-steps",
+              "caption": "Diagram of Proverbs",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "proverbs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gproverbs-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "proverbs",
+        "sayings",
+        "wisdom"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "alliteration",
+      "title": "Alliteration",
+      "summary": "When words start with the same sound.",
+      "grade1": {
+        "body": "Alliteration is when several words start with the same letter sound.",
+        "keyWords": [
+          "alliteration",
+          "tongue twister"
+        ]
+      },
+      "grade2": {
+        "body": "Alliteration is the use of words that begin with the same sound, and poets use it to make language catchy and fun. Peter Piper picked a peck of pickled peppers is a famous tongue twister. Alliteration also makes slogans easy to remember, like the smoothest cream in town.",
+        "keyWords": [
+          "alliteration",
+          "tongue twister"
+        ]
+      },
+      "sections": [
+        {
+          "id": "alliteration-explanation",
+          "title": "How alliteration works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Alliteration is the use of words that begin with the same sound, and poets use it to make language catchy and fun. Peter Piper picked a peck of pickled peppers is a famous tongue twister. Alliteration also makes slogans easy to remember, like the smoothest cream in town."
+          ]
+        },
+        {
+          "id": "alliteration-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Same first sound",
+              "text": "Alliteration matches the first sound, not always the same letter."
+            },
+            {
+              "title": "Fun to say",
+              "text": "Tongue twisters show off alliteration."
+            }
+          ]
+        },
+        {
+          "id": "alliteration-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "alliteration",
+              "definition": "Words beginning with the same sound."
+            },
+            {
+              "term": "tongue twister",
+              "definition": "A sentence that is hard to say quickly."
+            }
+          ]
+        },
+        {
+          "id": "alliteration-diagram",
+          "title": "Alliteration diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "alliteration-diagram",
+              "imageId": "alliteration-steps",
+              "caption": "Diagram of Alliteration",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "alliteration-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-galliteration-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "alliteration",
+        "poetry",
+        "sounds"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "onomatopoeia",
+      "title": "Onomatopoeia",
+      "summary": "Words that sound like the thing they mean.",
+      "grade1": {
+        "body": "Onomatopoeia are words that copy sounds, like buzz or splash.",
+        "keyWords": [
+          "onomatopoeia",
+          "imitate"
+        ]
+      },
+      "grade2": {
+        "body": "Onomatopoeia are words that imitate the sound they describe: a dog barks, a door goes creak, water goes splash, and a bell goes ding. Writers use them to make a story feel alive, and they appear in poems and comic books. The word comes from Greek words meaning to name with a voice.",
+        "keyWords": [
+          "onomatopoeia",
+          "imitate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "onomatopoeia-explanation",
+          "title": "How onomatopoeia works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Onomatopoeia are words that imitate the sound they describe: a dog barks, a door goes creak, water goes splash, and a bell goes ding. Writers use them to make a story feel alive, and they appear in poems and comic books. The word comes from Greek words meaning to name with a voice."
+          ]
+        },
+        {
+          "id": "onomatopoeia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sound words",
+              "text": "Buzz, splash and creak copy the sounds they describe."
+            },
+            {
+              "title": "From Greek",
+              "text": "The word means to name with a voice."
+            }
+          ]
+        },
+        {
+          "id": "onomatopoeia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "onomatopoeia",
+              "definition": "A word that copies a sound."
+            },
+            {
+              "term": "imitate",
+              "definition": "To copy or copy the style of something."
+            }
+          ]
+        },
+        {
+          "id": "onomatopoeia-diagram",
+          "title": "Onomatopoeia diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "onomatopoeia-diagram",
+              "imageId": "onomatopoeia-steps",
+              "caption": "Diagram of Onomatopoeia",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "onomatopoeia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-gonomatopoeia-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "onomatopoeia",
+        "sound words",
+        "writing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "instructions-writing",
+      "title": "Writing Instructions",
+      "summary": "How to write clear steps for someone to follow.",
+      "grade1": {
+        "body": "Instructions tell someone exactly what to do, step by step.",
+        "keyWords": [
+          "instruction",
+          "sequence"
+        ]
+      },
+      "grade2": {
+        "body": "Good instructions start with what you need, then give the steps in order using words like first, next and finally. Each step should be one action, and the verb should be at the start: tie, turn, push. Testing the instructions on someone else is the best way to find anything unclear.",
+        "keyWords": [
+          "instruction",
+          "sequence"
+        ]
+      },
+      "sections": [
+        {
+          "id": "instructions-writing-explanation",
+          "title": "How writing instructions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Good instructions start with what you need, then give the steps in order using words like first, next and finally. Each step should be one action, and the verb should be at the start: tie, turn, push. Testing the instructions on someone else is the best way to find anything unclear."
+          ]
+        },
+        {
+          "id": "instructions-writing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "One action per step",
+              "text": "Clear instructions do one thing at a time."
+            },
+            {
+              "title": "Test them",
+              "text": "Asking someone else to follow your instructions shows what is unclear."
+            }
+          ]
+        },
+        {
+          "id": "instructions-writing-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "instruction",
+              "definition": "A set of steps telling someone what to do."
+            },
+            {
+              "term": "sequence",
+              "definition": "Things in the right order."
+            }
+          ]
+        },
+        {
+          "id": "instructions-writing-diagram",
+          "title": "Writing Instructions diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "instructions-writing-diagram",
+              "imageId": "instructions-writing-steps",
+              "caption": "Diagram of Writing Instructions",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "instructions-writing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "english-ginstructions-writing-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "instructions",
+        "writing",
+        "steps"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -261,38 +3627,2599 @@
       "imageId": "describing",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "english-legacy-vowels",
+      "type": "fill-blank",
+      "prompt": "A, E, I, O and U are the vowel _____.",
+      "acceptedAnswers": [
+        "letters"
+      ],
+      "explanation": "A, E, I, O and U are the vowel letters.",
+      "difficulty": 1,
+      "tags": [
+        "vowels"
+      ]
+    },
+    {
+      "id": "english-legacy-rhymes",
+      "type": "fill-blank",
+      "prompt": "Rhyming words are used in _____ and songs because they make the language feel musical.",
+      "acceptedAnswers": [
+        "poems"
+      ],
+      "explanation": "Rhyming words are used in poems and songs because they make the language feel musical.",
+      "difficulty": 1,
+      "tags": [
+        "rhymes"
+      ]
+    },
+    {
+      "id": "english-legacy-story-parts",
+      "type": "true-false",
+      "prompt": "True or false: the setting tells us where a story happens.",
+      "answer": true,
+      "explanation": "The setting tells us where a story happens.",
+      "difficulty": 1,
+      "tags": [
+        "story-parts"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is learning letter sounds called?",
+      "acceptedAnswers": [
+        "Phonics"
+      ],
+      "explanation": "Phonics.",
+      "id": "english-gphonics-1",
+      "difficulty": 1,
+      "tags": [
+        "phonics"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a pair of consonant sounds together called?",
+      "acceptedAnswers": [
+        "A blend (like 'st')"
+      ],
+      "explanation": "A blend.",
+      "id": "english-gphonics-2",
+      "difficulty": 1,
+      "tags": [
+        "phonics"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: letters to sounds - c says /k/, a says /a/.",
+      "answer": true,
+      "explanation": "c says /k/, a says /a/.",
+      "id": "english-gphonics-3",
+      "difficulty": 1,
+      "tags": [
+        "phonics"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ links letters (graphemes) to sounds (phonemes).",
+      "acceptedAnswers": [
+        "phonics"
+      ],
+      "explanation": "phonics: Learning letter sounds.",
+      "id": "english-gphonics-4",
+      "difficulty": 1,
+      "tags": [
+        "phonics"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about phonics - sounds of letters is true?",
+      "options": [
+        "Letters to sounds",
+        "Blends",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "c says /k/, a says /a/.",
+      "id": "english-gphonics-5",
+      "difficulty": 1,
+      "tags": [
+        "phonics"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many syllables in 'banana'?",
+      "acceptedAnswers": [
+        "Three (ba-na-na)"
+      ],
+      "explanation": "Three syllables.",
+      "id": "english-gsyllables-1",
+      "difficulty": 1,
+      "tags": [
+        "syllables"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does each syllable need?",
+      "acceptedAnswers": [
+        "One vowel sound"
+      ],
+      "explanation": "A vowel sound.",
+      "id": "english-gsyllables-2",
+      "difficulty": 1,
+      "tags": [
+        "syllables"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one vowel sound each - Each syllable has one vowel sound.",
+      "answer": true,
+      "explanation": "Each syllable has one vowel sound.",
+      "id": "english-gsyllables-3",
+      "difficulty": 1,
+      "tags": [
+        "syllables"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a word part with one vowel sound - 'butter' has two (but-ter), 'elephant' has three (el-e-phant).",
+      "acceptedAnswers": [
+        "syllable"
+      ],
+      "explanation": "syllable: A beat of a word with one vowel sound.",
+      "id": "english-gsyllables-4",
+      "difficulty": 1,
+      "tags": [
+        "syllables"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about syllables is true?",
+      "options": [
+        "One vowel sound each",
+        "Clap them",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each syllable has one vowel sound.",
+      "id": "english-gsyllables-5",
+      "difficulty": 1,
+      "tags": [
+        "syllables"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of word names a person, place or thing?",
+      "acceptedAnswers": [
+        "A noun"
+      ],
+      "explanation": "A noun.",
+      "id": "english-gnouns-1",
+      "difficulty": 1,
+      "tags": [
+        "nouns"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which nouns start with a capital letter?",
+      "acceptedAnswers": [
+        "Proper nouns"
+      ],
+      "explanation": "Proper nouns like 'Aisha', 'UAE'.",
+      "id": "english-gnouns-2",
+      "difficulty": 1,
+      "tags": [
+        "nouns"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: naming words - Nouns name things.",
+      "answer": true,
+      "explanation": "Nouns name things.",
+      "id": "english-gnouns-3",
+      "difficulty": 1,
+      "tags": [
+        "nouns"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s name: people (teacher), places (Dubai), things (book), animals (cat), and ideas/feelings (happiness, courage).",
+      "acceptedAnswers": [
+        "noun"
+      ],
+      "explanation": "noun: A naming word.",
+      "id": "english-gnouns-4",
+      "difficulty": 1,
+      "tags": [
+        "nouns"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nouns - naming words is true?",
+      "options": [
+        "Naming words",
+        "Proper nouns capitalised",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nouns name things.",
+      "id": "english-gnouns-5",
+      "difficulty": 1,
+      "tags": [
+        "nouns"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of word shows action?",
+      "acceptedAnswers": [
+        "A verb"
+      ],
+      "explanation": "A verb.",
+      "id": "english-gverbs-1",
+      "difficulty": 1,
+      "tags": [
+        "verbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What shows when an action happens?",
+      "acceptedAnswers": [
+        "The tense (past/present/future)"
+      ],
+      "explanation": "The tense.",
+      "id": "english-gverbs-2",
+      "difficulty": 1,
+      "tags": [
+        "verbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: action words - Run, jump, write.",
+      "answer": true,
+      "explanation": "Run, jump, write.",
+      "id": "english-gverbs-3",
+      "difficulty": 1,
+      "tags": [
+        "verbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s show action (run, write, sing) or state of being (is, am, are, was, feel).",
+      "acceptedAnswers": [
+        "verb"
+      ],
+      "explanation": "verb: An action or being word.",
+      "id": "english-gverbs-4",
+      "difficulty": 1,
+      "tags": [
+        "verbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about verbs - action words is true?",
+      "options": [
+        "Action words",
+        "Tenses",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Run, jump, write.",
+      "id": "english-gverbs-5",
+      "difficulty": 1,
+      "tags": [
+        "verbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of word describes a noun?",
+      "acceptedAnswers": [
+        "An adjective"
+      ],
+      "explanation": "An adjective.",
+      "id": "english-gadjectives-1",
+      "difficulty": 1,
+      "tags": [
+        "adjectives"
+      ],
+      "imageId": "describing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are 'taller' and 'tallest' examples of?",
+      "acceptedAnswers": [
+        "Comparing adjectives"
+      ],
+      "explanation": "Comparison forms.",
+      "id": "english-gadjectives-2",
+      "difficulty": 1,
+      "tags": [
+        "adjectives"
+      ],
+      "imageId": "describing"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: describe nouns - Big, blue, happy describe.",
+      "answer": true,
+      "explanation": "Big, blue, happy describe.",
+      "id": "english-gadjectives-3",
+      "difficulty": 1,
+      "tags": [
+        "adjectives"
+      ],
+      "imageId": "describing"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s describe nouns - size (big), colour (blue), feeling (happy), number (three).",
+      "acceptedAnswers": [
+        "adjective"
+      ],
+      "explanation": "adjective: A describing word.",
+      "id": "english-gadjectives-4",
+      "difficulty": 1,
+      "tags": [
+        "adjectives"
+      ],
+      "imageId": "describing"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about adjectives - describing words is true?",
+      "options": [
+        "Describe nouns",
+        "Comparing",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Big, blue, happy describe.",
+      "id": "english-gadjectives-5",
+      "difficulty": 1,
+      "tags": [
+        "adjectives"
+      ],
+      "imageId": "describing"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of word describes a verb?",
+      "acceptedAnswers": [
+        "An adverb"
+      ],
+      "explanation": "An adverb.",
+      "id": "english-gadverbs-1",
+      "difficulty": 1,
+      "tags": [
+        "adverbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What ending do many adverbs have?",
+      "acceptedAnswers": [
+        "-ly (like 'quickly')"
+      ],
+      "explanation": "-ly.",
+      "id": "english-gadverbs-2",
+      "difficulty": 1,
+      "tags": [
+        "adverbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: often end in -ly - Quickly, slowly, happily.",
+      "answer": true,
+      "explanation": "Quickly, slowly, happily.",
+      "id": "english-gadverbs-3",
+      "difficulty": 1,
+      "tags": [
+        "adverbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s often end in -ly and describe verbs (ran quickly), adjectives (very tall) or other adverbs.",
+      "acceptedAnswers": [
+        "adverb"
+      ],
+      "explanation": "adverb: Describes a verb, adjective or adverb.",
+      "id": "english-gadverbs-4",
+      "difficulty": 1,
+      "tags": [
+        "adverbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about adverbs is true?",
+      "options": [
+        "Often end in -ly",
+        "Answer how/when/where",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Quickly, slowly, happily.",
+      "id": "english-gadverbs-5",
+      "difficulty": 1,
+      "tags": [
+        "adverbs"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are words like 'in', 'on', 'under' called?",
+      "acceptedAnswers": [
+        "Prepositions"
+      ],
+      "explanation": "Prepositions.",
+      "id": "english-gprepositions-1",
+      "difficulty": 1,
+      "tags": [
+        "prepositions"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the noun after a preposition called?",
+      "acceptedAnswers": [
+        "The object of the preposition"
+      ],
+      "explanation": "The object.",
+      "id": "english-gprepositions-2",
+      "difficulty": 1,
+      "tags": [
+        "prepositions"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: position words - In, on, under, behind.",
+      "answer": true,
+      "explanation": "In, on, under, behind.",
+      "id": "english-gprepositions-3",
+      "difficulty": 1,
+      "tags": [
+        "prepositions"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s show relationships of place (under the table), time (after lunch), and direction (into the room).",
+      "acceptedAnswers": [
+        "preposition"
+      ],
+      "explanation": "preposition: A word showing position or relationship.",
+      "id": "english-gprepositions-4",
+      "difficulty": 1,
+      "tags": [
+        "prepositions"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about prepositions is true?",
+      "options": [
+        "Position words",
+        "Time words",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "In, on, under, behind.",
+      "id": "english-gprepositions-5",
+      "difficulty": 1,
+      "tags": [
+        "prepositions"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of word joins sentences?",
+      "acceptedAnswers": [
+        "A conjunction"
+      ],
+      "explanation": "A conjunction.",
+      "id": "english-gconjunctions-1",
+      "difficulty": 1,
+      "tags": [
+        "conjunctions"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Spell the FANBOYS conjunctions?",
+      "acceptedAnswers": [
+        "For, and, nor, but, or, yet, so"
+      ],
+      "explanation": "FANBOYS.",
+      "id": "english-gconjunctions-2",
+      "difficulty": 1,
+      "tags": [
+        "conjunctions"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fANBOYS - For, and, nor, but, or, yet, so.",
+      "answer": true,
+      "explanation": "For, and, nor, but, or, yet, so.",
+      "id": "english-gconjunctions-3",
+      "difficulty": 1,
+      "tags": [
+        "conjunctions"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s connect words, phrases or sentences.",
+      "acceptedAnswers": [
+        "conjunction"
+      ],
+      "explanation": "conjunction: A joining word.",
+      "id": "english-gconjunctions-4",
+      "difficulty": 1,
+      "tags": [
+        "conjunctions"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about conjunctions - joining words is true?",
+      "options": [
+        "FANBOYS",
+        "Because",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "For, and, nor, but, or, yet, so.",
+      "id": "english-gconjunctions-5",
+      "difficulty": 1,
+      "tags": [
+        "conjunctions"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many types of sentences are there?",
+      "acceptedAnswers": [
+        "Four"
+      ],
+      "explanation": "Statement, question, command, exclamation.",
+      "id": "english-gsentence-types-1",
+      "difficulty": 1,
+      "tags": [
+        "sentence-types"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What punctuation ends a question?",
+      "acceptedAnswers": [
+        "A question mark (?)"
+      ],
+      "explanation": "?",
+      "id": "english-gsentence-types-2",
+      "difficulty": 1,
+      "tags": [
+        "sentence-types"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four types - Statement, question, command, exclamation.",
+      "answer": true,
+      "explanation": "Statement, question, command, exclamation.",
+      "id": "english-gsentence-types-3",
+      "difficulty": 1,
+      "tags": [
+        "sentence-types"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Four sentence types: declarative (_____ - ends with .), interrogative (question - ends with ?), imperative (command - 'Sit down.'), exclamatory (strong feeling - ends with !).",
+      "acceptedAnswers": [
+        "statement"
+      ],
+      "explanation": "statement: A telling sentence.",
+      "id": "english-gsentence-types-4",
+      "difficulty": 1,
+      "tags": [
+        "sentence-types"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each types of sentences word to its meaning:",
+      "pairs": [
+        {
+          "left": "statement",
+          "right": "A telling sentence."
+        },
+        {
+          "left": "question",
+          "right": "An asking sentence ending in ?."
+        },
+        {
+          "left": "command",
+          "right": "A sentence telling someone to do something."
+        },
+        {
+          "left": "exclamation",
+          "right": "A sentence with strong feeling, ending in !"
+        }
+      ],
+      "explanation": "statement = A telling sentence.; question = An asking sentence ending in ?.; command = A sentence telling someone to do something.; exclamation = A sentence with strong feeling, ending in !",
+      "id": "english-gsentence-types-5",
+      "difficulty": 1,
+      "tags": [
+        "sentence-types"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are words with similar meanings called?",
+      "acceptedAnswers": [
+        "Synonyms"
+      ],
+      "explanation": "Synonyms (big/large).",
+      "id": "english-gsynonyms-antonyms-1",
+      "difficulty": 1,
+      "tags": [
+        "synonyms-antonyms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are words with opposite meanings called?",
+      "acceptedAnswers": [
+        "Antonyms"
+      ],
+      "explanation": "Antonyms (hot/cold).",
+      "id": "english-gsynonyms-antonyms-2",
+      "difficulty": 1,
+      "tags": [
+        "synonyms-antonyms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: synonyms same - Big = large.",
+      "answer": true,
+      "explanation": "Big = large.",
+      "id": "english-gsynonyms-antonyms-3",
+      "difficulty": 1,
+      "tags": [
+        "synonyms-antonyms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s mean nearly the same: happy/joyful, big/large.",
+      "acceptedAnswers": [
+        "synonym"
+      ],
+      "explanation": "synonym: A word with a similar meaning.",
+      "id": "english-gsynonyms-antonyms-4",
+      "difficulty": 1,
+      "tags": [
+        "synonyms-antonyms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about synonyms and antonyms is true?",
+      "options": [
+        "Synonyms same",
+        "Antonyms opposite",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Big = large.",
+      "id": "english-gsynonyms-antonyms-5",
+      "difficulty": 1,
+      "tags": [
+        "synonyms-antonyms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are words that sound the same but differ in meaning/spelling called?",
+      "acceptedAnswers": [
+        "Homophones"
+      ],
+      "explanation": "Homophones (see/sea).",
+      "id": "english-ghomophones-1",
+      "difficulty": 1,
+      "tags": [
+        "homophones"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Give an example of homophones?",
+      "acceptedAnswers": [
+        "See and sea (or two/to/too)"
+      ],
+      "explanation": "See/sea, two/to/too.",
+      "id": "english-ghomophones-2",
+      "difficulty": 1,
+      "tags": [
+        "homophones"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: see/sea - Same sound, different spelling.",
+      "answer": true,
+      "explanation": "Same sound, different spelling.",
+      "id": "english-ghomophones-3",
+      "difficulty": 1,
+      "tags": [
+        "homophones"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s sound identical but have different meanings and spellings: see/sea, two/to/too, there/their/they're, flour/flower.",
+      "acceptedAnswers": [
+        "homophone"
+      ],
+      "explanation": "homophone: Words sounding the same with different meanings.",
+      "id": "english-ghomophones-4",
+      "difficulty": 1,
+      "tags": [
+        "homophones"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about homophones is true?",
+      "options": [
+        "See/sea",
+        "Two/to/too",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Same sound, different spelling.",
+      "id": "english-ghomophones-5",
+      "difficulty": 1,
+      "tags": [
+        "homophones"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you guess before reading on?",
+      "acceptedAnswers": [
+        "Predictions - what will happen"
+      ],
+      "explanation": "Make predictions.",
+      "id": "english-greading-strategies-1",
+      "difficulty": 1,
+      "tags": [
+        "reading-strategies"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is retelling the main ideas briefly called?",
+      "acceptedAnswers": [
+        "Summarising"
+      ],
+      "explanation": "Summarising.",
+      "id": "english-greading-strategies-2",
+      "difficulty": 1,
+      "tags": [
+        "reading-strategies"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: predict - Guess what happens next.",
+      "answer": true,
+      "explanation": "Guess what happens next.",
+      "id": "english-greading-strategies-3",
+      "difficulty": 1,
+      "tags": [
+        "reading-strategies"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Good readers: preview the cover and pictures, make _____ions (what will happen?), connect to their own life, visualise scenes, and ask questions.",
+      "acceptedAnswers": [
+        "predict"
+      ],
+      "explanation": "predict: To guess what will happen.",
+      "id": "english-greading-strategies-4",
+      "difficulty": 1,
+      "tags": [
+        "reading-strategies"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about reading strategies is true?",
+      "options": [
+        "Predict",
+        "Summarise",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Guess what happens next.",
+      "id": "english-greading-strategies-5",
+      "difficulty": 1,
+      "tags": [
+        "reading-strategies"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a category of book called?",
+      "acceptedAnswers": [
+        "A genre"
+      ],
+      "explanation": "A genre.",
+      "id": "english-ggenres-1",
+      "difficulty": 1,
+      "tags": [
+        "genres"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Are biographies fiction or non-fiction?",
+      "acceptedAnswers": [
+        "Non-fiction - they are true"
+      ],
+      "explanation": "Non-fiction.",
+      "id": "english-ggenres-2",
+      "difficulty": 1,
+      "tags": [
+        "genres"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fiction vs non-fiction - Made-up vs true.",
+      "answer": true,
+      "explanation": "Made-up vs true.",
+      "id": "english-ggenres-3",
+      "difficulty": 1,
+      "tags": [
+        "genres"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are book categories: fiction (made-up stories - fantasy, mystery, adventure), non-fiction (true information - biographies, science), poetry, drama (plays), and reference (encyclopaedias, atlases).",
+      "acceptedAnswers": [
+        "genre"
+      ],
+      "explanation": "genre: A category of book.",
+      "id": "english-ggenres-4",
+      "difficulty": 1,
+      "tags": [
+        "genres"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about book genres is true?",
+      "options": [
+        "Fiction vs non-fiction",
+        "Poetry and plays",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Made-up vs true.",
+      "id": "english-ggenres-5",
+      "difficulty": 1,
+      "tags": [
+        "genres"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the sequence of events in a story called?",
+      "acceptedAnswers": [
+        "The plot"
+      ],
+      "explanation": "The plot.",
+      "id": "english-gstory-elements-1",
+      "difficulty": 1,
+      "tags": [
+        "story-elements"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the story's message called?",
+      "acceptedAnswers": [
+        "The theme"
+      ],
+      "explanation": "The theme.",
+      "id": "english-gstory-elements-2",
+      "difficulty": 1,
+      "tags": [
+        "story-elements"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: plot - The sequence of events.",
+      "answer": true,
+      "explanation": "The sequence of events.",
+      "id": "english-gstory-elements-3",
+      "difficulty": 1,
+      "tags": [
+        "story-elements"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Story elements: characters (people/animals), setting (time and place), _____ (the events - beginning, middle, end), conflict (the problem) and resolution (how it's solved), and theme (the message or lesson).",
+      "acceptedAnswers": [
+        "plot"
+      ],
+      "explanation": "plot: What happens in the story.",
+      "id": "english-gstory-elements-4",
+      "difficulty": 1,
+      "tags": [
+        "story-elements"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each elements of a story word to its meaning:",
+      "pairs": [
+        {
+          "left": "plot",
+          "right": "What happens in the story."
+        },
+        {
+          "left": "conflict",
+          "right": "The problem characters face."
+        },
+        {
+          "left": "resolution",
+          "right": "How the problem is solved."
+        },
+        {
+          "left": "theme",
+          "right": "The central message."
+        }
+      ],
+      "explanation": "plot = What happens in the story.; conflict = The problem characters face.; resolution = How the problem is solved.; theme = The central message.",
+      "id": "english-gstory-elements-5",
+      "difficulty": 1,
+      "tags": [
+        "story-elements"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the first version of a piece of writing called?",
+      "acceptedAnswers": [
+        "A draft"
+      ],
+      "explanation": "A draft.",
+      "id": "english-gwriting-process-1",
+      "difficulty": 1,
+      "tags": [
+        "writing-process"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What step means fixing spelling and grammar?",
+      "acceptedAnswers": [
+        "Editing"
+      ],
+      "explanation": "Editing.",
+      "id": "english-gwriting-process-2",
+      "difficulty": 1,
+      "tags": [
+        "writing-process"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: five steps - Plan, draft, revise, edit, publish.",
+      "answer": true,
+      "explanation": "Plan, draft, revise, edit, publish.",
+      "id": "english-gwriting-process-3",
+      "difficulty": 1,
+      "tags": [
+        "writing-process"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The writing process: 1) prewrite (brainstorm ideas), 2) _____ (get ideas down), 3) revise (improve content and order), 4) edit (fix spelling, grammar, punctuation), 5) publish (share the final copy).",
+      "acceptedAnswers": [
+        "draft"
+      ],
+      "explanation": "draft: The first version of writing.",
+      "id": "english-gwriting-process-4",
+      "difficulty": 1,
+      "tags": [
+        "writing-process"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each the writing process word to its meaning:",
+      "pairs": [
+        {
+          "left": "draft",
+          "right": "The first version of writing."
+        },
+        {
+          "left": "revise",
+          "right": "To improve the content."
+        },
+        {
+          "left": "edit",
+          "right": "To fix mistakes."
+        },
+        {
+          "left": "publish",
+          "right": "To share the final version."
+        }
+      ],
+      "explanation": "draft = The first version of writing.; revise = To improve the content.; edit = To fix mistakes.; publish = To share the final version.",
+      "id": "english-gwriting-process-5",
+      "difficulty": 1,
+      "tags": [
+        "writing-process"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What comparison uses 'like' or 'as'?",
+      "acceptedAnswers": [
+        "A simile"
+      ],
+      "explanation": "A simile.",
+      "id": "english-gfigurative-language-1",
+      "difficulty": 1,
+      "tags": [
+        "figurative-language"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What figure of speech says something IS something else?",
+      "acceptedAnswers": [
+        "A metaphor"
+      ],
+      "explanation": "A metaphor.",
+      "id": "english-gfigurative-language-2",
+      "difficulty": 1,
+      "tags": [
+        "figurative-language"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: simile - Like/as comparison.",
+      "answer": true,
+      "explanation": "Like/as comparison.",
+      "id": "english-gfigurative-language-3",
+      "difficulty": 1,
+      "tags": [
+        "figurative-language"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Figurative language goes beyond literal meaning: a _____ compares with like/as ('brave as a lion'), a metaphor says something IS something ('time is money'), personification gives human traits to non-humans ('the wind whispered').",
+      "acceptedAnswers": [
+        "simile"
+      ],
+      "explanation": "simile: Comparison using 'like' or 'as'.",
+      "id": "english-gfigurative-language-4",
+      "difficulty": 1,
+      "tags": [
+        "figurative-language"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about figurative language is true?",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Like/as comparison.",
+      "id": "english-gfigurative-language-5",
+      "difficulty": 1,
+      "tags": [
+        "figurative-language"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many syllables in a haiku?",
+      "acceptedAnswers": [
+        "5-7-5 (17 total)"
+      ],
+      "explanation": "5, then 7, then 5.",
+      "id": "english-gpoetry-forms-1",
+      "difficulty": 1,
+      "tags": [
+        "poetry-forms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is poetry without rhyme called?",
+      "acceptedAnswers": [
+        "Free verse"
+      ],
+      "explanation": "Free verse.",
+      "id": "english-gpoetry-forms-2",
+      "difficulty": 1,
+      "tags": [
+        "poetry-forms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: haiku 5-7-5 - Three lines, 5-7-5 syllables.",
+      "answer": true,
+      "explanation": "Three lines, 5-7-5 syllables.",
+      "id": "english-gpoetry-forms-3",
+      "difficulty": 1,
+      "tags": [
+        "poetry-forms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Poetry forms: a rhyming couplet (two lines that rhyme, AABB), a _____ (Japanese 3-line poem, 5-7-5 syllables, often about nature), limericks (funny 5-line AABBA), and free verse (no rhyme needed).",
+      "acceptedAnswers": [
+        "haiku"
+      ],
+      "explanation": "haiku: A 3-line 5-7-5 Japanese poem.",
+      "id": "english-gpoetry-forms-4",
+      "difficulty": 1,
+      "tags": [
+        "poetry-forms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each forms of poetry word to its meaning:",
+      "pairs": [
+        {
+          "left": "haiku",
+          "right": "A 3-line 5-7-5 Japanese poem."
+        },
+        {
+          "left": "couplet",
+          "right": "Two rhyming lines."
+        },
+        {
+          "left": "free verse",
+          "right": "Poetry without rhyme."
+        },
+        {
+          "left": "imagery",
+          "right": "Words that paint pictures."
+        }
+      ],
+      "explanation": "haiku = A 3-line 5-7-5 Japanese poem.; couplet = Two rhyming lines.; free verse = Poetry without rhyme.; imagery = Words that paint pictures.",
+      "id": "english-gpoetry-forms-5",
+      "difficulty": 1,
+      "tags": [
+        "poetry-forms"
+      ],
+      "imageId": "rhyme"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the set of words you know called?",
+      "acceptedAnswers": [
+        "Your vocabulary"
+      ],
+      "explanation": "Vocabulary.",
+      "id": "english-gvocabulary-building-1",
+      "difficulty": 1,
+      "tags": [
+        "vocabulary-building"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What hints at a word's meaning from nearby words?",
+      "acceptedAnswers": [
+        "Context clues"
+      ],
+      "explanation": "Context clues.",
+      "id": "english-gvocabulary-building-2",
+      "difficulty": 1,
+      "tags": [
+        "vocabulary-building"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: context clues - Nearby words hint at meaning.",
+      "answer": true,
+      "explanation": "Nearby words hint at meaning.",
+      "id": "english-gvocabulary-building-3",
+      "difficulty": 1,
+      "tags": [
+        "vocabulary-building"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Build _____ by: reading widely, using a dictionary/thesaurus, learning word roots (e.g.",
+      "acceptedAnswers": [
+        "vocabulary"
+      ],
+      "explanation": "vocabulary: The words you know.",
+      "id": "english-gvocabulary-building-4",
+      "difficulty": 1,
+      "tags": [
+        "vocabulary-building"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about building vocabulary is true?",
+      "options": [
+        "Context clues",
+        "Word roots",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nearby words hint at meaning.",
+      "id": "english-gvocabulary-building-5",
+      "difficulty": 1,
+      "tags": [
+        "vocabulary-building"
+      ],
+      "imageId": "alphabet"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you do with your eyes when speaking to someone?",
+      "acceptedAnswers": [
+        "Make eye contact"
+      ],
+      "explanation": "Eye contact.",
+      "id": "english-gspeaking-listening-1",
+      "difficulty": 1,
+      "tags": [
+        "speaking-listening"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should a good listener avoid doing?",
+      "acceptedAnswers": [
+        "Interrupting"
+      ],
+      "explanation": "Don't interrupt.",
+      "id": "english-gspeaking-listening-2",
+      "difficulty": 1,
+      "tags": [
+        "speaking-listening"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: eye contact - Look at the listener.",
+      "answer": true,
+      "explanation": "Look at the listener.",
+      "id": "english-gspeaking-listening-3",
+      "difficulty": 1,
+      "tags": [
+        "speaking-listening"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "These skills help in class _____s, debates and everyday conversations.",
+      "acceptedAnswers": [
+        "presentation"
+      ],
+      "explanation": "presentation: Speaking to a group.",
+      "id": "english-gspeaking-listening-4",
+      "difficulty": 1,
+      "tags": [
+        "speaking-listening"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about speaking and listening skills is true?",
+      "options": [
+        "Eye contact",
+        "Don't interrupt",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Look at the listener.",
+      "id": "english-gspeaking-listening-5",
+      "difficulty": 1,
+      "tags": [
+        "speaking-listening"
+      ],
+      "imageId": "letters"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the 'i before e' rule?",
+      "acceptedAnswers": [
+        "I before e except after c"
+      ],
+      "explanation": "Receive, but science!",
+      "id": "english-gspelling-rules-1",
+      "difficulty": 1,
+      "tags": [
+        "spelling-rules"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens to 'run' when adding -ing?",
+      "acceptedAnswers": [
+        "Double the n: running"
+      ],
+      "explanation": "running.",
+      "id": "english-gspelling-rules-2",
+      "difficulty": 1,
+      "tags": [
+        "spelling-rules"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: i before e - ...except after c.",
+      "answer": true,
+      "explanation": "...except after c.",
+      "id": "english-gspelling-rules-3",
+      "difficulty": 1,
+      "tags": [
+        "spelling-rules"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Useful _____s: i before e except after c (receive, ceiling, but science, weird); double the consonant when adding -ing/-ed to short words (run → running, hop → hopped); drop the silent e before adding -ing (make → making); change y to i before -es (happy → happier).",
+      "acceptedAnswers": [
+        "spelling rule",
+        "spelling-rule"
+      ],
+      "explanation": "spelling rule: A pattern to spell correctly.",
+      "id": "english-gspelling-rules-4",
+      "difficulty": 1,
+      "tags": [
+        "spelling-rules"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about spelling rules is true?",
+      "options": [
+        "I before e",
+        "Double consonants",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "...except after c.",
+      "id": "english-gspelling-rules-5",
+      "difficulty": 1,
+      "tags": [
+        "spelling-rules"
+      ],
+      "imageId": "punctuation"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What book lists words with meanings?",
+      "acceptedAnswers": [
+        "A dictionary"
+      ],
+      "explanation": "A dictionary.",
+      "id": "english-gdictionary-skills-1",
+      "difficulty": 1,
+      "tags": [
+        "dictionary-skills"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In what order are dictionary words listed?",
+      "acceptedAnswers": [
+        "Alphabetically (A-Z)"
+      ],
+      "explanation": "Alphabetical order.",
+      "id": "english-gdictionary-skills-2",
+      "difficulty": 1,
+      "tags": [
+        "dictionary-skills"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: alphabetical order - Words are in A-Z order.",
+      "answer": true,
+      "explanation": "Words are in A-Z order.",
+      "id": "english-gdictionary-skills-3",
+      "difficulty": 1,
+      "tags": [
+        "dictionary-skills"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Using a _____ is known for: A reference book of words and meanings.",
+      "acceptedAnswers": [
+        "dictionary"
+      ],
+      "explanation": "dictionary: A reference book of words and meanings.",
+      "id": "english-gdictionary-skills-4",
+      "difficulty": 1,
+      "tags": [
+        "dictionary-skills"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about using a dictionary is true?",
+      "options": [
+        "Alphabetical order",
+        "Guide words",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Words are in A-Z order.",
+      "id": "english-gdictionary-skills-5",
+      "difficulty": 1,
+      "tags": [
+        "dictionary-skills"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a short version with main points called?",
+      "acceptedAnswers": [
+        "A summary"
+      ],
+      "explanation": "A summary.",
+      "id": "english-gsummarising-1",
+      "difficulty": 1,
+      "tags": [
+        "summarising"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the main point of a text called?",
+      "acceptedAnswers": [
+        "The main idea"
+      ],
+      "explanation": "The main idea.",
+      "id": "english-gsummarising-2",
+      "difficulty": 1,
+      "tags": [
+        "summarising"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: own words - Don't copy sentences.",
+      "answer": true,
+      "explanation": "Don't copy sentences.",
+      "id": "english-gsummarising-3",
+      "difficulty": 1,
+      "tags": [
+        "summarising"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A good _____ keeps the most important information.",
+      "acceptedAnswers": [
+        "summary"
+      ],
+      "explanation": "summary: A brief retelling of main points.",
+      "id": "english-gsummarising-4",
+      "difficulty": 1,
+      "tags": [
+        "summarising"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about summarising texts is true?",
+      "options": [
+        "Own words",
+        "Much shorter",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Don't copy sentences.",
+      "id": "english-gsummarising-5",
+      "difficulty": 1,
+      "tags": [
+        "summarising"
+      ],
+      "imageId": "storybook"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What do pronouns do?",
+      "acceptedAnswers": [
+        "They take the place of names"
+      ],
+      "explanation": "A pronoun replaces a noun so you do not repeat the name.",
+      "id": "english-gpronouns-1",
+      "difficulty": 1,
+      "tags": [
+        "pronouns"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: personal pronouns - I, you, he, she, it, we and they are personal pronouns.",
+      "answer": true,
+      "explanation": "I, you, he, she, it, we and they are personal pronouns.",
+      "id": "english-gpronouns-2",
+      "difficulty": 1,
+      "tags": [
+        "pronouns"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s take the place of a noun so you do not repeat it.",
+      "acceptedAnswers": [
+        "pronoun"
+      ],
+      "explanation": "pronoun: A word used instead of a name.",
+      "id": "english-gpronouns-3",
+      "difficulty": 1,
+      "tags": [
+        "pronouns"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pronouns is true?",
+      "options": [
+        "Personal pronouns",
+        "Clearer writing",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "I, you, he, she, it, we and they are personal pronouns.",
+      "id": "english-gpronouns-4",
+      "difficulty": 1,
+      "tags": [
+        "pronouns"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pronouns is correct?",
+      "options": [
+        "Clearer writing",
+        "Personal pronouns",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Replacing names with pronouns keeps writing tidy.",
+      "id": "english-gpronouns-5",
+      "difficulty": 1,
+      "tags": [
+        "pronouns"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which word is an interjection?",
+      "acceptedAnswers": [
+        "Ouch"
+      ],
+      "explanation": "Ouch shows that someone feels pain.",
+      "id": "english-ginterjections-1",
+      "difficulty": 1,
+      "tags": [
+        "interjections"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: feelings in words - Interjections show feelings in a flash.",
+      "answer": true,
+      "explanation": "Interjections show feelings in a flash.",
+      "id": "english-ginterjections-2",
+      "difficulty": 1,
+      "tags": [
+        "interjections"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An _____ is a short sound that shows a feeling: ouch for pain, wow for surprise, hooray for joy, and uh-oh for worry.",
+      "acceptedAnswers": [
+        "interjection"
+      ],
+      "explanation": "interjection: A small word that shows a feeling.",
+      "id": "english-ginterjections-3",
+      "difficulty": 1,
+      "tags": [
+        "interjections"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about interjections is true?",
+      "options": [
+        "Feelings in words",
+        "More used in speech",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Interjections show feelings in a flash.",
+      "id": "english-ginterjections-4",
+      "difficulty": 1,
+      "tags": [
+        "interjections"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about interjections is correct?",
+      "options": [
+        "More used in speech",
+        "Feelings in words",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "People say interjections much more than they write them.",
+      "id": "english-ginterjections-5",
+      "difficulty": 1,
+      "tags": [
+        "interjections"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which question word asks about a reason?",
+      "acceptedAnswers": [
+        "Why"
+      ],
+      "explanation": "We use why when we want to know why something happened.",
+      "id": "english-gquestion-words-1",
+      "difficulty": 1,
+      "tags": [
+        "question-words"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: six helpers - Who, what, when, where, why and how are the main question words.",
+      "answer": true,
+      "explanation": "Who, what, when, where, why and how are the main question words.",
+      "id": "english-gquestion-words-2",
+      "difficulty": 1,
+      "tags": [
+        "question-words"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ asks about a person, what about a thing, when about time, where about a place, why about a reason and how about a way or a method.",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "who: Asks about a person.",
+      "id": "english-gquestion-words-3",
+      "difficulty": 1,
+      "tags": [
+        "question-words"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about question words is true?",
+      "options": [
+        "Six helpers",
+        "Clear answers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Who, what, when, where, why and how are the main question words.",
+      "id": "english-gquestion-words-4",
+      "difficulty": 1,
+      "tags": [
+        "question-words"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about question words is correct?",
+      "options": [
+        "Clear answers",
+        "Six helpers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The right question word gives a much more useful answer.",
+      "id": "english-gquestion-words-5",
+      "difficulty": 1,
+      "tags": [
+        "question-words"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which article goes before 'orange'?",
+      "acceptedAnswers": [
+        "An"
+      ],
+      "explanation": "An is used before a vowel sound.",
+      "id": "english-garticles-1",
+      "difficulty": 1,
+      "tags": [
+        "articles"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: a and an - We use a and an when a thing is not specific.",
+      "answer": true,
+      "explanation": "We use a and an when a thing is not specific.",
+      "id": "english-garticles-2",
+      "difficulty": 1,
+      "tags": [
+        "articles"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are the words a, an and the.",
+      "acceptedAnswers": [
+        "article"
+      ],
+      "explanation": "article: The word a, an or the before a noun.",
+      "id": "english-garticles-3",
+      "difficulty": 1,
+      "tags": [
+        "articles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about articles is true?",
+      "options": [
+        "A and an",
+        "An before a vowel sound",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "We use a and an when a thing is not specific.",
+      "id": "english-garticles-4",
+      "difficulty": 1,
+      "tags": [
+        "articles"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about articles is correct?",
+      "options": [
+        "An before a vowel sound",
+        "A and an",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "We say an apple but a university.",
+      "id": "english-garticles-5",
+      "difficulty": 1,
+      "tags": [
+        "articles"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the prefix 'un-' mean?",
+      "acceptedAnswers": [
+        "Not"
+      ],
+      "explanation": "Adding un- to a word usually means the opposite.",
+      "id": "english-gprefixes-1",
+      "difficulty": 1,
+      "tags": [
+        "prefixes"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: un- means not - Unhappy means not happy.",
+      "answer": true,
+      "explanation": "Unhappy means not happy.",
+      "id": "english-gprefixes-2",
+      "difficulty": 1,
+      "tags": [
+        "prefixes"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a group of letters added to the front of a word that changes its meaning.",
+      "acceptedAnswers": [
+        "prefix"
+      ],
+      "explanation": "prefix: Letters added to the front of a word.",
+      "id": "english-gprefixes-3",
+      "difficulty": 1,
+      "tags": [
+        "prefixes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about prefixes is true?",
+      "options": [
+        "Un- means not",
+        "Re- means again",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Unhappy means not happy.",
+      "id": "english-gprefixes-4",
+      "difficulty": 1,
+      "tags": [
+        "prefixes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about prefixes is correct?",
+      "options": [
+        "Re- means again",
+        "Un- means not",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Retell means to tell again.",
+      "id": "english-gprefixes-5",
+      "difficulty": 1,
+      "tags": [
+        "prefixes"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does the suffix '-ful' mean?",
+      "acceptedAnswers": [
+        "Full of"
+      ],
+      "explanation": "Words ending in -ful mean full of something.",
+      "id": "english-gsuffixes-1",
+      "difficulty": 1,
+      "tags": [
+        "suffixes"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: -er compares - Taller compares two things.",
+      "answer": true,
+      "explanation": "Taller compares two things.",
+      "id": "english-gsuffixes-2",
+      "difficulty": 1,
+      "tags": [
+        "suffixes"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is added to the end of a word and changes its meaning or word class.",
+      "acceptedAnswers": [
+        "suffix"
+      ],
+      "explanation": "suffix: Letters added to the end of a word.",
+      "id": "english-gsuffixes-3",
+      "difficulty": 1,
+      "tags": [
+        "suffixes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about suffixes is true?",
+      "options": [
+        "-er compares",
+        "-ful means full of",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Taller compares two things.",
+      "id": "english-gsuffixes-4",
+      "difficulty": 1,
+      "tags": [
+        "suffixes"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about suffixes is correct?",
+      "options": [
+        "-ful means full of",
+        "-er compares",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Joyful means full of joy.",
+      "id": "english-gsuffixes-5",
+      "difficulty": 1,
+      "tags": [
+        "suffixes"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a cupboard made of?",
+      "acceptedAnswers": [
+        "A cup and a board"
+      ],
+      "explanation": "Cupboard is a compound word made from cup and board.",
+      "id": "english-gcompound-words-1",
+      "difficulty": 1,
+      "tags": [
+        "compound-words"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two words, one meaning - A sunflower is a sun and a flower together.",
+      "answer": true,
+      "explanation": "A sunflower is a sun and a flower together.",
+      "id": "english-gcompound-words-2",
+      "difficulty": 1,
+      "tags": [
+        "compound-words"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is made by joining two smaller words: a sunflower is a sun and a flower, a bookshelf is a book and a shelf, and a cupboard is a cup and a board.",
+      "acceptedAnswers": [
+        "compound word",
+        "compound-word"
+      ],
+      "explanation": "compound word: A word made of two words joined together.",
+      "id": "english-gcompound-words-3",
+      "difficulty": 1,
+      "tags": [
+        "compound-words"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about compound words is true?",
+      "options": [
+        "Two words, one meaning",
+        "Three ways to write",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A sunflower is a sun and a flower together.",
+      "id": "english-gcompound-words-4",
+      "difficulty": 1,
+      "tags": [
+        "compound-words"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about compound words is correct?",
+      "options": [
+        "Three ways to write",
+        "Two words, one meaning",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Compound words can be joined, spaced or hyphenated.",
+      "id": "english-gcompound-words-5",
+      "difficulty": 1,
+      "tags": [
+        "compound-words"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does 'break the ice' mean?",
+      "acceptedAnswers": [
+        "To make people feel more comfortable"
+      ],
+      "explanation": "We break the ice when meeting someone new.",
+      "id": "english-gidioms-1",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: not literal - It is raining cats and dogs does not mean animals are falling.",
+      "answer": true,
+      "explanation": "It is raining cats and dogs does not mean animals are falling.",
+      "id": "english-gidioms-2",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "An _____ is a group of words whose meaning is not simply the sum of the words: it is raining cats and dogs means it is raining heavily, and break the ice means to make people feel more comfortable.",
+      "acceptedAnswers": [
+        "idiom"
+      ],
+      "explanation": "idiom: A phrase with a meaning that is not literal.",
+      "id": "english-gidioms-3",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about idioms is true?",
+      "options": [
+        "Not literal",
+        "Used in stories",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is raining cats and dogs does not mean animals are falling.",
+      "id": "english-gidioms-4",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about idioms is correct?",
+      "options": [
+        "Used in stories",
+        "Not literal",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Idioms make writing sound natural and lively.",
+      "id": "english-gidioms-5",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does 'actions speak louder than words' mean?",
+      "acceptedAnswers": [
+        "What you do matters more than what you say"
+      ],
+      "explanation": "The proverb reminds us that doing good counts more than talking about it.",
+      "id": "english-gproverbs-1",
+      "difficulty": 1,
+      "tags": [
+        "proverbs"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: old advice - Many proverbs were first used by farmers and families.",
+      "answer": true,
+      "explanation": "Many proverbs were first used by farmers and families.",
+      "id": "english-gproverbs-2",
+      "difficulty": 1,
+      "tags": [
+        "proverbs"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are wise sayings that pass from generation to generation, such as actions speak louder than words or better late than never.",
+      "acceptedAnswers": [
+        "proverb"
+      ],
+      "explanation": "proverb: A short traditional saying with a lesson.",
+      "id": "english-gproverbs-3",
+      "difficulty": 1,
+      "tags": [
+        "proverbs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about proverbs is true?",
+      "options": [
+        "Old advice",
+        "Every language has them",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many proverbs were first used by farmers and families.",
+      "id": "english-gproverbs-4",
+      "difficulty": 1,
+      "tags": [
+        "proverbs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about proverbs is correct?",
+      "options": [
+        "Every language has them",
+        "Old advice",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Different cultures have their own versions of the same sayings.",
+      "id": "english-gproverbs-5",
+      "difficulty": 1,
+      "tags": [
+        "proverbs"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is alliteration?",
+      "acceptedAnswers": [
+        "Using words that start with the same sound"
+      ],
+      "explanation": "Alliteration makes language rhythmical and memorable.",
+      "id": "english-galliteration-1",
+      "difficulty": 1,
+      "tags": [
+        "alliteration"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: same first sound - Alliteration matches the first sound, not always the same letter.",
+      "answer": true,
+      "explanation": "Alliteration matches the first sound, not always the same letter.",
+      "id": "english-galliteration-2",
+      "difficulty": 1,
+      "tags": [
+        "alliteration"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ is the use of words that begin with the same sound, and poets use it to make language catchy and fun.",
+      "acceptedAnswers": [
+        "alliteration"
+      ],
+      "explanation": "alliteration: Words beginning with the same sound.",
+      "id": "english-galliteration-3",
+      "difficulty": 1,
+      "tags": [
+        "alliteration"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about alliteration is true?",
+      "options": [
+        "Same first sound",
+        "Fun to say",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alliteration matches the first sound, not always the same letter.",
+      "id": "english-galliteration-4",
+      "difficulty": 1,
+      "tags": [
+        "alliteration"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about alliteration is correct?",
+      "options": [
+        "Fun to say",
+        "Same first sound",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tongue twisters show off alliteration.",
+      "id": "english-galliteration-5",
+      "difficulty": 1,
+      "tags": [
+        "alliteration"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which word is an example of onomatopoeia?",
+      "acceptedAnswers": [
+        "Buzz"
+      ],
+      "explanation": "Buzz copies the sound a bee makes.",
+      "id": "english-gonomatopoeia-1",
+      "difficulty": 1,
+      "tags": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sound words - Buzz, splash and creak copy the sounds they describe.",
+      "answer": true,
+      "explanation": "Buzz, splash and creak copy the sounds they describe.",
+      "id": "english-gonomatopoeia-2",
+      "difficulty": 1,
+      "tags": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ are words that imitate the sound they describe: a dog barks, a door goes creak, water goes splash, and a bell goes ding.",
+      "acceptedAnswers": [
+        "onomatopoeia"
+      ],
+      "explanation": "onomatopoeia: A word that copies a sound.",
+      "id": "english-gonomatopoeia-3",
+      "difficulty": 1,
+      "tags": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about onomatopoeia is true?",
+      "options": [
+        "Sound words",
+        "From Greek",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Buzz, splash and creak copy the sounds they describe.",
+      "id": "english-gonomatopoeia-4",
+      "difficulty": 1,
+      "tags": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about onomatopoeia is correct?",
+      "options": [
+        "From Greek",
+        "Sound words",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The word means to name with a voice.",
+      "id": "english-gonomatopoeia-5",
+      "difficulty": 1,
+      "tags": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a good instruction step like?",
+      "acceptedAnswers": [
+        "One action starting with a verb"
+      ],
+      "explanation": "Short clear steps are easier to follow.",
+      "id": "english-ginstructions-writing-1",
+      "difficulty": 1,
+      "tags": [
+        "instructions-writing"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: one action per step - Clear instructions do one thing at a time.",
+      "answer": true,
+      "explanation": "Clear instructions do one thing at a time.",
+      "id": "english-ginstructions-writing-2",
+      "difficulty": 1,
+      "tags": [
+        "instructions-writing"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Good _____s start with what you need, then give the steps in order using words like first, next and finally.",
+      "acceptedAnswers": [
+        "instruction"
+      ],
+      "explanation": "instruction: A set of steps telling someone what to do.",
+      "id": "english-ginstructions-writing-3",
+      "difficulty": 1,
+      "tags": [
+        "instructions-writing"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about writing instructions is true?",
+      "options": [
+        "One action per step",
+        "Test them",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Clear instructions do one thing at a time.",
+      "id": "english-ginstructions-writing-4",
+      "difficulty": 1,
+      "tags": [
+        "instructions-writing"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about writing instructions is correct?",
+      "options": [
+        "Test them",
+        "One action per step",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Asking someone else to follow your instructions shows what is unclear.",
+      "id": "english-ginstructions-writing-5",
+      "difficulty": 1,
+      "tags": [
+        "instructions-writing"
+      ]
     }
   ],
   "assets": [
     {
       "id": "alphabet",
-      "full": "images/alphabet.webp",
-      "thumb": "images/alphabet.thumb.webp"
+      "full": "images/standardized/alphabet.webp",
+      "thumb": "images/standardized/alphabet.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "letters",
-      "full": "images/letters.webp",
-      "thumb": "images/letters.thumb.webp"
+      "full": "images/standardized/letters.webp",
+      "thumb": "images/standardized/letters.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "punctuation",
-      "full": "images/punctuation.webp",
-      "thumb": "images/punctuation.thumb.webp"
+      "full": "images/standardized/punctuation.webp",
+      "thumb": "images/standardized/punctuation.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "rhyme",
-      "full": "images/rhyme.webp",
-      "thumb": "images/rhyme.thumb.webp"
+      "full": "images/standardized/rhyme.webp",
+      "thumb": "images/standardized/rhyme.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "storybook",
-      "full": "images/storybook.webp",
-      "thumb": "images/storybook.thumb.webp"
+      "full": "images/standardized/storybook.webp",
+      "thumb": "images/standardized/storybook.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "describing",
-      "full": "images/describing.webp",
-      "thumb": "images/describing.thumb.webp"
+      "full": "images/standardized/describing.webp",
+      "thumb": "images/standardized/describing.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "pronouns-steps",
+      "full": "images/english-language/pronouns-steps.svg",
+      "thumb": "images/english-language/pronouns-steps.svg",
+      "alt": "Pronouns in a sentence"
+    },
+    {
+      "id": "interjections-steps",
+      "full": "images/english-language/interjections-steps.svg",
+      "thumb": "images/english-language/interjections-steps.svg",
+      "alt": "Words that show feelings"
+    },
+    {
+      "id": "question-words-steps",
+      "full": "images/english-language/question-words-steps.svg",
+      "thumb": "images/english-language/question-words-steps.svg",
+      "alt": "Asking well"
+    },
+    {
+      "id": "articles-steps",
+      "full": "images/english-language/articles-steps.svg",
+      "thumb": "images/english-language/articles-steps.svg",
+      "alt": "Choosing a, an or the"
+    },
+    {
+      "id": "prefixes-steps",
+      "full": "images/english-language/prefixes-steps.svg",
+      "thumb": "images/english-language/prefixes-steps.svg",
+      "alt": "Adding a prefix"
+    },
+    {
+      "id": "suffixes-steps",
+      "full": "images/english-language/suffixes-steps.svg",
+      "thumb": "images/english-language/suffixes-steps.svg",
+      "alt": "Adding a suffix"
+    },
+    {
+      "id": "compound-words-steps",
+      "full": "images/english-language/compound-words-steps.svg",
+      "thumb": "images/english-language/compound-words-steps.svg",
+      "alt": "Making compound words"
+    },
+    {
+      "id": "idioms-steps",
+      "full": "images/english-language/idioms-steps.svg",
+      "thumb": "images/english-language/idioms-steps.svg",
+      "alt": "Using an idiom"
+    },
+    {
+      "id": "proverbs-steps",
+      "full": "images/english-language/proverbs-steps.svg",
+      "thumb": "images/english-language/proverbs-steps.svg",
+      "alt": "A proverb"
+    },
+    {
+      "id": "alliteration-steps",
+      "full": "images/english-language/alliteration-steps.svg",
+      "thumb": "images/english-language/alliteration-steps.svg",
+      "alt": "Making alliteration"
+    },
+    {
+      "id": "onomatopoeia-steps",
+      "full": "images/english-language/onomatopoeia-steps.svg",
+      "thumb": "images/english-language/onomatopoeia-steps.svg",
+      "alt": "Sound words"
+    },
+    {
+      "id": "instructions-writing-steps",
+      "full": "images/english-language/instructions-writing-steps.svg",
+      "thumb": "images/english-language/instructions-writing-steps.svg",
+      "alt": "Writing instructions"
     }
   ],
   "attributions": {
@@ -337,6 +6264,114 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Young_child_drawing_plans_in_Osaka,_Japan)_-_DPLA_-_861c2f4276154f3cd39cdca394c8762b.jpg",
       "attributionRequired": true
+    },
+    "pronouns-steps": {
+      "title": "Pronouns in a sentence (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "interjections-steps": {
+      "title": "Words that show feelings (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "question-words-steps": {
+      "title": "Asking well (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "articles-steps": {
+      "title": "Choosing a, an or the (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "prefixes-steps": {
+      "title": "Adding a prefix (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "suffixes-steps": {
+      "title": "Adding a suffix (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "compound-words-steps": {
+      "title": "Making compound words (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "idioms-steps": {
+      "title": "Using an idiom (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "proverbs-steps": {
+      "title": "A proverb (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "alliteration-steps": {
+      "title": "Making alliteration (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "onomatopoeia-steps": {
+      "title": "Sound words (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "instructions-writing-steps": {
+      "title": "Writing instructions (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

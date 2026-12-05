@@ -36,6 +36,7 @@ from content_lib import (  # noqa: E402
     short_hash,
     validate_library,
     validate_pack,
+    validate_quality,
     write_json,
 )
 
@@ -71,6 +72,10 @@ def collect_packs(content_dir: str) -> tuple[list[dict], list[str]]:
         except json.JSONDecodeError as error:
             problems.append(f"{relative}: invalid JSON ({error})")
             continue
+        if isinstance(pack, dict) and not pack.get('entries') and not pack.get('questions'):
+            problems.extend(validate_pack(pack, source=relative))
+            print(f"draft {relative}: empty collection kept out of the published library")
+            continue
         packs.append(pack)
         problems.extend(validate_pack(pack, source=relative))
     return packs, problems
@@ -85,6 +90,7 @@ def check_publishable(content_dir: str, packs: list[dict]) -> list[str]:
     the change.
     """
     problems: list[str] = validate_library(packs, content_dir=content_dir)
+    problems.extend(validate_quality(packs))
 
     library_path = os.path.join(content_dir, "library.json")
     if not os.path.exists(library_path):
@@ -102,6 +108,19 @@ def check_publishable(content_dir: str, packs: list[dict]) -> list[str]:
         problems.append("library.json: libraryVersion is required")
     if not isinstance(library.get("libraryVersionNumber"), int) or library.get("libraryVersionNumber", 0) < 1:
         problems.append("library.json: libraryVersionNumber must be a whole number of at least 1")
+
+    # Optional media origin (for example a Cloudflare R2 public domain).
+    # Pack JSON and the manifest always stay on the content origin; only
+    # image files are fetched from assetsBaseUrl, and it must be https.
+    assets_base_url = library.get("assetsBaseUrl")
+    if assets_base_url is not None:
+        if not isinstance(assets_base_url, str) or not assets_base_url.startswith("https://"):
+            problems.append(
+                "library.json: assetsBaseUrl must be an https URL (or removed to keep "
+                "media on the content origin)"
+            )
+        elif assets_base_url.endswith("/") is False:
+            problems.append("library.json: assetsBaseUrl must end with a /")
 
     # A pack may only use fields that the library promises the app can read.
     declared_min = library.get("minAppVersion", "1.0.0")
@@ -226,9 +245,17 @@ def build(args: argparse.Namespace) -> int:
                 source_rel = asset[source_key]
                 source_path = os.path.join(args.content_dir, source_rel)
                 digest = sha256_file(source_path)
-                target_name = f"{short_hash(digest)}" + (
-                    ".thumb.webp" if kind == "image-thumb" else ".webp"
-                )
+                # Keep the real file type: photos are webp, diagrams are svg.
+                ext = os.path.splitext(source_rel)[1].lower()
+                if ext not in (".webp", ".svg", ".png", ".jpg"):
+                    ext = ".webp"
+                if kind == "image-thumb" and ext == ".svg":
+                    suffix = ".thumb.svg"  # svg scales, but keep full/thumb distinct paths
+                elif kind == "image-thumb":
+                    suffix = ".thumb" + ext
+                else:
+                    suffix = ext
+                target_name = f"{short_hash(digest)}{suffix}"
                 target_rel = f"images/{target_name}"
                 target_path = os.path.join(args.out_dir, target_rel)
                 if not os.path.exists(target_path):
@@ -305,7 +332,58 @@ def build(args: argparse.Namespace) -> int:
         "generatedAt": library.get("generatedAt") or _utc_now(),
         "packs": manifest_packs,
     }
+    if isinstance(library.get("assetsBaseUrl"), str) and library["assetsBaseUrl"].startswith("https://"):
+        manifest["assetsBaseUrl"] = library["assetsBaseUrl"]
     write_json(os.path.join(args.out_dir, "manifest.json"), manifest)
+
+    # A separate feed keeps old APK manifest parsers compatible. New APKs
+    # download this complete map only after its referenced packs are installed.
+    curriculum_path = os.path.join(args.content_dir, "curriculum.json")
+    if os.path.isfile(curriculum_path):
+        with open(curriculum_path, "rb") as handle:
+            curriculum_bytes = handle.read()
+        curriculum = json.loads(curriculum_bytes)
+        expected = {f"{pack['packId']}/{entry['id']}" for pack in packs if not (pack['packId'].startswith('wow-') or pack['packId'].startswith('gk-')) for entry in pack['entries']}
+        covered = []
+        identities = set()
+        for world in curriculum['worlds']:
+            for kind, item in [('world', world)]:
+                identity = (kind, item['id'])
+                if identity in identities:
+                    raise ContentError('Curriculum has duplicate world identities.')
+                identities.add(identity)
+            for chapter in world['chapters']:
+                identity = ('chapter', chapter['id'])
+                if identity in identities:
+                    raise ContentError('Curriculum has duplicate chapter identities.')
+                identities.add(identity)
+                for lesson in chapter['lessons']:
+                    identity = ('lesson', lesson['id'])
+                    if identity in identities:
+                        raise ContentError('Curriculum has duplicate lesson identities.')
+                    identities.add(identity)
+                    for topic in lesson['topics']:
+                        covered.append(f"{topic['packId']}/{topic['entryId']}")
+                        pack = next((pack for pack in packs if pack['packId'] == topic['packId']), None)
+                        if not pack or not any(question['id'] == topic['questionId'] for question in pack['questions']):
+                            raise ContentError('Curriculum references a missing practice question.')
+        if len(covered) != len(set(covered)) or set(covered) != expected or curriculum['coreTopics'] != len(expected):
+            raise ContentError('Curriculum must cover every core topic exactly once and keep Wow Facts separate.')
+        digest = sha256_bytes(curriculum_bytes)
+        relative = f"curriculum/{digest}.json"
+        os.makedirs(os.path.join(args.out_dir, 'curriculum'), exist_ok=True)
+        with open(os.path.join(args.out_dir, relative), 'wb') as handle:
+            handle.write(curriculum_bytes)
+        write_json(os.path.join(args.out_dir, 'curriculum-manifest.json'), {
+            'schemaVersion': 1, 'version': curriculum['version'], 'versionNumber': curriculum.get('revision', 1),
+            'minAppVersion': '1.5.0', 'libraryVersionNumber': manifest['libraryVersionNumber'],
+            'path': relative, 'sha256': digest, 'bytes': len(curriculum_bytes),
+        })
+
+    # Publishing the reviewed release descriptor never uploads signing keys.
+    release_path = os.path.join(args.content_dir, 'app-release.json')
+    if os.path.isfile(release_path):
+        shutil.copy2(release_path, os.path.join(args.out_dir, 'app-release.json'))
 
     change_report = diff_manifests(last_manifest, manifest)
     report = {

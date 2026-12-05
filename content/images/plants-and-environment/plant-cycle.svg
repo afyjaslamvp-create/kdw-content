@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Verdana, Arial, sans-serif">
+<rect width="800" height="460" rx="24" fill="#ffffff"/>
+<text x="400" y="44" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f2933">Plant life cycle</text>
+<circle cx="400" cy="100" r="58" fill="#2f6fed"/>
+<text x="400" y="106" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Seed</text>
+<text x="447" y="185" text-anchor="middle" font-size="24" fill="#5b6b7c">➜</text>
+<circle cx="543" cy="204" r="58" fill="#14804a"/>
+<text x="543" y="210" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Seedling</text>
+<text x="476" y="275" text-anchor="middle" font-size="24" fill="#5b6b7c">➜</text>
+<circle cx="488" cy="371" r="58" fill="#b45309"/>
+<text x="488" y="377" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Plant</text>
+<text x="400" y="330" text-anchor="middle" font-size="24" fill="#5b6b7c">➜</text>
+<circle cx="312" cy="371" r="58" fill="#b42318"/>
+<text x="312" y="377" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Flower</text>
+<text x="324" y="275" text-anchor="middle" font-size="24" fill="#5b6b7c">➜</text>
+<circle cx="257" cy="204" r="58" fill="#7c3aed"/>
+<text x="257" y="210" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Fruit with seeds</text>
+<text x="353" y="185" text-anchor="middle" font-size="24" fill="#5b6b7c">➜</text>
+</svg>

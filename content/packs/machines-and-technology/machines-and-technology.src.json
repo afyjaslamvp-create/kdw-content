@@ -1,6 +1,6 @@
 {
   "packId": "machines-and-technology",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Machines and Technology",
   "description": "How machines help us every day.",
@@ -25,7 +25,68 @@
         "technology",
         "machines"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A machine uses a force to do work. A wheel and axle, a lever and a pulley are all simple machines.",
+        "keyWords": [
+          "technology",
+          "machines"
+        ]
+      },
+      "grade2": {
+        "body": "A machine uses a force to do work. A wheel and axle, a lever and a pulley are all simple machines. Complex machines like a car or a washing machine are made of lots of simple machines working together. Machines change the size or direction of a force. A machine never creates energy - it changes how we use it. Most machines need a power source like electricity, fuel or muscle.",
+        "keyWords": [
+          "technology",
+          "machines"
+        ]
+      },
+      "sections": [
+        {
+          "id": "machine-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A machine uses a force to do work. A wheel and axle, a lever and a pulley are all simple machines."
+          ]
+        },
+        {
+          "id": "machine-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A machine uses a force to do work. A wheel and axle, a lever and a pulley are all simple machines. Complex machines like a car or a washing machine are made of lots of simple machines working together. Machines change the size or direction of a force. A machine never creates energy - it changes how we use it. Most machines need a power source like electricity, fuel or muscle."
+          ]
+        },
+        {
+          "id": "machine-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Machines change the size or direction of a force."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A machine never creates energy - it changes how we use it."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Most machines need a power source like electricity, fuel or muscle."
+            }
+          ]
+        },
+        {
+          "id": "machine-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-legacy-machine"
+        }
+      ]
     },
     {
       "id": "gears",
@@ -44,7 +105,68 @@
         "technology",
         "gears"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Gears move power from one part of a machine to another.",
+        "keyWords": [
+          "technology",
+          "gears"
+        ]
+      },
+      "grade2": {
+        "body": "Gears move power from one part of a machine to another. If a small gear turns a big gear, the big gear turns more slowly but with more force. Gears are in clocks, bicycles, cars and robot toys. Gears in a bicycle make pedalling easier. A big gear turns more slowly but with more strength. Watches and clocks use tiny gears.",
+        "keyWords": [
+          "technology",
+          "gears"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gears-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Gears move power from one part of a machine to another."
+          ]
+        },
+        {
+          "id": "gears-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Gears move power from one part of a machine to another. If a small gear turns a big gear, the big gear turns more slowly but with more force. Gears are in clocks, bicycles, cars and robot toys. Gears in a bicycle make pedalling easier. A big gear turns more slowly but with more strength. Watches and clocks use tiny gears."
+          ]
+        },
+        {
+          "id": "gears-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Gears in a bicycle make pedalling easier."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A big gear turns more slowly but with more strength."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Watches and clocks use tiny gears."
+            }
+          ]
+        },
+        {
+          "id": "gears-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mt-q1"
+        }
+      ]
     },
     {
       "id": "electricity",
@@ -63,7 +185,68 @@
         "technology",
         "electricity"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Electricity flows through wires. When it reaches a motor it makes movement, and when it reaches a light it makes light.",
+        "keyWords": [
+          "technology",
+          "electricity"
+        ]
+      },
+      "grade2": {
+        "body": "Electricity flows through wires. When it reaches a motor it makes movement, and when it reaches a light it makes light. Electricity can come from wind, sun, water and gas as well as from coal and oil. A light bulb turns electricity into light and heat. Wind and solar power make electricity without using fuel. Never touch a broken wire - electricity can hurt you.",
+        "keyWords": [
+          "technology",
+          "electricity"
+        ]
+      },
+      "sections": [
+        {
+          "id": "electricity-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Electricity flows through wires. When it reaches a motor it makes movement, and when it reaches a light it makes light."
+          ]
+        },
+        {
+          "id": "electricity-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Electricity flows through wires. When it reaches a motor it makes movement, and when it reaches a light it makes light. Electricity can come from wind, sun, water and gas as well as from coal and oil. A light bulb turns electricity into light and heat. Wind and solar power make electricity without using fuel. Never touch a broken wire - electricity can hurt you."
+          ]
+        },
+        {
+          "id": "electricity-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "A light bulb turns electricity into light and heat."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Wind and solar power make electricity without using fuel."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Never touch a broken wire - electricity can hurt you."
+            }
+          ]
+        },
+        {
+          "id": "electricity-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mt-q3"
+        }
+      ]
     },
     {
       "id": "robot",
@@ -82,7 +265,68 @@
         "technology",
         "robots"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "A robot has a body, sensors to know what is around it, and a program that tells it what to do.",
+        "keyWords": [
+          "technology",
+          "robots"
+        ]
+      },
+      "grade2": {
+        "body": "A robot has a body, sensors to know what is around it, and a program that tells it what to do. Robots help in factories, in hospitals and in exploring places that are dangerous for people. Robots use sensors to see, hear or feel. A robot follows the instructions in its program. Some robots explore the sea and even other planets.",
+        "keyWords": [
+          "technology",
+          "robots"
+        ]
+      },
+      "sections": [
+        {
+          "id": "robot-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "A robot has a body, sensors to know what is around it, and a program that tells it what to do."
+          ]
+        },
+        {
+          "id": "robot-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "A robot has a body, sensors to know what is around it, and a program that tells it what to do. Robots help in factories, in hospitals and in exploring places that are dangerous for people. Robots use sensors to see, hear or feel. A robot follows the instructions in its program. Some robots explore the sea and even other planets."
+          ]
+        },
+        {
+          "id": "robot-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Robots use sensors to see, hear or feel."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A robot follows the instructions in its program."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Some robots explore the sea and even other planets."
+            }
+          ]
+        },
+        {
+          "id": "robot-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "mt-q4"
+        }
+      ]
     },
     {
       "id": "transport-tech",
@@ -101,7 +345,68 @@
         "technology",
         "transport"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "For thousands of years people walked, rode horses and sailed.",
+        "keyWords": [
+          "technology",
+          "transport"
+        ]
+      },
+      "grade2": {
+        "body": "For thousands of years people walked, rode horses and sailed. The steam engine, the train, the car and the aeroplane each made travel much faster. Now electric trains and electric cars are making it cleaner again. The first steam trains ran in the early 1800s. Electric cars make no exhaust at the tailpipe. Trains are usually the fastest way to travel long distances on land.",
+        "keyWords": [
+          "technology",
+          "transport"
+        ]
+      },
+      "sections": [
+        {
+          "id": "transport-tech-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "For thousands of years people walked, rode horses and sailed."
+          ]
+        },
+        {
+          "id": "transport-tech-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "For thousands of years people walked, rode horses and sailed. The steam engine, the train, the car and the aeroplane each made travel much faster. Now electric trains and electric cars are making it cleaner again. The first steam trains ran in the early 1800s. Electric cars make no exhaust at the tailpipe. Trains are usually the fastest way to travel long distances on land."
+          ]
+        },
+        {
+          "id": "transport-tech-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The first steam trains ran in the early 1800s."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Electric cars make no exhaust at the tailpipe."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Trains are usually the fastest way to travel long distances on land."
+            }
+          ]
+        },
+        {
+          "id": "transport-tech-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-legacy-transport-tech"
+        }
+      ]
     },
     {
       "id": "safety",
@@ -120,7 +425,2926 @@
         "technology",
         "safety"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Always follow the instructions and warnings on a machine.",
+        "keyWords": [
+          "technology",
+          "safety"
+        ]
+      },
+      "grade2": {
+        "body": "Always follow the instructions and warnings on a machine. Keep your hands clear of moving parts, and never try a machine that looks broken. Adult supervision is important for anything that heats, cuts or spins. Never put your fingers near a moving part. If a machine looks damaged, do not use it - tell an adult. Warning stickers show where machines can hurt you.",
+        "keyWords": [
+          "technology",
+          "safety"
+        ]
+      },
+      "sections": [
+        {
+          "id": "safety-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Always follow the instructions and warnings on a machine."
+          ]
+        },
+        {
+          "id": "safety-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Always follow the instructions and warnings on a machine. Keep your hands clear of moving parts, and never try a machine that looks broken. Adult supervision is important for anything that heats, cuts or spins. Never put your fingers near a moving part. If a machine looks damaged, do not use it - tell an adult. Warning stickers show where machines can hurt you."
+          ]
+        },
+        {
+          "id": "safety-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Never put your fingers near a moving part."
+            },
+            {
+              "title": "Fact 2",
+              "text": "If a machine looks damaged, do not use it - tell an adult."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Warning stickers show where machines can hurt you."
+            }
+          ]
+        },
+        {
+          "id": "safety-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-legacy-safety"
+        }
+      ]
+    },
+    {
+      "id": "simple-machines",
+      "title": "Simple machines",
+      "summary": "Levers, wheels, pulleys, screws, wedges and ramps.",
+      "grade1": {
+        "body": "Simple machines make work easier: a lever, a wheel, a pulley, a screw, a wedge and a ramp.",
+        "keyWords": [
+          "lever",
+          "fulcrum",
+          "pulley",
+          "inclined plane"
+        ]
+      },
+      "grade2": {
+        "body": "The six simple machines: lever (seesaw - pivots on a fulcrum), wheel and axle (car wheels), pulley (rope over a wheel - flags, blinds), inclined plane/ramp (slide, wheelchair ramp), wedge (axe, knife), screw (jar lid, bolt). They change the size or direction of a force - they do not reduce the total work.",
+        "keyWords": [
+          "pulley",
+          "inclined plane"
+        ]
+      },
+      "sections": [
+        {
+          "id": "simple-machines-explanation",
+          "title": "How simple machines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The six simple machines: lever (seesaw - pivots on a fulcrum), wheel and axle (car wheels), pulley (rope over a wheel - flags, blinds), inclined plane/ramp (slide, wheelchair ramp), wedge (axe, knife), screw (jar lid, bolt). They change the size or direction of a force - they do not reduce the total work."
+          ]
+        },
+        {
+          "id": "simple-machines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Six types",
+              "text": "Lever, wheel and axle, pulley, ramp, wedge, screw.",
+              "imageId": "gears"
+            },
+            {
+              "title": "Force",
+              "text": "They change force size or direction."
+            }
+          ]
+        },
+        {
+          "id": "simple-machines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "lever",
+              "definition": "A bar pivoting on a fulcrum."
+            },
+            {
+              "term": "fulcrum",
+              "definition": "The pivot point of a lever."
+            },
+            {
+              "term": "pulley",
+              "definition": "A wheel with a rope groove."
+            },
+            {
+              "term": "inclined plane",
+              "definition": "A sloping surface - a ramp."
+            }
+          ]
+        },
+        {
+          "id": "simple-machines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gsimple-machines-1"
+        }
+      ],
+      "imageIds": [
+        "gears"
+      ],
+      "keywords": [
+        "simple machines",
+        "lever",
+        "pulley"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "electric-circuits",
+      "title": "Electric circuits",
+      "summary": "A closed loop that powers devices.",
+      "grade1": {
+        "body": "An electric circuit is a closed loop: battery, wires and a bulb. If the loop breaks, the bulb goes out.",
+        "keyWords": [
+          "circuit",
+          "series circuit",
+          "parallel circuit",
+          "switch"
+        ]
+      },
+      "grade2": {
+        "body": "A circuit needs a power source (battery), conductors (wires), a load (bulb/motor/buzzer) and often a switch. In a series circuit, one loop - if one bulb breaks, all go out. In a parallel circuit, each component has its own loop - if one breaks, the rest stay on. This is why homes use parallel wiring.",
+        "keyWords": [
+          "parallel circuit",
+          "switch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "electric-circuits-explanation",
+          "title": "How electric circuits works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A circuit needs a power source (battery), conductors (wires), a load (bulb/motor/buzzer) and often a switch. In a series circuit, one loop - if one bulb breaks, all go out. In a parallel circuit, each component has its own loop - if one breaks, the rest stay on. This is why homes use parallel wiring."
+          ]
+        },
+        {
+          "id": "electric-circuits-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Closed loop",
+              "text": "Current needs a complete loop.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "Series vs parallel",
+              "text": "Series = one loop; parallel = separate loops."
+            }
+          ]
+        },
+        {
+          "id": "electric-circuits-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "circuit",
+              "definition": "A closed path for electric current."
+            },
+            {
+              "term": "series circuit",
+              "definition": "Components in one loop."
+            },
+            {
+              "term": "parallel circuit",
+              "definition": "Components each on their own loop."
+            },
+            {
+              "term": "switch",
+              "definition": "Opens or closes a circuit."
+            }
+          ]
+        },
+        {
+          "id": "electric-circuits-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gelectric-circuits-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "circuit",
+        "battery",
+        "wires"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "conductors-insulators",
+      "title": "Conductors and insulators",
+      "summary": "Some materials let electricity flow; others block it.",
+      "grade1": {
+        "body": "Metals like copper let electricity flow - they are conductors. Rubber and plastic block it - insulators.",
+        "keyWords": [
+          "conductor",
+          "insulator",
+          "semiconductor"
+        ]
+      },
+      "grade2": {
+        "body": "Conductors (copper, aluminium, gold, water with salts) have free electrons that carry current - that is why wires are copper covered in plastic. Insulators (rubber, plastic, glass, dry wood, air) block current and make electricity safe to handle. Semiconductors (silicon) are in between and control current in chips.",
+        "keyWords": [
+          "semiconductor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "conductors-insulators-explanation",
+          "title": "How conductors and insulators works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Conductors (copper, aluminium, gold, water with salts) have free electrons that carry current - that is why wires are copper covered in plastic. Insulators (rubber, plastic, glass, dry wood, air) block current and make electricity safe to handle. Semiconductors (silicon) are in between and control current in chips."
+          ]
+        },
+        {
+          "id": "conductors-insulators-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Copper wires",
+              "text": "Copper is an excellent conductor.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "Plastic coating",
+              "text": "Plastic insulates wires for safety."
+            }
+          ]
+        },
+        {
+          "id": "conductors-insulators-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "conductor",
+              "definition": "Lets electric current flow."
+            },
+            {
+              "term": "insulator",
+              "definition": "Blocks electric current."
+            },
+            {
+              "term": "semiconductor",
+              "definition": "Material between - used in computer chips."
+            }
+          ]
+        },
+        {
+          "id": "conductors-insulators-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gconductors-insulators-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "conductors",
+        "insulators",
+        "safety"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "robots",
+      "title": "Robot helpers",
+      "summary": "Machines that can sense, decide and act.",
+      "grade1": {
+        "body": "A robot is a machine that can do tasks by itself - it has sensors, a brain (computer) and moving parts.",
+        "keyWords": [
+          "robot",
+          "sensor",
+          "actuator"
+        ]
+      },
+      "grade2": {
+        "body": "Robots have sensors (cameras, touch, distance) to perceive, a processor to decide, and actuators (motors) to act. Industrial robots weld cars and pack boxes; exploration robots roam Mars; medical robots assist surgeons; vacuum robots clean homes. Robots follow programmed rules - they do not 'think' like humans.",
+        "keyWords": [
+          "actuator"
+        ]
+      },
+      "sections": [
+        {
+          "id": "robots-explanation",
+          "title": "How robot helpers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Robots have sensors (cameras, touch, distance) to perceive, a processor to decide, and actuators (motors) to act. Industrial robots weld cars and pack boxes; exploration robots roam Mars; medical robots assist surgeons; vacuum robots clean homes. Robots follow programmed rules - they do not 'think' like humans."
+          ]
+        },
+        {
+          "id": "robots-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sensors + processor + motors",
+              "text": "Robots sense, decide, act.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Mars rovers",
+              "text": "Robots explore other planets."
+            }
+          ]
+        },
+        {
+          "id": "robots-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "robot",
+              "definition": "A machine that can sense, decide and act."
+            },
+            {
+              "term": "sensor",
+              "definition": "A device that detects information, like a camera."
+            },
+            {
+              "term": "actuator",
+              "definition": "A motor that makes a robot move."
+            }
+          ]
+        },
+        {
+          "id": "robots-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-grobots-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "robot",
+        "sensors",
+        "automation"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "computers",
+      "title": "How computers work",
+      "summary": "Input, process, output.",
+      "grade1": {
+        "body": "A computer takes input (you type), processes it with a chip, and gives output (on the screen).",
+        "keyWords": [
+          "CPU",
+          "binary",
+          "software",
+          "hardware"
+        ]
+      },
+      "grade2": {
+        "body": "Computers follow the cycle: input (keyboard, mouse, camera) → processing (the CPU chip calculates using binary 0s and 1s) → output (screen, speakers, printer) → storage (memory keeps data). Software (programs) tells the hardware what to do. The internet connects computers worldwide.",
+        "keyWords": [
+          "software",
+          "hardware"
+        ]
+      },
+      "sections": [
+        {
+          "id": "computers-explanation",
+          "title": "How how computers work works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Computers follow the cycle: input (keyboard, mouse, camera) → processing (the CPU chip calculates using binary 0s and 1s) → output (screen, speakers, printer) → storage (memory keeps data). Software (programs) tells the hardware what to do. The internet connects computers worldwide."
+          ]
+        },
+        {
+          "id": "computers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Binary",
+              "text": "Computers use 0s and 1s.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Input-process-output",
+              "text": "The basic computer cycle."
+            }
+          ]
+        },
+        {
+          "id": "computers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "CPU",
+              "definition": "The computer's brain chip."
+            },
+            {
+              "term": "binary",
+              "definition": "The 0-and-1 code computers use."
+            },
+            {
+              "term": "software",
+              "definition": "Programs that run on hardware."
+            },
+            {
+              "term": "hardware",
+              "definition": "The physical parts of a computer."
+            }
+          ]
+        },
+        {
+          "id": "computers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gcomputers-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "computer",
+        "CPU",
+        "binary"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "internet",
+      "title": "The internet",
+      "summary": "A worldwide network of computers sharing information.",
+      "grade1": {
+        "body": "The internet connects computers around the world so we can share information instantly.",
+        "keyWords": [
+          "internet",
+          "router",
+          "IP address",
+          "packet"
+        ]
+      },
+      "grade2": {
+        "body": "The internet is a global network of computers linked by cables, fibre optics, satellites and Wi-Fi. Data travels in packets through routers to its destination. The web (websites) runs on top of the internet, as do email, video calls and games. Search engines help find pages; each device has an IP address.",
+        "keyWords": [
+          "IP address",
+          "packet"
+        ]
+      },
+      "sections": [
+        {
+          "id": "internet-explanation",
+          "title": "How the internet works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The internet is a global network of computers linked by cables, fibre optics, satellites and Wi-Fi. Data travels in packets through routers to its destination. The web (websites) runs on top of the internet, as do email, video calls and games. Search engines help find pages; each device has an IP address."
+          ]
+        },
+        {
+          "id": "internet-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Packets",
+              "text": "Data travels in small packets.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Wi-Fi and cables",
+              "text": "The internet uses many connection types."
+            }
+          ]
+        },
+        {
+          "id": "internet-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "internet",
+              "definition": "The worldwide network of computers."
+            },
+            {
+              "term": "router",
+              "definition": "A device that directs data packets."
+            },
+            {
+              "term": "IP address",
+              "definition": "A device's unique address on a network."
+            },
+            {
+              "term": "packet",
+              "definition": "A small chunk of data sent over a network."
+            }
+          ]
+        },
+        {
+          "id": "internet-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-ginternet-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "internet",
+        "network",
+        "web"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "trains-tech",
+      "title": "Trains and railways",
+      "summary": "Engines pulling carriages on rails.",
+      "grade1": {
+        "body": "Trains run on rails and can carry hundreds of people or heavy goods. Electric trains are clean.",
+        "keyWords": [
+          "locomotive",
+          "maglev",
+          "metro"
+        ]
+      },
+      "grade2": {
+        "body": "Trains use steel wheels on steel rails (low friction = efficient). Locomotives may be diesel or electric; high-speed trains like Japan's Shinkansen exceed 300 km/h. Maglev trains float on magnets with no wheel contact, reaching over 600 km/h. Metro systems move millions daily in cities; freight trains carry containers worldwide.",
+        "keyWords": [
+          "metro"
+        ]
+      },
+      "sections": [
+        {
+          "id": "trains-tech-explanation",
+          "title": "How trains and railways works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Trains use steel wheels on steel rails (low friction = efficient). Locomotives may be diesel or electric; high-speed trains like Japan's Shinkansen exceed 300 km/h. Maglev trains float on magnets with no wheel contact, reaching over 600 km/h. Metro systems move millions daily in cities; freight trains carry containers worldwide."
+          ]
+        },
+        {
+          "id": "trains-tech-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Low friction",
+              "text": "Steel on steel is very efficient.",
+              "imageId": "train"
+            },
+            {
+              "title": "Maglev",
+              "text": "Magnetic levitation trains float and reach 600+ km/h."
+            }
+          ]
+        },
+        {
+          "id": "trains-tech-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "locomotive",
+              "definition": "The engine that pulls a train."
+            },
+            {
+              "term": "maglev",
+              "definition": "Magnetic levitation - floating on magnets."
+            },
+            {
+              "term": "metro",
+              "definition": "A city underground/elevated train system."
+            }
+          ]
+        },
+        {
+          "id": "trains-tech-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gtrains-tech-1"
+        }
+      ],
+      "imageIds": [
+        "train"
+      ],
+      "keywords": [
+        "train",
+        "railway",
+        "maglev"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "machine-safety",
+      "title": "Machine safety rules",
+      "summary": "Follow the rules around tools and machines.",
+      "grade1": {
+        "body": "Always follow safety rules with machines: wear goggles, tie back hair, listen to instructions.",
+        "keyWords": [
+          "safety guard",
+          "supervision"
+        ]
+      },
+      "grade2": {
+        "body": "Machine safety: read instructions first; wear protective gear (goggles, helmets, gloves as needed); keep hair, clothes and fingers away from moving parts; never use a machine alone; unplug before adjusting; report damage. Warning signs (⚠) mean be careful. In labs and workshops, adult supervision is essential.",
+        "keyWords": [
+          "safety guard",
+          "supervision"
+        ]
+      },
+      "sections": [
+        {
+          "id": "machine-safety-explanation",
+          "title": "How machine safety rules works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Machine safety: read instructions first; wear protective gear (goggles, helmets, gloves as needed); keep hair, clothes and fingers away from moving parts; never use a machine alone; unplug before adjusting; report damage. Warning signs (⚠) mean be careful. In labs and workshops, adult supervision is essential."
+          ]
+        },
+        {
+          "id": "machine-safety-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Moving parts",
+              "text": "Keep fingers and hair away from moving parts.",
+              "imageId": "warning"
+            },
+            {
+              "title": "Warning signs",
+              "text": "⚠ means caution."
+            }
+          ]
+        },
+        {
+          "id": "machine-safety-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "safety guard",
+              "definition": "A cover protecting from moving parts."
+            },
+            {
+              "term": "supervision",
+              "definition": "An adult watching and helping."
+            }
+          ]
+        },
+        {
+          "id": "machine-safety-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gmachine-safety-1"
+        }
+      ],
+      "imageIds": [
+        "warning"
+      ],
+      "keywords": [
+        "safety",
+        "machines",
+        "rules"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "energy-sources-tech",
+      "title": "Where electricity comes from",
+      "summary": "Power stations turn fuel or sun/wind into electricity.",
+      "grade1": {
+        "body": "Electricity comes from power stations - burning fuel, or from the Sun, wind and water.",
+        "keyWords": [
+          "power station",
+          "turbine",
+          "grid",
+          "generator"
+        ]
+      },
+      "grade2": {
+        "body": "Power stations generate electricity: fossil-fuel plants burn coal/gas to spin turbines; nuclear plants split atoms for heat; hydro dams use falling water; wind turbines and solar panels use wind and sunlight directly. The electricity travels through the grid - pylons and cables - to homes and schools. Renewables are growing because they pollute less.",
+        "keyWords": [
+          "grid",
+          "generator"
+        ]
+      },
+      "sections": [
+        {
+          "id": "energy-sources-tech-explanation",
+          "title": "How where electricity comes from works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Power stations generate electricity: fossil-fuel plants burn coal/gas to spin turbines; nuclear plants split atoms for heat; hydro dams use falling water; wind turbines and solar panels use wind and sunlight directly. The electricity travels through the grid - pylons and cables - to homes and schools. Renewables are growing because they pollute less."
+          ]
+        },
+        {
+          "id": "energy-sources-tech-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Grid",
+              "text": "The network of cables delivering electricity.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "Renewables",
+              "text": "Sun, wind and water power clean electricity."
+            }
+          ]
+        },
+        {
+          "id": "energy-sources-tech-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "power station",
+              "definition": "A plant that generates electricity."
+            },
+            {
+              "term": "turbine",
+              "definition": "A spinning machine that drives a generator."
+            },
+            {
+              "term": "grid",
+              "definition": "The electricity distribution network."
+            },
+            {
+              "term": "generator",
+              "definition": "Converts motion into electricity."
+            }
+          ]
+        },
+        {
+          "id": "energy-sources-tech-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-genergy-sources-tech-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "electricity",
+        "power station",
+        "grid"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "engines",
+      "title": "How engines work",
+      "summary": "Engines burn fuel to make motion.",
+      "grade1": {
+        "body": "A car engine burns fuel inside to push pistons, turning the wheels.",
+        "keyWords": [
+          "piston",
+          "crankshaft",
+          "jet engine"
+        ]
+      },
+      "grade2": {
+        "body": "A petrol/diesel engine works in four strokes: intake (fuel-air in), compression, power (spark/explosion pushes the piston), exhaust (gases out). The pistons turn a crankshaft that drives the wheels. Electric cars instead use a battery-powered motor - no exhaust, quieter. Jet engines push air backward to fly forward (Newton's third law).",
+        "keyWords": [
+          "jet engine"
+        ]
+      },
+      "sections": [
+        {
+          "id": "engines-explanation",
+          "title": "How how engines work works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A petrol/diesel engine works in four strokes: intake (fuel-air in), compression, power (spark/explosion pushes the piston), exhaust (gases out). The pistons turn a crankshaft that drives the wheels. Electric cars instead use a battery-powered motor - no exhaust, quieter. Jet engines push air backward to fly forward (Newton's third law)."
+          ]
+        },
+        {
+          "id": "engines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Four strokes",
+              "text": "Intake, compression, power, exhaust.",
+              "imageId": "gears"
+            },
+            {
+              "title": "Electric motors",
+              "text": "EVs use batteries, not fuel."
+            }
+          ]
+        },
+        {
+          "id": "engines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "piston",
+              "definition": "A part that slides in a cylinder, pushed by explosion."
+            },
+            {
+              "term": "crankshaft",
+              "definition": "Turns piston motion into rotation."
+            },
+            {
+              "term": "jet engine",
+              "definition": "An engine that pushes air back to move forward."
+            }
+          ]
+        },
+        {
+          "id": "engines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gengines-1"
+        }
+      ],
+      "imageIds": [
+        "gears"
+      ],
+      "keywords": [
+        "engine",
+        "piston",
+        "fuel"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "3d-printing",
+      "title": "3D printing",
+      "summary": "Building objects layer by layer from a digital design.",
+      "grade1": {
+        "body": "A 3D printer builds a real object layer by layer from plastic, like stacking slices.",
+        "keyWords": [
+          "3D printer",
+          "additive manufacturing",
+          "prototype"
+        ]
+      },
+      "grade2": {
+        "body": "3D printing (additive manufacturing) takes a digital model, slices it into thin layers, and prints each layer - with melted plastic (FDM), resin cured by light (SLA), or powder fused by laser (SLS). It is used for prototypes, toys, spare parts, medical models and even food. It creates little waste compared to cutting material away.",
+        "keyWords": [
+          "prototype"
+        ]
+      },
+      "sections": [
+        {
+          "id": "3d-printing-explanation",
+          "title": "How 3d printing works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "3D printing (additive manufacturing) takes a digital model, slices it into thin layers, and prints each layer - with melted plastic (FDM), resin cured by light (SLA), or powder fused by laser (SLS). It is used for prototypes, toys, spare parts, medical models and even food. It creates little waste compared to cutting material away."
+          ]
+        },
+        {
+          "id": "3d-printing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Layer by layer",
+              "text": "Objects are built in thin slices.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Little waste",
+              "text": "It adds material only where needed."
+            }
+          ]
+        },
+        {
+          "id": "3d-printing-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "3D printer",
+              "definition": "A machine that builds objects layer by layer."
+            },
+            {
+              "term": "additive manufacturing",
+              "definition": "Building by adding layers."
+            },
+            {
+              "term": "prototype",
+              "definition": "An early model of a design."
+            }
+          ]
+        },
+        {
+          "id": "3d-printing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-g3d-printing-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "3D printing",
+        "layers",
+        "prototype"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "drones",
+      "title": "Drones",
+      "summary": "Small flying robots with propellers.",
+      "grade1": {
+        "body": "A drone is a small unmanned aircraft with propellers, flown by remote control or automatically.",
+        "keyWords": [
+          "drone / UAV",
+          "rotor",
+          "GPS"
+        ]
+      },
+      "grade2": {
+        "body": "Drones (UAVs - unmanned aerial vehicles) have multiple rotors, cameras, GPS and sensors. They are used for photography, delivering medicine to remote areas, inspecting bridges and power lines, farming (spraying crops) and search-and-rescue. Pilots follow rules: keep the drone in sight, away from airports and crowds, and respect privacy.",
+        "keyWords": [
+          "GPS"
+        ]
+      },
+      "sections": [
+        {
+          "id": "drones-explanation",
+          "title": "How drones works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Drones (UAVs - unmanned aerial vehicles) have multiple rotors, cameras, GPS and sensors. They are used for photography, delivering medicine to remote areas, inspecting bridges and power lines, farming (spraying crops) and search-and-rescue. Pilots follow rules: keep the drone in sight, away from airports and crowds, and respect privacy."
+          ]
+        },
+        {
+          "id": "drones-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "UAV",
+              "text": "Drone = unmanned aerial vehicle.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Uses",
+              "text": "Photography, delivery, inspection, rescue."
+            }
+          ]
+        },
+        {
+          "id": "drones-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "drone / UAV",
+              "definition": "An unmanned flying robot."
+            },
+            {
+              "term": "rotor",
+              "definition": "A spinning propeller giving lift."
+            },
+            {
+              "term": "GPS",
+              "definition": "Satellite navigation used to position drones."
+            }
+          ]
+        },
+        {
+          "id": "drones-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gdrones-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "drone",
+        "flying robot",
+        "camera"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "smart-homes",
+      "title": "Smart homes",
+      "summary": "Devices connected and controlled by apps.",
+      "grade1": {
+        "body": "In a smart home, lights, TV and thermostat can be controlled from a phone app.",
+        "keyWords": [
+          "smart home",
+          "IoT",
+          "thermostat"
+        ]
+      },
+      "grade2": {
+        "body": "Smart home devices connect to the internet (IoT - Internet of Things): smart speakers answer questions, thermostats learn your schedule, cameras let you check home from anywhere, and lights turn on automatically. They save energy and help people with disabilities live independently - but need strong passwords and updates for safety.",
+        "keyWords": [
+          "thermostat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "smart-homes-explanation",
+          "title": "How smart homes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Smart home devices connect to the internet (IoT - Internet of Things): smart speakers answer questions, thermostats learn your schedule, cameras let you check home from anywhere, and lights turn on automatically. They save energy and help people with disabilities live independently - but need strong passwords and updates for safety."
+          ]
+        },
+        {
+          "id": "smart-homes-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "IoT",
+              "text": "Internet of Things - connected devices.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Save energy",
+              "text": "Smart thermostats save energy."
+            }
+          ]
+        },
+        {
+          "id": "smart-homes-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "smart home",
+              "definition": "A home with internet-connected devices."
+            },
+            {
+              "term": "IoT",
+              "definition": "Internet of Things - everyday objects online."
+            },
+            {
+              "term": "thermostat",
+              "definition": "A device controlling heating/cooling."
+            }
+          ]
+        },
+        {
+          "id": "smart-homes-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gsmart-homes-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "smart home",
+        "IoT",
+        "devices"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ai-basics",
+      "title": "Artificial intelligence",
+      "summary": "Computers that learn patterns from data.",
+      "grade1": {
+        "body": "Artificial intelligence (AI) is when computers learn from examples to do smart tasks, like recognising speech.",
+        "keyWords": [
+          "artificial intelligence (AI)",
+          "machine learning",
+          "training data"
+        ]
+      },
+      "grade2": {
+        "body": "AI (machine learning) systems learn patterns from lots of data instead of being given step-by-step rules. They power voice assistants, photo tagging, translation and game opponents. AI does not have feelings or understanding - it predicts the most likely answer. Humans must guide and check AI, especially for fairness and safety.",
+        "keyWords": [
+          "training data"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ai-basics-explanation",
+          "title": "How artificial intelligence works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "AI (machine learning) systems learn patterns from lots of data instead of being given step-by-step rules. They power voice assistants, photo tagging, translation and game opponents. AI does not have feelings or understanding - it predicts the most likely answer. Humans must guide and check AI, especially for fairness and safety."
+          ]
+        },
+        {
+          "id": "ai-basics-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Learns from data",
+              "text": "AI learns patterns from examples.",
+              "imageId": "robot"
+            },
+            {
+              "title": "No feelings",
+              "text": "AI predicts - it does not feel or understand."
+            }
+          ]
+        },
+        {
+          "id": "ai-basics-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "artificial intelligence (AI)",
+              "definition": "Computers learning to perform smart tasks."
+            },
+            {
+              "term": "machine learning",
+              "definition": "Learning patterns from data."
+            },
+            {
+              "term": "training data",
+              "definition": "The examples an AI learns from."
+            }
+          ]
+        },
+        {
+          "id": "ai-basics-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gai-basics-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "AI",
+        "machine learning",
+        "computers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "cameras-and-sensors",
+      "title": "Cameras and sensors",
+      "summary": "Devices that detect light, sound, distance and more.",
+      "grade1": {
+        "body": "Sensors detect things - light, sound, heat, movement - and turn them into signals.",
+        "keyWords": [
+          "sensor",
+          "ultrasonic",
+          "infrared"
+        ]
+      },
+      "grade2": {
+        "body": "Sensors measure the world: cameras detect light to make images; microphones detect sound; thermometers detect heat; ultrasonic sensors bounce sound to measure distance (parking sensors); motion sensors detect infrared from moving bodies (automatic doors). Computers read these signals to make decisions - a self-driving car combines many sensors.",
+        "keyWords": [
+          "infrared"
+        ]
+      },
+      "sections": [
+        {
+          "id": "cameras-and-sensors-explanation",
+          "title": "How cameras and sensors works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sensors measure the world: cameras detect light to make images; microphones detect sound; thermometers detect heat; ultrasonic sensors bounce sound to measure distance (parking sensors); motion sensors detect infrared from moving bodies (automatic doors). Computers read these signals to make decisions - a self-driving car combines many sensors."
+          ]
+        },
+        {
+          "id": "cameras-and-sensors-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Many types",
+              "text": "Light, sound, heat, distance, motion sensors.",
+              "imageId": "robot"
+            },
+            {
+              "title": "Cars",
+              "text": "Self-driving cars combine many sensors."
+            }
+          ]
+        },
+        {
+          "id": "cameras-and-sensors-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sensor",
+              "definition": "Detects a physical thing and converts it to a signal."
+            },
+            {
+              "term": "ultrasonic",
+              "definition": "Sound too high to hear, used for distance."
+            },
+            {
+              "term": "infrared",
+              "definition": "Heat radiation, used in motion sensors."
+            }
+          ]
+        },
+        {
+          "id": "cameras-and-sensors-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gcameras-and-sensors-1"
+        }
+      ],
+      "imageIds": [
+        "robot"
+      ],
+      "keywords": [
+        "sensors",
+        "camera",
+        "detect"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "solar-panels-tech",
+      "title": "Solar panels",
+      "summary": "Turning sunlight into electricity.",
+      "grade1": {
+        "body": "Solar panels on roofs turn sunlight into electricity for the home.",
+        "keyWords": [
+          "photovoltaic cell",
+          "inverter",
+          "solar farm"
+        ]
+      },
+      "grade2": {
+        "body": "Solar panels are made of photovoltaic cells - usually silicon - that knock electrons loose when sunlight hits, creating an electric current (the photovoltaic effect). An inverter converts the DC current to AC for home use. Panels work even on cloudy days, just less. Big solar farms power whole towns; the UAE has huge solar plants like Mohammed bin Rashid Solar Park.",
+        "keyWords": [
+          "solar farm"
+        ]
+      },
+      "sections": [
+        {
+          "id": "solar-panels-tech-explanation",
+          "title": "How solar panels works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Solar panels are made of photovoltaic cells - usually silicon - that knock electrons loose when sunlight hits, creating an electric current (the photovoltaic effect). An inverter converts the DC current to AC for home use. Panels work even on cloudy days, just less. Big solar farms power whole towns; the UAE has huge solar plants like Mohammed bin Rashid Solar Park."
+          ]
+        },
+        {
+          "id": "solar-panels-tech-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Photovoltaic effect",
+              "text": "Sunlight knocks electrons loose to make current.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "UAE solar park",
+              "text": "Dubai has a huge solar park."
+            }
+          ]
+        },
+        {
+          "id": "solar-panels-tech-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "photovoltaic cell",
+              "definition": "A cell converting sunlight to electricity."
+            },
+            {
+              "term": "inverter",
+              "definition": "Converts DC to AC electricity."
+            },
+            {
+              "term": "solar farm",
+              "definition": "A large field of solar panels."
+            }
+          ]
+        },
+        {
+          "id": "solar-panels-tech-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gsolar-panels-tech-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "solar panel",
+        "sunlight",
+        "electricity"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "wind-turbines",
+      "title": "Wind turbines",
+      "summary": "Giant pinwheels making electricity from wind.",
+      "grade1": {
+        "body": "A wind turbine has big blades that the wind spins to make electricity.",
+        "keyWords": [
+          "wind turbine",
+          "rotor",
+          "offshore wind farm"
+        ]
+      },
+      "grade2": {
+        "body": "Wind turbines use aerodynamic blades - like aeroplane wings - that the wind pushes, spinning a rotor connected to a generator. Modern turbines are over 100 m tall with blades over 80 m long. Offshore wind farms use stronger, steadier sea winds. Wind power is one of the fastest-growing clean energy sources.",
+        "keyWords": [
+          "offshore wind farm"
+        ]
+      },
+      "sections": [
+        {
+          "id": "wind-turbines-explanation",
+          "title": "How wind turbines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Wind turbines use aerodynamic blades - like aeroplane wings - that the wind pushes, spinning a rotor connected to a generator. Modern turbines are over 100 m tall with blades over 80 m long. Offshore wind farms use stronger, steadier sea winds. Wind power is one of the fastest-growing clean energy sources."
+          ]
+        },
+        {
+          "id": "wind-turbines-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Huge blades",
+              "text": "Modern blades can be over 80 m long.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "Offshore",
+              "text": "Sea winds power offshore farms."
+            }
+          ]
+        },
+        {
+          "id": "wind-turbines-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "wind turbine",
+              "definition": "A machine converting wind to electricity."
+            },
+            {
+              "term": "rotor",
+              "definition": "The spinning hub and blades."
+            },
+            {
+              "term": "offshore wind farm",
+              "definition": "Turbines at sea."
+            }
+          ]
+        },
+        {
+          "id": "wind-turbines-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gwind-turbines-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "wind turbine",
+        "blades",
+        "clean energy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "batteries",
+      "title": "Batteries",
+      "summary": "Stored chemical energy that powers devices.",
+      "grade1": {
+        "body": "A battery stores chemical energy and turns it into electricity when connected in a circuit.",
+        "keyWords": [
+          "battery",
+          "electrode",
+          "rechargeable"
+        ]
+      },
+      "grade2": {
+        "body": "Batteries have two electrodes (positive and negative) in an electrolyte; chemical reactions push electrons through the circuit. Disposable (alkaline) batteries are used once; rechargeable (lithium-ion) can be recharged hundreds of times - they power phones, laptops and electric cars. Battery capacity is measured in milliamp-hours (mAh) or watt-hours (Wh).",
+        "keyWords": [
+          "rechargeable"
+        ]
+      },
+      "sections": [
+        {
+          "id": "batteries-explanation",
+          "title": "How batteries works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Batteries have two electrodes (positive and negative) in an electrolyte; chemical reactions push electrons through the circuit. Disposable (alkaline) batteries are used once; rechargeable (lithium-ion) can be recharged hundreds of times - they power phones, laptops and electric cars. Battery capacity is measured in milliamp-hours (mAh) or watt-hours (Wh)."
+          ]
+        },
+        {
+          "id": "batteries-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two electrodes",
+              "text": "Positive and negative ends in an electrolyte.",
+              "imageId": "electricity"
+            },
+            {
+              "title": "Lithium-ion",
+              "text": "Rechargeable batteries in phones and EVs."
+            }
+          ]
+        },
+        {
+          "id": "batteries-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "battery",
+              "definition": "A stored-energy device producing electricity."
+            },
+            {
+              "term": "electrode",
+              "definition": "The positive or negative terminal."
+            },
+            {
+              "term": "rechargeable",
+              "definition": "Can be charged and used again."
+            }
+          ]
+        },
+        {
+          "id": "batteries-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gbatteries-1"
+        }
+      ],
+      "imageIds": [
+        "electricity"
+      ],
+      "keywords": [
+        "battery",
+        "energy storage",
+        "rechargeable"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "transport-history",
+      "title": "The story of transport",
+      "summary": "From horses to cars, trains, ships and planes.",
+      "grade1": {
+        "body": "Long ago people walked or rode horses. Now we have cars, trains, ships and aeroplanes.",
+        "keyWords": [
+          "steam engine",
+          "electric vehicle (EV)"
+        ]
+      },
+      "grade2": {
+        "body": "Transport evolved: foot and animal power → carts and sailing ships → steam trains and steamships (1800s) → cars and motorbikes → aeroplanes (1903, Wright brothers) → rockets and high-speed rail. Each change made travel faster and connected the world - but also needs fuel and care for the environment (electric vehicles help).",
+        "keyWords": [
+          "steam engine",
+          "electric vehicle (EV)"
+        ]
+      },
+      "sections": [
+        {
+          "id": "transport-history-explanation",
+          "title": "How the story of transport works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Transport evolved: foot and animal power → carts and sailing ships → steam trains and steamships (1800s) → cars and motorbikes → aeroplanes (1903, Wright brothers) → rockets and high-speed rail. Each change made travel faster and connected the world - but also needs fuel and care for the environment (electric vehicles help)."
+          ]
+        },
+        {
+          "id": "transport-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1903",
+              "text": "The Wright brothers' first flight was 1903.",
+              "imageId": "train"
+            },
+            {
+              "title": "Faster travel",
+              "text": "Each era made journeys faster."
+            }
+          ]
+        },
+        {
+          "id": "transport-history-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "steam engine",
+              "definition": "An engine powered by steam - early trains/ships."
+            },
+            {
+              "term": "electric vehicle (EV)",
+              "definition": "A vehicle powered by a battery motor."
+            }
+          ]
+        },
+        {
+          "id": "transport-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gtransport-history-1"
+        }
+      ],
+      "imageIds": [
+        "train"
+      ],
+      "keywords": [
+        "transport",
+        "history",
+        "vehicles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "gears-2",
+      "title": "How gears turn machines",
+      "summary": "Toothed wheels that turn together.",
+      "grade1": {
+        "body": "Gears are wheels with teeth that fit together. When one turns, the others turn too - often the other way.",
+        "keyWords": [
+          "gear",
+          "teeth",
+          "gear ratio"
+        ]
+      },
+      "grade2": {
+        "body": "Gears transmit motion and force between rotating shafts. Meshed gears turn in opposite directions. A big gear driving a small gear speeds it up but reduces force; a small gear driving a big one slows it but increases force (like bicycle gears). Gears are in clocks, cars, watches and robots.",
+        "keyWords": [
+          "gear ratio"
+        ]
+      },
+      "sections": [
+        {
+          "id": "gears-2-explanation",
+          "title": "How how gears turn machines works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Gears transmit motion and force between rotating shafts. Meshed gears turn in opposite directions. A big gear driving a small gear speeds it up but reduces force; a small gear driving a big one slows it but increases force (like bicycle gears). Gears are in clocks, cars, watches and robots."
+          ]
+        },
+        {
+          "id": "gears-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Opposite directions",
+              "text": "Meshed gears turn opposite ways.",
+              "imageId": "gears"
+            },
+            {
+              "title": "Speed vs force",
+              "text": "Big driving small = faster; small driving big = stronger."
+            }
+          ]
+        },
+        {
+          "id": "gears-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gear",
+              "definition": "A toothed wheel."
+            },
+            {
+              "term": "teeth",
+              "definition": "The cogs that mesh gears together."
+            },
+            {
+              "term": "gear ratio",
+              "definition": "How many turns one gear makes per turn of another."
+            }
+          ]
+        },
+        {
+          "id": "gears-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-ggears-2-1"
+        }
+      ],
+      "imageIds": [
+        "gears"
+      ],
+      "keywords": [
+        "gears",
+        "teeth",
+        "turning"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "how-bridges-work",
+      "title": "How Bridges Work",
+      "summary": "Why bridges do not fall down.",
+      "grade1": {
+        "body": "Bridges spread the weight of a load across strong supports.",
+        "keyWords": [
+          "truss",
+          "pylon"
+        ]
+      },
+      "grade2": {
+        "body": "A bridge must hold up the weight of traffic and the push of wind, and it does this with shapes that spread the force. A beam bridge uses a strong beam across a gap, a truss bridge uses triangles, which are very strong, and an arch bridge pushes its load out to the sides into solid ground. Suspension bridges like the Golden Gate hang their road from great cables over tall towers.",
+        "keyWords": [
+          "truss",
+          "pylon"
+        ]
+      },
+      "sections": [
+        {
+          "id": "how-bridges-work-explanation",
+          "title": "How how bridges work works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A bridge must hold up the weight of traffic and the push of wind, and it does this with shapes that spread the force. A beam bridge uses a strong beam across a gap, a truss bridge uses triangles, which are very strong, and an arch bridge pushes its load out to the sides into solid ground. Suspension bridges like the Golden Gate hang their road from great cables over tall towers."
+          ]
+        },
+        {
+          "id": "how-bridges-work-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Triangles are strong",
+              "text": "Truss bridges use triangles to spread weight."
+            },
+            {
+              "title": "Cables carry the load",
+              "text": "Suspension bridges hang from cables over towers."
+            }
+          ]
+        },
+        {
+          "id": "how-bridges-work-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "truss",
+              "definition": "A frame of triangles that carries a load."
+            },
+            {
+              "term": "pylon",
+              "definition": "A tall tower that holds bridge cables up."
+            }
+          ]
+        },
+        {
+          "id": "how-bridges-work-diagram",
+          "title": "How Bridges Work diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "how-bridges-work-diagram",
+              "imageId": "how-bridges-work-parts",
+              "caption": "Diagram of How Bridges Work",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "how-bridges-work-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-ghow-bridges-work-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "bridges",
+        "engineering",
+        "structures"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pulleys-and-wheels",
+      "title": "Pulleys and Wheels",
+      "summary": "Simple machines that make heavy work lighter.",
+      "grade1": {
+        "body": "A wheel with a rope makes lifting much easier.",
+        "keyWords": [
+          "pulley",
+          "axle"
+        ]
+      },
+      "grade2": {
+        "body": "A wheel and axle is one of the oldest simple machines, because the wheel multiplies the turning effort. A pulley does the same with a rope over a wheel: a movable pulley halves the effort needed, and a block and tackle with several pulleys can lift a load many times your own strength. Every crane, sail and flagpole uses these simple ideas.",
+        "keyWords": [
+          "pulley",
+          "axle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pulleys-and-wheels-explanation",
+          "title": "How pulleys and wheels works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A wheel and axle is one of the oldest simple machines, because the wheel multiplies the turning effort. A pulley does the same with a rope over a wheel: a movable pulley halves the effort needed, and a block and tackle with several pulleys can lift a load many times your own strength. Every crane, sail and flagpole uses these simple ideas."
+          ]
+        },
+        {
+          "id": "pulleys-and-wheels-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Wheel multiplies effort",
+              "text": "Turning a long handle needs less force."
+            },
+            {
+              "title": "Block and tackle",
+              "text": "Several pulleys together multiply the lifting power."
+            }
+          ]
+        },
+        {
+          "id": "pulleys-and-wheels-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pulley",
+              "definition": "A wheel with a rope running over it."
+            },
+            {
+              "term": "axle",
+              "definition": "The rod a wheel turns on."
+            }
+          ]
+        },
+        {
+          "id": "pulleys-and-wheels-diagram",
+          "title": "Pulleys and Wheels diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pulleys-and-wheels-diagram",
+              "imageId": "pulleys-and-wheels-steps",
+              "caption": "Diagram of Pulleys and Wheels",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pulleys-and-wheels-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gpulleys-and-wheels-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pulleys",
+        "wheels",
+        "simple machines"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "magnets-in-technology",
+      "title": "Magnets in Technology",
+      "summary": "Magnets that move without touching.",
+      "grade1": {
+        "body": "Magnets pull on metal and can be used to make things move.",
+        "keyWords": [
+          "pole",
+          "coil"
+        ]
+      },
+      "grade2": {
+        "body": "A magnet has two poles, north and south, and it attracts iron and steel while pushing away other magnets. Electric motors use this: a coil of wire carrying current becomes a magnet that pushes against another magnet, and the turning pushes the shaft along. Loudspeakers work in the same way, and magnetic strips on cards and train tickets are read by sensors.",
+        "keyWords": [
+          "pole",
+          "coil"
+        ]
+      },
+      "sections": [
+        {
+          "id": "magnets-in-technology-explanation",
+          "title": "How magnets in technology works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A magnet has two poles, north and south, and it attracts iron and steel while pushing away other magnets. Electric motors use this: a coil of wire carrying current becomes a magnet that pushes against another magnet, and the turning pushes the shaft along. Loudspeakers work in the same way, and magnetic strips on cards and train tickets are read by sensors."
+          ]
+        },
+        {
+          "id": "magnets-in-technology-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two poles",
+              "text": "Every magnet has a north pole and a south pole."
+            },
+            {
+              "title": "Motors use magnets",
+              "text": "Electric motors turn electricity into movement."
+            }
+          ]
+        },
+        {
+          "id": "magnets-in-technology-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pole",
+              "definition": "The north or south end of a magnet."
+            },
+            {
+              "term": "coil",
+              "definition": "A wire wound into loops."
+            }
+          ]
+        },
+        {
+          "id": "magnets-in-technology-diagram",
+          "title": "Magnets in Technology diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "magnets-in-technology-diagram",
+              "imageId": "magnets-in-technology-parts",
+              "caption": "Diagram of Magnets in Technology",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "magnets-in-technology-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gmagnets-in-technology-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "magnets",
+        "motors",
+        "poles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "lasers",
+      "title": "Lasers",
+      "summary": "Light that stays in one straight beam.",
+      "grade1": {
+        "body": "Laser light is very bright, straight and focused.",
+        "keyWords": [
+          "laser",
+          "focused"
+        ]
+      },
+      "grade2": {
+        "body": "A laser makes light that is all one colour and travels in a straight line, with the beams staying together instead of spreading out. That focus lets a laser cut steel, measure distance, read a barcode or carry messages along a fibre. Lasers are also used in eye surgery and in the CD and DVD players that were once so common.",
+        "keyWords": [
+          "laser",
+          "focused"
+        ]
+      },
+      "sections": [
+        {
+          "id": "lasers-explanation",
+          "title": "How lasers works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A laser makes light that is all one colour and travels in a straight line, with the beams staying together instead of spreading out. That focus lets a laser cut steel, measure distance, read a barcode or carry messages along a fibre. Lasers are also used in eye surgery and in the CD and DVD players that were once so common."
+          ]
+        },
+        {
+          "id": "lasers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Straight and focused",
+              "text": "Laser light stays in a tight beam."
+            },
+            {
+              "title": "Many uses",
+              "text": "Lasers cut, measure, read codes and help surgeons."
+            }
+          ]
+        },
+        {
+          "id": "lasers-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "laser",
+              "definition": "A device that makes a narrow beam of light."
+            },
+            {
+              "term": "focused",
+              "definition": "Concentrated into a narrow beam."
+            }
+          ]
+        },
+        {
+          "id": "lasers-diagram",
+          "title": "Lasers diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "lasers-diagram",
+              "imageId": "lasers-steps",
+              "caption": "Diagram of Lasers",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "lasers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-glasers-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "lasers",
+        "light",
+        "technology"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "radar",
+      "title": "Radar",
+      "summary": "Finding objects by bouncing radio waves.",
+      "grade1": {
+        "body": "Radar sends out radio waves and listens for the echo.",
+        "keyWords": [
+          "radar",
+          "echo"
+        ]
+      },
+      "grade2": {
+        "body": "Radar works like sound bouncing off a wall, but with radio waves, which travel much faster and much further. A pulse goes out, hits a ship, a plane or a storm cloud and bounces back, and the time it takes shows how far away it is. Radar was developed in the 1930s, and today it helps ships avoid collisions, planes land safely in fog and weather services track storms.",
+        "keyWords": [
+          "radar",
+          "echo"
+        ]
+      },
+      "sections": [
+        {
+          "id": "radar-explanation",
+          "title": "How radar works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Radar works like sound bouncing off a wall, but with radio waves, which travel much faster and much further. A pulse goes out, hits a ship, a plane or a storm cloud and bounces back, and the time it takes shows how far away it is. Radar was developed in the 1930s, and today it helps ships avoid collisions, planes land safely in fog and weather services track storms."
+          ]
+        },
+        {
+          "id": "radar-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Radio waves",
+              "text": "Radar uses radio waves that travel far."
+            },
+            {
+              "title": "Weather use",
+              "text": "Radars show where rain and storms are."
+            }
+          ]
+        },
+        {
+          "id": "radar-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "radar",
+              "definition": "A system that finds objects using radio waves."
+            },
+            {
+              "term": "echo",
+              "definition": "The wave that comes back."
+            }
+          ]
+        },
+        {
+          "id": "radar-diagram",
+          "title": "Radar diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "radar-diagram",
+              "imageId": "radar-steps",
+              "caption": "Diagram of Radar",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "radar-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gradar-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "radar",
+        "radio waves",
+        "echo"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "satellites",
+      "title": "Satellites",
+      "summary": "Tools that orbit the Earth and help us every day.",
+      "grade1": {
+        "body": "Satellites orbit the Earth and do jobs for us.",
+        "keyWords": [
+          "orbit",
+          "dish"
+        ]
+      },
+      "grade2": {
+        "body": "Satellites orbit the Earth in space and do many jobs. Weather satellites watch clouds and storms, and navigation satellites give phones and cars their exact position. Communication satellites relay television, phone calls and internet signals across the world, and some measure the climate or look for oil. They stay in orbit because they are moving so fast that they keep missing the ground as Earth curves away beneath them.",
+        "keyWords": [
+          "orbit",
+          "dish"
+        ]
+      },
+      "sections": [
+        {
+          "id": "satellites-explanation",
+          "title": "How satellites works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Satellites orbit the Earth in space and do many jobs. Weather satellites watch clouds and storms, and navigation satellites give phones and cars their exact position. Communication satellites relay television, phone calls and internet signals across the world, and some measure the climate or look for oil. They stay in orbit because they are moving so fast that they keep missing the ground as Earth curves away beneath them."
+          ]
+        },
+        {
+          "id": "satellites-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "They keep missing Earth",
+              "text": "Satellites are so fast they stay in orbit."
+            },
+            {
+              "title": "Everyday jobs",
+              "text": "Weather, navigation and TV all use satellites."
+            }
+          ]
+        },
+        {
+          "id": "satellites-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "orbit",
+              "definition": "The path a satellite follows around the Earth."
+            },
+            {
+              "term": "dish",
+              "definition": "The round antenna that catches satellite signals."
+            }
+          ]
+        },
+        {
+          "id": "satellites-diagram",
+          "title": "Satellites diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "satellites-diagram",
+              "imageId": "satellites-steps",
+              "caption": "Diagram of Satellites",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "satellites-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gsatellites-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "satellites",
+        "space",
+        "navigation"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "microchips",
+      "title": "Microchips",
+      "summary": "Tiny circuits that run our devices.",
+      "grade1": {
+        "body": "A microchip is a tiny circuit that thinks for a device.",
+        "keyWords": [
+          "microchip",
+          "silicon"
+        ]
+      },
+      "grade2": {
+        "body": "A microchip holds thousands or millions of tiny switches on a slice of silicon, and each switch stores a piece of information. The whole computer is built from chips: the processor does the thinking, memory stores data, and special chips handle pictures, sound and communication. The first working integrated circuit was made in 1958, and chips have grown smaller and faster ever since.",
+        "keyWords": [
+          "microchip",
+          "silicon"
+        ]
+      },
+      "sections": [
+        {
+          "id": "microchips-explanation",
+          "title": "How microchips works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A microchip holds thousands or millions of tiny switches on a slice of silicon, and each switch stores a piece of information. The whole computer is built from chips: the processor does the thinking, memory stores data, and special chips handle pictures, sound and communication. The first working integrated circuit was made in 1958, and chips have grown smaller and faster ever since."
+          ]
+        },
+        {
+          "id": "microchips-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Made of silicon",
+              "text": "Silicon is the material chips are built from."
+            },
+            {
+              "title": "1958",
+              "text": "The first working integrated circuit was made that year."
+            }
+          ]
+        },
+        {
+          "id": "microchips-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "microchip",
+              "definition": "A tiny circuit that stores and processes information."
+            },
+            {
+              "term": "silicon",
+              "definition": "The material used to build chips."
+            }
+          ]
+        },
+        {
+          "id": "microchips-diagram",
+          "title": "Microchips diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "microchips-diagram",
+              "imageId": "microchips-steps",
+              "caption": "Diagram of Microchips",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "microchips-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gmicrochips-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "microchips",
+        "circuits",
+        "silicon"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "touchscreens",
+      "title": "Touchscreens",
+      "summary": "Screens you control with your fingers.",
+      "grade1": {
+        "body": "A touchscreen senses when your finger touches the glass.",
+        "keyWords": [
+          "touchscreen",
+          "transparent"
+        ]
+      },
+      "grade2": {
+        "body": "A touchscreen has two layers: a glass surface and a transparent sheet that senses touch. When you press, the position is worked out and the device is told exactly what you touched. One method uses a grid of tiny wires that detect a change in electricity; another uses light. Touchscreens made phones and tablets possible, and many public machines now use them too.",
+        "keyWords": [
+          "touchscreen",
+          "transparent"
+        ]
+      },
+      "sections": [
+        {
+          "id": "touchscreens-explanation",
+          "title": "How touchscreens works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A touchscreen has two layers: a glass surface and a transparent sheet that senses touch. When you press, the position is worked out and the device is told exactly what you touched. One method uses a grid of tiny wires that detect a change in electricity; another uses light. Touchscreens made phones and tablets possible, and many public machines now use them too."
+          ]
+        },
+        {
+          "id": "touchscreens-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Two layers",
+              "text": "Glass on top and a sensing layer underneath."
+            },
+            {
+              "title": "Many methods",
+              "text": "Some screens sense change in electricity, others use light."
+            }
+          ]
+        },
+        {
+          "id": "touchscreens-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "touchscreen",
+              "definition": "A screen you control by touching it."
+            },
+            {
+              "term": "transparent",
+              "definition": "You can see through it."
+            }
+          ]
+        },
+        {
+          "id": "touchscreens-diagram",
+          "title": "Touchscreens diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "touchscreens-diagram",
+              "imageId": "touchscreens-steps",
+              "caption": "Diagram of Touchscreens",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "touchscreens-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gtouchscreens-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "touchscreens",
+        "phones",
+        "sensors"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "programming-robots",
+      "title": "Programming Robots",
+      "summary": "Giving a robot a list of instructions.",
+      "grade1": {
+        "body": "A robot follows instructions that a person wrote.",
+        "keyWords": [
+          "program",
+          "sensor"
+        ]
+      },
+      "grade2": {
+        "body": "Programming means writing a list of steps in an order a machine can follow. Robots use sensors to see and hear, and code tells them what to do about it: if the path is blocked, turn left; if the battery is low, go back. Good programmers break a big job into small steps, test often and fix mistakes, and they learn that the same code can behave differently in the real world than on the screen.",
+        "keyWords": [
+          "program",
+          "sensor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "programming-robots-explanation",
+          "title": "How programming robots works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Programming means writing a list of steps in an order a machine can follow. Robots use sensors to see and hear, and code tells them what to do about it: if the path is blocked, turn left; if the battery is low, go back. Good programmers break a big job into small steps, test often and fix mistakes, and they learn that the same code can behave differently in the real world than on the screen."
+          ]
+        },
+        {
+          "id": "programming-robots-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sensors and code",
+              "text": "Robots sense the world and act on instructions."
+            },
+            {
+              "title": "Test and fix",
+              "text": "Testing on a real robot teaches you new things."
+            }
+          ]
+        },
+        {
+          "id": "programming-robots-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "program",
+              "definition": "A set of instructions for a machine."
+            },
+            {
+              "term": "sensor",
+              "definition": "A part that detects something in the world."
+            }
+          ]
+        },
+        {
+          "id": "programming-robots-diagram",
+          "title": "Programming Robots diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "programming-robots-diagram",
+              "imageId": "programming-robots-steps",
+              "caption": "Diagram of Programming Robots",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "programming-robots-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gprogramming-robots-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "programming",
+        "robots",
+        "code"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "charging-an-electric-car",
+      "title": "Charging an Electric Car",
+      "summary": "How electric cars get their power.",
+      "grade1": {
+        "body": "An electric car is filled with electricity from a battery.",
+        "keyWords": [
+          "charger",
+          "grid"
+        ]
+      },
+      "grade2": {
+        "body": "An electric car has a big battery, and charging means pushing electricity into it through a cable. Most charging happens at home overnight, with public fast chargers along the roads and motorways for longer trips. While charging, the car can also send some power back to the grid, which helps when many cars are plugged in at once on a windy evening.",
+        "keyWords": [
+          "charger",
+          "grid"
+        ]
+      },
+      "sections": [
+        {
+          "id": "charging-an-electric-car-explanation",
+          "title": "How charging an electric car works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "An electric car has a big battery, and charging means pushing electricity into it through a cable. Most charging happens at home overnight, with public fast chargers along the roads and motorways for longer trips. While charging, the car can also send some power back to the grid, which helps when many cars are plugged in at once on a windy evening."
+          ]
+        },
+        {
+          "id": "charging-an-electric-car-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Home charging",
+              "text": "Most charging happens overnight at home."
+            },
+            {
+              "title": "Cars can give power back",
+              "text": "A charged car can feed the electricity grid."
+            }
+          ]
+        },
+        {
+          "id": "charging-an-electric-car-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "charger",
+              "definition": "The device that fills the battery with electricity."
+            },
+            {
+              "term": "grid",
+              "definition": "The network of cables that carries electricity to homes."
+            }
+          ]
+        },
+        {
+          "id": "charging-an-electric-car-diagram",
+          "title": "Charging an Electric Car diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "charging-an-electric-car-diagram",
+              "imageId": "charging-an-electric-car-steps",
+              "caption": "Diagram of Charging an Electric Car",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "charging-an-electric-car-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gcharging-an-electric-car-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "electric cars",
+        "charging",
+        "battery"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "smart-watches",
+      "title": "Smart Watches",
+      "summary": "Watches that measure and connect.",
+      "grade1": {
+        "body": "A smart watch can measure your body and show messages.",
+        "keyWords": [
+          "smart watch",
+          "heart rate"
+        ]
+      },
+      "grade2": {
+        "body": "A smart watch is a small computer on your wrist. It counts your steps, measures your heart rate and sleep, and can tell you to stand up or breathe slowly. Because it has a radio, it can show messages and help you find your phone. The most useful thing about it is not any one feature but the reminders that help you build a healthy routine.",
+        "keyWords": [
+          "smart watch",
+          "heart rate"
+        ]
+      },
+      "sections": [
+        {
+          "id": "smart-watches-explanation",
+          "title": "How smart watches works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A smart watch is a small computer on your wrist. It counts your steps, measures your heart rate and sleep, and can tell you to stand up or breathe slowly. Because it has a radio, it can show messages and help you find your phone. The most useful thing about it is not any one feature but the reminders that help you build a healthy routine."
+          ]
+        },
+        {
+          "id": "smart-watches-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Body sensors",
+              "text": "They measure steps, heart rate and sleep."
+            },
+            {
+              "title": "Wrist reminders",
+              "text": "Small prompts help you build habits."
+            }
+          ]
+        },
+        {
+          "id": "smart-watches-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "smart watch",
+              "definition": "A watch with a computer and sensors inside."
+            },
+            {
+              "term": "heart rate",
+              "definition": "How many times your heart beats each minute."
+            }
+          ]
+        },
+        {
+          "id": "smart-watches-diagram",
+          "title": "Smart Watches diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "smart-watches-diagram",
+              "imageId": "smart-watches-parts",
+              "caption": "Diagram of Smart Watches",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "smart-watches-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gsmart-watches-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "smart watches",
+        "wearables",
+        "health"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fingerprint-security",
+      "title": "Fingerprint Security",
+      "summary": "Unlocking things with your finger.",
+      "grade1": {
+        "body": "Fingerprint readers check the pattern of ridges on your finger.",
+        "keyWords": [
+          "fingerprint",
+          "scanner"
+        ]
+      },
+      "grade2": {
+        "body": "Every finger has a unique pattern of ridges and loops, so a scanner can compare a print with the one stored on a device. The check happens in a fraction of a second, and because the print stays on the device it is never typed or sent anywhere. Fingerprints are used to unlock phones, open doors and confirm payments, though a password is still needed as a backup.",
+        "keyWords": [
+          "fingerprint",
+          "scanner"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fingerprint-security-explanation",
+          "title": "How fingerprint security works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Every finger has a unique pattern of ridges and loops, so a scanner can compare a print with the one stored on a device. The check happens in a fraction of a second, and because the print stays on the device it is never typed or sent anywhere. Fingerprints are used to unlock phones, open doors and confirm payments, though a password is still needed as a backup."
+          ]
+        },
+        {
+          "id": "fingerprint-security-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Unique patterns",
+              "text": "No two fingers have the same pattern."
+            },
+            {
+              "title": "Kept on the device",
+              "text": "Your fingerprint does not need to be typed or sent."
+            }
+          ]
+        },
+        {
+          "id": "fingerprint-security-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "fingerprint",
+              "definition": "The unique ridge pattern on your finger."
+            },
+            {
+              "term": "scanner",
+              "definition": "The sensor that reads the print."
+            }
+          ]
+        },
+        {
+          "id": "fingerprint-security-diagram",
+          "title": "Fingerprint Security diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "fingerprint-security-diagram",
+              "imageId": "fingerprint-security-steps",
+              "caption": "Diagram of Fingerprint Security",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "fingerprint-security-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "machines-gfingerprint-security-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "fingerprints",
+        "security",
+        "biometrics"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -267,33 +3491,2468 @@
       "imageId": "warning",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "machines-legacy-machine",
+      "type": "fill-blank",
+      "prompt": "A wheel and axle, a lever and a pulley are all simple _____.",
+      "acceptedAnswers": [
+        "machines"
+      ],
+      "explanation": "A wheel and axle, a lever and a pulley are all simple machines.",
+      "difficulty": 1,
+      "tags": [
+        "machine"
+      ]
+    },
+    {
+      "id": "machines-legacy-transport-tech",
+      "type": "true-false",
+      "prompt": "True or false: the first steam trains ran in the early 1800s.",
+      "answer": true,
+      "explanation": "The first steam trains ran in the early 1800s.",
+      "difficulty": 1,
+      "tags": [
+        "transport-tech"
+      ]
+    },
+    {
+      "id": "machines-legacy-safety",
+      "type": "true-false",
+      "prompt": "True or false: never put your fingers near a moving part.",
+      "answer": true,
+      "explanation": "Never put your fingers near a moving part.",
+      "difficulty": 1,
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name the six simple machines?",
+      "acceptedAnswers": [
+        "Lever, wheel and axle, pulley, ramp, wedge, screw"
+      ],
+      "explanation": "Those are the six simple machines.",
+      "id": "machines-gsimple-machines-1",
+      "difficulty": 1,
+      "tags": [
+        "simple-machines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the pivot point of a lever called?",
+      "acceptedAnswers": [
+        "The fulcrum"
+      ],
+      "explanation": "It is the fulcrum.",
+      "id": "machines-gsimple-machines-2",
+      "difficulty": 1,
+      "tags": [
+        "simple-machines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: six types - Lever, wheel and axle, pulley, ramp, wedge, screw.",
+      "answer": true,
+      "explanation": "Lever, wheel and axle, pulley, ramp, wedge, screw.",
+      "id": "machines-gsimple-machines-3",
+      "difficulty": 1,
+      "tags": [
+        "simple-machines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The six simple machines: _____ (seesaw - pivots on a fulcrum), wheel and axle (car wheels), pulley (rope over a wheel - flags, blinds), inclined plane/ramp (slide, wheelchair ramp), wedge (axe, knife), screw (jar lid, bolt).",
+      "acceptedAnswers": [
+        "lever"
+      ],
+      "explanation": "lever: A bar pivoting on a fulcrum.",
+      "id": "machines-gsimple-machines-4",
+      "difficulty": 1,
+      "tags": [
+        "simple-machines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each simple machines word to its meaning:",
+      "pairs": [
+        {
+          "left": "lever",
+          "right": "A bar pivoting on a fulcrum."
+        },
+        {
+          "left": "fulcrum",
+          "right": "The pivot point of a lever."
+        },
+        {
+          "left": "pulley",
+          "right": "A wheel with a rope groove."
+        },
+        {
+          "left": "inclined plane",
+          "right": "A sloping surface - a ramp."
+        }
+      ],
+      "explanation": "lever = A bar pivoting on a fulcrum.; fulcrum = The pivot point of a lever.; pulley = A wheel with a rope groove.; inclined plane = A sloping surface - a ramp.",
+      "id": "machines-gsimple-machines-5",
+      "difficulty": 1,
+      "tags": [
+        "simple-machines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which way does a meshed gear turn?",
+      "acceptedAnswers": [
+        "The opposite direction"
+      ],
+      "explanation": "Meshed gears turn opposite ways.",
+      "id": "machines-ggears-2-1",
+      "difficulty": 1,
+      "tags": [
+        "gears-2"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What happens when a big gear drives a small gear?",
+      "acceptedAnswers": [
+        "The small one spins faster"
+      ],
+      "explanation": "Big driving small increases speed.",
+      "id": "machines-ggears-2-2",
+      "difficulty": 1,
+      "tags": [
+        "gears-2"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: opposite directions - Meshed gears turn opposite ways.",
+      "answer": true,
+      "explanation": "Meshed gears turn opposite ways.",
+      "id": "machines-ggears-2-3",
+      "difficulty": 1,
+      "tags": [
+        "gears-2"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s transmit motion and force between rotating shafts.",
+      "acceptedAnswers": [
+        "gear"
+      ],
+      "explanation": "gear: A toothed wheel.",
+      "id": "machines-ggears-2-4",
+      "difficulty": 1,
+      "tags": [
+        "gears-2"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how gears turn machines is true?",
+      "options": [
+        "Opposite directions",
+        "Speed vs force",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Meshed gears turn opposite ways.",
+      "id": "machines-ggears-2-5",
+      "difficulty": 1,
+      "tags": [
+        "gears-2"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What must a circuit have for current to flow?",
+      "acceptedAnswers": [
+        "A closed (complete) loop"
+      ],
+      "explanation": "It must be closed.",
+      "id": "machines-gelectric-circuits-1",
+      "difficulty": 1,
+      "tags": [
+        "electric-circuits"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which circuit type do components have their own loops?",
+      "acceptedAnswers": [
+        "A parallel circuit"
+      ],
+      "explanation": "Parallel circuits have separate loops.",
+      "id": "machines-gelectric-circuits-2",
+      "difficulty": 1,
+      "tags": [
+        "electric-circuits"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: closed loop - Current needs a complete loop.",
+      "answer": true,
+      "explanation": "Current needs a complete loop.",
+      "id": "machines-gelectric-circuits-3",
+      "difficulty": 1,
+      "tags": [
+        "electric-circuits"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ needs a power source (battery), conductors (wires), a load (bulb/motor/buzzer) and often a switch.",
+      "acceptedAnswers": [
+        "circuit"
+      ],
+      "explanation": "circuit: A closed path for electric current.",
+      "id": "machines-gelectric-circuits-4",
+      "difficulty": 1,
+      "tags": [
+        "electric-circuits"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each electric circuits word to its meaning:",
+      "pairs": [
+        {
+          "left": "circuit",
+          "right": "A closed path for electric current."
+        },
+        {
+          "left": "series circuit",
+          "right": "Components in one loop."
+        },
+        {
+          "left": "parallel circuit",
+          "right": "Components each on their own loop."
+        },
+        {
+          "left": "switch",
+          "right": "Opens or closes a circuit."
+        }
+      ],
+      "explanation": "circuit = A closed path for electric current.; series circuit = Components in one loop.; parallel circuit = Components each on their own loop.; switch = Opens or closes a circuit.",
+      "id": "machines-gelectric-circuits-5",
+      "difficulty": 1,
+      "tags": [
+        "electric-circuits"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Is copper a conductor or an insulator?",
+      "acceptedAnswers": [
+        "A conductor"
+      ],
+      "explanation": "Copper conducts electricity.",
+      "id": "machines-gconductors-insulators-1",
+      "difficulty": 1,
+      "tags": [
+        "conductors-insulators"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are wires coated in plastic?",
+      "acceptedAnswers": [
+        "Plastic is an insulator - it keeps us safe"
+      ],
+      "explanation": "Plastic blocks current.",
+      "id": "machines-gconductors-insulators-2",
+      "difficulty": 1,
+      "tags": [
+        "conductors-insulators"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: copper wires - Copper is an excellent conductor.",
+      "answer": true,
+      "explanation": "Copper is an excellent conductor.",
+      "id": "machines-gconductors-insulators-3",
+      "difficulty": 1,
+      "tags": [
+        "conductors-insulators"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s (copper, aluminium, gold, water with salts) have free electrons that carry current - that is why wires are copper covered in plastic.",
+      "acceptedAnswers": [
+        "conductor"
+      ],
+      "explanation": "conductor: Lets electric current flow.",
+      "id": "machines-gconductors-insulators-4",
+      "difficulty": 1,
+      "tags": [
+        "conductors-insulators"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about conductors and insulators is true?",
+      "options": [
+        "Copper wires",
+        "Plastic coating",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Copper is an excellent conductor.",
+      "id": "machines-gconductors-insulators-5",
+      "difficulty": 1,
+      "tags": [
+        "conductors-insulators"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What three things does a robot need to work?",
+      "acceptedAnswers": [
+        "Sensors, a processor, and actuators/motors"
+      ],
+      "explanation": "Robots sense, decide and act.",
+      "id": "machines-grobots-1",
+      "difficulty": 1,
+      "tags": [
+        "robots"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Give an example of a working robot?",
+      "acceptedAnswers": [
+        "A Mars rover, vacuum robot or factory arm"
+      ],
+      "explanation": "Many robots exist - rovers, vacuums, factory arms.",
+      "id": "machines-grobots-2",
+      "difficulty": 1,
+      "tags": [
+        "robots"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sensors + processor + motors - Robots sense, decide, act.",
+      "answer": true,
+      "explanation": "Robots sense, decide, act.",
+      "id": "machines-grobots-3",
+      "difficulty": 1,
+      "tags": [
+        "robots"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s have sensors (cameras, touch, distance) to perceive, a processor to decide, and actuators (motors) to act.",
+      "acceptedAnswers": [
+        "robot"
+      ],
+      "explanation": "robot: A machine that can sense, decide and act.",
+      "id": "machines-grobots-4",
+      "difficulty": 1,
+      "tags": [
+        "robots"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about robot helpers is true?",
+      "options": [
+        "Sensors + processor + motors",
+        "Mars rovers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Robots sense, decide, act.",
+      "id": "machines-grobots-5",
+      "difficulty": 1,
+      "tags": [
+        "robots"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What code do computers use?",
+      "acceptedAnswers": [
+        "Binary - 0s and 1s"
+      ],
+      "explanation": "Computers use binary.",
+      "id": "machines-gcomputers-1",
+      "difficulty": 1,
+      "tags": [
+        "computers"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the physical parts of a computer called?",
+      "acceptedAnswers": [
+        "Hardware"
+      ],
+      "explanation": "They are hardware.",
+      "id": "machines-gcomputers-2",
+      "difficulty": 1,
+      "tags": [
+        "computers"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: binary - Computers use 0s and 1s.",
+      "answer": true,
+      "explanation": "Computers use 0s and 1s.",
+      "id": "machines-gcomputers-3",
+      "difficulty": 1,
+      "tags": [
+        "computers"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Computers follow the cycle: input (keyboard, mouse, camera) → processing (the _____ chip calculates using binary 0s and 1s) → output (screen, speakers, printer) → storage (memory keeps data).",
+      "acceptedAnswers": [
+        "cpu"
+      ],
+      "explanation": "CPU: The computer's brain chip.",
+      "id": "machines-gcomputers-4",
+      "difficulty": 1,
+      "tags": [
+        "computers"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each how computers work word to its meaning:",
+      "pairs": [
+        {
+          "left": "CPU",
+          "right": "The computer's brain chip."
+        },
+        {
+          "left": "binary",
+          "right": "The 0-and-1 code computers use."
+        },
+        {
+          "left": "software",
+          "right": "Programs that run on hardware."
+        },
+        {
+          "left": "hardware",
+          "right": "The physical parts of a computer."
+        }
+      ],
+      "explanation": "CPU = The computer's brain chip.; binary = The 0-and-1 code computers use.; software = Programs that run on hardware.; hardware = The physical parts of a computer.",
+      "id": "machines-gcomputers-5",
+      "difficulty": 1,
+      "tags": [
+        "computers"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is the worldwide network of computers called?",
+      "acceptedAnswers": [
+        "The internet"
+      ],
+      "explanation": "It is the internet.",
+      "id": "machines-ginternet-1",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What directs data packets to their destination?",
+      "acceptedAnswers": [
+        "Routers"
+      ],
+      "explanation": "Routers direct packets.",
+      "id": "machines-ginternet-2",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: packets - Data travels in small packets.",
+      "answer": true,
+      "explanation": "Data travels in small packets.",
+      "id": "machines-ginternet-3",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The _____ is a global network of computers linked by cables, fibre optics, satellites and Wi-Fi.",
+      "acceptedAnswers": [
+        "internet"
+      ],
+      "explanation": "internet: The worldwide network of computers.",
+      "id": "machines-ginternet-4",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each the internet word to its meaning:",
+      "pairs": [
+        {
+          "left": "internet",
+          "right": "The worldwide network of computers."
+        },
+        {
+          "left": "router",
+          "right": "A device that directs data packets."
+        },
+        {
+          "left": "IP address",
+          "right": "A device's unique address on a network."
+        },
+        {
+          "left": "packet",
+          "right": "A small chunk of data sent over a network."
+        }
+      ],
+      "explanation": "internet = The worldwide network of computers.; router = A device that directs data packets.; IP address = A device's unique address on a network.; packet = A small chunk of data sent over a network.",
+      "id": "machines-ginternet-5",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are steel wheels on steel rails efficient?",
+      "acceptedAnswers": [
+        "Very low friction"
+      ],
+      "explanation": "Steel on steel has low friction.",
+      "id": "machines-gtrains-tech-1",
+      "difficulty": 1,
+      "tags": [
+        "trains-tech"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of train floats on magnets?",
+      "acceptedAnswers": [
+        "A maglev"
+      ],
+      "explanation": "Maglev trains use magnetic levitation.",
+      "id": "machines-gtrains-tech-2",
+      "difficulty": 1,
+      "tags": [
+        "trains-tech"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: low friction - Steel on steel is very efficient.",
+      "answer": true,
+      "explanation": "Steel on steel is very efficient.",
+      "id": "machines-gtrains-tech-3",
+      "difficulty": 1,
+      "tags": [
+        "trains-tech"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s may be diesel or electric; high-speed trains like Japan's Shinkansen exceed 300 km/h.",
+      "acceptedAnswers": [
+        "locomotive"
+      ],
+      "explanation": "locomotive: The engine that pulls a train.",
+      "id": "machines-gtrains-tech-4",
+      "difficulty": 1,
+      "tags": [
+        "trains-tech"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about trains and railways is true?",
+      "options": [
+        "Low friction",
+        "Maglev",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Steel on steel is very efficient.",
+      "id": "machines-gtrains-tech-5",
+      "difficulty": 1,
+      "tags": [
+        "trains-tech"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What should you wear to protect your eyes near machines?",
+      "acceptedAnswers": [
+        "Safety goggles"
+      ],
+      "explanation": "Wear goggles.",
+      "id": "machines-gmachine-safety-1",
+      "difficulty": 1,
+      "tags": [
+        "machine-safety"
+      ],
+      "imageId": "warning"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a ⚠ warning sign mean?",
+      "acceptedAnswers": [
+        "Be careful - danger"
+      ],
+      "explanation": "⚠ means caution.",
+      "id": "machines-gmachine-safety-2",
+      "difficulty": 1,
+      "tags": [
+        "machine-safety"
+      ],
+      "imageId": "warning"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: moving parts - Keep fingers and hair away from moving parts.",
+      "answer": true,
+      "explanation": "Keep fingers and hair away from moving parts.",
+      "id": "machines-gmachine-safety-3",
+      "difficulty": 1,
+      "tags": [
+        "machine-safety"
+      ],
+      "imageId": "warning"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Machine safety rules is known for: A cover protecting from moving parts. The missing word is _____.",
+      "acceptedAnswers": [
+        "safety guard",
+        "safety-guard"
+      ],
+      "explanation": "safety guard: A cover protecting from moving parts.",
+      "id": "machines-gmachine-safety-4",
+      "difficulty": 1,
+      "tags": [
+        "machine-safety"
+      ],
+      "imageId": "warning"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about machine safety rules is true?",
+      "options": [
+        "Moving parts",
+        "Warning signs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keep fingers and hair away from moving parts.",
+      "id": "machines-gmachine-safety-5",
+      "difficulty": 1,
+      "tags": [
+        "machine-safety"
+      ],
+      "imageId": "warning"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What spins in a power station to make electricity?",
+      "acceptedAnswers": [
+        "A turbine (driving a generator)"
+      ],
+      "explanation": "Turbines drive generators.",
+      "id": "machines-genergy-sources-tech-1",
+      "difficulty": 1,
+      "tags": [
+        "energy-sources-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What network delivers electricity to homes?",
+      "acceptedAnswers": [
+        "The grid"
+      ],
+      "explanation": "The power grid delivers electricity.",
+      "id": "machines-genergy-sources-tech-2",
+      "difficulty": 1,
+      "tags": [
+        "energy-sources-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: grid - The network of cables delivering electricity.",
+      "answer": true,
+      "explanation": "The network of cables delivering electricity.",
+      "id": "machines-genergy-sources-tech-3",
+      "difficulty": 1,
+      "tags": [
+        "energy-sources-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s generate electricity: fossil-fuel plants burn coal/gas to spin turbines; nuclear plants split atoms for heat; hydro dams use falling water; wind turbines and solar panels use wind and sunlight directly.",
+      "acceptedAnswers": [
+        "power station",
+        "power-station"
+      ],
+      "explanation": "power station: A plant that generates electricity.",
+      "id": "machines-genergy-sources-tech-4",
+      "difficulty": 1,
+      "tags": [
+        "energy-sources-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each where electricity comes from word to its meaning:",
+      "pairs": [
+        {
+          "left": "power station",
+          "right": "A plant that generates electricity."
+        },
+        {
+          "left": "turbine",
+          "right": "A spinning machine that drives a generator."
+        },
+        {
+          "left": "grid",
+          "right": "The electricity distribution network."
+        },
+        {
+          "left": "generator",
+          "right": "Converts motion into electricity."
+        }
+      ],
+      "explanation": "power station = A plant that generates electricity.; turbine = A spinning machine that drives a generator.; grid = The electricity distribution network.; generator = Converts motion into electricity.",
+      "id": "machines-genergy-sources-tech-5",
+      "difficulty": 1,
+      "tags": [
+        "energy-sources-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the four strokes of a car engine?",
+      "acceptedAnswers": [
+        "Intake, compression, power, exhaust"
+      ],
+      "explanation": "Those are the four strokes.",
+      "id": "machines-gengines-1",
+      "difficulty": 1,
+      "tags": [
+        "engines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What powers an electric car instead of fuel?",
+      "acceptedAnswers": [
+        "A battery and electric motor"
+      ],
+      "explanation": "EVs run on batteries.",
+      "id": "machines-gengines-2",
+      "difficulty": 1,
+      "tags": [
+        "engines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: four strokes - Intake, compression, power, exhaust.",
+      "answer": true,
+      "explanation": "Intake, compression, power, exhaust.",
+      "id": "machines-gengines-3",
+      "difficulty": 1,
+      "tags": [
+        "engines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A petrol/diesel engine works in four strokes: intake (fuel-air in), compression, power (spark/explosion pushes the _____), exhaust (gases out).",
+      "acceptedAnswers": [
+        "piston"
+      ],
+      "explanation": "piston: A part that slides in a cylinder, pushed by explosion.",
+      "id": "machines-gengines-4",
+      "difficulty": 1,
+      "tags": [
+        "engines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how engines work is true?",
+      "options": [
+        "Four strokes",
+        "Electric motors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Intake, compression, power, exhaust.",
+      "id": "machines-gengines-5",
+      "difficulty": 1,
+      "tags": [
+        "engines"
+      ],
+      "imageId": "gears"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does a 3D printer build an object?",
+      "acceptedAnswers": [
+        "Layer by layer, from a digital model"
+      ],
+      "explanation": "It prints thin layers stacked up.",
+      "id": "machines-g3d-printing-1",
+      "difficulty": 1,
+      "tags": [
+        "3d-printing"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is an early model of a design called?",
+      "acceptedAnswers": [
+        "A prototype"
+      ],
+      "explanation": "It is a prototype.",
+      "id": "machines-g3d-printing-2",
+      "difficulty": 1,
+      "tags": [
+        "3d-printing"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: layer by layer - Objects are built in thin slices.",
+      "answer": true,
+      "explanation": "Objects are built in thin slices.",
+      "id": "machines-g3d-printing-3",
+      "difficulty": 1,
+      "tags": [
+        "3d-printing"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "3D printing is known for: A machine that builds objects layer by layer. The missing word is _____.",
+      "acceptedAnswers": [
+        "3d printer",
+        "3d-printer"
+      ],
+      "explanation": "3D printer: A machine that builds objects layer by layer.",
+      "id": "machines-g3d-printing-4",
+      "difficulty": 1,
+      "tags": [
+        "3d-printing"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about 3d printing is true?",
+      "options": [
+        "Layer by layer",
+        "Little waste",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Objects are built in thin slices.",
+      "id": "machines-g3d-printing-5",
+      "difficulty": 1,
+      "tags": [
+        "3d-printing"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does UAV stand for?",
+      "acceptedAnswers": [
+        "Unmanned aerial vehicle"
+      ],
+      "explanation": "UAV = unmanned aerial vehicle (a drone).",
+      "id": "machines-gdrones-1",
+      "difficulty": 1,
+      "tags": [
+        "drones"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Name two uses of drones?",
+      "acceptedAnswers": [
+        "Photography, delivery, inspection, rescue"
+      ],
+      "explanation": "Drones photograph, deliver, inspect and rescue.",
+      "id": "machines-gdrones-2",
+      "difficulty": 1,
+      "tags": [
+        "drones"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: uAV - Drone = unmanned aerial vehicle.",
+      "answer": true,
+      "explanation": "Drone = unmanned aerial vehicle.",
+      "id": "machines-gdrones-3",
+      "difficulty": 1,
+      "tags": [
+        "drones"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Drones is known for: An unmanned flying robot. The missing word is _____.",
+      "acceptedAnswers": [
+        "drone / uav",
+        "drone-/-uav"
+      ],
+      "explanation": "drone / UAV: An unmanned flying robot.",
+      "id": "machines-gdrones-4",
+      "difficulty": 1,
+      "tags": [
+        "drones"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about drones is true?",
+      "options": [
+        "UAV",
+        "Uses",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Drone = unmanned aerial vehicle.",
+      "id": "machines-gdrones-5",
+      "difficulty": 1,
+      "tags": [
+        "drones"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does IoT stand for?",
+      "acceptedAnswers": [
+        "Internet of Things"
+      ],
+      "explanation": "IoT = Internet of Things.",
+      "id": "machines-gsmart-homes-1",
+      "difficulty": 1,
+      "tags": [
+        "smart-homes"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What device controls heating and can learn your schedule?",
+      "acceptedAnswers": [
+        "A smart thermostat"
+      ],
+      "explanation": "Smart thermostats do.",
+      "id": "machines-gsmart-homes-2",
+      "difficulty": 1,
+      "tags": [
+        "smart-homes"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: ioT - Internet of Things - connected devices.",
+      "answer": true,
+      "explanation": "Internet of Things - connected devices.",
+      "id": "machines-gsmart-homes-3",
+      "difficulty": 1,
+      "tags": [
+        "smart-homes"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ devices connect to the internet (IoT - Internet of Things): smart speakers answer questions, thermostats learn your schedule, cameras let you check home from anywhere, and lights turn on automatically.",
+      "acceptedAnswers": [
+        "smart home",
+        "smart-home"
+      ],
+      "explanation": "smart home: A home with internet-connected devices.",
+      "id": "machines-gsmart-homes-4",
+      "difficulty": 1,
+      "tags": [
+        "smart-homes"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about smart homes is true?",
+      "options": [
+        "IoT",
+        "Save energy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Internet of Things - connected devices.",
+      "id": "machines-gsmart-homes-5",
+      "difficulty": 1,
+      "tags": [
+        "smart-homes"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does AI stand for?",
+      "acceptedAnswers": [
+        "Artificial intelligence"
+      ],
+      "explanation": "AI = artificial intelligence.",
+      "id": "machines-gai-basics-1",
+      "difficulty": 1,
+      "tags": [
+        "ai-basics"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Does AI have feelings?",
+      "acceptedAnswers": [
+        "No - it predicts from patterns"
+      ],
+      "explanation": "AI does not feel or understand.",
+      "id": "machines-gai-basics-2",
+      "difficulty": 1,
+      "tags": [
+        "ai-basics"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: learns from data - AI learns patterns from examples.",
+      "answer": true,
+      "explanation": "AI learns patterns from examples.",
+      "id": "machines-gai-basics-3",
+      "difficulty": 1,
+      "tags": [
+        "ai-basics"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Artificial intelligence is known for: Computers learning to perform smart tasks. The missing word is _____.",
+      "acceptedAnswers": [
+        "artificial intelligence (ai)",
+        "artificial-intelligence-(ai)"
+      ],
+      "explanation": "artificial intelligence (AI): Computers learning to perform smart tasks.",
+      "id": "machines-gai-basics-4",
+      "difficulty": 1,
+      "tags": [
+        "ai-basics"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about artificial intelligence is true?",
+      "options": [
+        "Learns from data",
+        "No feelings",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "AI learns patterns from examples.",
+      "id": "machines-gai-basics-5",
+      "difficulty": 1,
+      "tags": [
+        "ai-basics"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What device turns light into a picture?",
+      "acceptedAnswers": [
+        "A camera"
+      ],
+      "explanation": "Cameras detect light.",
+      "id": "machines-gcameras-and-sensors-1",
+      "difficulty": 1,
+      "tags": [
+        "cameras-and-sensors"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What sensor bounces sound to measure distance?",
+      "acceptedAnswers": [
+        "An ultrasonic sensor"
+      ],
+      "explanation": "Ultrasonic sensors measure distance with sound.",
+      "id": "machines-gcameras-and-sensors-2",
+      "difficulty": 1,
+      "tags": [
+        "cameras-and-sensors"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: many types - Light, sound, heat, distance, motion sensors.",
+      "answer": true,
+      "explanation": "Light, sound, heat, distance, motion sensors.",
+      "id": "machines-gcameras-and-sensors-3",
+      "difficulty": 1,
+      "tags": [
+        "cameras-and-sensors"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s measure the world: cameras detect light to make images; microphones detect sound; thermometers detect heat; ultrasonic sensors bounce sound to measure distance (parking sensors); motion sensors detect infrared from moving bodies (automatic doors).",
+      "acceptedAnswers": [
+        "sensor"
+      ],
+      "explanation": "sensor: Detects a physical thing and converts it to a signal.",
+      "id": "machines-gcameras-and-sensors-4",
+      "difficulty": 1,
+      "tags": [
+        "cameras-and-sensors"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about cameras and sensors is true?",
+      "options": [
+        "Many types",
+        "Cars",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Light, sound, heat, distance, motion sensors.",
+      "id": "machines-gcameras-and-sensors-5",
+      "difficulty": 1,
+      "tags": [
+        "cameras-and-sensors"
+      ],
+      "imageId": "robot"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What effect turns sunlight into electricity in a panel?",
+      "acceptedAnswers": [
+        "The photovoltaic effect"
+      ],
+      "explanation": "The photovoltaic effect.",
+      "id": "machines-gsolar-panels-tech-1",
+      "difficulty": 1,
+      "tags": [
+        "solar-panels-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What converts the panel's DC current to AC for homes?",
+      "acceptedAnswers": [
+        "An inverter"
+      ],
+      "explanation": "An inverter does.",
+      "id": "machines-gsolar-panels-tech-2",
+      "difficulty": 1,
+      "tags": [
+        "solar-panels-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: photovoltaic effect - Sunlight knocks electrons loose to make current.",
+      "answer": true,
+      "explanation": "Sunlight knocks electrons loose to make current.",
+      "id": "machines-gsolar-panels-tech-3",
+      "difficulty": 1,
+      "tags": [
+        "solar-panels-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Solar panels are made of _____s - usually silicon - that knock electrons loose when sunlight hits, creating an electric current (the photovoltaic effect).",
+      "acceptedAnswers": [
+        "photovoltaic cell",
+        "photovoltaic-cell"
+      ],
+      "explanation": "photovoltaic cell: A cell converting sunlight to electricity.",
+      "id": "machines-gsolar-panels-tech-4",
+      "difficulty": 1,
+      "tags": [
+        "solar-panels-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about solar panels is true?",
+      "options": [
+        "Photovoltaic effect",
+        "UAE solar park",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sunlight knocks electrons loose to make current.",
+      "id": "machines-gsolar-panels-tech-5",
+      "difficulty": 1,
+      "tags": [
+        "solar-panels-tech"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What spins a wind turbine to make electricity?",
+      "acceptedAnswers": [
+        "The wind pushing the blades"
+      ],
+      "explanation": "Wind spins the blades.",
+      "id": "machines-gwind-turbines-1",
+      "difficulty": 1,
+      "tags": [
+        "wind-turbines"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where are wind farms built for strong steady wind?",
+      "acceptedAnswers": [
+        "Offshore - at sea"
+      ],
+      "explanation": "Offshore farms use sea winds.",
+      "id": "machines-gwind-turbines-2",
+      "difficulty": 1,
+      "tags": [
+        "wind-turbines"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: huge blades - Modern blades can be over 80 m long.",
+      "answer": true,
+      "explanation": "Modern blades can be over 80 m long.",
+      "id": "machines-gwind-turbines-3",
+      "difficulty": 1,
+      "tags": [
+        "wind-turbines"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s use aerodynamic blades - like aeroplane wings - that the wind pushes, spinning a rotor connected to a generator.",
+      "acceptedAnswers": [
+        "wind turbine",
+        "wind-turbine"
+      ],
+      "explanation": "wind turbine: A machine converting wind to electricity.",
+      "id": "machines-gwind-turbines-4",
+      "difficulty": 1,
+      "tags": [
+        "wind-turbines"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about wind turbines is true?",
+      "options": [
+        "Huge blades",
+        "Offshore",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Modern blades can be over 80 m long.",
+      "id": "machines-gwind-turbines-5",
+      "difficulty": 1,
+      "tags": [
+        "wind-turbines"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of battery can be recharged many times?",
+      "acceptedAnswers": [
+        "Lithium-ion (rechargeable)"
+      ],
+      "explanation": "Lithium-ion batteries recharge.",
+      "id": "machines-gbatteries-1",
+      "difficulty": 1,
+      "tags": [
+        "batteries"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are the two ends of a battery called?",
+      "acceptedAnswers": [
+        "Electrodes (positive and negative)"
+      ],
+      "explanation": "They are electrodes.",
+      "id": "machines-gbatteries-2",
+      "difficulty": 1,
+      "tags": [
+        "batteries"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two electrodes - Positive and negative ends in an electrolyte.",
+      "answer": true,
+      "explanation": "Positive and negative ends in an electrolyte.",
+      "id": "machines-gbatteries-3",
+      "difficulty": 1,
+      "tags": [
+        "batteries"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ capacity is measured in milliamp-hours (mAh) or watt-hours (Wh).",
+      "acceptedAnswers": [
+        "battery"
+      ],
+      "explanation": "battery: A stored-energy device producing electricity.",
+      "id": "machines-gbatteries-4",
+      "difficulty": 1,
+      "tags": [
+        "batteries"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about batteries is true?",
+      "options": [
+        "Two electrodes",
+        "Lithium-ion",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Positive and negative ends in an electrolyte.",
+      "id": "machines-gbatteries-5",
+      "difficulty": 1,
+      "tags": [
+        "batteries"
+      ],
+      "imageId": "electricity"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In what year did the Wright brothers first fly?",
+      "acceptedAnswers": [
+        "1903"
+      ],
+      "explanation": "The first powered flight was in 1903.",
+      "id": "machines-gtransport-history-1",
+      "difficulty": 1,
+      "tags": [
+        "transport-history"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What kind of vehicle runs on a battery to help the environment?",
+      "acceptedAnswers": [
+        "An electric vehicle (EV)"
+      ],
+      "explanation": "EVs help reduce pollution.",
+      "id": "machines-gtransport-history-2",
+      "difficulty": 1,
+      "tags": [
+        "transport-history"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1903 - The Wright brothers' first flight was 1903.",
+      "answer": true,
+      "explanation": "The Wright brothers' first flight was 1903.",
+      "id": "machines-gtransport-history-3",
+      "difficulty": 1,
+      "tags": [
+        "transport-history"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The story of transport is known for: An engine powered by steam - early trains/ships. The missing word is _____.",
+      "acceptedAnswers": [
+        "steam engine",
+        "steam-engine"
+      ],
+      "explanation": "steam engine: An engine powered by steam - early trains/ships.",
+      "id": "machines-gtransport-history-4",
+      "difficulty": 1,
+      "tags": [
+        "transport-history"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the story of transport is true?",
+      "options": [
+        "1903",
+        "Faster travel",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Wright brothers' first flight was 1903.",
+      "id": "machines-gtransport-history-5",
+      "difficulty": 1,
+      "tags": [
+        "transport-history"
+      ],
+      "imageId": "train"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are triangles used in bridge frames?",
+      "acceptedAnswers": [
+        "Triangles spread weight very well"
+      ],
+      "explanation": "A triangle cannot bend out of shape without breaking.",
+      "id": "machines-ghow-bridges-work-1",
+      "difficulty": 1,
+      "tags": [
+        "how-bridges-work"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: triangles are strong - Truss bridges use triangles to spread weight.",
+      "answer": true,
+      "explanation": "Truss bridges use triangles to spread weight.",
+      "id": "machines-ghow-bridges-work-2",
+      "difficulty": 1,
+      "tags": [
+        "how-bridges-work"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A beam bridge uses a strong beam across a gap, a _____ bridge uses triangles, which are very strong, and an arch bridge pushes its load out to the sides into solid ground.",
+      "acceptedAnswers": [
+        "truss"
+      ],
+      "explanation": "truss: A frame of triangles that carries a load.",
+      "id": "machines-ghow-bridges-work-3",
+      "difficulty": 1,
+      "tags": [
+        "how-bridges-work"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about how bridges work is true?",
+      "options": [
+        "Triangles are strong",
+        "Cables carry the load",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Truss bridges use triangles to spread weight.",
+      "id": "machines-ghow-bridges-work-4",
+      "difficulty": 1,
+      "tags": [
+        "how-bridges-work"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about how bridges work is correct?",
+      "options": [
+        "Cables carry the load",
+        "Triangles are strong",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Suspension bridges hang from cables over towers.",
+      "id": "machines-ghow-bridges-work-5",
+      "difficulty": 1,
+      "tags": [
+        "how-bridges-work"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a movable pulley do?",
+      "acceptedAnswers": [
+        "It halves the effort needed to lift a load"
+      ],
+      "explanation": "More pulleys means less pulling force.",
+      "id": "machines-gpulleys-and-wheels-1",
+      "difficulty": 1,
+      "tags": [
+        "pulleys-and-wheels"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: wheel multiplies effort - Turning a long handle needs less force.",
+      "answer": true,
+      "explanation": "Turning a long handle needs less force.",
+      "id": "machines-gpulleys-and-wheels-2",
+      "difficulty": 1,
+      "tags": [
+        "pulleys-and-wheels"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ does the same with a rope over a wheel: a movable pulley halves the effort needed, and a block and tackle with several pulleys can lift a load many times your own strength.",
+      "acceptedAnswers": [
+        "pulley"
+      ],
+      "explanation": "pulley: A wheel with a rope running over it.",
+      "id": "machines-gpulleys-and-wheels-3",
+      "difficulty": 1,
+      "tags": [
+        "pulleys-and-wheels"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pulleys and wheels is true?",
+      "options": [
+        "Wheel multiplies effort",
+        "Block and tackle",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Turning a long handle needs less force.",
+      "id": "machines-gpulleys-and-wheels-4",
+      "difficulty": 1,
+      "tags": [
+        "pulleys-and-wheels"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pulleys and wheels is correct?",
+      "options": [
+        "Block and tackle",
+        "Wheel multiplies effort",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Several pulleys together multiply the lifting power.",
+      "id": "machines-gpulleys-and-wheels-5",
+      "difficulty": 1,
+      "tags": [
+        "pulleys-and-wheels"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does an electric motor make something spin?",
+      "acceptedAnswers": [
+        "A magnet pushes against another magnet"
+      ],
+      "explanation": "Electricity makes the coil act like a magnet.",
+      "id": "machines-gmagnets-in-technology-1",
+      "difficulty": 1,
+      "tags": [
+        "magnets-in-technology"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two poles - Every magnet has a north pole and a south pole.",
+      "answer": true,
+      "explanation": "Every magnet has a north pole and a south pole.",
+      "id": "machines-gmagnets-in-technology-2",
+      "difficulty": 1,
+      "tags": [
+        "magnets-in-technology"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A magnet has two _____s, north and south, and it attracts iron and steel while pushing away other magnets.",
+      "acceptedAnswers": [
+        "pole"
+      ],
+      "explanation": "pole: The north or south end of a magnet.",
+      "id": "machines-gmagnets-in-technology-3",
+      "difficulty": 1,
+      "tags": [
+        "magnets-in-technology"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about magnets in technology is true?",
+      "options": [
+        "Two poles",
+        "Motors use magnets",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Every magnet has a north pole and a south pole.",
+      "id": "machines-gmagnets-in-technology-4",
+      "difficulty": 1,
+      "tags": [
+        "magnets-in-technology"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about magnets in technology is correct?",
+      "options": [
+        "Motors use magnets",
+        "Two poles",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Electric motors turn electricity into movement.",
+      "id": "machines-gmagnets-in-technology-5",
+      "difficulty": 1,
+      "tags": [
+        "magnets-in-technology"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What makes laser light different from a torch beam?",
+      "acceptedAnswers": [
+        "It stays in a narrow straight beam"
+      ],
+      "explanation": "Laser light does not spread out like a torch.",
+      "id": "machines-glasers-1",
+      "difficulty": 1,
+      "tags": [
+        "lasers"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: straight and focused - Laser light stays in a tight beam.",
+      "answer": true,
+      "explanation": "Laser light stays in a tight beam.",
+      "id": "machines-glasers-2",
+      "difficulty": 1,
+      "tags": [
+        "lasers"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ makes light that is all one colour and travels in a straight line, with the beams staying together instead of spreading out.",
+      "acceptedAnswers": [
+        "laser"
+      ],
+      "explanation": "laser: A device that makes a narrow beam of light.",
+      "id": "machines-glasers-3",
+      "difficulty": 1,
+      "tags": [
+        "lasers"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about lasers is true?",
+      "options": [
+        "Straight and focused",
+        "Many uses",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laser light stays in a tight beam.",
+      "id": "machines-glasers-4",
+      "difficulty": 1,
+      "tags": [
+        "lasers"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about lasers is correct?",
+      "options": [
+        "Many uses",
+        "Straight and focused",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lasers cut, measure, read codes and help surgeons.",
+      "id": "machines-glasers-5",
+      "difficulty": 1,
+      "tags": [
+        "lasers"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does radar find an object?",
+      "acceptedAnswers": [
+        "By timing the echo of a radio wave"
+      ],
+      "explanation": "The longer the echo takes, the further away the object is.",
+      "id": "machines-gradar-1",
+      "difficulty": 1,
+      "tags": [
+        "radar"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: radio waves - Radar uses radio waves that travel far.",
+      "answer": true,
+      "explanation": "Radar uses radio waves that travel far.",
+      "id": "machines-gradar-2",
+      "difficulty": 1,
+      "tags": [
+        "radar"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ works like sound bouncing off a wall, but with radio waves, which travel much faster and much further.",
+      "acceptedAnswers": [
+        "radar"
+      ],
+      "explanation": "radar: A system that finds objects using radio waves.",
+      "id": "machines-gradar-3",
+      "difficulty": 1,
+      "tags": [
+        "radar"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about radar is true?",
+      "options": [
+        "Radio waves",
+        "Weather use",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Radar uses radio waves that travel far.",
+      "id": "machines-gradar-4",
+      "difficulty": 1,
+      "tags": [
+        "radar"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about radar is correct?",
+      "options": [
+        "Weather use",
+        "Radio waves",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Radars show where rain and storms are.",
+      "id": "machines-gradar-5",
+      "difficulty": 1,
+      "tags": [
+        "radar"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why do satellites stay in orbit?",
+      "acceptedAnswers": [
+        "They move so fast they keep missing the ground"
+      ],
+      "explanation": "Their speed balances the pull of gravity.",
+      "id": "machines-gsatellites-1",
+      "difficulty": 1,
+      "tags": [
+        "satellites"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: they keep missing Earth - Satellites are so fast they stay in orbit.",
+      "answer": true,
+      "explanation": "Satellites are so fast they stay in orbit.",
+      "id": "machines-gsatellites-2",
+      "difficulty": 1,
+      "tags": [
+        "satellites"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Satellites _____ the Earth in space and do many jobs.",
+      "acceptedAnswers": [
+        "orbit"
+      ],
+      "explanation": "orbit: The path a satellite follows around the Earth.",
+      "id": "machines-gsatellites-3",
+      "difficulty": 1,
+      "tags": [
+        "satellites"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about satellites is true?",
+      "options": [
+        "They keep missing Earth",
+        "Everyday jobs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Satellites are so fast they stay in orbit.",
+      "id": "machines-gsatellites-4",
+      "difficulty": 1,
+      "tags": [
+        "satellites"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about satellites is correct?",
+      "options": [
+        "Everyday jobs",
+        "They keep missing Earth",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Weather, navigation and TV all use satellites.",
+      "id": "machines-gsatellites-5",
+      "difficulty": 1,
+      "tags": [
+        "satellites"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What material are microchips mainly made from?",
+      "acceptedAnswers": [
+        "Silicon"
+      ],
+      "explanation": "Silicon is a perfect material for making tiny switches.",
+      "id": "machines-gmicrochips-1",
+      "difficulty": 1,
+      "tags": [
+        "microchips"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: made of silicon - Silicon is the material chips are built from.",
+      "answer": true,
+      "explanation": "Silicon is the material chips are built from.",
+      "id": "machines-gmicrochips-2",
+      "difficulty": 1,
+      "tags": [
+        "microchips"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ holds thousands or millions of tiny switches on a slice of silicon, and each switch stores a piece of information.",
+      "acceptedAnswers": [
+        "microchip"
+      ],
+      "explanation": "microchip: A tiny circuit that stores and processes information.",
+      "id": "machines-gmicrochips-3",
+      "difficulty": 1,
+      "tags": [
+        "microchips"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about microchips is true?",
+      "options": [
+        "Made of silicon",
+        "1958",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Silicon is the material chips are built from.",
+      "id": "machines-gmicrochips-4",
+      "difficulty": 1,
+      "tags": [
+        "microchips"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about microchips is correct?",
+      "options": [
+        "1958",
+        "Made of silicon",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first working integrated circuit was made that year.",
+      "id": "machines-gmicrochips-5",
+      "difficulty": 1,
+      "tags": [
+        "microchips"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How does a touchscreen know where you touched?",
+      "acceptedAnswers": [
+        "It senses the change at that spot"
+      ],
+      "explanation": "A grid of sensors finds the exact position of the touch.",
+      "id": "machines-gtouchscreens-1",
+      "difficulty": 1,
+      "tags": [
+        "touchscreens"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: two layers - Glass on top and a sensing layer underneath.",
+      "answer": true,
+      "explanation": "Glass on top and a sensing layer underneath.",
+      "id": "machines-gtouchscreens-2",
+      "difficulty": 1,
+      "tags": [
+        "touchscreens"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ has two layers: a glass surface and a transparent sheet that senses touch.",
+      "acceptedAnswers": [
+        "touchscreen"
+      ],
+      "explanation": "touchscreen: A screen you control by touching it.",
+      "id": "machines-gtouchscreens-3",
+      "difficulty": 1,
+      "tags": [
+        "touchscreens"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about touchscreens is true?",
+      "options": [
+        "Two layers",
+        "Many methods",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Glass on top and a sensing layer underneath.",
+      "id": "machines-gtouchscreens-4",
+      "difficulty": 1,
+      "tags": [
+        "touchscreens"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about touchscreens is correct?",
+      "options": [
+        "Many methods",
+        "Two layers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Some screens sense change in electricity, others use light.",
+      "id": "machines-gtouchscreens-5",
+      "difficulty": 1,
+      "tags": [
+        "touchscreens"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tells a robot what to do when a path is blocked?",
+      "acceptedAnswers": [
+        "The code it was given"
+      ],
+      "explanation": "The program says to turn left when the way is blocked.",
+      "id": "machines-gprogramming-robots-1",
+      "difficulty": 1,
+      "tags": [
+        "programming-robots"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sensors and code - Robots sense the world and act on instructions.",
+      "answer": true,
+      "explanation": "Robots sense the world and act on instructions.",
+      "id": "machines-gprogramming-robots-2",
+      "difficulty": 1,
+      "tags": [
+        "programming-robots"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ming means writing a list of steps in an order a machine can follow.",
+      "acceptedAnswers": [
+        "program"
+      ],
+      "explanation": "program: A set of instructions for a machine.",
+      "id": "machines-gprogramming-robots-3",
+      "difficulty": 1,
+      "tags": [
+        "programming-robots"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about programming robots is true?",
+      "options": [
+        "Sensors and code",
+        "Test and fix",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Robots sense the world and act on instructions.",
+      "id": "machines-gprogramming-robots-4",
+      "difficulty": 1,
+      "tags": [
+        "programming-robots"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about programming robots is correct?",
+      "options": [
+        "Test and fix",
+        "Sensors and code",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Testing on a real robot teaches you new things.",
+      "id": "machines-gprogramming-robots-5",
+      "difficulty": 1,
+      "tags": [
+        "programming-robots"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where does most electric car charging happen?",
+      "acceptedAnswers": [
+        "At home"
+      ],
+      "explanation": "Drivers usually charge overnight.",
+      "id": "machines-gcharging-an-electric-car-1",
+      "difficulty": 1,
+      "tags": [
+        "charging-an-electric-car"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: home charging - Most charging happens overnight at home.",
+      "answer": true,
+      "explanation": "Most charging happens overnight at home.",
+      "id": "machines-gcharging-an-electric-car-2",
+      "difficulty": 1,
+      "tags": [
+        "charging-an-electric-car"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Most charging happens at home overnight, with public fast _____s along the roads and motorways for longer trips.",
+      "acceptedAnswers": [
+        "charger"
+      ],
+      "explanation": "charger: The device that fills the battery with electricity.",
+      "id": "machines-gcharging-an-electric-car-3",
+      "difficulty": 1,
+      "tags": [
+        "charging-an-electric-car"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about charging an electric car is true?",
+      "options": [
+        "Home charging",
+        "Cars can give power back",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Most charging happens overnight at home.",
+      "id": "machines-gcharging-an-electric-car-4",
+      "difficulty": 1,
+      "tags": [
+        "charging-an-electric-car"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about charging an electric car is correct?",
+      "options": [
+        "Cars can give power back",
+        "Home charging",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "A charged car can feed the electricity grid.",
+      "id": "machines-gcharging-an-electric-car-5",
+      "difficulty": 1,
+      "tags": [
+        "charging-an-electric-car"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What does a smart watch measure?",
+      "acceptedAnswers": [
+        "Things like steps, heart rate and sleep"
+      ],
+      "explanation": "Sensors in the watch track your body.",
+      "id": "machines-gsmart-watches-1",
+      "difficulty": 1,
+      "tags": [
+        "smart-watches"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: body sensors - They measure steps, heart rate and sleep.",
+      "answer": true,
+      "explanation": "They measure steps, heart rate and sleep.",
+      "id": "machines-gsmart-watches-2",
+      "difficulty": 1,
+      "tags": [
+        "smart-watches"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ is a small computer on your wrist.",
+      "acceptedAnswers": [
+        "smart watch",
+        "smart-watch"
+      ],
+      "explanation": "smart watch: A watch with a computer and sensors inside.",
+      "id": "machines-gsmart-watches-3",
+      "difficulty": 1,
+      "tags": [
+        "smart-watches"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about smart watches is true?",
+      "options": [
+        "Body sensors",
+        "Wrist reminders",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "They measure steps, heart rate and sleep.",
+      "id": "machines-gsmart-watches-4",
+      "difficulty": 1,
+      "tags": [
+        "smart-watches"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about smart watches is correct?",
+      "options": [
+        "Wrist reminders",
+        "Body sensors",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Small prompts help you build habits.",
+      "id": "machines-gsmart-watches-5",
+      "difficulty": 1,
+      "tags": [
+        "smart-watches"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why are fingerprints good for security?",
+      "acceptedAnswers": [
+        "Each one is unique and stays on the device"
+      ],
+      "explanation": "No two prints are the same, and nothing needs to be typed.",
+      "id": "machines-gfingerprint-security-1",
+      "difficulty": 1,
+      "tags": [
+        "fingerprint-security"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: unique patterns - No two fingers have the same pattern.",
+      "answer": true,
+      "explanation": "No two fingers have the same pattern.",
+      "id": "machines-gfingerprint-security-2",
+      "difficulty": 1,
+      "tags": [
+        "fingerprint-security"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s are used to unlock phones, open doors and confirm payments, though a password is still needed as a backup.",
+      "acceptedAnswers": [
+        "fingerprint"
+      ],
+      "explanation": "fingerprint: The unique ridge pattern on your finger.",
+      "id": "machines-gfingerprint-security-3",
+      "difficulty": 1,
+      "tags": [
+        "fingerprint-security"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fingerprint security is true?",
+      "options": [
+        "Unique patterns",
+        "Kept on the device",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "No two fingers have the same pattern.",
+      "id": "machines-gfingerprint-security-4",
+      "difficulty": 1,
+      "tags": [
+        "fingerprint-security"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about fingerprint security is correct?",
+      "options": [
+        "Kept on the device",
+        "Unique patterns",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Your fingerprint does not need to be typed or sent.",
+      "id": "machines-gfingerprint-security-5",
+      "difficulty": 1,
+      "tags": [
+        "fingerprint-security"
+      ]
     }
   ],
   "assets": [
     {
       "id": "gears",
-      "full": "images/gears.webp",
-      "thumb": "images/gears.thumb.webp"
+      "full": "images/standardized/gears.webp",
+      "thumb": "images/standardized/gears.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "electricity",
-      "full": "images/electricity.webp",
-      "thumb": "images/electricity.thumb.webp"
+      "full": "images/standardized/electricity.webp",
+      "thumb": "images/standardized/electricity.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "robot",
-      "full": "images/robot.webp",
-      "thumb": "images/robot.thumb.webp"
+      "full": "images/standardized/robot.webp",
+      "thumb": "images/standardized/robot.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "train",
-      "full": "images/train.webp",
-      "thumb": "images/train.thumb.webp"
+      "full": "images/standardized/train.webp",
+      "thumb": "images/standardized/train.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "warning",
-      "full": "images/warning.webp",
-      "thumb": "images/warning.thumb.webp"
+      "full": "images/standardized/warning.webp",
+      "thumb": "images/standardized/warning.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "how-bridges-work-parts",
+      "full": "images/machines-and-technology/how-bridges-work-parts.svg",
+      "thumb": "images/machines-and-technology/how-bridges-work-parts.svg",
+      "alt": "Bridge parts"
+    },
+    {
+      "id": "pulleys-and-wheels-steps",
+      "full": "images/machines-and-technology/pulleys-and-wheels-steps.svg",
+      "thumb": "images/machines-and-technology/pulleys-and-wheels-steps.svg",
+      "alt": "Lifting with pulleys"
+    },
+    {
+      "id": "magnets-in-technology-parts",
+      "full": "images/machines-and-technology/magnets-in-technology-parts.svg",
+      "thumb": "images/machines-and-technology/magnets-in-technology-parts.svg",
+      "alt": "A simple motor"
+    },
+    {
+      "id": "lasers-steps",
+      "full": "images/machines-and-technology/lasers-steps.svg",
+      "thumb": "images/machines-and-technology/lasers-steps.svg",
+      "alt": "How a laser works"
+    },
+    {
+      "id": "radar-steps",
+      "full": "images/machines-and-technology/radar-steps.svg",
+      "thumb": "images/machines-and-technology/radar-steps.svg",
+      "alt": "Using radar"
+    },
+    {
+      "id": "satellites-steps",
+      "full": "images/machines-and-technology/satellites-steps.svg",
+      "thumb": "images/machines-and-technology/satellites-steps.svg",
+      "alt": "A satellite in orbit"
+    },
+    {
+      "id": "microchips-steps",
+      "full": "images/machines-and-technology/microchips-steps.svg",
+      "thumb": "images/machines-and-technology/microchips-steps.svg",
+      "alt": "Inside a chip"
+    },
+    {
+      "id": "touchscreens-steps",
+      "full": "images/machines-and-technology/touchscreens-steps.svg",
+      "thumb": "images/machines-and-technology/touchscreens-steps.svg",
+      "alt": "How touch works"
+    },
+    {
+      "id": "programming-robots-steps",
+      "full": "images/machines-and-technology/programming-robots-steps.svg",
+      "thumb": "images/machines-and-technology/programming-robots-steps.svg",
+      "alt": "Programming a robot"
+    },
+    {
+      "id": "charging-an-electric-car-steps",
+      "full": "images/machines-and-technology/charging-an-electric-car-steps.svg",
+      "thumb": "images/machines-and-technology/charging-an-electric-car-steps.svg",
+      "alt": "Charging a car"
+    },
+    {
+      "id": "smart-watches-parts",
+      "full": "images/machines-and-technology/smart-watches-parts.svg",
+      "thumb": "images/machines-and-technology/smart-watches-parts.svg",
+      "alt": "Smart watch features"
+    },
+    {
+      "id": "fingerprint-security-steps",
+      "full": "images/machines-and-technology/fingerprint-security-steps.svg",
+      "thumb": "images/machines-and-technology/fingerprint-security-steps.svg",
+      "alt": "Fingerprint unlock"
     }
   ],
   "attributions": {
@@ -331,6 +5990,114 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:0037jfQuezon_City_Barangays_South_Triangle_Timog_Avenuefvf_07.jpg",
       "attributionRequired": true
+    },
+    "how-bridges-work-parts": {
+      "title": "Bridge parts (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pulleys-and-wheels-steps": {
+      "title": "Lifting with pulleys (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "magnets-in-technology-parts": {
+      "title": "A simple motor (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "lasers-steps": {
+      "title": "How a laser works (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "radar-steps": {
+      "title": "Using radar (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "satellites-steps": {
+      "title": "A satellite in orbit (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "microchips-steps": {
+      "title": "Inside a chip (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "touchscreens-steps": {
+      "title": "How touch works (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "programming-robots-steps": {
+      "title": "Programming a robot (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "charging-an-electric-car-steps": {
+      "title": "Charging a car (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "smart-watches-parts": {
+      "title": "Smart watch features (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "fingerprint-security-steps": {
+      "title": "Fingerprint unlock (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

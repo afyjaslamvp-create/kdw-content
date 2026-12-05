@@ -1,6 +1,6 @@
 {
   "packId": "history-and-civilisations",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "History and Civilisations",
   "description": "People, places and stories from the past.",
@@ -24,7 +24,66 @@
       "keywords": [
         "history"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "History is not only wars and kings. It is how people lived, what they ate, the tools they made and the stories they told.",
+        "keyWords": [
+          "history"
+        ]
+      },
+      "grade2": {
+        "body": "History is not only wars and kings. It is how people lived, what they ate, the tools they made and the stories they told. Archaeologists dig up objects like pots and tools to learn about the past. Archaeologists study the past by digging up and studying old objects. Writing was one of the biggest inventions in human history. History helps us understand how people live now.",
+        "keyWords": [
+          "history"
+        ]
+      },
+      "sections": [
+        {
+          "id": "history-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "History is not only wars and kings. It is how people lived, what they ate, the tools they made and the stories they told."
+          ]
+        },
+        {
+          "id": "history-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "History is not only wars and kings. It is how people lived, what they ate, the tools they made and the stories they told. Archaeologists dig up objects like pots and tools to learn about the past. Archaeologists study the past by digging up and studying old objects. Writing was one of the biggest inventions in human history. History helps us understand how people live now."
+          ]
+        },
+        {
+          "id": "history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Archaeologists study the past by digging up and studying old objects."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Writing was one of the biggest inventions in human history."
+            },
+            {
+              "title": "Fact 3",
+              "text": "History helps us understand how people live now."
+            }
+          ]
+        },
+        {
+          "id": "history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-legacy-history"
+        }
+      ]
     },
     {
       "id": "writing",
@@ -43,7 +102,68 @@
         "history",
         "writing"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The earliest writing we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur.",
+        "keyWords": [
+          "history",
+          "writing"
+        ]
+      },
+      "grade2": {
+        "body": "The earliest writing we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur. Soon the Egyptians made hieroglyphs, a picture writing system. Writing let people keep records, write laws and pass on stories. Cuneiform was written by pressing marks into soft clay. Hieroglyphs are pictures used as writing. Paper was invented in China about 2,000 years ago.",
+        "keyWords": [
+          "history",
+          "writing"
+        ]
+      },
+      "sections": [
+        {
+          "id": "writing-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The earliest writing we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur."
+          ]
+        },
+        {
+          "id": "writing-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The earliest writing we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur. Soon the Egyptians made hieroglyphs, a picture writing system. Writing let people keep records, write laws and pass on stories. Cuneiform was written by pressing marks into soft clay. Hieroglyphs are pictures used as writing. Paper was invented in China about 2,000 years ago."
+          ]
+        },
+        {
+          "id": "writing-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Cuneiform was written by pressing marks into soft clay."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Hieroglyphs are pictures used as writing."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Paper was invented in China about 2,000 years ago."
+            }
+          ]
+        },
+        {
+          "id": "writing-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-legacy-writing"
+        }
+      ]
     },
     {
       "id": "ancient-rome",
@@ -62,7 +182,68 @@
         "history",
         "rome"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Romans built roads all across Europe that still exist today.",
+        "keyWords": [
+          "history",
+          "rome"
+        ]
+      },
+      "grade2": {
+        "body": "The Romans built roads all across Europe that still exist today. They built aqueducts to carry water to towns, and they used arches, which is why so many Roman buildings still stand. Roman roads were very straight and well made. The Romans invented concrete. Roman children went to school to learn Latin and Greek.",
+        "keyWords": [
+          "history",
+          "rome"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-rome-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Romans built roads all across Europe that still exist today."
+          ]
+        },
+        {
+          "id": "ancient-rome-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Romans built roads all across Europe that still exist today. They built aqueducts to carry water to towns, and they used arches, which is why so many Roman buildings still stand. Roman roads were very straight and well made. The Romans invented concrete. Roman children went to school to learn Latin and Greek."
+          ]
+        },
+        {
+          "id": "ancient-rome-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Roman roads were very straight and well made."
+            },
+            {
+              "title": "Fact 2",
+              "text": "The Romans invented concrete."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Roman children went to school to learn Latin and Greek."
+            }
+          ]
+        },
+        {
+          "id": "ancient-rome-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-legacy-ancient-rome"
+        }
+      ]
     },
     {
       "id": "pyramids-history",
@@ -81,7 +262,68 @@
         "history",
         "egypt"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Great Pyramid at Giza was built as a tomb for the king Khufu.",
+        "keyWords": [
+          "history",
+          "egypt"
+        ]
+      },
+      "grade2": {
+        "body": "The Great Pyramid at Giza was built as a tomb for the king Khufu. It took about 20 years and thousands of workers. It was the tallest building in the world for more than 3,800 years. The Great Pyramid is made of about 2.3 million blocks. It was the tallest building on Earth for over 3,800 years. The workers were organised in teams and were well fed.",
+        "keyWords": [
+          "history",
+          "egypt"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pyramids-history-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Great Pyramid at Giza was built as a tomb for the king Khufu."
+          ]
+        },
+        {
+          "id": "pyramids-history-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Great Pyramid at Giza was built as a tomb for the king Khufu. It took about 20 years and thousands of workers. It was the tallest building in the world for more than 3,800 years. The Great Pyramid is made of about 2.3 million blocks. It was the tallest building on Earth for over 3,800 years. The workers were organised in teams and were well fed."
+          ]
+        },
+        {
+          "id": "pyramids-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Great Pyramid is made of about 2.3 million blocks."
+            },
+            {
+              "title": "Fact 2",
+              "text": "It was the tallest building on Earth for over 3,800 years."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The workers were organised in teams and were well fed."
+            }
+          ]
+        },
+        {
+          "id": "pyramids-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-legacy-pyramids-history"
+        }
+      ]
     },
     {
       "id": "silk-road",
@@ -100,7 +342,68 @@
         "history",
         "trade"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "The Silk Road was not one road but many routes across Asia.",
+        "keyWords": [
+          "history",
+          "trade"
+        ]
+      },
+      "grade2": {
+        "body": "The Silk Road was not one road but many routes across Asia. Traders carried silk, spices, tea and ideas between China, India, Persia and Europe. Ideas travelled too, like the way of writing numbers. Silk travelled more than 6,000 kilometres to reach Europe. Traders on the Silk Road also shared religions and inventions. The Chinese invented paper and gunpowder.",
+        "keyWords": [
+          "history",
+          "trade"
+        ]
+      },
+      "sections": [
+        {
+          "id": "silk-road-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "The Silk Road was not one road but many routes across Asia."
+          ]
+        },
+        {
+          "id": "silk-road-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "The Silk Road was not one road but many routes across Asia. Traders carried silk, spices, tea and ideas between China, India, Persia and Europe. Ideas travelled too, like the way of writing numbers. Silk travelled more than 6,000 kilometres to reach Europe. Traders on the Silk Road also shared religions and inventions. The Chinese invented paper and gunpowder."
+          ]
+        },
+        {
+          "id": "silk-road-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Silk travelled more than 6,000 kilometres to reach Europe."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Traders on the Silk Road also shared religions and inventions."
+            },
+            {
+              "title": "Fact 3",
+              "text": "The Chinese invented paper and gunpowder."
+            }
+          ]
+        },
+        {
+          "id": "silk-road-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "hi-q5"
+        }
+      ]
     },
     {
       "id": "castle",
@@ -119,7 +422,2912 @@
         "history",
         "castle"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Castles were built to be safe. They had thick stone walls, a big gate and towers to look out from.",
+        "keyWords": [
+          "history",
+          "castle"
+        ]
+      },
+      "grade2": {
+        "body": "Castles were built to be safe. They had thick stone walls, a big gate and towers to look out from. Inside there were kitchens, storerooms and a great hall. Most people in a village did not live in the castle. Castles were built with thick stone walls and narrow arrow slits. A moat filled with water helped keep enemies out. Most ordinary people lived in villages, not castles.",
+        "keyWords": [
+          "history",
+          "castle"
+        ]
+      },
+      "sections": [
+        {
+          "id": "castle-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Castles were built to be safe. They had thick stone walls, a big gate and towers to look out from."
+          ]
+        },
+        {
+          "id": "castle-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Castles were built to be safe. They had thick stone walls, a big gate and towers to look out from. Inside there were kitchens, storerooms and a great hall. Most people in a village did not live in the castle. Castles were built with thick stone walls and narrow arrow slits. A moat filled with water helped keep enemies out. Most ordinary people lived in villages, not castles."
+          ]
+        },
+        {
+          "id": "castle-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "Castles were built with thick stone walls and narrow arrow slits."
+            },
+            {
+              "title": "Fact 2",
+              "text": "A moat filled with water helped keep enemies out."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Most ordinary people lived in villages, not castles."
+            }
+          ]
+        },
+        {
+          "id": "castle-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "hi-q6"
+        }
+      ]
+    },
+    {
+      "id": "ancient-egypt",
+      "title": "Ancient Egypt",
+      "summary": "A civilisation along the Nile, famous for pharaohs and pyramids.",
+      "grade1": {
+        "body": "Ancient Egypt was a powerful kingdom along the Nile River, ruled by pharaohs, thousands of years ago.",
+        "keyWords": [
+          "pharaoh",
+          "hieroglyphs",
+          "dynasty"
+        ]
+      },
+      "grade2": {
+        "body": "Ancient Egypt flourished from about 3100 BC along the Nile, whose yearly flood left fertile silt for farming. Pharaohs ruled as god-kings; they built pyramids as tombs, wrote in hieroglyphs, and made advances in medicine, maths and engineering. Tutankhamun's tomb, found in 1922, showed their amazing treasures.",
+        "keyWords": [
+          "dynasty"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-egypt-explanation",
+          "title": "How ancient egypt works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ancient Egypt flourished from about 3100 BC along the Nile, whose yearly flood left fertile silt for farming. Pharaohs ruled as god-kings; they built pyramids as tombs, wrote in hieroglyphs, and made advances in medicine, maths and engineering. Tutankhamun's tomb, found in 1922, showed their amazing treasures."
+          ]
+        },
+        {
+          "id": "ancient-egypt-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Nile flood",
+              "text": "The Nile's yearly flood made the land fertile.",
+              "imageId": "pyramid"
+            },
+            {
+              "title": "Hieroglyphs",
+              "text": "Egyptians wrote in picture signs called hieroglyphs."
+            }
+          ]
+        },
+        {
+          "id": "ancient-egypt-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pharaoh",
+              "definition": "A god-king of ancient Egypt."
+            },
+            {
+              "term": "hieroglyphs",
+              "definition": "Ancient Egyptian picture writing."
+            },
+            {
+              "term": "dynasty",
+              "definition": "A ruling family over generations."
+            }
+          ]
+        },
+        {
+          "id": "ancient-egypt-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gancient-egypt-1"
+        }
+      ],
+      "imageIds": [
+        "pyramid"
+      ],
+      "keywords": [
+        "ancient Egypt",
+        "Nile",
+        "pharaoh"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "hieroglyphs",
+      "title": "Hieroglyphs",
+      "summary": "Picture writing of ancient Egypt.",
+      "grade1": {
+        "body": "Hieroglyphs are picture symbols the ancient Egyptians used to write.",
+        "keyWords": [
+          "papyrus",
+          "Rosetta Stone",
+          "decode"
+        ]
+      },
+      "grade2": {
+        "body": "Hieroglyphs are a writing system of about 700+ signs - pictures of people, animals and objects that stood for sounds or words. They were carved on temples and tombs and written on papyrus (paper made from reeds). The Rosetta Stone, found in 1799, let scholars decode them in the 1820s.",
+        "keyWords": [
+          "decode"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hieroglyphs-explanation",
+          "title": "How hieroglyphs works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Hieroglyphs are a writing system of about 700+ signs - pictures of people, animals and objects that stood for sounds or words. They were carved on temples and tombs and written on papyrus (paper made from reeds). The Rosetta Stone, found in 1799, let scholars decode them in the 1820s."
+          ]
+        },
+        {
+          "id": "hieroglyphs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Rosetta Stone",
+              "text": "The Rosetta Stone helped decode hieroglyphs.",
+              "imageId": "hieroglyphs"
+            },
+            {
+              "title": "Papyrus",
+              "text": "Egyptians wrote on papyrus reeds."
+            }
+          ]
+        },
+        {
+          "id": "hieroglyphs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "papyrus",
+              "definition": "Paper made from Nile reeds."
+            },
+            {
+              "term": "Rosetta Stone",
+              "definition": "A stone with the same text in three scripts, key to decoding hieroglyphs."
+            },
+            {
+              "term": "decode",
+              "definition": "To work out the meaning of a code."
+            }
+          ]
+        },
+        {
+          "id": "hieroglyphs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-ghieroglyphs-1"
+        }
+      ],
+      "imageIds": [
+        "hieroglyphs"
+      ],
+      "keywords": [
+        "hieroglyphs",
+        "Egypt",
+        "writing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "roman-roads",
+      "title": "Roman roads",
+      "summary": "Straight stone roads that connected the empire.",
+      "grade1": {
+        "body": "The Romans built straight roads of stone that still exist today - 'all roads lead to Rome'.",
+        "keyWords": [
+          "aqueduct",
+          "mile"
+        ]
+      },
+      "grade2": {
+        "body": "Roman roads were engineered in layers - big stones, gravel, sand, flat paving stones - with drainage ditches and bridges. Over 80,000 km linked the empire, letting armies, traders and messengers move fast. Many Roman roads are still used or visible today.",
+        "keyWords": [
+          "aqueduct",
+          "mile"
+        ]
+      },
+      "sections": [
+        {
+          "id": "roman-roads-explanation",
+          "title": "How roman roads works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Roman roads were engineered in layers - big stones, gravel, sand, flat paving stones - with drainage ditches and bridges. Over 80,000 km linked the empire, letting armies, traders and messengers move fast. Many Roman roads are still used or visible today."
+          ]
+        },
+        {
+          "id": "roman-roads-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "80,000 km",
+              "text": "Over 80,000 km of paved roads.",
+              "imageId": "roman-columns"
+            },
+            {
+              "title": "Layers",
+              "text": "Roads were built in drainage-friendly layers."
+            }
+          ]
+        },
+        {
+          "id": "roman-roads-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "aqueduct",
+              "definition": "A raised channel carrying water."
+            },
+            {
+              "term": "mile",
+              "definition": "Romans measured distances in miles (mille passus = 1,000 paces)."
+            }
+          ]
+        },
+        {
+          "id": "roman-roads-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-groman-roads-1"
+        }
+      ],
+      "imageIds": [
+        "roman-columns"
+      ],
+      "keywords": [
+        "Roman roads",
+        "engineering",
+        "aqueducts"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "castles",
+      "title": "Castles and knights",
+      "summary": "Fortified homes of medieval lords.",
+      "grade1": {
+        "body": "Castles were strong stone homes built to protect people, with thick walls, towers and a moat.",
+        "keyWords": [
+          "moat",
+          "keep",
+          "portcullis",
+          "drawbridge"
+        ]
+      },
+      "grade2": {
+        "body": "Medieval castles (from about 1000 AD) had thick stone walls, corner towers, a gatehouse with a portcullis (iron grille), and often a water moat. Inside were a great hall, kitchens and a keep (the last refuge). Knights in armour defended them. Many castles are now ruins or museums.",
+        "keyWords": [
+          "portcullis",
+          "drawbridge"
+        ]
+      },
+      "sections": [
+        {
+          "id": "castles-explanation",
+          "title": "How castles and knights works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Medieval castles (from about 1000 AD) had thick stone walls, corner towers, a gatehouse with a portcullis (iron grille), and often a water moat. Inside were a great hall, kitchens and a keep (the last refuge). Knights in armour defended them. Many castles are now ruins or museums."
+          ]
+        },
+        {
+          "id": "castles-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Moat",
+              "text": "A water ditch around a castle.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Portcullis",
+              "text": "An iron grille that drops to block the gate."
+            }
+          ]
+        },
+        {
+          "id": "castles-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "moat",
+              "definition": "A water-filled ditch around a castle."
+            },
+            {
+              "term": "keep",
+              "definition": "The strongest inner tower."
+            },
+            {
+              "term": "portcullis",
+              "definition": "A heavy iron grille gate."
+            },
+            {
+              "term": "drawbridge",
+              "definition": "A bridge that lifts over the moat."
+            }
+          ]
+        },
+        {
+          "id": "castles-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gcastles-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "castles",
+        "medieval",
+        "knights"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "middle-ages",
+      "title": "The Middle Ages",
+      "summary": "The time between ancient Rome and modern times.",
+      "grade1": {
+        "body": "The Middle Ages (about 500-1500 AD) was the time of castles, knights and cathedrals in Europe.",
+        "keyWords": [
+          "feudalism",
+          "guild",
+          "Renaissance"
+        ]
+      },
+      "grade2": {
+        "body": "The Middle Ages in Europe (roughly 500-1500 AD) began after the fall of the Western Roman Empire. Feudalism organised society around lords and peasants; towns grew; guilds controlled crafts; Gothic cathedrals rose; universities began (e.g. Bologna, Paris). The period ended with the Renaissance and the discovery of new trade routes.",
+        "keyWords": [
+          "Renaissance"
+        ]
+      },
+      "sections": [
+        {
+          "id": "middle-ages-explanation",
+          "title": "How the middle ages works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Middle Ages in Europe (roughly 500-1500 AD) began after the fall of the Western Roman Empire. Feudalism organised society around lords and peasants; towns grew; guilds controlled crafts; Gothic cathedrals rose; universities began (e.g. Bologna, Paris). The period ended with the Renaissance and the discovery of new trade routes."
+          ]
+        },
+        {
+          "id": "middle-ages-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "500-1500 AD",
+              "text": "Roughly 500 to 1500 AD.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Gothic cathedrals",
+              "text": "Tall pointed cathedrals were built."
+            }
+          ]
+        },
+        {
+          "id": "middle-ages-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "feudalism",
+              "definition": "A system of lords and peasants."
+            },
+            {
+              "term": "guild",
+              "definition": "An association of craftsmen."
+            },
+            {
+              "term": "Renaissance",
+              "definition": "The 'rebirth' of art and learning after the Middle Ages."
+            }
+          ]
+        },
+        {
+          "id": "middle-ages-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gmiddle-ages-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Middle Ages",
+        "medieval",
+        "castles"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ancient-greece",
+      "title": "Ancient Greece",
+      "summary": "Birthplace of democracy, the Olympics and philosophy.",
+      "grade1": {
+        "body": "Ancient Greece was made of city-states like Athens and Sparta, famous for stories, statues and the first Olympics.",
+        "keyWords": [
+          "city-state",
+          "democracy",
+          "philosopher"
+        ]
+      },
+      "grade2": {
+        "body": "Ancient Greece (about 800-146 BC) was a collection of city-states. Athens developed democracy - citizens voted. The first Olympic Games were held in 776 BC. Greek thinkers like Socrates, Plato and Aristotle shaped philosophy; Greek myths told of gods on Mount Olympus. Greek art and theatre influenced the world.",
+        "keyWords": [
+          "philosopher"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-greece-explanation",
+          "title": "How ancient greece works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ancient Greece (about 800-146 BC) was a collection of city-states. Athens developed democracy - citizens voted. The first Olympic Games were held in 776 BC. Greek thinkers like Socrates, Plato and Aristotle shaped philosophy; Greek myths told of gods on Mount Olympus. Greek art and theatre influenced the world."
+          ]
+        },
+        {
+          "id": "ancient-greece-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "First Olympics 776 BC",
+              "text": "The first Olympic Games were in 776 BC.",
+              "imageId": "roman-columns"
+            },
+            {
+              "title": "Democracy",
+              "text": "Athens invented citizen voting."
+            }
+          ]
+        },
+        {
+          "id": "ancient-greece-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "city-state",
+              "definition": "A city with its own government, like Athens."
+            },
+            {
+              "term": "democracy",
+              "definition": "Government by the people's votes."
+            },
+            {
+              "term": "philosopher",
+              "definition": "A thinker who studies big questions."
+            }
+          ]
+        },
+        {
+          "id": "ancient-greece-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gancient-greece-1"
+        }
+      ],
+      "imageIds": [
+        "roman-columns"
+      ],
+      "keywords": [
+        "ancient Greece",
+        "Olympics",
+        "democracy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mesopotamia",
+      "title": "Mesopotamia",
+      "summary": "The 'land between the rivers' - where writing began.",
+      "grade1": {
+        "body": "Mesopotamia, between the Tigris and Euphrates rivers, was one of the first civilisations - they invented writing!",
+        "keyWords": [
+          "cuneiform",
+          "city-state",
+          "ziggurat"
+        ]
+      },
+      "grade2": {
+        "body": "Mesopotamia (in today's Iraq) between the Tigris and Euphrates rivers was a cradle of civilisation from about 3500 BC. The Sumerians invented cuneiform writing (wedge-shaped marks on clay) around 3200 BC, the wheel, and cities like Ur. Later came the Babylonians (Hammurabi's laws) and Assyrians.",
+        "keyWords": [
+          "ziggurat"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mesopotamia-explanation",
+          "title": "How mesopotamia works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Mesopotamia (in today's Iraq) between the Tigris and Euphrates rivers was a cradle of civilisation from about 3500 BC. The Sumerians invented cuneiform writing (wedge-shaped marks on clay) around 3200 BC, the wheel, and cities like Ur. Later came the Babylonians (Hammurabi's laws) and Assyrians."
+          ]
+        },
+        {
+          "id": "mesopotamia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Cuneiform",
+              "text": "The first writing - wedge marks on clay.",
+              "imageId": "hieroglyphs"
+            },
+            {
+              "title": "The wheel",
+              "text": "The wheel was invented there."
+            }
+          ]
+        },
+        {
+          "id": "mesopotamia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "cuneiform",
+              "definition": "Wedge-shaped writing on clay tablets."
+            },
+            {
+              "term": "city-state",
+              "definition": "An independent city and its lands."
+            },
+            {
+              "term": "ziggurat",
+              "definition": "A stepped temple tower."
+            }
+          ]
+        },
+        {
+          "id": "mesopotamia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gmesopotamia-1"
+        }
+      ],
+      "imageIds": [
+        "hieroglyphs"
+      ],
+      "keywords": [
+        "Mesopotamia",
+        "cuneiform",
+        "Sumer"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "vikings",
+      "title": "The Vikings",
+      "summary": "Seafaring warriors and traders from Scandinavia.",
+      "grade1": {
+        "body": "The Vikings were sailors from Scandinavia who explored, traded and settled across Europe 800-1100 AD.",
+        "keyWords": [
+          "longship",
+          "runes",
+          "raid"
+        ]
+      },
+      "grade2": {
+        "body": "Vikings from Norway, Sweden and Denmark sailed in longships - clinker-built hulls with a shallow draft for rivers and seas. From about 800 to 1100 AD they raided and traded across Europe, reached North America (Vinland, around 1000 AD, centuries before Columbus) and settled in places like Iceland, Greenland and Normandy. They wrote in runes.",
+        "keyWords": [
+          "raid"
+        ]
+      },
+      "sections": [
+        {
+          "id": "vikings-explanation",
+          "title": "How the vikings works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Vikings from Norway, Sweden and Denmark sailed in longships - clinker-built hulls with a shallow draft for rivers and seas. From about 800 to 1100 AD they raided and traded across Europe, reached North America (Vinland, around 1000 AD, centuries before Columbus) and settled in places like Iceland, Greenland and Normandy. They wrote in runes."
+          ]
+        },
+        {
+          "id": "vikings-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Longships",
+              "text": "Viking ships were fast and shallow-drafted.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Reached America ~1000 AD",
+              "text": "Vikings reached North America around 1000 AD."
+            }
+          ]
+        },
+        {
+          "id": "vikings-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "longship",
+              "definition": "A Viking sailing ship."
+            },
+            {
+              "term": "runes",
+              "definition": "The Viking alphabet."
+            },
+            {
+              "term": "raid",
+              "definition": "A sudden attack."
+            }
+          ]
+        },
+        {
+          "id": "vikings-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gvikings-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Vikings",
+        "longships",
+        "Scandinavia"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "islamic-golden-age",
+      "title": "The Islamic Golden Age",
+      "summary": "A time of great learning in the medieval Islamic world.",
+      "grade1": {
+        "body": "During the Islamic Golden Age (about 800-1200 AD), scholars made huge advances in science, maths and medicine.",
+        "keyWords": [
+          "scholar",
+          "translate",
+          "algebra"
+        ]
+      },
+      "grade2": {
+        "body": "From about 750 to 1250 AD, scholars in Baghdad's House of Wisdom and cities across the Islamic world translated Greek and Persian works and advanced algebra (al-Khwarizmi), optics (Ibn al-Haytham), medicine (Ibn Sina's Canon of Medicine, used for 600 years) and astronomy. Paper from China spread knowledge fast.",
+        "keyWords": [
+          "algebra"
+        ]
+      },
+      "sections": [
+        {
+          "id": "islamic-golden-age-explanation",
+          "title": "How the islamic golden age works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "From about 750 to 1250 AD, scholars in Baghdad's House of Wisdom and cities across the Islamic world translated Greek and Persian works and advanced algebra (al-Khwarizmi), optics (Ibn al-Haytham), medicine (Ibn Sina's Canon of Medicine, used for 600 years) and astronomy. Paper from China spread knowledge fast."
+          ]
+        },
+        {
+          "id": "islamic-golden-age-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "House of Wisdom",
+              "text": "Baghdad's great library and research centre.",
+              "imageId": "hieroglyphs"
+            },
+            {
+              "title": "Ibn Sina",
+              "text": "His Canon of Medicine was a standard text for centuries."
+            }
+          ]
+        },
+        {
+          "id": "islamic-golden-age-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "scholar",
+              "definition": "A learned person who studies and teaches."
+            },
+            {
+              "term": "translate",
+              "definition": "To convert text into another language."
+            },
+            {
+              "term": "algebra",
+              "definition": "Maths with letters for unknown numbers."
+            }
+          ]
+        },
+        {
+          "id": "islamic-golden-age-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gislamic-golden-age-1"
+        }
+      ],
+      "imageIds": [
+        "hieroglyphs"
+      ],
+      "keywords": [
+        "Islamic Golden Age",
+        "Baghdad",
+        "scholars"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ottomans",
+      "title": "The Ottoman Empire",
+      "summary": "A vast empire centred on Constantinople (Istanbul).",
+      "grade1": {
+        "body": "The Ottoman Empire was a huge empire around Turkey that lasted from about 1300 to 1922.",
+        "keyWords": [
+          "sultan",
+          "janissary",
+          "caliph"
+        ]
+      },
+      "grade2": {
+        "body": "The Ottoman Empire, founded by Osman I around 1299, grew to span Southeast Europe, Western Asia and North Africa, with its capital at Constantinople (renamed Istanbul in 1453 after the conquest by Mehmed II). It lasted over 600 years, famous for its architecture (Sinan's mosques), janissary army and legal code, ending after World War I.",
+        "keyWords": [
+          "caliph"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ottomans-explanation",
+          "title": "How the ottoman empire works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Ottoman Empire, founded by Osman I around 1299, grew to span Southeast Europe, Western Asia and North Africa, with its capital at Constantinople (renamed Istanbul in 1453 after the conquest by Mehmed II). It lasted over 600 years, famous for its architecture (Sinan's mosques), janissary army and legal code, ending after World War I."
+          ]
+        },
+        {
+          "id": "ottomans-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1453",
+              "text": "Mehmed II conquered Constantinople in 1453.",
+              "imageId": "castle"
+            },
+            {
+              "title": "600+ years",
+              "text": "It lasted over 600 years."
+            }
+          ]
+        },
+        {
+          "id": "ottomans-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "sultan",
+              "definition": "The Ottoman ruler."
+            },
+            {
+              "term": "janissary",
+              "definition": "An elite Ottoman soldier."
+            },
+            {
+              "term": "caliph",
+              "definition": "A leader of the Islamic community."
+            }
+          ]
+        },
+        {
+          "id": "ottomans-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gottomans-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Ottoman Empire",
+        "Istanbul",
+        "sultan"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "renaissance",
+      "title": "The Renaissance",
+      "summary": "A rebirth of art and learning in Europe.",
+      "grade1": {
+        "body": "The Renaissance (about 1400-1600) was a time when artists and scientists rediscovered ancient ideas and created masterpieces.",
+        "keyWords": [
+          "printing press",
+          "patron",
+          "humanism"
+        ]
+      },
+      "grade2": {
+        "body": "Starting in Italy around 1400, the Renaissance ('rebirth') saw artists like Leonardo da Vinci (Mona Lisa), Michelangelo (David, Sistine Chapel) and Raphael create masterpieces. Science advanced too - Copernicus showed Earth orbits the Sun, and Gutenberg's printing press (about 1440) spread books and ideas rapidly across Europe.",
+        "keyWords": [
+          "humanism"
+        ]
+      },
+      "sections": [
+        {
+          "id": "renaissance-explanation",
+          "title": "How the renaissance works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Starting in Italy around 1400, the Renaissance ('rebirth') saw artists like Leonardo da Vinci (Mona Lisa), Michelangelo (David, Sistine Chapel) and Raphael create masterpieces. Science advanced too - Copernicus showed Earth orbits the Sun, and Gutenberg's printing press (about 1440) spread books and ideas rapidly across Europe."
+          ]
+        },
+        {
+          "id": "renaissance-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Printing press ~1440",
+              "text": "Gutenberg's press spread books.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Leonardo and Michelangelo",
+              "text": "Renaissance master artists."
+            }
+          ]
+        },
+        {
+          "id": "renaissance-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "printing press",
+              "definition": "A machine printing books quickly."
+            },
+            {
+              "term": "patron",
+              "definition": "A wealthy supporter of artists."
+            },
+            {
+              "term": "humanism",
+              "definition": "Renaissance focus on human potential and learning."
+            }
+          ]
+        },
+        {
+          "id": "renaissance-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-grenaissance-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Renaissance",
+        "art",
+        "printing press"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "industrial-revolution",
+      "title": "The Industrial Revolution",
+      "summary": "When machines and factories changed the world.",
+      "grade1": {
+        "body": "The Industrial Revolution (from about 1760 in Britain) replaced hand work with machines and factories.",
+        "keyWords": [
+          "factory",
+          "steam engine",
+          "urbanisation"
+        ]
+      },
+      "grade2": {
+        "body": "Beginning in Britain around 1760-1840, the Industrial Revolution saw steam engines power factories and trains, textiles made by machines, and cities grow as people moved for factory work. It raised living standards over time but also caused pollution and hard child labour at first. It spread worldwide and shaped the modern world.",
+        "keyWords": [
+          "urbanisation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "industrial-revolution-explanation",
+          "title": "How the industrial revolution works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Beginning in Britain around 1760-1840, the Industrial Revolution saw steam engines power factories and trains, textiles made by machines, and cities grow as people moved for factory work. It raised living standards over time but also caused pollution and hard child labour at first. It spread worldwide and shaped the modern world."
+          ]
+        },
+        {
+          "id": "industrial-revolution-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Steam power",
+              "text": "Steam engines powered the first factories.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Factories",
+              "text": "Work moved from homes to factories."
+            }
+          ]
+        },
+        {
+          "id": "industrial-revolution-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "factory",
+              "definition": "A building where goods are made by machines."
+            },
+            {
+              "term": "steam engine",
+              "definition": "An engine powered by boiling water."
+            },
+            {
+              "term": "urbanisation",
+              "definition": "Growth of cities as people move to them."
+            }
+          ]
+        },
+        {
+          "id": "industrial-revolution-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gindustrial-revolution-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Industrial Revolution",
+        "factories",
+        "steam"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "world-war-1",
+      "title": "World War I (1914-1918)",
+      "summary": "The first world war, ended by the Treaty of Versailles.",
+      "grade1": {
+        "body": "World War I (1914-1918) was a huge war between many countries, ended in 1918.",
+        "keyWords": [
+          "alliance",
+          "trench",
+          "armistice"
+        ]
+      },
+      "grade2": {
+        "body": "World War I (1914-1918) began after the assassination of Archduke Franz Ferdinand and drew in alliances across Europe and beyond. It introduced tanks, aeroplanes, poison gas and trench warfare, killing about 16 million people. It ended with the Armistice on 11 November 1918 and the Treaty of Versailles in 1919.",
+        "keyWords": [
+          "armistice"
+        ]
+      },
+      "sections": [
+        {
+          "id": "world-war-1-explanation",
+          "title": "How world war i (1914-1918) works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "World War I (1914-1918) began after the assassination of Archduke Franz Ferdinand and drew in alliances across Europe and beyond. It introduced tanks, aeroplanes, poison gas and trench warfare, killing about 16 million people. It ended with the Armistice on 11 November 1918 and the Treaty of Versailles in 1919."
+          ]
+        },
+        {
+          "id": "world-war-1-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1914-1918",
+              "text": "The war lasted 1914-1918.",
+              "imageId": "castle"
+            },
+            {
+              "title": "11 November 1918",
+              "text": "Armistice Day ended the fighting."
+            }
+          ]
+        },
+        {
+          "id": "world-war-1-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "alliance",
+              "definition": "Countries agreeing to defend each other."
+            },
+            {
+              "term": "trench",
+              "definition": "A deep ditch soldiers fought from."
+            },
+            {
+              "term": "armistice",
+              "definition": "An agreement to stop fighting."
+            }
+          ]
+        },
+        {
+          "id": "world-war-1-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gworld-war-1-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "World War I",
+        "1914",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "world-war-2",
+      "title": "World War II (1939-1945)",
+      "summary": "The deadliest conflict in history.",
+      "grade1": {
+        "body": "World War II (1939-1945) involved most of the world's countries and ended in 1945.",
+        "keyWords": [
+          "Holocaust",
+          "United Nations (UN)",
+          "atomic bomb"
+        ]
+      },
+      "grade2": {
+        "body": "World War II began in 1939 when Germany invaded Poland, and spread across Europe, Africa, Asia and the Pacific. It involved the Holocaust, in which six million Jews were murdered, and ended in 1945 with the defeat of Germany and Japan (atomic bombs on Hiroshima and Nagasaki). The United Nations was founded in 1945 to keep peace. Estimated deaths: 70-85 million.",
+        "keyWords": [
+          "atomic bomb"
+        ]
+      },
+      "sections": [
+        {
+          "id": "world-war-2-explanation",
+          "title": "How world war ii (1939-1945) works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "World War II began in 1939 when Germany invaded Poland, and spread across Europe, Africa, Asia and the Pacific. It involved the Holocaust, in which six million Jews were murdered, and ended in 1945 with the defeat of Germany and Japan (atomic bombs on Hiroshima and Nagasaki). The United Nations was founded in 1945 to keep peace. Estimated deaths: 70-85 million."
+          ]
+        },
+        {
+          "id": "world-war-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "UN founded 1945",
+              "text": "The United Nations was created after WWII.",
+              "imageId": "castle"
+            },
+            {
+              "title": "70-85 million deaths",
+              "text": "It was the deadliest conflict ever."
+            }
+          ]
+        },
+        {
+          "id": "world-war-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Holocaust",
+              "definition": "The genocide of six million Jews by Nazi Germany."
+            },
+            {
+              "term": "United Nations (UN)",
+              "definition": "The world peace organisation founded 1945."
+            },
+            {
+              "term": "atomic bomb",
+              "definition": "A powerful nuclear weapon first used in 1945."
+            }
+          ]
+        },
+        {
+          "id": "world-war-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gworld-war-2-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "World War II",
+        "1939",
+        "UN"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "moon-race-history",
+      "title": "The Space Race",
+      "summary": "The USA and USSR raced to the Moon.",
+      "grade1": {
+        "body": "In the Space Race, the USA and the Soviet Union competed to reach space first - and the Moon.",
+        "keyWords": [
+          "Cold War",
+          "satellite",
+          "cosmonaut"
+        ]
+      },
+      "grade2": {
+        "body": "During the Cold War, the USA and USSR competed in the Space Race: the USSR launched the first satellite (Sputnik, 1957) and first human in space (Gagarin, 1961); the USA landed the first humans on the Moon (Apollo 11, 1969). The race drove huge advances in rocketry, satellites and computers, and ended with cooperation like the 1975 Apollo-Soyuz mission.",
+        "keyWords": [
+          "cosmonaut"
+        ]
+      },
+      "sections": [
+        {
+          "id": "moon-race-history-explanation",
+          "title": "How the space race works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "During the Cold War, the USA and USSR competed in the Space Race: the USSR launched the first satellite (Sputnik, 1957) and first human in space (Gagarin, 1961); the USA landed the first humans on the Moon (Apollo 11, 1969). The race drove huge advances in rocketry, satellites and computers, and ended with cooperation like the 1975 Apollo-Soyuz mission."
+          ]
+        },
+        {
+          "id": "moon-race-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1957 Sputnik",
+              "text": "The first satellite, launched by the USSR.",
+              "imageId": "castle"
+            },
+            {
+              "title": "1969 Moon landing",
+              "text": "Apollo 11 landed on the Moon in 1969."
+            }
+          ]
+        },
+        {
+          "id": "moon-race-history-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Cold War",
+              "definition": "The tense rivalry between USA and USSR (1947-1991)."
+            },
+            {
+              "term": "satellite",
+              "definition": "An object orbiting Earth."
+            },
+            {
+              "term": "cosmonaut",
+              "definition": "A Soviet/Russian astronaut."
+            }
+          ]
+        },
+        {
+          "id": "moon-race-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gmoon-race-history-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "Space Race",
+        "Moon",
+        "Cold War"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "civil-rights",
+      "title": "Civil rights movements",
+      "summary": "Fighting for equal rights for all people.",
+      "grade1": {
+        "body": "Civil rights movements fought so that everyone is treated equally, whatever their skin colour.",
+        "keyWords": [
+          "segregation",
+          "protest",
+          "civil rights"
+        ]
+      },
+      "grade2": {
+        "body": "In the 1950s-60s USA, leaders like Martin Luther King Jr. led peaceful protests for Black Americans' equal rights - the 1963 March on Washington and the 1964 Civil Rights Act ended legal segregation. Similar movements happened worldwide. Nonviolent protest, laws and court decisions changed unjust systems - work that continues today.",
+        "keyWords": [
+          "civil rights"
+        ]
+      },
+      "sections": [
+        {
+          "id": "civil-rights-explanation",
+          "title": "How civil rights movements works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "In the 1950s-60s USA, leaders like Martin Luther King Jr. led peaceful protests for Black Americans' equal rights - the 1963 March on Washington and the 1964 Civil Rights Act ended legal segregation. Similar movements happened worldwide. Nonviolent protest, laws and court decisions changed unjust systems - work that continues today."
+          ]
+        },
+        {
+          "id": "civil-rights-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1964 Civil Rights Act",
+              "text": "It ended legal segregation in the USA.",
+              "imageId": "castle"
+            },
+            {
+              "title": "Martin Luther King Jr.",
+              "text": "A leader of peaceful protest."
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "segregation",
+              "definition": "Forced separation of people by race."
+            },
+            {
+              "term": "protest",
+              "definition": "A public demonstration for change."
+            },
+            {
+              "term": "civil rights",
+              "definition": "The rights to equal treatment by law."
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gcivil-rights-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "civil rights",
+        "equality",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "united-nations",
+      "title": "The United Nations",
+      "summary": "Countries working together for peace since 1945.",
+      "grade1": {
+        "body": "The United Nations (UN) is a group of almost all the world's countries, founded in 1945 to keep peace.",
+        "keyWords": [
+          "member state",
+          "Security Council",
+          "veto"
+        ]
+      },
+      "grade2": {
+        "body": "The UN was founded in 1945 after World War II, with 193 member states today. Its goals include peace, human rights, development and humanitarian aid. Key bodies: the General Assembly (all members), the Security Council (15 members, 5 permanent with veto), and agencies like UNICEF (children) and WHO (health). Its headquarters is in New York.",
+        "keyWords": [
+          "veto"
+        ]
+      },
+      "sections": [
+        {
+          "id": "united-nations-explanation",
+          "title": "How the united nations works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The UN was founded in 1945 after World War II, with 193 member states today. Its goals include peace, human rights, development and humanitarian aid. Key bodies: the General Assembly (all members), the Security Council (15 members, 5 permanent with veto), and agencies like UNICEF (children) and WHO (health). Its headquarters is in New York."
+          ]
+        },
+        {
+          "id": "united-nations-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "193 members",
+              "text": "193 countries are UN members.",
+              "imageId": "castle"
+            },
+            {
+              "title": "UNICEF and WHO",
+              "text": "UN agencies for children and health."
+            }
+          ]
+        },
+        {
+          "id": "united-nations-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "member state",
+              "definition": "A country in the UN."
+            },
+            {
+              "term": "Security Council",
+              "definition": "The UN body maintaining peace, with 5 permanent members."
+            },
+            {
+              "term": "veto",
+              "definition": "The power of a permanent Security Council member to block a decision."
+            }
+          ]
+        },
+        {
+          "id": "united-nations-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gunited-nations-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "United Nations",
+        "peace",
+        "1945"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "internet-history",
+      "title": "History of the internet",
+      "summary": "From military networks to the world wide web.",
+      "grade1": {
+        "body": "The internet began as a military project in the 1960s and became the world wide web in 1989.",
+        "keyWords": [
+          "ARPANET",
+          "World Wide Web",
+          "browser"
+        ]
+      },
+      "grade2": {
+        "body": "The internet's roots: ARPANET (1969, US military/research network) connected universities; TCP/IP protocols (1983) let networks link; Tim Berners-Lee invented the World Wide Web (1989) with HTML pages and links. Browsers, search engines, email, social media and smartphones then connected billions of people.",
+        "keyWords": [
+          "browser"
+        ]
+      },
+      "sections": [
+        {
+          "id": "internet-history-explanation",
+          "title": "How history of the internet works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The internet's roots: ARPANET (1969, US military/research network) connected universities; TCP/IP protocols (1983) let networks link; Tim Berners-Lee invented the World Wide Web (1989) with HTML pages and links. Browsers, search engines, email, social media and smartphones then connected billions of people."
+          ]
+        },
+        {
+          "id": "internet-history-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1969 ARPANET",
+              "text": "The first ARPANET link was in 1969.",
+              "imageId": "castle"
+            },
+            {
+              "title": "1989 WWW",
+              "text": "Tim Berners-Lee proposed the web in 1989."
+            }
+          ]
+        },
+        {
+          "id": "internet-history-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "ARPANET",
+              "definition": "The first packet-switching network (1969)."
+            },
+            {
+              "term": "World Wide Web",
+              "definition": "The system of linked web pages invented 1989."
+            },
+            {
+              "term": "browser",
+              "definition": "A program for viewing web pages."
+            }
+          ]
+        },
+        {
+          "id": "internet-history-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-ginternet-history-1"
+        }
+      ],
+      "imageIds": [
+        "castle"
+      ],
+      "keywords": [
+        "internet",
+        "web",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ancient-rome-2",
+      "title": "The Roman Empire",
+      "summary": "A mighty empire around the Mediterranean.",
+      "grade1": {
+        "body": "Ancient Rome was a huge empire with cities, roads, laws and armies, centred on Rome in Italy.",
+        "keyWords": [
+          "empire",
+          "aqueduct",
+          "republic",
+          "emperor"
+        ]
+      },
+      "grade2": {
+        "body": "Rome grew from a small city (founded traditionally in 753 BC) into an empire stretching from Britain to Egypt. Romans built roads (over 80,000 km), aqueducts, the Colosseum and concrete buildings. They had laws, a republic then emperors, and Latin - the root of many languages. The Western Empire fell in 476 AD.",
+        "keyWords": [
+          "republic",
+          "emperor"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-rome-2-explanation",
+          "title": "How the roman empire works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Rome grew from a small city (founded traditionally in 753 BC) into an empire stretching from Britain to Egypt. Romans built roads (over 80,000 km), aqueducts, the Colosseum and concrete buildings. They had laws, a republic then emperors, and Latin - the root of many languages. The Western Empire fell in 476 AD."
+          ]
+        },
+        {
+          "id": "ancient-rome-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "753 BC",
+              "text": "Rome was traditionally founded in 753 BC.",
+              "imageId": "roman-columns"
+            },
+            {
+              "title": "Latin",
+              "text": "Latin is the root of French, Spanish, Italian and more."
+            }
+          ]
+        },
+        {
+          "id": "ancient-rome-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "empire",
+              "definition": "Many lands ruled by one power."
+            },
+            {
+              "term": "aqueduct",
+              "definition": "A channel bringing water to cities."
+            },
+            {
+              "term": "republic",
+              "definition": "A state where leaders are elected."
+            },
+            {
+              "term": "emperor",
+              "definition": "The supreme ruler of an empire."
+            }
+          ]
+        },
+        {
+          "id": "ancient-rome-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gancient-rome-2-1"
+        }
+      ],
+      "imageIds": [
+        "roman-columns"
+      ],
+      "keywords": [
+        "Rome",
+        "empire",
+        "Latin"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "silk-road-2",
+      "title": "Silk Road trade routes",
+      "summary": "Ancient trade routes linking China and Europe.",
+      "grade1": {
+        "body": "The Silk Road was a network of trade routes from China to Europe, named for the silk carried on it.",
+        "keyWords": [
+          "caravan",
+          "oasis",
+          "porcelain"
+        ]
+      },
+      "grade2": {
+        "body": "The Silk Road was a network of land and sea routes linking East Asia with Europe, the Middle East and Africa, flourishing from about the 2nd century BC. Traders carried silk, spices, tea and porcelain west, and gold, glass and wool east - and ideas, religions and inventions too. Caravans crossed deserts and mountains; oasis cities like Samarkand grew rich.",
+        "keyWords": [
+          "porcelain"
+        ]
+      },
+      "sections": [
+        {
+          "id": "silk-road-2-explanation",
+          "title": "How silk road trade routes works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Silk Road was a network of land and sea routes linking East Asia with Europe, the Middle East and Africa, flourishing from about the 2nd century BC. Traders carried silk, spices, tea and porcelain west, and gold, glass and wool east - and ideas, religions and inventions too. Caravans crossed deserts and mountains; oasis cities like Samarkand grew rich."
+          ]
+        },
+        {
+          "id": "silk-road-2-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Silk west, ideas east",
+              "text": "Goods and ideas both travelled.",
+              "imageId": "silk-road"
+            },
+            {
+              "title": "Oasis cities",
+              "text": "Cities like Samarkand grew on the route."
+            }
+          ]
+        },
+        {
+          "id": "silk-road-2-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "caravan",
+              "definition": "A group of traders travelling together."
+            },
+            {
+              "term": "oasis",
+              "definition": "A fertile spot in a desert."
+            },
+            {
+              "term": "porcelain",
+              "definition": "Fine china from China."
+            }
+          ]
+        },
+        {
+          "id": "silk-road-2-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gsilk-road-2-1"
+        }
+      ],
+      "imageIds": [
+        "silk-road"
+      ],
+      "keywords": [
+        "Silk Road",
+        "trade",
+        "China"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "great-empires",
+      "title": "Great Empires of the Past",
+      "summary": "Huge kingdoms that grew across the world.",
+      "grade1": {
+        "body": "An empire is a big group of lands ruled by one leader.",
+        "keyWords": [
+          "empire",
+          "conquest"
+        ]
+      },
+      "grade2": {
+        "body": "Empires grew wherever people had good farming, roads and trade. The Roman Empire once covered much of Europe, North Africa and the Middle East, and the Mongol Empire was the largest land empire in history, reaching from China to Europe. Empires could bring peace and roads, but they also brought heavy taxes, slavery and wars of conquest, so their legacy is mixed.",
+        "keyWords": [
+          "empire",
+          "conquest"
+        ]
+      },
+      "sections": [
+        {
+          "id": "great-empires-explanation",
+          "title": "How great empires of the past works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Empires grew wherever people had good farming, roads and trade. The Roman Empire once covered much of Europe, North Africa and the Middle East, and the Mongol Empire was the largest land empire in history, reaching from China to Europe. Empires could bring peace and roads, but they also brought heavy taxes, slavery and wars of conquest, so their legacy is mixed."
+          ]
+        },
+        {
+          "id": "great-empires-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Roads and trade",
+              "text": "Empires grew where farming and trade were strong."
+            },
+            {
+              "title": "Big and mixed legacy",
+              "text": "Empires brought order and also harsh rule."
+            }
+          ]
+        },
+        {
+          "id": "great-empires-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "empire",
+              "definition": "A big state ruled from one centre."
+            },
+            {
+              "term": "conquest",
+              "definition": "Taking land by force."
+            }
+          ]
+        },
+        {
+          "id": "great-empires-diagram",
+          "title": "Great Empires of the Past diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "great-empires-diagram",
+              "imageId": "great-empires-steps",
+              "caption": "Diagram of Great Empires of the Past",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "great-empires-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-ggreat-empires-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "empires",
+        "rome",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "library-of-alexandria",
+      "title": "The Library of Alexandria",
+      "summary": "A great library that burned down.",
+      "grade1": {
+        "body": "The Library of Alexandria held hundreds of thousands of scrolls.",
+        "keyWords": [
+          "scroll",
+          "scribe"
+        ]
+      },
+      "grade2": {
+        "body": "Founded in the 3rd century BC in Egypt, the Library of Alexandria was part of a bigger centre of learning called the Museum. It aimed to hold every book written in the world, and scholars translated and copied texts in many languages. The library suffered several fires and was eventually lost, but the idea of a library that collects all knowledge has lasted ever since.",
+        "keyWords": [
+          "scroll",
+          "scribe"
+        ]
+      },
+      "sections": [
+        {
+          "id": "library-of-alexandria-explanation",
+          "title": "How the library of alexandria works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Founded in the 3rd century BC in Egypt, the Library of Alexandria was part of a bigger centre of learning called the Museum. It aimed to hold every book written in the world, and scholars translated and copied texts in many languages. The library suffered several fires and was eventually lost, but the idea of a library that collects all knowledge has lasted ever since."
+          ]
+        },
+        {
+          "id": "library-of-alexandria-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Home of scholars",
+              "text": "Mathematicians and astronomers worked there."
+            },
+            {
+              "title": "Copied by hand",
+              "text": "Every scroll was copied by hand by scribes."
+            }
+          ]
+        },
+        {
+          "id": "library-of-alexandria-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "scroll",
+              "definition": "A long roll of paper or parchment with writing on it."
+            },
+            {
+              "term": "scribe",
+              "definition": "A person who copied written texts by hand."
+            }
+          ]
+        },
+        {
+          "id": "library-of-alexandria-diagram",
+          "title": "The Library of Alexandria diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "library-of-alexandria-diagram",
+              "imageId": "library-of-alexandria-steps",
+              "caption": "Diagram of The Library of Alexandria",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "library-of-alexandria-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-glibrary-of-alexandria-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "library of alexandria",
+        "scrolls",
+        "egypt"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ancient-inventions",
+      "title": "Ancient Inventions",
+      "summary": "Clever ideas that were thousands of years early.",
+      "grade1": {
+        "body": "People thousands of years ago invented brilliant things.",
+        "keyWords": [
+          "invention",
+          "arch"
+        ]
+      },
+      "grade2": {
+        "body": "Long before electricity, people invented the wheel, writing, paper, glass and the arch. The ancient Egyptians cut stone with copper tools and sand, the Romans built roads and concrete that still stand today, and the Chinese worked out paper and printing. Many inventions were improved rather than invented from nothing, as each generation learned from the last.",
+        "keyWords": [
+          "invention",
+          "arch"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-inventions-explanation",
+          "title": "How ancient inventions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Long before electricity, people invented the wheel, writing, paper, glass and the arch. The ancient Egyptians cut stone with copper tools and sand, the Romans built roads and concrete that still stand today, and the Chinese worked out paper and printing. Many inventions were improved rather than invented from nothing, as each generation learned from the last."
+          ]
+        },
+        {
+          "id": "ancient-inventions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Concrete that lasts",
+              "text": "Roman concrete buildings are still standing today."
+            },
+            {
+              "title": "Improved over time",
+              "text": "Most inventions are built on what came before."
+            }
+          ]
+        },
+        {
+          "id": "ancient-inventions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "invention",
+              "definition": "A new idea or device made by people."
+            },
+            {
+              "term": "arch",
+              "definition": "A curved structure that carries weight."
+            }
+          ]
+        },
+        {
+          "id": "ancient-inventions-diagram",
+          "title": "Ancient Inventions diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "ancient-inventions-diagram",
+              "imageId": "ancient-inventions-steps",
+              "caption": "Diagram of Ancient Inventions",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "ancient-inventions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gancient-inventions-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "ancient inventions",
+        "wheel",
+        "writing"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ancient-weapons",
+      "title": "Ancient Weapons",
+      "summary": "How people fought before modern technology.",
+      "grade1": {
+        "body": "Ancient armies used swords, spears, bows and shields.",
+        "keyWords": [
+          "shield",
+          "siege"
+        ]
+      },
+      "grade2": {
+        "body": "Before guns, warriors relied on skill, strength and clever tactics. Swords such as the Roman gladius were short so they could be used in tight shield walls, bows and arrows could strike from far away, and armour was made of leather, bronze or iron. Siege towers and battering rams helped armies take castles, and these tools shaped the way countries and empires grew.",
+        "keyWords": [
+          "shield",
+          "siege"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ancient-weapons-explanation",
+          "title": "How ancient weapons works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Before guns, warriors relied on skill, strength and clever tactics. Swords such as the Roman gladius were short so they could be used in tight shield walls, bows and arrows could strike from far away, and armour was made of leather, bronze or iron. Siege towers and battering rams helped armies take castles, and these tools shaped the way countries and empires grew."
+          ]
+        },
+        {
+          "id": "ancient-weapons-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Shield walls",
+              "text": "Romans stood in a close wall of shields."
+            },
+            {
+              "title": "Long distance",
+              "text": "Bows let warriors attack from far away."
+            }
+          ]
+        },
+        {
+          "id": "ancient-weapons-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "shield",
+              "definition": "A protective piece of armour held in one hand."
+            },
+            {
+              "term": "siege",
+              "definition": "Attacking a fort or city."
+            }
+          ]
+        },
+        {
+          "id": "ancient-weapons-diagram",
+          "title": "Ancient Weapons diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "ancient-weapons-diagram",
+              "imageId": "ancient-weapons-steps",
+              "caption": "Diagram of Ancient Weapons",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "ancient-weapons-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gancient-weapons-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "ancient weapons",
+        "swords",
+        "armies"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pharaohs",
+      "title": "Pharaohs of Egypt",
+      "summary": "The kings who built along the Nile.",
+      "grade1": {
+        "body": "Pharaohs were the kings of ancient Egypt.",
+        "keyWords": [
+          "pharaoh",
+          "tomb"
+        ]
+      },
+      "grade2": {
+        "body": "A pharaoh was the king of ancient Egypt and was treated as a living god. The pharaohs used the Nile, the longest river in Africa, to feed the fields with flood water and gathered taxes and labour to build huge monuments. Hatshepsut, a woman who became pharaoh, traded as far as the land of Punt, while Tutankhamun became famous because of his nearly untouched tomb.",
+        "keyWords": [
+          "pharaoh",
+          "tomb"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pharaohs-explanation",
+          "title": "How pharaohs of egypt works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A pharaoh was the king of ancient Egypt and was treated as a living god. The pharaohs used the Nile, the longest river in Africa, to feed the fields with flood water and gathered taxes and labour to build huge monuments. Hatshepsut, a woman who became pharaoh, traded as far as the land of Punt, while Tutankhamun became famous because of his nearly untouched tomb."
+          ]
+        },
+        {
+          "id": "pharaohs-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Tutankhamun's tomb",
+              "text": "It was found in 1922 almost exactly as it was left."
+            },
+            {
+              "title": "Women pharaohs",
+              "text": "Hatshepsut ruled Egypt as pharaoh for about 20 years."
+            }
+          ]
+        },
+        {
+          "id": "pharaohs-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pharaoh",
+              "definition": "The king of ancient Egypt."
+            },
+            {
+              "term": "tomb",
+              "definition": "A place where the dead are buried."
+            }
+          ]
+        },
+        {
+          "id": "pharaohs-diagram",
+          "title": "Pharaohs of Egypt diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pharaohs-diagram",
+              "imageId": "pharaohs-steps",
+              "caption": "Diagram of Pharaohs of Egypt",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pharaohs-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gpharaohs-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pharaohs",
+        "egypt",
+        "nile"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "roman-legions",
+      "title": "Roman Legions",
+      "summary": "The disciplined armies of ancient Rome.",
+      "grade1": {
+        "body": "Roman legions were well-trained armies of well organised soldiers.",
+        "keyWords": [
+          "legion",
+          "fort"
+        ]
+      },
+      "grade2": {
+        "body": "A Roman legion was about 5,000 soldiers, with the best soldiers in the centre. Legions were drilled hard, marched in a rectangle protected by shields, and built camps every night with ditches and fences. They built roads, bridges and forts across the empire, which is why Roman roads still lead to many European cities today.",
+        "keyWords": [
+          "legion",
+          "fort"
+        ]
+      },
+      "sections": [
+        {
+          "id": "roman-legions-explanation",
+          "title": "How roman legions works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A Roman legion was about 5,000 soldiers, with the best soldiers in the centre. Legions were drilled hard, marched in a rectangle protected by shields, and built camps every night with ditches and fences. They built roads, bridges and forts across the empire, which is why Roman roads still lead to many European cities today."
+          ]
+        },
+        {
+          "id": "roman-legions-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Camp every night",
+              "text": "Legions dug a ditch and built a fence wherever they stopped."
+            },
+            {
+              "title": "Roads that last",
+              "text": "Roman roads are still used in many countries."
+            }
+          ]
+        },
+        {
+          "id": "roman-legions-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "legion",
+              "definition": "A large Roman army unit."
+            },
+            {
+              "term": "fort",
+              "definition": "A strong building to protect soldiers."
+            }
+          ]
+        },
+        {
+          "id": "roman-legions-diagram",
+          "title": "Roman Legions diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "roman-legions-diagram",
+              "imageId": "roman-legions-steps",
+              "caption": "Diagram of Roman Legions",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "roman-legions-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-groman-legions-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "roman legions",
+        "army",
+        "rome"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "viking-longships",
+      "title": "Viking Longships",
+      "summary": "Ships that could sail and row.",
+      "grade1": {
+        "body": "Viking longships could cross oceans with wind or oars.",
+        "keyWords": [
+          "keel",
+          "oar"
+        ]
+      },
+      "grade2": {
+        "body": "Viking ships were built from oak, with a shallow keel so they could sail up rivers and be dragged overland. A single square sail could be raised and lowered quickly, and the long sides let many oarsmen row at once. The clinker-built hulls were so strong that surviving examples have crossed the Atlantic in replica voyages.",
+        "keyWords": [
+          "keel",
+          "oar"
+        ]
+      },
+      "sections": [
+        {
+          "id": "viking-longships-explanation",
+          "title": "How viking longships works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Viking ships were built from oak, with a shallow keel so they could sail up rivers and be dragged overland. A single square sail could be raised and lowered quickly, and the long sides let many oarsmen row at once. The clinker-built hulls were so strong that surviving examples have crossed the Atlantic in replica voyages."
+          ]
+        },
+        {
+          "id": "viking-longships-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Sail and oars",
+              "text": "Viking ships could use wind or rows of oars."
+            },
+            {
+              "title": "Replica crossings",
+              "text": "Replicas of Viking ships have crossed the Atlantic."
+            }
+          ]
+        },
+        {
+          "id": "viking-longships-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "keel",
+              "definition": "The backbone along the bottom of a ship."
+            },
+            {
+              "term": "oar",
+              "definition": "A long pole used to row."
+            }
+          ]
+        },
+        {
+          "id": "viking-longships-diagram",
+          "title": "Viking Longships diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "viking-longships-diagram",
+              "imageId": "viking-longships-steps",
+              "caption": "Diagram of Viking Longships",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "viking-longships-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gviking-longships-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "viking ships",
+        "longships",
+        "explorers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "medieval-castle-life",
+      "title": "Life in a Medieval Castle",
+      "summary": "Everyday life behind castle walls.",
+      "grade1": {
+        "body": "Castles were homes, offices and fortresses in one.",
+        "keyWords": [
+          "siege",
+          "quartermaster"
+        ]
+      },
+      "grade2": {
+        "body": "A medieval castle was not just a home. The lord's hall was used for meals and judgement, the kitchens and stores kept food for a long siege, and the walls and towers protected the family and the villagers. The people who worked there, the smiths, cooks, servants and guards, lived in their own quarters, and the castle was the centre of local power.",
+        "keyWords": [
+          "siege",
+          "quartermaster"
+        ]
+      },
+      "sections": [
+        {
+          "id": "medieval-castle-life-explanation",
+          "title": "How life in a medieval castle works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "A medieval castle was not just a home. The lord's hall was used for meals and judgement, the kitchens and stores kept food for a long siege, and the walls and towers protected the family and the villagers. The people who worked there, the smiths, cooks, servants and guards, lived in their own quarters, and the castle was the centre of local power."
+          ]
+        },
+        {
+          "id": "medieval-castle-life-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "More than a home",
+              "text": "Castles were also courts, workshops and storehouses."
+            },
+            {
+              "title": "Village life",
+              "text": "Farmers and craftsmen lived around the castle."
+            }
+          ]
+        },
+        {
+          "id": "medieval-castle-life-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "siege",
+              "definition": "A long attack on a castle."
+            },
+            {
+              "term": "quartermaster",
+              "definition": "The person who looked after food and supplies."
+            }
+          ]
+        },
+        {
+          "id": "medieval-castle-life-diagram",
+          "title": "Life in a Medieval Castle diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "medieval-castle-life-diagram",
+              "imageId": "medieval-castle-life-steps",
+              "caption": "Diagram of Life in a Medieval Castle",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "medieval-castle-life-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gmedieval-castle-life-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "medieval castle",
+        "knights",
+        "middle ages"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "age-of-sail",
+      "title": "Explorers of the Age of Sail",
+      "summary": "Voyages that connected the world.",
+      "grade1": {
+        "body": "Explorers sailed across the oceans to find new routes.",
+        "keyWords": [
+          "circumnavigation",
+          "voyage"
+        ]
+      },
+      "grade2": {
+        "body": "Between the 1400s and 1700s, European explorers crossed the Atlantic, rounded Africa and reached the Americas and the Pacific. Columbus sailed to the Caribbean in 1492, Vasco da Gama reached India around the Cape of Good Hope in 1498, and Magellan's expedition was the first to sail right around the world. These voyages brought enormous change, including trade, empires and the terrible harm done to peoples who had lived there for centuries.",
+        "keyWords": [
+          "circumnavigation",
+          "voyage"
+        ]
+      },
+      "sections": [
+        {
+          "id": "age-of-sail-explanation",
+          "title": "How explorers of the age of sail works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Between the 1400s and 1700s, European explorers crossed the Atlantic, rounded Africa and reached the Americas and the Pacific. Columbus sailed to the Caribbean in 1492, Vasco da Gama reached India around the Cape of Good Hope in 1498, and Magellan's expedition was the first to sail right around the world. These voyages brought enormous change, including trade, empires and the terrible harm done to peoples who had lived there for centuries."
+          ]
+        },
+        {
+          "id": "age-of-sail-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "First circumnavigation",
+              "text": "Magellan's expedition sailed right around the world by 1522."
+            },
+            {
+              "title": "Mixed results",
+              "text": "Exploration brought trade and also colonisation and suffering."
+            }
+          ]
+        },
+        {
+          "id": "age-of-sail-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "circumnavigation",
+              "definition": "Sailing all the way around the world."
+            },
+            {
+              "term": "voyage",
+              "definition": "A long journey by sea."
+            }
+          ]
+        },
+        {
+          "id": "age-of-sail-diagram",
+          "title": "Explorers of the Age of Sail diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "age-of-sail-diagram",
+              "imageId": "age-of-sail-steps",
+              "caption": "Diagram of Explorers of the Age of Sail",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "age-of-sail-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gage-of-sail-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "explorers",
+        "age of sail",
+        "voyages"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "factory-life",
+      "title": "Factory Life",
+      "summary": "Work in the industrial age.",
+      "grade1": {
+        "body": "In the industrial age, many people worked long hours in factories.",
+        "keyWords": [
+          "factory",
+          "mill"
+        ]
+      },
+      "grade2": {
+        "body": "The Industrial Revolution brought machines that made cloth, iron and goods much faster, and people moved from farms to work in mills and factories. Work was loud, dusty and often dangerous, with long hours and very low pay, and children worked too. Over time laws and unions won shorter hours, safer machines and school for children instead of work.",
+        "keyWords": [
+          "factory",
+          "mill"
+        ]
+      },
+      "sections": [
+        {
+          "id": "factory-life-explanation",
+          "title": "How factory life works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "The Industrial Revolution brought machines that made cloth, iron and goods much faster, and people moved from farms to work in mills and factories. Work was loud, dusty and often dangerous, with long hours and very low pay, and children worked too. Over time laws and unions won shorter hours, safer machines and school for children instead of work."
+          ]
+        },
+        {
+          "id": "factory-life-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Children worked too",
+              "text": "Many children worked in mills for very low pay."
+            },
+            {
+              "title": "Progress by law",
+              "text": "Laws later gave people shorter hours and safer work."
+            }
+          ]
+        },
+        {
+          "id": "factory-life-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "factory",
+              "definition": "A building where machines make things in large numbers."
+            },
+            {
+              "term": "mill",
+              "definition": "A factory, especially for making cloth."
+            }
+          ]
+        },
+        {
+          "id": "factory-life-diagram",
+          "title": "Factory Life diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "factory-life-diagram",
+              "imageId": "factory-life-steps",
+              "caption": "Diagram of Factory Life",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "factory-life-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gfactory-life-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "factory life",
+        "industrial revolution",
+        "workers"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "votes-for-women",
+      "title": "Votes for Women",
+      "summary": "The long fight for the right to vote.",
+      "grade1": {
+        "body": "For many years only men could vote, and women fought to change that.",
+        "keyWords": [
+          "suffragette",
+          "campaign"
+        ]
+      },
+      "grade2": {
+        "body": "Women organised for the right to vote from the 1800s onwards, holding meetings, writing pamphlets and marching. New Zealand gave women the vote in 1893, the first country in the world to do so, and Britain passed a law in 1918 that let women over 30 vote, with equal terms arriving in 1928. Many women who campaigned spent years in prison for it.",
+        "keyWords": [
+          "suffragette",
+          "campaign"
+        ]
+      },
+      "sections": [
+        {
+          "id": "votes-for-women-explanation",
+          "title": "How votes for women works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Women organised for the right to vote from the 1800s onwards, holding meetings, writing pamphlets and marching. New Zealand gave women the vote in 1893, the first country in the world to do so, and Britain passed a law in 1918 that let women over 30 vote, with equal terms arriving in 1928. Many women who campaigned spent years in prison for it."
+          ]
+        },
+        {
+          "id": "votes-for-women-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "New Zealand first",
+              "text": "New Zealand gave women the vote in 1893."
+            },
+            {
+              "title": "Prison for the cause",
+              "text": "Some suffragists were imprisoned for campaigning."
+            }
+          ]
+        },
+        {
+          "id": "votes-for-women-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "suffragette",
+              "definition": "A woman who campaigned for the right to vote."
+            },
+            {
+              "term": "campaign",
+              "definition": "To work hard for a change."
+            }
+          ]
+        },
+        {
+          "id": "votes-for-women-diagram",
+          "title": "Votes for Women diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "votes-for-women-diagram",
+              "imageId": "votes-for-women-steps",
+              "caption": "Diagram of Votes for Women",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "votes-for-women-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gvotes-for-women-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "votes for women",
+        "suffragettes",
+        "fairness"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "first-cities",
+      "title": "The First Cities",
+      "summary": "How farming led to the first towns.",
+      "grade1": {
+        "body": "The first cities grew when farmers had extra food to share.",
+        "keyWords": [
+          "surplus",
+          "trade"
+        ]
+      },
+      "grade2": {
+        "body": "Around 10,000 years ago, people in places such as Mesopotamia and the Yellow River valley began farming, and surplus food meant that not everyone had to farm. Some people became potters, weavers, priests and traders, and they settled together in the first cities. The earliest ones, such as Jericho and Uruk, had thousands of people, walls, temples and the first writing.",
+        "keyWords": [
+          "surplus",
+          "trade"
+        ]
+      },
+      "sections": [
+        {
+          "id": "first-cities-explanation",
+          "title": "How the first cities works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Around 10,000 years ago, people in places such as Mesopotamia and the Yellow River valley began farming, and surplus food meant that not everyone had to farm. Some people became potters, weavers, priests and traders, and they settled together in the first cities. The earliest ones, such as Jericho and Uruk, had thousands of people, walls, temples and the first writing."
+          ]
+        },
+        {
+          "id": "first-cities-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Surplus food",
+              "text": "Extra food let some people do other jobs."
+            },
+            {
+              "title": "First writing",
+              "text": "The earliest cities needed records for food and trade."
+            }
+          ]
+        },
+        {
+          "id": "first-cities-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "surplus",
+              "definition": "More than you need."
+            },
+            {
+              "term": "trade",
+              "definition": "To swap goods with other people."
+            }
+          ]
+        },
+        {
+          "id": "first-cities-diagram",
+          "title": "The First Cities diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "first-cities-diagram",
+              "imageId": "first-cities-steps",
+              "caption": "Diagram of The First Cities",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "first-cities-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "history-gfirst-cities-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "first cities",
+        "farming",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -260,33 +3468,2439 @@
       "imageId": "castle",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "history-legacy-history",
+      "type": "fill-blank",
+      "prompt": "_____ is not only wars and kings.",
+      "acceptedAnswers": [
+        "history"
+      ],
+      "explanation": "History is not only wars and kings.",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "history-legacy-writing",
+      "type": "fill-blank",
+      "prompt": "The earliest _____ we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur.",
+      "acceptedAnswers": [
+        "writing"
+      ],
+      "explanation": "The earliest writing we know about was invented in Mesopotamia about 5,000 years ago, in the city of Ur.",
+      "difficulty": 1,
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "history-legacy-ancient-rome",
+      "type": "true-false",
+      "prompt": "True or false: roman roads were very straight and well made.",
+      "answer": true,
+      "explanation": "Roman roads were very straight and well made.",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome"
+      ]
+    },
+    {
+      "id": "history-legacy-pyramids-history",
+      "type": "true-false",
+      "prompt": "True or false: the Great Pyramid is made of about 2.3 million blocks.",
+      "answer": true,
+      "explanation": "The Great Pyramid is made of about 2.3 million blocks.",
+      "difficulty": 1,
+      "tags": [
+        "pyramids-history"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which river was ancient Egypt built along?",
+      "acceptedAnswers": [
+        "The Nile"
+      ],
+      "explanation": "Ancient Egypt grew along the Nile River.",
+      "id": "history-gancient-egypt-1",
+      "difficulty": 1,
+      "tags": [
+        "ancient-egypt"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was an Egyptian king called?",
+      "acceptedAnswers": [
+        "A pharaoh"
+      ],
+      "explanation": "Egyptian rulers were pharaohs.",
+      "id": "history-gancient-egypt-2",
+      "difficulty": 1,
+      "tags": [
+        "ancient-egypt"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: nile flood - The Nile's yearly flood made the land fertile.",
+      "answer": true,
+      "explanation": "The Nile's yearly flood made the land fertile.",
+      "id": "history-gancient-egypt-3",
+      "difficulty": 1,
+      "tags": [
+        "ancient-egypt"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s ruled as god-kings; they built pyramids as tombs, wrote in hieroglyphs, and made advances in medicine, maths and engineering.",
+      "acceptedAnswers": [
+        "pharaoh"
+      ],
+      "explanation": "pharaoh: A god-king of ancient Egypt.",
+      "id": "history-gancient-egypt-4",
+      "difficulty": 1,
+      "tags": [
+        "ancient-egypt"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ancient egypt is true?",
+      "options": [
+        "Nile flood",
+        "Hieroglyphs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Nile's yearly flood made the land fertile.",
+      "id": "history-gancient-egypt-5",
+      "difficulty": 1,
+      "tags": [
+        "ancient-egypt"
+      ],
+      "imageId": "pyramid"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What stone helped decode hieroglyphs?",
+      "acceptedAnswers": [
+        "The Rosetta Stone"
+      ],
+      "explanation": "The Rosetta Stone was the key.",
+      "id": "history-ghieroglyphs-1",
+      "difficulty": 1,
+      "tags": [
+        "hieroglyphs"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What plant paper did Egyptians write on?",
+      "acceptedAnswers": [
+        "Papyrus"
+      ],
+      "explanation": "They wrote on papyrus.",
+      "id": "history-ghieroglyphs-2",
+      "difficulty": 1,
+      "tags": [
+        "hieroglyphs"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: rosetta Stone - The Rosetta Stone helped decode hieroglyphs.",
+      "answer": true,
+      "explanation": "The Rosetta Stone helped decode hieroglyphs.",
+      "id": "history-ghieroglyphs-3",
+      "difficulty": 1,
+      "tags": [
+        "hieroglyphs"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "They were carved on temples and tombs and written on _____ (paper made from reeds).",
+      "acceptedAnswers": [
+        "papyrus"
+      ],
+      "explanation": "papyrus: Paper made from Nile reeds.",
+      "id": "history-ghieroglyphs-4",
+      "difficulty": 1,
+      "tags": [
+        "hieroglyphs"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about hieroglyphs is true?",
+      "options": [
+        "Rosetta Stone",
+        "Papyrus",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Rosetta Stone helped decode hieroglyphs.",
+      "id": "history-ghieroglyphs-5",
+      "difficulty": 1,
+      "tags": [
+        "hieroglyphs"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the capital of the Roman Empire?",
+      "acceptedAnswers": [
+        "Rome (in Italy)"
+      ],
+      "explanation": "Rome was the capital.",
+      "id": "history-gancient-rome-2-1",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome-2"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What language did Romans speak?",
+      "acceptedAnswers": [
+        "Latin"
+      ],
+      "explanation": "Romans spoke Latin.",
+      "id": "history-gancient-rome-2-2",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome-2"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 753 BC - Rome was traditionally founded in 753 BC.",
+      "answer": true,
+      "explanation": "Rome was traditionally founded in 753 BC.",
+      "id": "history-gancient-rome-2-3",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome-2"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Rome grew from a small city (founded traditionally in 753 BC) into an _____ stretching from Britain to Egypt.",
+      "acceptedAnswers": [
+        "empire"
+      ],
+      "explanation": "empire: Many lands ruled by one power.",
+      "id": "history-gancient-rome-2-4",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome-2"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each the roman empire word to its meaning:",
+      "pairs": [
+        {
+          "left": "empire",
+          "right": "Many lands ruled by one power."
+        },
+        {
+          "left": "aqueduct",
+          "right": "A channel bringing water to cities."
+        },
+        {
+          "left": "republic",
+          "right": "A state where leaders are elected."
+        },
+        {
+          "left": "emperor",
+          "right": "The supreme ruler of an empire."
+        }
+      ],
+      "explanation": "empire = Many lands ruled by one power.; aqueduct = A channel bringing water to cities.; republic = A state where leaders are elected.; emperor = The supreme ruler of an empire.",
+      "id": "history-gancient-rome-2-5",
+      "difficulty": 1,
+      "tags": [
+        "ancient-rome-2"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "About how many kilometres of roads did Rome build?",
+      "acceptedAnswers": [
+        "Over 80,000 km"
+      ],
+      "explanation": "More than 80,000 km.",
+      "id": "history-groman-roads-1",
+      "difficulty": 1,
+      "tags": [
+        "roman-roads"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What carried water into Roman cities?",
+      "acceptedAnswers": [
+        "Aqueducts"
+      ],
+      "explanation": "Aqueducts brought water.",
+      "id": "history-groman-roads-2",
+      "difficulty": 1,
+      "tags": [
+        "roman-roads"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 80,000 km - Over 80,000 km of paved roads.",
+      "answer": true,
+      "explanation": "Over 80,000 km of paved roads.",
+      "id": "history-groman-roads-3",
+      "difficulty": 1,
+      "tags": [
+        "roman-roads"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Roman roads is known for: A raised channel carrying water. The missing word is _____.",
+      "acceptedAnswers": [
+        "aqueduct"
+      ],
+      "explanation": "aqueduct: A raised channel carrying water.",
+      "id": "history-groman-roads-4",
+      "difficulty": 1,
+      "tags": [
+        "roman-roads"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about roman roads is true?",
+      "options": [
+        "80,000 km",
+        "Layers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Over 80,000 km of paved roads.",
+      "id": "history-groman-roads-5",
+      "difficulty": 1,
+      "tags": [
+        "roman-roads"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous fabric was traded from China to Europe?",
+      "acceptedAnswers": [
+        "Silk"
+      ],
+      "explanation": "Silk gave the road its name.",
+      "id": "history-gsilk-road-2-1",
+      "difficulty": 1,
+      "tags": [
+        "silk-road-2"
+      ],
+      "imageId": "silk-road"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is a group of traders travelling together called?",
+      "acceptedAnswers": [
+        "A caravan"
+      ],
+      "explanation": "It is a caravan.",
+      "id": "history-gsilk-road-2-2",
+      "difficulty": 1,
+      "tags": [
+        "silk-road-2"
+      ],
+      "imageId": "silk-road"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: silk west, ideas east - Goods and ideas both travelled.",
+      "answer": true,
+      "explanation": "Goods and ideas both travelled.",
+      "id": "history-gsilk-road-2-3",
+      "difficulty": 1,
+      "tags": [
+        "silk-road-2"
+      ],
+      "imageId": "silk-road"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s crossed deserts and mountains; oasis cities like Samarkand grew rich.",
+      "acceptedAnswers": [
+        "caravan"
+      ],
+      "explanation": "caravan: A group of traders travelling together.",
+      "id": "history-gsilk-road-2-4",
+      "difficulty": 1,
+      "tags": [
+        "silk-road-2"
+      ],
+      "imageId": "silk-road"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about silk road trade routes is true?",
+      "options": [
+        "Silk west, ideas east",
+        "Oasis cities",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goods and ideas both travelled.",
+      "id": "history-gsilk-road-2-5",
+      "difficulty": 1,
+      "tags": [
+        "silk-road-2"
+      ],
+      "imageId": "silk-road"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What water ditch protected castles?",
+      "acceptedAnswers": [
+        "A moat"
+      ],
+      "explanation": "Castles often had a moat.",
+      "id": "history-gcastles-1",
+      "difficulty": 1,
+      "tags": [
+        "castles"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What iron grille dropped to block the castle gate?",
+      "acceptedAnswers": [
+        "A portcullis"
+      ],
+      "explanation": "The portcullis blocked the gate.",
+      "id": "history-gcastles-2",
+      "difficulty": 1,
+      "tags": [
+        "castles"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: moat - A water ditch around a castle.",
+      "answer": true,
+      "explanation": "A water ditch around a castle.",
+      "id": "history-gcastles-3",
+      "difficulty": 1,
+      "tags": [
+        "castles"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Medieval castles (from about 1000 AD) had thick stone walls, corner towers, a gatehouse with a portcullis (iron grille), and often a water _____.",
+      "acceptedAnswers": [
+        "moat"
+      ],
+      "explanation": "moat: A water-filled ditch around a castle.",
+      "id": "history-gcastles-4",
+      "difficulty": 1,
+      "tags": [
+        "castles"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "matching",
+      "prompt": "Match each castles and knights word to its meaning:",
+      "pairs": [
+        {
+          "left": "moat",
+          "right": "A water-filled ditch around a castle."
+        },
+        {
+          "left": "keep",
+          "right": "The strongest inner tower."
+        },
+        {
+          "left": "portcullis",
+          "right": "A heavy iron grille gate."
+        },
+        {
+          "left": "drawbridge",
+          "right": "A bridge that lifts over the moat."
+        }
+      ],
+      "explanation": "moat = A water-filled ditch around a castle.; keep = The strongest inner tower.; portcullis = A heavy iron grille gate.; drawbridge = A bridge that lifts over the moat.",
+      "id": "history-gcastles-5",
+      "difficulty": 1,
+      "tags": [
+        "castles"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Roughly which years were the Middle Ages?",
+      "acceptedAnswers": [
+        "About 500 to 1500 AD"
+      ],
+      "explanation": "Around 500-1500 AD.",
+      "id": "history-gmiddle-ages-1",
+      "difficulty": 1,
+      "tags": [
+        "middle-ages"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What system organised medieval society around lords?",
+      "acceptedAnswers": [
+        "Feudalism"
+      ],
+      "explanation": "Feudalism did.",
+      "id": "history-gmiddle-ages-2",
+      "difficulty": 1,
+      "tags": [
+        "middle-ages"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 500-1500 AD - Roughly 500 to 1500 AD.",
+      "answer": true,
+      "explanation": "Roughly 500 to 1500 AD.",
+      "id": "history-gmiddle-ages-3",
+      "difficulty": 1,
+      "tags": [
+        "middle-ages"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ organised society around lords and peasants; towns grew; guilds controlled crafts; Gothic cathedrals rose; universities began (e.g.",
+      "acceptedAnswers": [
+        "feudalism"
+      ],
+      "explanation": "feudalism: A system of lords and peasants.",
+      "id": "history-gmiddle-ages-4",
+      "difficulty": 1,
+      "tags": [
+        "middle-ages"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the middle ages is true?",
+      "options": [
+        "500-1500 AD",
+        "Gothic cathedrals",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Roughly 500 to 1500 AD.",
+      "id": "history-gmiddle-ages-5",
+      "difficulty": 1,
+      "tags": [
+        "middle-ages"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where were the first Olympic Games held?",
+      "acceptedAnswers": [
+        "Greece (Olympia), in 776 BC"
+      ],
+      "explanation": "The first Olympics were in Olympia, Greece, 776 BC.",
+      "id": "history-gancient-greece-1",
+      "difficulty": 1,
+      "tags": [
+        "ancient-greece"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is government by the people's votes called?",
+      "acceptedAnswers": [
+        "Democracy"
+      ],
+      "explanation": "It is democracy.",
+      "id": "history-gancient-greece-2",
+      "difficulty": 1,
+      "tags": [
+        "ancient-greece"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: first Olympics 776 BC - The first Olympic Games were in 776 BC.",
+      "answer": true,
+      "explanation": "The first Olympic Games were in 776 BC.",
+      "id": "history-gancient-greece-3",
+      "difficulty": 1,
+      "tags": [
+        "ancient-greece"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ancient Greece (about 800-146 BC) was a collection of _____s.",
+      "acceptedAnswers": [
+        "city state",
+        "city-state"
+      ],
+      "explanation": "city-state: A city with its own government, like Athens.",
+      "id": "history-gancient-greece-4",
+      "difficulty": 1,
+      "tags": [
+        "ancient-greece"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ancient greece is true?",
+      "options": [
+        "First Olympics 776 BC",
+        "Democracy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first Olympic Games were in 776 BC.",
+      "id": "history-gancient-greece-5",
+      "difficulty": 1,
+      "tags": [
+        "ancient-greece"
+      ],
+      "imageId": "roman-columns"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the first writing system, from Mesopotamia?",
+      "acceptedAnswers": [
+        "Cuneiform"
+      ],
+      "explanation": "Cuneiform was the first writing.",
+      "id": "history-gmesopotamia-1",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Between which two rivers was Mesopotamia?",
+      "acceptedAnswers": [
+        "The Tigris and Euphrates"
+      ],
+      "explanation": "Mesopotamia means 'between the rivers'.",
+      "id": "history-gmesopotamia-2",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cuneiform - The first writing - wedge marks on clay.",
+      "answer": true,
+      "explanation": "The first writing - wedge marks on clay.",
+      "id": "history-gmesopotamia-3",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Sumerians invented _____ writing (wedge-shaped marks on clay) around 3200 BC, the wheel, and cities like Ur.",
+      "acceptedAnswers": [
+        "cuneiform"
+      ],
+      "explanation": "cuneiform: Wedge-shaped writing on clay tablets.",
+      "id": "history-gmesopotamia-4",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mesopotamia is true?",
+      "options": [
+        "Cuneiform",
+        "The wheel",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first writing - wedge marks on clay.",
+      "id": "history-gmesopotamia-5",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What were Viking ships called?",
+      "acceptedAnswers": [
+        "Longships"
+      ],
+      "explanation": "They sailed in longships.",
+      "id": "history-gvikings-1",
+      "difficulty": 1,
+      "tags": [
+        "vikings"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When did Vikings reach North America?",
+      "acceptedAnswers": [
+        "Around 1000 AD"
+      ],
+      "explanation": "Vikings reached Vinland around 1000 AD.",
+      "id": "history-gvikings-2",
+      "difficulty": 1,
+      "tags": [
+        "vikings"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: longships - Viking ships were fast and shallow-drafted.",
+      "answer": true,
+      "explanation": "Viking ships were fast and shallow-drafted.",
+      "id": "history-gvikings-3",
+      "difficulty": 1,
+      "tags": [
+        "vikings"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Vikings from Norway, Sweden and Denmark sailed in _____s - clinker-built hulls with a shallow draft for rivers and seas.",
+      "acceptedAnswers": [
+        "longship"
+      ],
+      "explanation": "longship: A Viking sailing ship.",
+      "id": "history-gvikings-4",
+      "difficulty": 1,
+      "tags": [
+        "vikings"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the vikings is true?",
+      "options": [
+        "Longships",
+        "Reached America ~1000 AD",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Viking ships were fast and shallow-drafted.",
+      "id": "history-gvikings-5",
+      "difficulty": 1,
+      "tags": [
+        "vikings"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was Baghdad's great centre of learning called?",
+      "acceptedAnswers": [
+        "The House of Wisdom"
+      ],
+      "explanation": "The House of Wisdom in Baghdad.",
+      "id": "history-gislamic-golden-age-1",
+      "difficulty": 1,
+      "tags": [
+        "islamic-golden-age"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which mathematician gave us the word 'algebra'?",
+      "acceptedAnswers": [
+        "Al-Khwarizmi"
+      ],
+      "explanation": "Al-Khwarizmi - 'algebra' comes from his book.",
+      "id": "history-gislamic-golden-age-2",
+      "difficulty": 1,
+      "tags": [
+        "islamic-golden-age"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: house of Wisdom - Baghdad's great library and research centre.",
+      "answer": true,
+      "explanation": "Baghdad's great library and research centre.",
+      "id": "history-gislamic-golden-age-3",
+      "difficulty": 1,
+      "tags": [
+        "islamic-golden-age"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "From about 750 to 1250 AD, _____s in Baghdad's House of Wisdom and cities across the Islamic world translated Greek and Persian works and advanced algebra (al-Khwarizmi), optics (Ibn al-Haytham), medicine (Ibn Sina's Canon of Medicine, used for 600 years) and astronomy.",
+      "acceptedAnswers": [
+        "scholar"
+      ],
+      "explanation": "scholar: A learned person who studies and teaches.",
+      "id": "history-gislamic-golden-age-4",
+      "difficulty": 1,
+      "tags": [
+        "islamic-golden-age"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the islamic golden age is true?",
+      "options": [
+        "House of Wisdom",
+        "Ibn Sina",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Baghdad's great library and research centre.",
+      "id": "history-gislamic-golden-age-5",
+      "difficulty": 1,
+      "tags": [
+        "islamic-golden-age"
+      ],
+      "imageId": "hieroglyphs"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What city became the Ottoman capital in 1453?",
+      "acceptedAnswers": [
+        "Constantinople (Istanbul)"
+      ],
+      "explanation": "Mehmed II took Constantinople in 1453.",
+      "id": "history-gottomans-1",
+      "difficulty": 1,
+      "tags": [
+        "ottomans"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How long did the Ottoman Empire last?",
+      "acceptedAnswers": [
+        "Over 600 years (1299-1922)"
+      ],
+      "explanation": "About 620 years.",
+      "id": "history-gottomans-2",
+      "difficulty": 1,
+      "tags": [
+        "ottomans"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1453 - Mehmed II conquered Constantinople in 1453.",
+      "answer": true,
+      "explanation": "Mehmed II conquered Constantinople in 1453.",
+      "id": "history-gottomans-3",
+      "difficulty": 1,
+      "tags": [
+        "ottomans"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Ottoman Empire is known for: The Ottoman ruler. The missing word is _____.",
+      "acceptedAnswers": [
+        "sultan"
+      ],
+      "explanation": "sultan: The Ottoman ruler.",
+      "id": "history-gottomans-4",
+      "difficulty": 1,
+      "tags": [
+        "ottomans"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the ottoman empire is true?",
+      "options": [
+        "1453",
+        "600+ years",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mehmed II conquered Constantinople in 1453.",
+      "id": "history-gottomans-5",
+      "difficulty": 1,
+      "tags": [
+        "ottomans"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which Renaissance artist painted the Mona Lisa?",
+      "acceptedAnswers": [
+        "Leonardo da Vinci"
+      ],
+      "explanation": "Leonardo da Vinci painted the Mona Lisa.",
+      "id": "history-grenaissance-1",
+      "difficulty": 1,
+      "tags": [
+        "renaissance"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What invention around 1440 spread books quickly?",
+      "acceptedAnswers": [
+        "The printing press"
+      ],
+      "explanation": "Gutenberg's printing press.",
+      "id": "history-grenaissance-2",
+      "difficulty": 1,
+      "tags": [
+        "renaissance"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: printing press ~1440 - Gutenberg's press spread books.",
+      "answer": true,
+      "explanation": "Gutenberg's press spread books.",
+      "id": "history-grenaissance-3",
+      "difficulty": 1,
+      "tags": [
+        "renaissance"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Science advanced too - Copernicus showed Earth orbits the Sun, and Gutenberg's _____ (about 1440) spread books and ideas rapidly across Europe.",
+      "acceptedAnswers": [
+        "printing press",
+        "printing-press"
+      ],
+      "explanation": "printing press: A machine printing books quickly.",
+      "id": "history-grenaissance-4",
+      "difficulty": 1,
+      "tags": [
+        "renaissance"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the renaissance is true?",
+      "options": [
+        "Printing press ~1440",
+        "Leonardo and Michelangelo",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gutenberg's press spread books.",
+      "id": "history-grenaissance-5",
+      "difficulty": 1,
+      "tags": [
+        "renaissance"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Where and when did the Industrial Revolution begin?",
+      "acceptedAnswers": [
+        "Britain, around 1760"
+      ],
+      "explanation": "It began in Britain around 1760-1840.",
+      "id": "history-gindustrial-revolution-1",
+      "difficulty": 1,
+      "tags": [
+        "industrial-revolution"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What powered early factories?",
+      "acceptedAnswers": [
+        "Steam engines"
+      ],
+      "explanation": "Steam power drove the first factories.",
+      "id": "history-gindustrial-revolution-2",
+      "difficulty": 1,
+      "tags": [
+        "industrial-revolution"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: steam power - Steam engines powered the first factories.",
+      "answer": true,
+      "explanation": "Steam engines powered the first factories.",
+      "id": "history-gindustrial-revolution-3",
+      "difficulty": 1,
+      "tags": [
+        "industrial-revolution"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Beginning in Britain around 1760-1840, the Industrial Revolution saw steam engines power factories and trains, textiles made by machines, and cities grow as people moved for _____ work.",
+      "acceptedAnswers": [
+        "factory"
+      ],
+      "explanation": "factory: A building where goods are made by machines.",
+      "id": "history-gindustrial-revolution-4",
+      "difficulty": 1,
+      "tags": [
+        "industrial-revolution"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the industrial revolution is true?",
+      "options": [
+        "Steam power",
+        "Factories",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Steam engines powered the first factories.",
+      "id": "history-gindustrial-revolution-5",
+      "difficulty": 1,
+      "tags": [
+        "industrial-revolution"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which years was World War I?",
+      "acceptedAnswers": [
+        "1914 to 1918"
+      ],
+      "explanation": "WWI lasted 1914-1918.",
+      "id": "history-gworld-war-1-1",
+      "difficulty": 1,
+      "tags": [
+        "world-war-1"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When did World War I end?",
+      "acceptedAnswers": [
+        "11 November 1918"
+      ],
+      "explanation": "The Armistice was 11 November 1918.",
+      "id": "history-gworld-war-1-2",
+      "difficulty": 1,
+      "tags": [
+        "world-war-1"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1914-1918 - The war lasted 1914-1918.",
+      "answer": true,
+      "explanation": "The war lasted 1914-1918.",
+      "id": "history-gworld-war-1-3",
+      "difficulty": 1,
+      "tags": [
+        "world-war-1"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "World War I (1914-1918) began after the assassination of Archduke Franz Ferdinand and drew in _____s across Europe and beyond.",
+      "acceptedAnswers": [
+        "alliance"
+      ],
+      "explanation": "alliance: Countries agreeing to defend each other.",
+      "id": "history-gworld-war-1-4",
+      "difficulty": 1,
+      "tags": [
+        "world-war-1"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about world war i (1914-1918) is true?",
+      "options": [
+        "1914-1918",
+        "11 November 1918",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The war lasted 1914-1918.",
+      "id": "history-gworld-war-1-5",
+      "difficulty": 1,
+      "tags": [
+        "world-war-1"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In which years was World War II?",
+      "acceptedAnswers": [
+        "1939 to 1945"
+      ],
+      "explanation": "WWII lasted 1939-1945.",
+      "id": "history-gworld-war-2-1",
+      "difficulty": 1,
+      "tags": [
+        "world-war-2"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What organisation was founded in 1945 to keep peace?",
+      "acceptedAnswers": [
+        "The United Nations (UN)"
+      ],
+      "explanation": "The UN was founded in 1945.",
+      "id": "history-gworld-war-2-2",
+      "difficulty": 1,
+      "tags": [
+        "world-war-2"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: uN founded 1945 - The United Nations was created after WWII.",
+      "answer": true,
+      "explanation": "The United Nations was created after WWII.",
+      "id": "history-gworld-war-2-3",
+      "difficulty": 1,
+      "tags": [
+        "world-war-2"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It involved the _____, in which six million Jews were murdered, and ended in 1945 with the defeat of Germany and Japan (atomic bombs on Hiroshima and Nagasaki).",
+      "acceptedAnswers": [
+        "holocaust"
+      ],
+      "explanation": "Holocaust: The genocide of six million Jews by Nazi Germany.",
+      "id": "history-gworld-war-2-4",
+      "difficulty": 1,
+      "tags": [
+        "world-war-2"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about world war ii (1939-1945) is true?",
+      "options": [
+        "UN founded 1945",
+        "70-85 million deaths",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The United Nations was created after WWII.",
+      "id": "history-gworld-war-2-5",
+      "difficulty": 1,
+      "tags": [
+        "world-war-2"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which country launched the first satellite, Sputnik, in 1957?",
+      "acceptedAnswers": [
+        "The Soviet Union (USSR)"
+      ],
+      "explanation": "The USSR launched Sputnik in 1957.",
+      "id": "history-gmoon-race-history-1",
+      "difficulty": 1,
+      "tags": [
+        "moon-race-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In what year did Apollo 11 land on the Moon?",
+      "acceptedAnswers": [
+        "1969"
+      ],
+      "explanation": "The Moon landing was in 1969.",
+      "id": "history-gmoon-race-history-2",
+      "difficulty": 1,
+      "tags": [
+        "moon-race-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1957 Sputnik - The first satellite, launched by the USSR.",
+      "answer": true,
+      "explanation": "The first satellite, launched by the USSR.",
+      "id": "history-gmoon-race-history-3",
+      "difficulty": 1,
+      "tags": [
+        "moon-race-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "During the _____, the USA and USSR competed in the Space Race: the USSR launched the first satellite (Sputnik, 1957) and first human in space (Gagarin, 1961); the USA landed the first humans on the Moon (Apollo 11, 1969).",
+      "acceptedAnswers": [
+        "cold war",
+        "cold-war"
+      ],
+      "explanation": "Cold War: The tense rivalry between USA and USSR (1947-1991).",
+      "id": "history-gmoon-race-history-4",
+      "difficulty": 1,
+      "tags": [
+        "moon-race-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the space race is true?",
+      "options": [
+        "1957 Sputnik",
+        "1969 Moon landing",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first satellite, launched by the USSR.",
+      "id": "history-gmoon-race-history-5",
+      "difficulty": 1,
+      "tags": [
+        "moon-race-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who led the peaceful civil rights march on Washington in 1963?",
+      "acceptedAnswers": [
+        "Martin Luther King Jr."
+      ],
+      "explanation": "Martin Luther King Jr. led it.",
+      "id": "history-gcivil-rights-1",
+      "difficulty": 1,
+      "tags": [
+        "civil-rights"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is forced separation of people by race called?",
+      "acceptedAnswers": [
+        "Segregation"
+      ],
+      "explanation": "It is segregation.",
+      "id": "history-gcivil-rights-2",
+      "difficulty": 1,
+      "tags": [
+        "civil-rights"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1964 Civil Rights Act - It ended legal segregation in the USA.",
+      "answer": true,
+      "explanation": "It ended legal segregation in the USA.",
+      "id": "history-gcivil-rights-3",
+      "difficulty": 1,
+      "tags": [
+        "civil-rights"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "led peaceful protests for Black Americans' equal rights - the 1963 March on Washington and the 1964 Civil Rights Act ended legal _____.",
+      "acceptedAnswers": [
+        "segregation"
+      ],
+      "explanation": "segregation: Forced separation of people by race.",
+      "id": "history-gcivil-rights-4",
+      "difficulty": 1,
+      "tags": [
+        "civil-rights"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about civil rights movements is true?",
+      "options": [
+        "1964 Civil Rights Act",
+        "Martin Luther King Jr.",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It ended legal segregation in the USA.",
+      "id": "history-gcivil-rights-5",
+      "difficulty": 1,
+      "tags": [
+        "civil-rights"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "When was the UN founded?",
+      "acceptedAnswers": [
+        "1945"
+      ],
+      "explanation": "The UN was founded in 1945.",
+      "id": "history-gunited-nations-1",
+      "difficulty": 1,
+      "tags": [
+        "united-nations"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many member states does the UN have?",
+      "acceptedAnswers": [
+        "193"
+      ],
+      "explanation": "193 member states.",
+      "id": "history-gunited-nations-2",
+      "difficulty": 1,
+      "tags": [
+        "united-nations"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 193 members - 193 countries are UN members.",
+      "answer": true,
+      "explanation": "193 countries are UN members.",
+      "id": "history-gunited-nations-3",
+      "difficulty": 1,
+      "tags": [
+        "united-nations"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The UN was founded in 1945 after World War II, with 193 _____s today.",
+      "acceptedAnswers": [
+        "member state",
+        "member-state"
+      ],
+      "explanation": "member state: A country in the UN.",
+      "id": "history-gunited-nations-4",
+      "difficulty": 1,
+      "tags": [
+        "united-nations"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the united nations is true?",
+      "options": [
+        "193 members",
+        "UNICEF and WHO",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "193 countries are UN members.",
+      "id": "history-gunited-nations-5",
+      "difficulty": 1,
+      "tags": [
+        "united-nations"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who invented the World Wide Web in 1989?",
+      "acceptedAnswers": [
+        "Tim Berners-Lee"
+      ],
+      "explanation": "Tim Berners-Lee invented the WWW.",
+      "id": "history-ginternet-history-1",
+      "difficulty": 1,
+      "tags": [
+        "internet-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What early network connected US research institutions in 1969?",
+      "acceptedAnswers": [
+        "ARPANET"
+      ],
+      "explanation": "ARPANET was first.",
+      "id": "history-ginternet-history-2",
+      "difficulty": 1,
+      "tags": [
+        "internet-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1969 ARPANET - The first ARPANET link was in 1969.",
+      "answer": true,
+      "explanation": "The first ARPANET link was in 1969.",
+      "id": "history-ginternet-history-3",
+      "difficulty": 1,
+      "tags": [
+        "internet-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The internet's roots: _____ (1969, US military/research network) connected universities; TCP/IP protocols (1983) let networks link; Tim Berners-Lee invented the World Wide Web (1989) with HTML pages and links.",
+      "acceptedAnswers": [
+        "arpanet"
+      ],
+      "explanation": "ARPANET: The first packet-switching network (1969).",
+      "id": "history-ginternet-history-4",
+      "difficulty": 1,
+      "tags": [
+        "internet-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about history of the internet is true?",
+      "options": [
+        "1969 ARPANET",
+        "1989 WWW",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first ARPANET link was in 1969.",
+      "id": "history-ginternet-history-5",
+      "difficulty": 1,
+      "tags": [
+        "internet-history"
+      ],
+      "imageId": "castle"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why did empires grow?",
+      "acceptedAnswers": [
+        "Because farming, roads and trade were strong"
+      ],
+      "explanation": "Wealthy, connected regions could be ruled from one centre.",
+      "id": "history-ggreat-empires-1",
+      "difficulty": 1,
+      "tags": [
+        "great-empires"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: roads and trade - Empires grew where farming and trade were strong.",
+      "answer": true,
+      "explanation": "Empires grew where farming and trade were strong.",
+      "id": "history-ggreat-empires-2",
+      "difficulty": 1,
+      "tags": [
+        "great-empires"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____s grew wherever people had good farming, roads and trade.",
+      "acceptedAnswers": [
+        "empire"
+      ],
+      "explanation": "empire: A big state ruled from one centre.",
+      "id": "history-ggreat-empires-3",
+      "difficulty": 1,
+      "tags": [
+        "great-empires"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about great empires of the past is true?",
+      "options": [
+        "Roads and trade",
+        "Big and mixed legacy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Empires grew where farming and trade were strong.",
+      "id": "history-ggreat-empires-4",
+      "difficulty": 1,
+      "tags": [
+        "great-empires"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about great empires of the past is correct?",
+      "options": [
+        "Big and mixed legacy",
+        "Roads and trade",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Empires brought order and also harsh rule.",
+      "id": "history-ggreat-empires-5",
+      "difficulty": 1,
+      "tags": [
+        "great-empires"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the Library of Alexandria for?",
+      "acceptedAnswers": [
+        "To collect and keep the world's knowledge"
+      ],
+      "explanation": "It aimed to hold every book that had been written.",
+      "id": "history-glibrary-of-alexandria-1",
+      "difficulty": 1,
+      "tags": [
+        "library-of-alexandria"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: home of scholars - Mathematicians and astronomers worked there.",
+      "answer": true,
+      "explanation": "Mathematicians and astronomers worked there.",
+      "id": "history-glibrary-of-alexandria-2",
+      "difficulty": 1,
+      "tags": [
+        "library-of-alexandria"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The Library of Alexandria is known for: A long roll of paper or parchment with writing on it. The missing word is _____.",
+      "acceptedAnswers": [
+        "scroll"
+      ],
+      "explanation": "scroll: A long roll of paper or parchment with writing on it.",
+      "id": "history-glibrary-of-alexandria-3",
+      "difficulty": 1,
+      "tags": [
+        "library-of-alexandria"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the library of alexandria is true?",
+      "options": [
+        "Home of scholars",
+        "Copied by hand",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mathematicians and astronomers worked there.",
+      "id": "history-glibrary-of-alexandria-4",
+      "difficulty": 1,
+      "tags": [
+        "library-of-alexandria"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the library of alexandria is correct?",
+      "options": [
+        "Copied by hand",
+        "Home of scholars",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Every scroll was copied by hand by scribes.",
+      "id": "history-glibrary-of-alexandria-5",
+      "difficulty": 1,
+      "tags": [
+        "library-of-alexandria"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which ancient people built concrete roads?",
+      "acceptedAnswers": [
+        "The Romans"
+      ],
+      "explanation": "Roman concrete roads and buildings are still in use today.",
+      "id": "history-gancient-inventions-1",
+      "difficulty": 1,
+      "tags": [
+        "ancient-inventions"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: concrete that lasts - Roman concrete buildings are still standing today.",
+      "answer": true,
+      "explanation": "Roman concrete buildings are still standing today.",
+      "id": "history-gancient-inventions-2",
+      "difficulty": 1,
+      "tags": [
+        "ancient-inventions"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Many _____s were improved rather than invented from nothing, as each generation learned from the last.",
+      "acceptedAnswers": [
+        "invention"
+      ],
+      "explanation": "invention: A new idea or device made by people.",
+      "id": "history-gancient-inventions-3",
+      "difficulty": 1,
+      "tags": [
+        "ancient-inventions"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ancient inventions is true?",
+      "options": [
+        "Concrete that lasts",
+        "Improved over time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Roman concrete buildings are still standing today.",
+      "id": "history-gancient-inventions-4",
+      "difficulty": 1,
+      "tags": [
+        "ancient-inventions"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about ancient inventions is correct?",
+      "options": [
+        "Improved over time",
+        "Concrete that lasts",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Most inventions are built on what came before.",
+      "id": "history-gancient-inventions-5",
+      "difficulty": 1,
+      "tags": [
+        "ancient-inventions"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why were Roman swords short?",
+      "acceptedAnswers": [
+        "So they could be used in a tight shield wall"
+      ],
+      "explanation": "Short swords worked well when soldiers stood shoulder to shoulder.",
+      "id": "history-gancient-weapons-1",
+      "difficulty": 1,
+      "tags": [
+        "ancient-weapons"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: shield walls - Romans stood in a close wall of shields.",
+      "answer": true,
+      "explanation": "Romans stood in a close wall of shields.",
+      "id": "history-gancient-weapons-2",
+      "difficulty": 1,
+      "tags": [
+        "ancient-weapons"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Swords such as the Roman gladius were short so they could be used in tight _____ walls, bows and arrows could strike from far away, and armour was made of leather, bronze or iron.",
+      "acceptedAnswers": [
+        "shield"
+      ],
+      "explanation": "shield: A protective piece of armour held in one hand.",
+      "id": "history-gancient-weapons-3",
+      "difficulty": 1,
+      "tags": [
+        "ancient-weapons"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ancient weapons is true?",
+      "options": [
+        "Shield walls",
+        "Long distance",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Romans stood in a close wall of shields.",
+      "id": "history-gancient-weapons-4",
+      "difficulty": 1,
+      "tags": [
+        "ancient-weapons"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about ancient weapons is correct?",
+      "options": [
+        "Long distance",
+        "Shield walls",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bows let warriors attack from far away.",
+      "id": "history-gancient-weapons-5",
+      "difficulty": 1,
+      "tags": [
+        "ancient-weapons"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Hatshepsut do that was unusual?",
+      "acceptedAnswers": [
+        "She became pharaoh and traded far away"
+      ],
+      "explanation": "Hatshepsut was a woman who ruled as pharaoh and led a long trading voyage.",
+      "id": "history-gpharaohs-1",
+      "difficulty": 1,
+      "tags": [
+        "pharaohs"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: tutankhamun's tomb - It was found in 1922 almost exactly as it was left.",
+      "answer": true,
+      "explanation": "It was found in 1922 almost exactly as it was left.",
+      "id": "history-gpharaohs-2",
+      "difficulty": 1,
+      "tags": [
+        "pharaohs"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A _____ was the king of ancient Egypt and was treated as a living god.",
+      "acceptedAnswers": [
+        "pharaoh"
+      ],
+      "explanation": "pharaoh: The king of ancient Egypt.",
+      "id": "history-gpharaohs-3",
+      "difficulty": 1,
+      "tags": [
+        "pharaohs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pharaohs of egypt is true?",
+      "options": [
+        "Tutankhamun's tomb",
+        "Women pharaohs",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "It was found in 1922 almost exactly as it was left.",
+      "id": "history-gpharaohs-4",
+      "difficulty": 1,
+      "tags": [
+        "pharaohs"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pharaohs of egypt is correct?",
+      "options": [
+        "Women pharaohs",
+        "Tutankhamun's tomb",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hatshepsut ruled Egypt as pharaoh for about 20 years.",
+      "id": "history-gpharaohs-5",
+      "difficulty": 1,
+      "tags": [
+        "pharaohs"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many soldiers were in a Roman legion?",
+      "acceptedAnswers": [
+        "About 5,000"
+      ],
+      "explanation": "A legion was roughly 5,000 well trained soldiers.",
+      "id": "history-groman-legions-1",
+      "difficulty": 1,
+      "tags": [
+        "roman-legions"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: camp every night - Legions dug a ditch and built a fence wherever they stopped.",
+      "answer": true,
+      "explanation": "Legions dug a ditch and built a fence wherever they stopped.",
+      "id": "history-groman-legions-2",
+      "difficulty": 1,
+      "tags": [
+        "roman-legions"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "A Roman _____ was about 5,000 soldiers, with the best soldiers in the centre.",
+      "acceptedAnswers": [
+        "legion"
+      ],
+      "explanation": "legion: A large Roman army unit.",
+      "id": "history-groman-legions-3",
+      "difficulty": 1,
+      "tags": [
+        "roman-legions"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about roman legions is true?",
+      "options": [
+        "Camp every night",
+        "Roads that last",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Legions dug a ditch and built a fence wherever they stopped.",
+      "id": "history-groman-legions-4",
+      "difficulty": 1,
+      "tags": [
+        "roman-legions"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about roman legions is correct?",
+      "options": [
+        "Roads that last",
+        "Camp every night",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Roman roads are still used in many countries.",
+      "id": "history-groman-legions-5",
+      "difficulty": 1,
+      "tags": [
+        "roman-legions"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why could Viking ships sail up rivers?",
+      "acceptedAnswers": [
+        "Their shallow keel was easy to paddle"
+      ],
+      "explanation": "A shallow hull could be poled and even carried overland.",
+      "id": "history-gviking-longships-1",
+      "difficulty": 1,
+      "tags": [
+        "viking-longships"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: sail and oars - Viking ships could use wind or rows of oars.",
+      "answer": true,
+      "explanation": "Viking ships could use wind or rows of oars.",
+      "id": "history-gviking-longships-2",
+      "difficulty": 1,
+      "tags": [
+        "viking-longships"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Viking ships were built from oak, with a shallow _____ so they could sail up rivers and be dragged overland.",
+      "acceptedAnswers": [
+        "keel"
+      ],
+      "explanation": "keel: The backbone along the bottom of a ship.",
+      "id": "history-gviking-longships-3",
+      "difficulty": 1,
+      "tags": [
+        "viking-longships"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about viking longships is true?",
+      "options": [
+        "Sail and oars",
+        "Replica crossings",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Viking ships could use wind or rows of oars.",
+      "id": "history-gviking-longships-4",
+      "difficulty": 1,
+      "tags": [
+        "viking-longships"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about viking longships is correct?",
+      "options": [
+        "Replica crossings",
+        "Sail and oars",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Replicas of Viking ships have crossed the Atlantic.",
+      "id": "history-gviking-longships-5",
+      "difficulty": 1,
+      "tags": [
+        "viking-longships"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why did castles keep big stores of food?",
+      "acceptedAnswers": [
+        "In case the castle was besieged"
+      ],
+      "explanation": "Supplies had to last a long siege.",
+      "id": "history-gmedieval-castle-life-1",
+      "difficulty": 1,
+      "tags": [
+        "medieval-castle-life"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: more than a home - Castles were also courts, workshops and storehouses.",
+      "answer": true,
+      "explanation": "Castles were also courts, workshops and storehouses.",
+      "id": "history-gmedieval-castle-life-2",
+      "difficulty": 1,
+      "tags": [
+        "medieval-castle-life"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "The lord's hall was used for meals and judgement, the kitchens and stores kept food for a long _____, and the walls and towers protected the family and the villagers.",
+      "acceptedAnswers": [
+        "siege"
+      ],
+      "explanation": "siege: A long attack on a castle.",
+      "id": "history-gmedieval-castle-life-3",
+      "difficulty": 1,
+      "tags": [
+        "medieval-castle-life"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about life in a medieval castle is true?",
+      "options": [
+        "More than a home",
+        "Village life",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Castles were also courts, workshops and storehouses.",
+      "id": "history-gmedieval-castle-life-4",
+      "difficulty": 1,
+      "tags": [
+        "medieval-castle-life"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about life in a medieval castle is correct?",
+      "options": [
+        "Village life",
+        "More than a home",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Farmers and craftsmen lived around the castle.",
+      "id": "history-gmedieval-castle-life-5",
+      "difficulty": 1,
+      "tags": [
+        "medieval-castle-life"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who led the first expedition to sail around the world?",
+      "acceptedAnswers": [
+        "Magellan"
+      ],
+      "explanation": "Magellan's expedition completed the round trip in 1522.",
+      "id": "history-gage-of-sail-1",
+      "difficulty": 1,
+      "tags": [
+        "age-of-sail"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: first circumnavigation - Magellan's expedition sailed right around the world by 1522.",
+      "answer": true,
+      "explanation": "Magellan's expedition sailed right around the world by 1522.",
+      "id": "history-gage-of-sail-2",
+      "difficulty": 1,
+      "tags": [
+        "age-of-sail"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Explorers of the Age of Sail is known for: Sailing all the way around the world. The missing word is _____.",
+      "acceptedAnswers": [
+        "circumnavigation"
+      ],
+      "explanation": "circumnavigation: Sailing all the way around the world.",
+      "id": "history-gage-of-sail-3",
+      "difficulty": 1,
+      "tags": [
+        "age-of-sail"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about explorers of the age of sail is true?",
+      "options": [
+        "First circumnavigation",
+        "Mixed results",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Magellan's expedition sailed right around the world by 1522.",
+      "id": "history-gage-of-sail-4",
+      "difficulty": 1,
+      "tags": [
+        "age-of-sail"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about explorers of the age of sail is correct?",
+      "options": [
+        "Mixed results",
+        "First circumnavigation",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Exploration brought trade and also colonisation and suffering.",
+      "id": "history-gage-of-sail-5",
+      "difficulty": 1,
+      "tags": [
+        "age-of-sail"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What eventually improved factory life?",
+      "acceptedAnswers": [
+        "Laws and unions"
+      ],
+      "explanation": "New laws gave workers shorter hours and safer conditions.",
+      "id": "history-gfactory-life-1",
+      "difficulty": 1,
+      "tags": [
+        "factory-life"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: children worked too - Many children worked in mills for very low pay.",
+      "answer": true,
+      "explanation": "Many children worked in mills for very low pay.",
+      "id": "history-gfactory-life-2",
+      "difficulty": 1,
+      "tags": [
+        "factory-life"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "_____ Life is known for: A building where machines make things in large numbers.",
+      "acceptedAnswers": [
+        "factory"
+      ],
+      "explanation": "factory: A building where machines make things in large numbers.",
+      "id": "history-gfactory-life-3",
+      "difficulty": 1,
+      "tags": [
+        "factory-life"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about factory life is true?",
+      "options": [
+        "Children worked too",
+        "Progress by law",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Many children worked in mills for very low pay.",
+      "id": "history-gfactory-life-4",
+      "difficulty": 1,
+      "tags": [
+        "factory-life"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about factory life is correct?",
+      "options": [
+        "Progress by law",
+        "Children worked too",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laws later gave people shorter hours and safer work.",
+      "id": "history-gfactory-life-5",
+      "difficulty": 1,
+      "tags": [
+        "factory-life"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which country gave women the vote first?",
+      "acceptedAnswers": [
+        "New Zealand"
+      ],
+      "explanation": "New Zealand did so in 1893, the first country to do so.",
+      "id": "history-gvotes-for-women-1",
+      "difficulty": 1,
+      "tags": [
+        "votes-for-women"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: new Zealand first - New Zealand gave women the vote in 1893.",
+      "answer": true,
+      "explanation": "New Zealand gave women the vote in 1893.",
+      "id": "history-gvotes-for-women-2",
+      "difficulty": 1,
+      "tags": [
+        "votes-for-women"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Votes for Women is known for: A woman who campaigned for the right to vote. The missing word is _____.",
+      "acceptedAnswers": [
+        "suffragette"
+      ],
+      "explanation": "suffragette: A woman who campaigned for the right to vote.",
+      "id": "history-gvotes-for-women-3",
+      "difficulty": 1,
+      "tags": [
+        "votes-for-women"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about votes for women is true?",
+      "options": [
+        "New Zealand first",
+        "Prison for the cause",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "New Zealand gave women the vote in 1893.",
+      "id": "history-gvotes-for-women-4",
+      "difficulty": 1,
+      "tags": [
+        "votes-for-women"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about votes for women is correct?",
+      "options": [
+        "Prison for the cause",
+        "New Zealand first",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Some suffragists were imprisoned for campaigning.",
+      "id": "history-gvotes-for-women-5",
+      "difficulty": 1,
+      "tags": [
+        "votes-for-women"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why did the first cities grow?",
+      "acceptedAnswers": [
+        "Farming produced extra food that freed people for other jobs"
+      ],
+      "explanation": "Surplus food allowed people to specialise and live together.",
+      "id": "history-gfirst-cities-1",
+      "difficulty": 1,
+      "tags": [
+        "first-cities"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: surplus food - Extra food let some people do other jobs.",
+      "answer": true,
+      "explanation": "Extra food let some people do other jobs.",
+      "id": "history-gfirst-cities-2",
+      "difficulty": 1,
+      "tags": [
+        "first-cities"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Around 10,000 years ago, people in places such as Mesopotamia and the Yellow River valley began farming, and _____ food meant that not everyone had to farm.",
+      "acceptedAnswers": [
+        "surplus"
+      ],
+      "explanation": "surplus: More than you need.",
+      "id": "history-gfirst-cities-3",
+      "difficulty": 1,
+      "tags": [
+        "first-cities"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about the first cities is true?",
+      "options": [
+        "Surplus food",
+        "First writing",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Extra food let some people do other jobs.",
+      "id": "history-gfirst-cities-4",
+      "difficulty": 1,
+      "tags": [
+        "first-cities"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about the first cities is correct?",
+      "options": [
+        "First writing",
+        "Surplus food",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The earliest cities needed records for food and trade.",
+      "id": "history-gfirst-cities-5",
+      "difficulty": 1,
+      "tags": [
+        "first-cities"
+      ]
     }
   ],
   "assets": [
     {
       "id": "pyramid",
-      "full": "images/pyramid.webp",
-      "thumb": "images/pyramid.thumb.webp"
+      "full": "images/standardized/pyramid.webp",
+      "thumb": "images/standardized/pyramid.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "hieroglyphs",
-      "full": "images/hieroglyphs.webp",
-      "thumb": "images/hieroglyphs.thumb.webp"
+      "full": "images/standardized/hieroglyphs.webp",
+      "thumb": "images/standardized/hieroglyphs.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "roman-columns",
-      "full": "images/roman-columns.webp",
-      "thumb": "images/roman-columns.thumb.webp"
+      "full": "images/standardized/roman-columns.webp",
+      "thumb": "images/standardized/roman-columns.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "silk-road",
-      "full": "images/silk-road.webp",
-      "thumb": "images/silk-road.thumb.webp"
+      "full": "images/standardized/silk-road.webp",
+      "thumb": "images/standardized/silk-road.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "castle",
-      "full": "images/castle.webp",
-      "thumb": "images/castle.thumb.webp"
+      "full": "images/standardized/castle.webp",
+      "thumb": "images/standardized/castle.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "great-empires-steps",
+      "full": "images/history-and-civilisations/great-empires-steps.svg",
+      "thumb": "images/history-and-civilisations/great-empires-steps.svg",
+      "alt": "How an empire grows"
+    },
+    {
+      "id": "library-of-alexandria-steps",
+      "full": "images/history-and-civilisations/library-of-alexandria-steps.svg",
+      "thumb": "images/history-and-civilisations/library-of-alexandria-steps.svg",
+      "alt": "Life in the library"
+    },
+    {
+      "id": "ancient-inventions-steps",
+      "full": "images/history-and-civilisations/ancient-inventions-steps.svg",
+      "thumb": "images/history-and-civilisations/ancient-inventions-steps.svg",
+      "alt": "Ancient invention"
+    },
+    {
+      "id": "ancient-weapons-steps",
+      "full": "images/history-and-civilisations/ancient-weapons-steps.svg",
+      "thumb": "images/history-and-civilisations/ancient-weapons-steps.svg",
+      "alt": "An ancient army"
+    },
+    {
+      "id": "pharaohs-steps",
+      "full": "images/history-and-civilisations/pharaohs-steps.svg",
+      "thumb": "images/history-and-civilisations/pharaohs-steps.svg",
+      "alt": "A pharaoh's reign"
+    },
+    {
+      "id": "roman-legions-steps",
+      "full": "images/history-and-civilisations/roman-legions-steps.svg",
+      "thumb": "images/history-and-civilisations/roman-legions-steps.svg",
+      "alt": "The Roman legion"
+    },
+    {
+      "id": "viking-longships-steps",
+      "full": "images/history-and-civilisations/viking-longships-steps.svg",
+      "thumb": "images/history-and-civilisations/viking-longships-steps.svg",
+      "alt": "Building a longship"
+    },
+    {
+      "id": "medieval-castle-life-steps",
+      "full": "images/history-and-civilisations/medieval-castle-life-steps.svg",
+      "thumb": "images/history-and-civilisations/medieval-castle-life-steps.svg",
+      "alt": "Castle day"
+    },
+    {
+      "id": "age-of-sail-steps",
+      "full": "images/history-and-civilisations/age-of-sail-steps.svg",
+      "thumb": "images/history-and-civilisations/age-of-sail-steps.svg",
+      "alt": "A voyage of discovery"
+    },
+    {
+      "id": "factory-life-steps",
+      "full": "images/history-and-civilisations/factory-life-steps.svg",
+      "thumb": "images/history-and-civilisations/factory-life-steps.svg",
+      "alt": "A factory day"
+    },
+    {
+      "id": "votes-for-women-steps",
+      "full": "images/history-and-civilisations/votes-for-women-steps.svg",
+      "thumb": "images/history-and-civilisations/votes-for-women-steps.svg",
+      "alt": "Winning the vote"
+    },
+    {
+      "id": "first-cities-steps",
+      "full": "images/history-and-civilisations/first-cities-steps.svg",
+      "thumb": "images/history-and-civilisations/first-cities-steps.svg",
+      "alt": "The first cities"
     }
   ],
   "attributions": {
@@ -324,6 +5938,114 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:02022_0989-001_An_early_medieval_interlaced_stone_cross-shaft_from_Wawel_Castle,_Krak%C3%B3w.jpg",
       "attributionRequired": true
+    },
+    "great-empires-steps": {
+      "title": "How an empire grows (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "library-of-alexandria-steps": {
+      "title": "Life in the library (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "ancient-inventions-steps": {
+      "title": "Ancient invention (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "ancient-weapons-steps": {
+      "title": "An ancient army (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pharaohs-steps": {
+      "title": "A pharaoh's reign (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "roman-legions-steps": {
+      "title": "The Roman legion (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "viking-longships-steps": {
+      "title": "Building a longship (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "medieval-castle-life-steps": {
+      "title": "Castle day (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "age-of-sail-steps": {
+      "title": "A voyage of discovery (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "factory-life-steps": {
+      "title": "A factory day (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "votes-for-women-steps": {
+      "title": "Winning the vote (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "first-cities-steps": {
+      "title": "The first cities (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }

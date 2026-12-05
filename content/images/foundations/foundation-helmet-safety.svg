@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" role="img">
+<rect width="1280" height="960" fill="#edf3df"/>
+<rect x="70" y="70" width="1140" height="820" rx="45" fill="#ffffff"/>
+<g font-family="Verdana, sans-serif" fill="#244a36">
+<text x="130" y="145" font-size="22" letter-spacing="4">NOTICE • CONNECT • EXPLAIN</text>
+<text x="130" y="220" font-size="44" font-weight="bold">Helmet Safety</text>
+<rect x="130" y="360" width="485" height="290" rx="24" fill="#e8f3ee"/>
+<text x="158" y="418" font-size="28" font-weight="bold">helmet</text>
+<text x="158" y="500" font-size="23">Protective equipment worn on</text>
+<text x="158" y="532" font-size="23">the head.</text>
+<rect x="665" y="360" width="485" height="290" rx="24" fill="#fff5dc"/>
+<text x="693" y="418" font-size="28" font-weight="bold">fit</text>
+<text x="693" y="500" font-size="23">How well something matches a</text>
+<text x="693" y="532" font-size="23">person&#x27;s size and shape.</text>
+<text x="130" y="735" font-size="25">Why should a bike helmet fit properly?</text>
+<text x="130" y="840" font-size="19" fill="#62746b">Word diagram • Explore the lesson to investigate</text>
+</g></svg>

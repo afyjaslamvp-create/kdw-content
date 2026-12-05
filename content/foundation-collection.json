@@ -1,0 +1,357 @@
+{
+  "title": "Fifty foundation discoveries",
+  "sourceCheckedOn": "2026-11-15",
+  "teacherReviewComplete": false,
+  "lessons": [
+    {
+      "packId": "science-and-nature",
+      "entryId": "gravity",
+      "title": "Gravity",
+      "source": "https://spaceplace.nasa.gov/what-is-gravity/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "magnets",
+      "title": "Magnets",
+      "source": "https://science.nasa.gov/learn/heat/resource/explore-magnets-activity/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "states-of-matter",
+      "title": "Solid, Liquid and Gas",
+      "source": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/water-cycle-board-game",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "sound",
+      "title": "Sound",
+      "source": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "light",
+      "title": "Light",
+      "source": "https://www.sciencelearn.org.nz/resources/2792-investigating-shadows-using-transparent-translucent-and-opaque-materials",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "shadows-science",
+      "title": "How shadows form",
+      "source": "https://www.sciencelearn.org.nz/resources/2792-investigating-shadows-using-transparent-translucent-and-opaque-materials",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "wind",
+      "title": "Wind",
+      "source": "https://scijinks.gov/wind/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "water-cycle-science",
+      "title": "The water cycle",
+      "source": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "mixtures-and-solutions",
+      "title": "Mixtures and solutions",
+      "source": "https://www.usgs.gov/water-science-school/science/water-universal-solvent",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "science-and-nature",
+      "entryId": "how-scientists-work",
+      "title": "How Scientists Work",
+      "source": "https://spaceplace.nasa.gov/science-fair/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "plant-parts",
+      "title": "Parts of a Plant",
+      "source": "https://open.lib.umn.edu/horticulture/chapter/3-3-roots/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "seeds-and-germination",
+      "title": "Seeds and Germination",
+      "source": "https://bam.files.bbci.co.uk/bam/live/content/zqnt46f/pdf",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "roots-stems-leaves",
+      "title": "Roots, stems and leaves",
+      "source": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "photosynthesis",
+      "title": "How Plants Eat",
+      "source": "https://bam.files.bbci.co.uk/bam/live/content/zwqv46f/transcript",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "flowers-and-fruit",
+      "title": "Flowers and fruit",
+      "source": "https://www.fs.usda.gov/wildflowers/pollinators/index.shtml",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "trees",
+      "title": "Trees",
+      "source": "https://www.fs.usda.gov/learn/trees/anatomy-of-tree",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "habitats",
+      "title": "Habitats",
+      "source": "https://www.nps.gov/teachers/classrooms/basics-of-habitat.htm",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "composting",
+      "title": "Composting",
+      "source": "https://www.epa.gov/recycle/composting-home",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "water-conservation",
+      "title": "Saving water",
+      "source": "https://www.epa.gov/watersense/watersense-kids",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "plants-and-environment",
+      "entryId": "how-seeds-travel",
+      "title": "How Seeds Travel",
+      "source": "https://www.kew.org/read-and-watch/plant-seed-dispersal-animal-poo",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "solar-system",
+      "title": "The Solar System",
+      "source": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "the-sun",
+      "title": "The Sun",
+      "source": "https://spaceplace.nasa.gov/all-about-the-sun/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "earth",
+      "title": "Earth, our home planet",
+      "source": "https://spaceplace.nasa.gov/all-about-earth/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "moon",
+      "title": "The Moon",
+      "source": "https://spaceplace.nasa.gov/all-about-the-moon/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "moon-phases",
+      "title": "Phases of the Moon",
+      "source": "https://spaceplace.nasa.gov/moon-phases/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "mars-planet",
+      "title": "Mars, the red planet",
+      "source": "https://spaceplace.nasa.gov/all-about-mars/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "jupiter-planet",
+      "title": "Jupiter",
+      "source": "https://spaceplace.nasa.gov/all-about-jupiter/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "saturn-planet",
+      "title": "Saturn and its rings",
+      "source": "https://spaceplace.nasa.gov/all-about-saturn/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "astronaut",
+      "title": "Astronauts",
+      "source": "https://www.nasa.gov/stem-content/astronauts/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "space-and-astronomy",
+      "entryId": "shooting-stars",
+      "title": "Shooting Stars",
+      "source": "https://spaceplace.nasa.gov/meteor-shower/en/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "washing",
+      "title": "Hand Washing",
+      "source": "https://www.cdc.gov/clean-hands/about/index.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "teeth",
+      "title": "Looking After Teeth",
+      "source": "https://www.nidcr.nih.gov/health-info/tooth-decay",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "healthy-food",
+      "title": "Healthy Food",
+      "source": "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/helping-your-child-tips-for-parents",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "exercise",
+      "title": "Exercise",
+      "source": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "rest",
+      "title": "Rest and Sleep",
+      "source": "https://www.cdc.gov/sleep/about/index.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "sun-safety",
+      "title": "Staying safe in the sun",
+      "source": "https://www.cdc.gov/skin-cancer/sun-safety/index.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "hydration",
+      "title": "Drinking enough water",
+      "source": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "coughing-sneezing",
+      "title": "Coughing and Sneezing",
+      "source": "https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "hearing-care",
+      "title": "Protecting your ears",
+      "source": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "health-and-hygiene",
+      "entryId": "mental-health",
+      "title": "Caring for your mind",
+      "source": "https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-tips-6-10",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "road-safety-rules",
+      "title": "Road safety rules",
+      "source": "https://www.nhtsa.gov/road-safety/pedestrian-safety",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "helmet-safety",
+      "title": "Helmet Safety",
+      "source": "https://www.nhtsa.gov/road-safety/bicycle-safety",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "seat-belts",
+      "title": "Seat Belts and Car Seats",
+      "source": "https://www.nhtsa.gov/equipment/car-seats-and-booster-seats",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "fire-safety",
+      "title": "Fire safety at home",
+      "source": "https://www.usfa.fema.gov/downloads/pdf/publications/ss_family_guide.pdf",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "water-safety-rules",
+      "title": "Water safety rules",
+      "source": "https://www.cdc.gov/drowning/prevention/index.html",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "asking-for-help",
+      "title": "When to ask for help",
+      "source": "https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-tips-6-10",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "personal-information",
+      "title": "Sharing Personal Information",
+      "source": "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "online-safety",
+      "title": "Staying safe online",
+      "source": "https://consumer.ftc.gov/articles/kids-cell-phones",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "teamwork",
+      "title": "Working in a team",
+      "source": "https://www.unicef.org/montenegro/media/20261/file/UNICEF%20-%20Razvoj%20SEV%20u%20porodici%20ENG.pdf.pdf",
+      "sourceCheckedOn": "2026-11-15"
+    },
+    {
+      "packId": "life-skills-and-safety",
+      "entryId": "handling-mistakes",
+      "title": "Learning from mistakes",
+      "source": "https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-tips-6-10",
+      "sourceCheckedOn": "2026-11-15"
+    }
+  ]
+}

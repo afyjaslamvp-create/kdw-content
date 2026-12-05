@@ -36,6 +36,9 @@ jobs:
       - name: Validate the content
         run: python tools/validate_content.py
 
+      - name: Check the foundation lessons
+        run: python tools/check_foundations.py
+
       - name: Build the library
         run: python tools/build_content.py
 

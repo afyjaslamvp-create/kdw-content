@@ -1,6 +1,6 @@
 {
   "packId": "famous-people",
-  "packVersion": "1.0.0",
+  "packVersion": "1.11.1",
   "schemaVersion": 1,
   "title": "Famous People",
   "description": "Great people who changed the world.",
@@ -25,7 +25,68 @@
         "people",
         "science"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Marie Curie was born in Poland and moved to France to study.",
+        "keyWords": [
+          "people",
+          "science"
+        ]
+      },
+      "grade2": {
+        "body": "Marie Curie was born in Poland and moved to France to study. She was the first woman to win a Nobel Prize and the only person to win one in two different sciences. She discovered radium and polonium. She was the first woman to win a Nobel Prize. She won Nobel Prizes in physics and in chemistry. Her research helped doctors treat some illnesses.",
+        "keyWords": [
+          "people",
+          "science"
+        ]
+      },
+      "sections": [
+        {
+          "id": "marisa-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Marie Curie was born in Poland and moved to France to study."
+          ]
+        },
+        {
+          "id": "marisa-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Marie Curie was born in Poland and moved to France to study. She was the first woman to win a Nobel Prize and the only person to win one in two different sciences. She discovered radium and polonium. She was the first woman to win a Nobel Prize. She won Nobel Prizes in physics and in chemistry. Her research helped doctors treat some illnesses."
+          ]
+        },
+        {
+          "id": "marisa-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "She was the first woman to win a Nobel Prize."
+            },
+            {
+              "title": "Fact 2",
+              "text": "She won Nobel Prizes in physics and in chemistry."
+            },
+            {
+              "title": "Fact 3",
+              "text": "Her research helped doctors treat some illnesses."
+            }
+          ]
+        },
+        {
+          "id": "marisa-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-marisa"
+        }
+      ]
     },
     {
       "id": "ibn-sina",
@@ -44,7 +105,68 @@
         "people",
         "books"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Ibn Sina, also known as Avicenna, was born near Persia and wrote about medicine and philosophy.",
+        "keyWords": [
+          "people",
+          "books"
+        ]
+      },
+      "grade2": {
+        "body": "Ibn Sina, also known as Avicenna, was born near Persia and wrote about medicine and philosophy. His book 'The Canon of Medicine' was used by doctors in Europe for hundreds of years. His Canon of Medicine was taught in European universities. He wrote more than 450 books and treatises. He is often called the Prince of Physicians.",
+        "keyWords": [
+          "people",
+          "books"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ibn-sina-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Ibn Sina, also known as Avicenna, was born near Persia and wrote about medicine and philosophy."
+          ]
+        },
+        {
+          "id": "ibn-sina-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Ibn Sina, also known as Avicenna, was born near Persia and wrote about medicine and philosophy. His book 'The Canon of Medicine' was used by doctors in Europe for hundreds of years. His Canon of Medicine was taught in European universities. He wrote more than 450 books and treatises. He is often called the Prince of Physicians."
+          ]
+        },
+        {
+          "id": "ibn-sina-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "His Canon of Medicine was taught in European universities."
+            },
+            {
+              "title": "Fact 2",
+              "text": "He wrote more than 450 books and treatises."
+            },
+            {
+              "title": "Fact 3",
+              "text": "He is often called the Prince of Physicians."
+            }
+          ]
+        },
+        {
+          "id": "ibn-sina-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-ibn-sina"
+        }
+      ]
     },
     {
       "id": "wright-brothers",
@@ -63,7 +185,68 @@
         "people",
         "flight"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Orville and Wilbur Wright were bicycle makers from Ohio.",
+        "keyWords": [
+          "people",
+          "flight"
+        ]
+      },
+      "grade2": {
+        "body": "Orville and Wilbur Wright were bicycle makers from Ohio. They built their own wings and tested them over the sand dunes at Kitty Hawk. In 1903 their plane stayed in the air for 12 seconds. They were bicycle makers before they were pilots. Their first powered flight lasted 12 seconds. They tested gliders before building a powered plane.",
+        "keyWords": [
+          "people",
+          "flight"
+        ]
+      },
+      "sections": [
+        {
+          "id": "wright-brothers-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Orville and Wilbur Wright were bicycle makers from Ohio."
+          ]
+        },
+        {
+          "id": "wright-brothers-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Orville and Wilbur Wright were bicycle makers from Ohio. They built their own wings and tested them over the sand dunes at Kitty Hawk. In 1903 their plane stayed in the air for 12 seconds. They were bicycle makers before they were pilots. Their first powered flight lasted 12 seconds. They tested gliders before building a powered plane."
+          ]
+        },
+        {
+          "id": "wright-brothers-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "They were bicycle makers before they were pilots."
+            },
+            {
+              "title": "Fact 2",
+              "text": "Their first powered flight lasted 12 seconds."
+            },
+            {
+              "title": "Fact 3",
+              "text": "They tested gliders before building a powered plane."
+            }
+          ]
+        },
+        {
+          "id": "wright-brothers-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-wright-brothers"
+        }
+      ]
     },
     {
       "id": "al-khwarizmi",
@@ -82,7 +265,68 @@
         "people",
         "maths"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Al-Khwarizmi lived in Baghdad and wrote a book that explained how to solve equations.",
+        "keyWords": [
+          "people",
+          "maths"
+        ]
+      },
+      "grade2": {
+        "body": "Al-Khwarizmi lived in Baghdad and wrote a book that explained how to solve equations. His name became the word 'algorithm', which is a set of steps to follow, like in a computer recipe. His name is the origin of the word algorithm. He worked in the House of Wisdom in Baghdad. He wrote about solving equations with letters.",
+        "keyWords": [
+          "people",
+          "maths"
+        ]
+      },
+      "sections": [
+        {
+          "id": "al-khwarizmi-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Al-Khwarizmi lived in Baghdad and wrote a book that explained how to solve equations."
+          ]
+        },
+        {
+          "id": "al-khwarizmi-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Al-Khwarizmi lived in Baghdad and wrote a book that explained how to solve equations. His name became the word 'algorithm', which is a set of steps to follow, like in a computer recipe. His name is the origin of the word algorithm. He worked in the House of Wisdom in Baghdad. He wrote about solving equations with letters."
+          ]
+        },
+        {
+          "id": "al-khwarizmi-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "His name is the origin of the word algorithm."
+            },
+            {
+              "title": "Fact 2",
+              "text": "He worked in the House of Wisdom in Baghdad."
+            },
+            {
+              "title": "Fact 3",
+              "text": "He wrote about solving equations with letters."
+            }
+          ]
+        },
+        {
+          "id": "al-khwarizmi-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-al-khwarizmi"
+        }
+      ]
     },
     {
       "id": "malala",
@@ -101,7 +345,68 @@
         "people",
         "education"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Malala is from Pakistan. When she was a teenager she was shot for wanting girls to be allowed to go to school, and she survived.",
+        "keyWords": [
+          "people",
+          "education"
+        ]
+      },
+      "grade2": {
+        "body": "Malala is from Pakistan. When she was a teenager she was shot for wanting girls to be allowed to go to school, and she survived. She became the youngest ever winner of the Nobel Peace Prize. She won the Nobel Peace Prize when she was 17. She campaigns for girls' education around the world. There is a Malala Fund that helps girls go to school.",
+        "keyWords": [
+          "people",
+          "education"
+        ]
+      },
+      "sections": [
+        {
+          "id": "malala-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Malala is from Pakistan. When she was a teenager she was shot for wanting girls to be allowed to go to school, and she survived."
+          ]
+        },
+        {
+          "id": "malala-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Malala is from Pakistan. When she was a teenager she was shot for wanting girls to be allowed to go to school, and she survived. She became the youngest ever winner of the Nobel Peace Prize. She won the Nobel Peace Prize when she was 17. She campaigns for girls' education around the world. There is a Malala Fund that helps girls go to school."
+          ]
+        },
+        {
+          "id": "malala-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "She won the Nobel Peace Prize when she was 17."
+            },
+            {
+              "title": "Fact 2",
+              "text": "She campaigns for girls' education around the world."
+            },
+            {
+              "title": "Fact 3",
+              "text": "There is a Malala Fund that helps girls go to school."
+            }
+          ]
+        },
+        {
+          "id": "malala-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-malala"
+        }
+      ]
     },
     {
       "id": "hippocrates",
@@ -120,7 +425,3012 @@
         "people",
         "medicine"
       ],
-      "readMinutes": 2
+      "readMinutes": 2,
+      "grade1": {
+        "body": "Hippocrates was a doctor on the Greek island of Kos about 2,400 years ago.",
+        "keyWords": [
+          "people",
+          "medicine"
+        ]
+      },
+      "grade2": {
+        "body": "Hippocrates was a doctor on the Greek island of Kos about 2,400 years ago. He wrote that illness should be treated by studying the whole person, not just the body. Doctors still take an oath named after him. The Hippocratic oath is still used by doctors today. He taught that doctors should study the whole patient. He wrote one of the first medical books.",
+        "keyWords": [
+          "people",
+          "medicine"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hippocrates-grade1",
+          "title": "The simple version",
+          "type": "explanation",
+          "grade": "1",
+          "paragraphs": [
+            "Hippocrates was a doctor on the Greek island of Kos about 2,400 years ago."
+          ]
+        },
+        {
+          "id": "hippocrates-grade2",
+          "title": "Learn more",
+          "type": "explanation",
+          "grade": "2",
+          "paragraphs": [
+            "Hippocrates was a doctor on the Greek island of Kos about 2,400 years ago. He wrote that illness should be treated by studying the whole person, not just the body. Doctors still take an oath named after him. The Hippocratic oath is still used by doctors today. He taught that doctors should study the whole patient. He wrote one of the first medical books."
+          ]
+        },
+        {
+          "id": "hippocrates-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fact 1",
+              "text": "The Hippocratic oath is still used by doctors today."
+            },
+            {
+              "title": "Fact 2",
+              "text": "He taught that doctors should study the whole patient."
+            },
+            {
+              "title": "Fact 3",
+              "text": "He wrote one of the first medical books."
+            }
+          ]
+        },
+        {
+          "id": "hippocrates-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-legacy-hippocrates"
+        }
+      ]
+    },
+    {
+      "id": "ibn-al-haytham",
+      "title": "Ibn al-Haytham",
+      "summary": "The father of optics - how we see.",
+      "grade1": {
+        "body": "Ibn al-Haytham, a scientist from over 1,000 years ago, explained how our eyes see light.",
+        "keyWords": [
+          "optics",
+          "camera obscura"
+        ]
+      },
+      "grade2": {
+        "body": "Ibn al-Haytham (965-1040, Basra/Baghdad) wrote the 'Book of Optics', showing that we see because light enters the eye - not rays leaving it. He used experiments and the scientific method centuries before Europe. He studied lenses, rainbows and the camera obscura. UNESCO named 2015 the International Year of Light in his honour.",
+        "keyWords": [
+          "optics",
+          "camera obscura"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ibn-al-haytham-explanation",
+          "title": "How ibn al-haytham works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ibn al-Haytham (965-1040, Basra/Baghdad) wrote the 'Book of Optics', showing that we see because light enters the eye - not rays leaving it. He used experiments and the scientific method centuries before Europe. He studied lenses, rainbows and the camera obscura. UNESCO named 2015 the International Year of Light in his honour."
+          ]
+        },
+        {
+          "id": "ibn-al-haytham-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Light enters the eye",
+              "text": "We see when light comes in.",
+              "imageId": "laboratory"
+            },
+            {
+              "title": "Scientific method",
+              "text": "He tested ideas with experiments."
+            }
+          ]
+        },
+        {
+          "id": "ibn-al-haytham-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "optics",
+              "definition": "The science of light and vision."
+            },
+            {
+              "term": "camera obscura",
+              "definition": "A dark room projecting an outside image - the first 'camera'."
+            }
+          ]
+        },
+        {
+          "id": "ibn-al-haytham-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gibn-al-haytham-1"
+        }
+      ],
+      "imageIds": [
+        "laboratory"
+      ],
+      "keywords": [
+        "Ibn al-Haytham",
+        "optics",
+        "scientist"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ibn-battuta",
+      "title": "Ibn Battuta",
+      "summary": "The great Muslim traveller who visited 40+ countries.",
+      "grade1": {
+        "body": "Ibn Battuta travelled for 30 years and wrote about places from China to Mali - like Marco Polo!",
+        "keyWords": [
+          "pilgrim",
+          "Rihla"
+        ]
+      },
+      "grade2": {
+        "body": "Ibn Battuta (1304-1369) from Tangier, Morocco, travelled over 120,000 km across Asia, Africa and Europe over 30 years - including the Hajj to Mecca, China, India and Mali. His book 'Rihla' (Journey) is a priceless record of the 14th-century world.",
+        "keyWords": [
+          "pilgrim",
+          "Rihla"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ibn-battuta-explanation",
+          "title": "How ibn battuta works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ibn Battuta (1304-1369) from Tangier, Morocco, travelled over 120,000 km across Asia, Africa and Europe over 30 years - including the Hajj to Mecca, China, India and Mali. His book 'Rihla' (Journey) is a priceless record of the 14th-century world."
+          ]
+        },
+        {
+          "id": "ibn-battuta-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "120,000 km",
+              "text": "He travelled over 120,000 km.",
+              "imageId": "library"
+            },
+            {
+              "title": "The Rihla",
+              "text": "His famous travel book."
+            }
+          ]
+        },
+        {
+          "id": "ibn-battuta-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "pilgrim",
+              "definition": "A person on a religious journey."
+            },
+            {
+              "term": "Rihla",
+              "definition": "Ibn Battuta's travelogue - 'Journey'."
+            }
+          ]
+        },
+        {
+          "id": "ibn-battuta-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gibn-battuta-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Ibn Battuta",
+        "traveller",
+        "Rihla"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "al-jazari",
+      "title": "Al-Jazari",
+      "summary": "The engineer of robots and water clocks.",
+      "grade1": {
+        "body": "Al-Jazari built amazing machines 800 years ago - including early robots and a musical automaton.",
+        "keyWords": [
+          "automaton",
+          "crankshaft",
+          "engineer"
+        ]
+      },
+      "grade2": {
+        "body": "Ismail al-Jazari (1136-1206) in Diyarbakir (Turkey) designed the 'Book of Knowledge of Ingenious Mechanical Devices'. His inventions included programmable automata (musician robots), a water clock with moving figures, and the crankshaft and suction pump - influencing later engineering.",
+        "keyWords": [
+          "engineer"
+        ]
+      },
+      "sections": [
+        {
+          "id": "al-jazari-explanation",
+          "title": "How al-jazari works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ismail al-Jazari (1136-1206) in Diyarbakir (Turkey) designed the 'Book of Knowledge of Ingenious Mechanical Devices'. His inventions included programmable automata (musician robots), a water clock with moving figures, and the crankshaft and suction pump - influencing later engineering."
+          ]
+        },
+        {
+          "id": "al-jazari-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Crankshaft",
+              "text": "He described the crankshaft - used in cars today.",
+              "imageId": "laboratory"
+            },
+            {
+              "title": "Automaton",
+              "text": "A self-operating machine, like a robot."
+            }
+          ]
+        },
+        {
+          "id": "al-jazari-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "automaton",
+              "definition": "A machine that operates by itself."
+            },
+            {
+              "term": "crankshaft",
+              "definition": "A shaft converting back-and-forth motion to rotation."
+            },
+            {
+              "term": "engineer",
+              "definition": "Someone who designs machines."
+            }
+          ]
+        },
+        {
+          "id": "al-jazari-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gal-jazari-1"
+        }
+      ],
+      "imageIds": [
+        "laboratory"
+      ],
+      "keywords": [
+        "Al-Jazari",
+        "engineer",
+        "inventions"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "fatima-al-fihri",
+      "title": "Fatima al-Fihri",
+      "summary": "Founder of the world's oldest university.",
+      "grade1": {
+        "body": "Fatima al-Fihri founded the University of Al Quaraouiyine in 859 AD - the oldest university still running!",
+        "keyWords": [
+          "university",
+          "inheritance"
+        ]
+      },
+      "grade2": {
+        "body": "Fatima al-Fihri, a wealthy merchant's daughter in Fez, Morocco, used her inheritance in 859 AD to found the Al Quaraouiyine mosque and university - recognised by Guinness World Records as the oldest existing university. It became a great centre of learning in maths, astronomy, law and theology.",
+        "keyWords": [
+          "university",
+          "inheritance"
+        ]
+      },
+      "sections": [
+        {
+          "id": "fatima-al-fihri-explanation",
+          "title": "How fatima al-fihri works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Fatima al-Fihri, a wealthy merchant's daughter in Fez, Morocco, used her inheritance in 859 AD to found the Al Quaraouiyine mosque and university - recognised by Guinness World Records as the oldest existing university. It became a great centre of learning in maths, astronomy, law and theology."
+          ]
+        },
+        {
+          "id": "fatima-al-fihri-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "859 AD",
+              "text": "Founded in 859 AD in Fez.",
+              "imageId": "library"
+            },
+            {
+              "title": "Oldest university",
+              "text": "Guinness-record oldest still operating."
+            }
+          ]
+        },
+        {
+          "id": "fatima-al-fihri-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "university",
+              "definition": "A high-level school of learning."
+            },
+            {
+              "term": "inheritance",
+              "definition": "Money/property passed down after death."
+            }
+          ]
+        },
+        {
+          "id": "fatima-al-fihri-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gfatima-al-fihri-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Fatima al-Fihri",
+        "university",
+        "history"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "amelia-earhart",
+      "title": "Amelia Earhart",
+      "summary": "The first woman to fly solo across the Atlantic.",
+      "grade1": {
+        "body": "Amelia Earhart was a pioneering pilot - the first woman to fly solo across the Atlantic Ocean.",
+        "keyWords": [
+          "aviator / pilot",
+          "solo"
+        ]
+      },
+      "grade2": {
+        "body": "Amelia Earhart (1897-1937?) was an American aviator. In 1932 she became the first woman to fly solo across the Atlantic, and the first person to fly solo from Hawaii to California. She disappeared in 1937 while trying to fly around the world, becoming a legend of courage and aviation.",
+        "keyWords": [
+          "aviator / pilot",
+          "solo"
+        ]
+      },
+      "sections": [
+        {
+          "id": "amelia-earhart-explanation",
+          "title": "How amelia earhart works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Amelia Earhart (1897-1937?) was an American aviator. In 1932 she became the first woman to fly solo across the Atlantic, and the first person to fly solo from Hawaii to California. She disappeared in 1937 while trying to fly around the world, becoming a legend of courage and aviation."
+          ]
+        },
+        {
+          "id": "amelia-earhart-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1932 solo Atlantic",
+              "text": "First woman solo across the Atlantic.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Around the world",
+              "text": "She tried to circle the globe in 1937."
+            }
+          ]
+        },
+        {
+          "id": "amelia-earhart-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "aviator / pilot",
+              "definition": "A person who flies aircraft."
+            },
+            {
+              "term": "solo",
+              "definition": "Alone."
+            }
+          ]
+        },
+        {
+          "id": "amelia-earhart-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gamelia-earhart-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "Amelia Earhart",
+        "pilot",
+        "aviation"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "nelson-mandela",
+      "title": "Nelson Mandela",
+      "summary": "South Africa's leader who fought for equality.",
+      "grade1": {
+        "body": "Nelson Mandela fought so that all people in South Africa would be treated equally. He became president.",
+        "keyWords": [
+          "apartheid",
+          "Nobel Peace Prize"
+        ]
+      },
+      "grade2": {
+        "body": "Nelson Mandela (1918-2013) spent 27 years in prison for opposing apartheid (racial segregation) in South Africa. Freed in 1990, he became the country's first Black president in 1994 and won the Nobel Peace Prize. He taught forgiveness and unity - 'Madiba' is remembered worldwide for peace.",
+        "keyWords": [
+          "apartheid",
+          "Nobel Peace Prize"
+        ]
+      },
+      "sections": [
+        {
+          "id": "nelson-mandela-explanation",
+          "title": "How nelson mandela works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Nelson Mandela (1918-2013) spent 27 years in prison for opposing apartheid (racial segregation) in South Africa. Freed in 1990, he became the country's first Black president in 1994 and won the Nobel Peace Prize. He taught forgiveness and unity - 'Madiba' is remembered worldwide for peace."
+          ]
+        },
+        {
+          "id": "nelson-mandela-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "27 years in prison",
+              "text": "He was imprisoned 27 years.",
+              "imageId": "library"
+            },
+            {
+              "title": "Nobel Peace Prize 1993",
+              "text": "Shared with F.W. de Klerk."
+            }
+          ]
+        },
+        {
+          "id": "nelson-mandela-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "apartheid",
+              "definition": "Racial segregation in South Africa."
+            },
+            {
+              "term": "Nobel Peace Prize",
+              "definition": "The world's top peace award."
+            }
+          ]
+        },
+        {
+          "id": "nelson-mandela-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gnelson-mandela-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Nelson Mandela",
+        "peace",
+        "South Africa"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "anne-frank",
+      "title": "Anne Frank",
+      "summary": "The young diarist whose words moved the world.",
+      "grade1": {
+        "body": "Anne Frank wrote a famous diary while hiding from the Nazis during World War II.",
+        "keyWords": [
+          "diary",
+          "holocaust"
+        ]
+      },
+      "grade2": {
+        "body": "Anne Frank (1929-1945) was a Jewish girl in Amsterdam who hid with her family for two years during the Nazi occupation, writing in a diary she called 'Kitty'. Betrayed in 1944, she died in a camp aged 15. Her diary, published after the war, shows hope and humanity amid horror and is read worldwide.",
+        "keyWords": [
+          "diary",
+          "holocaust"
+        ]
+      },
+      "sections": [
+        {
+          "id": "anne-frank-explanation",
+          "title": "How anne frank works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Anne Frank (1929-1945) was a Jewish girl in Amsterdam who hid with her family for two years during the Nazi occupation, writing in a diary she called 'Kitty'. Betrayed in 1944, she died in a camp aged 15. Her diary, published after the war, shows hope and humanity amid horror and is read worldwide."
+          ]
+        },
+        {
+          "id": "anne-frank-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Diary 'Kitty'",
+              "text": "Her famous diary.",
+              "imageId": "library"
+            },
+            {
+              "title": "Published after the war",
+              "text": "Her father published it."
+            }
+          ]
+        },
+        {
+          "id": "anne-frank-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "diary",
+              "definition": "A personal written record of days."
+            },
+            {
+              "term": "holocaust",
+              "definition": "The Nazi genocide of six million Jews."
+            }
+          ]
+        },
+        {
+          "id": "anne-frank-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-ganne-frank-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Anne Frank",
+        "diary",
+        "WWII"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "florence-nightingale",
+      "title": "Florence Nightingale",
+      "summary": "The founder of modern nursing.",
+      "grade1": {
+        "body": "Florence Nightingale made hospitals clean and safe - she started modern nursing.",
+        "keyWords": [
+          "nurse",
+          "statistics"
+        ]
+      },
+      "grade2": {
+        "body": "Florence Nightingale (1820-1910), 'the Lady with the Lamp', nursed soldiers in the Crimean War and used statistics to show that cleanliness saved lives. She founded the first nursing school in London in 1860, making nursing a trained profession. Hospitals worldwide honour her.",
+        "keyWords": [
+          "nurse",
+          "statistics"
+        ]
+      },
+      "sections": [
+        {
+          "id": "florence-nightingale-explanation",
+          "title": "How florence nightingale works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Florence Nightingale (1820-1910), 'the Lady with the Lamp', nursed soldiers in the Crimean War and used statistics to show that cleanliness saved lives. She founded the first nursing school in London in 1860, making nursing a trained profession. Hospitals worldwide honour her."
+          ]
+        },
+        {
+          "id": "florence-nightingale-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Crimean War",
+              "text": "She nursed there.",
+              "imageId": "medical-text"
+            },
+            {
+              "title": "Nursing school 1860",
+              "text": "First formal nursing school."
+            }
+          ]
+        },
+        {
+          "id": "florence-nightingale-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "nurse",
+              "definition": "A person who cares for the sick."
+            },
+            {
+              "term": "statistics",
+              "definition": "Using numbers to prove facts."
+            }
+          ]
+        },
+        {
+          "id": "florence-nightingale-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gflorence-nightingale-1"
+        }
+      ],
+      "imageIds": [
+        "medical-text"
+      ],
+      "keywords": [
+        "Florence Nightingale",
+        "nurse",
+        "hospitals"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "alexander-fleming",
+      "title": "Alexander Fleming",
+      "summary": "Discoverer of penicillin.",
+      "grade1": {
+        "body": "Alexander Fleming discovered penicillin by noticing mould killing germs in a dish - 1928.",
+        "keyWords": [
+          "antibiotic",
+          "Nobel Prize"
+        ]
+      },
+      "grade2": {
+        "body": "Alexander Fleming (1881-1955), a Scottish scientist, noticed in 1928 that Penicillium mould killed bacteria in a Petri dish - he named it penicillin. It became the first antibiotic, saving millions of lives. He won the 1945 Nobel Prize in Medicine (with Florey and Chain).",
+        "keyWords": [
+          "antibiotic",
+          "Nobel Prize"
+        ]
+      },
+      "sections": [
+        {
+          "id": "alexander-fleming-explanation",
+          "title": "How alexander fleming works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Alexander Fleming (1881-1955), a Scottish scientist, noticed in 1928 that Penicillium mould killed bacteria in a Petri dish - he named it penicillin. It became the first antibiotic, saving millions of lives. He won the 1945 Nobel Prize in Medicine (with Florey and Chain)."
+          ]
+        },
+        {
+          "id": "alexander-fleming-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1928",
+              "text": "He discovered it in 1928.",
+              "imageId": "laboratory"
+            },
+            {
+              "title": "Nobel 1945",
+              "text": "Nobel Prize in Medicine."
+            }
+          ]
+        },
+        {
+          "id": "alexander-fleming-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "antibiotic",
+              "definition": "Medicine that kills bacteria."
+            },
+            {
+              "term": "Nobel Prize",
+              "definition": "A top science/peace award."
+            }
+          ]
+        },
+        {
+          "id": "alexander-fleming-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-galexander-fleming-1"
+        }
+      ],
+      "imageIds": [
+        "laboratory"
+      ],
+      "keywords": [
+        "Fleming",
+        "penicillin",
+        "medicine"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "stephen-hawking",
+      "title": "Stephen Hawking",
+      "summary": "The physicist who explained black holes.",
+      "grade1": {
+        "body": "Stephen Hawking was a brilliant scientist who studied black holes and wrote 'A Brief History of Time'.",
+        "keyWords": [
+          "black hole",
+          "physicist",
+          "ALS"
+        ]
+      },
+      "grade2": {
+        "body": "Stephen Hawking (1942-2018) was a British physicist with ALS who used a wheelchair and a speech computer. He showed that black holes emit radiation ('Hawking radiation') and wrote bestselling books explaining the universe to everyone, like 'A Brief History of Time' (1988).",
+        "keyWords": [
+          "ALS"
+        ]
+      },
+      "sections": [
+        {
+          "id": "stephen-hawking-explanation",
+          "title": "How stephen hawking works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Stephen Hawking (1942-2018) was a British physicist with ALS who used a wheelchair and a speech computer. He showed that black holes emit radiation ('Hawking radiation') and wrote bestselling books explaining the universe to everyone, like 'A Brief History of Time' (1988)."
+          ]
+        },
+        {
+          "id": "stephen-hawking-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hawking radiation",
+              "text": "Black holes slowly emit radiation.",
+              "imageId": "library"
+            },
+            {
+              "title": "A Brief History of Time",
+              "text": "His famous book, 1988."
+            }
+          ]
+        },
+        {
+          "id": "stephen-hawking-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "black hole",
+              "definition": "A region of space with gravity so strong nothing escapes."
+            },
+            {
+              "term": "physicist",
+              "definition": "A scientist studying matter, energy and space."
+            },
+            {
+              "term": "ALS",
+              "definition": "A disease affecting the nerves controlling muscles."
+            }
+          ]
+        },
+        {
+          "id": "stephen-hawking-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gstephen-hawking-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Stephen Hawking",
+        "black holes",
+        "physicist"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "indira-gandhi",
+      "title": "Indira Gandhi",
+      "summary": "India's first woman prime minister.",
+      "grade1": {
+        "body": "Indira Gandhi was India's first woman Prime Minister and a strong leader.",
+        "keyWords": [
+          "prime minister",
+          "Green Revolution"
+        ]
+      },
+      "grade2": {
+        "body": "Indira Gandhi (1917-1984) was India's first and only female Prime Minister (1966-77, 1980-84), daughter of Jawaharlal Nehru. She led India through the 1971 war with Pakistan (creating Bangladesh) and modernised agriculture (Green Revolution). She was assassinated in 1984.",
+        "keyWords": [
+          "prime minister",
+          "Green Revolution"
+        ]
+      },
+      "sections": [
+        {
+          "id": "indira-gandhi-explanation",
+          "title": "How indira gandhi works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Indira Gandhi (1917-1984) was India's first and only female Prime Minister (1966-77, 1980-84), daughter of Jawaharlal Nehru. She led India through the 1971 war with Pakistan (creating Bangladesh) and modernised agriculture (Green Revolution). She was assassinated in 1984."
+          ]
+        },
+        {
+          "id": "indira-gandhi-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "First woman PM of India",
+              "text": "She was the first female PM.",
+              "imageId": "library"
+            },
+            {
+              "title": "Green Revolution",
+              "text": "She boosted Indian farming."
+            }
+          ]
+        },
+        {
+          "id": "indira-gandhi-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "prime minister",
+              "definition": "The head of government in India/UK."
+            },
+            {
+              "term": "Green Revolution",
+              "definition": "A big rise in crop yields."
+            }
+          ]
+        },
+        {
+          "id": "indira-gandhi-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gindira-gandhi-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Indira Gandhi",
+        "India",
+        "leader"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "sheikh-zayed",
+      "title": "Sheikh Zayed bin Sultan Al Nahyan",
+      "summary": "The founding father of the UAE.",
+      "grade1": {
+        "body": "Sheikh Zayed united the seven emirates in 1971 and became the UAE's first president.",
+        "keyWords": [
+          "founding father",
+          "emir"
+        ]
+      },
+      "grade2": {
+        "body": "Sheikh Zayed bin Sultan Al Nahyan (1918-2004) was ruler of Abu Dhabi and united the seven emirates into the UAE on 2 December 1971, serving as its first president until 2004. He used oil wealth to build schools, hospitals and cities, and was famous for generosity and tolerance. The UAE's main airport and many institutions bear his name.",
+        "keyWords": [
+          "founding father",
+          "emir"
+        ]
+      },
+      "sections": [
+        {
+          "id": "sheikh-zayed-explanation",
+          "title": "How sheikh zayed bin sultan al nahyan works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sheikh Zayed bin Sultan Al Nahyan (1918-2004) was ruler of Abu Dhabi and united the seven emirates into the UAE on 2 December 1971, serving as its first president until 2004. He used oil wealth to build schools, hospitals and cities, and was famous for generosity and tolerance. The UAE's main airport and many institutions bear his name."
+          ]
+        },
+        {
+          "id": "sheikh-zayed-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "2 December 1971",
+              "text": "He led the union.",
+              "imageId": "library"
+            },
+            {
+              "title": "First president",
+              "text": "President until 2004."
+            }
+          ]
+        },
+        {
+          "id": "sheikh-zayed-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "founding father",
+              "definition": "The leader who creates a nation."
+            },
+            {
+              "term": "emir",
+              "definition": "A ruler of an emirate."
+            }
+          ]
+        },
+        {
+          "id": "sheikh-zayed-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gsheikh-zayed-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Sheikh Zayed",
+        "UAE",
+        "founder"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mohammed-bin-rashid",
+      "title": "Sheikh Mohammed bin Rashid",
+      "summary": "Ruler of Dubai and UAE Vice President.",
+      "grade1": {
+        "body": "Sheikh Mohammed bin Rashid Al Maktoum is the ruler of Dubai and built its modern skyline.",
+        "keyWords": [
+          "vice president",
+          "prime minister"
+        ]
+      },
+      "grade2": {
+        "body": "Sheikh Mohammed bin Rashid Al Maktoum (b. 1949) is Vice President and Prime Minister of the UAE and Ruler of Dubai. He transformed Dubai into a global hub with the Burj Khalifa, Palm islands, Emirates airline and Expo 2020. He is also a poet and equestrian, and founded the Mohammed bin Rashid Space Centre and solar park.",
+        "keyWords": [
+          "vice president",
+          "prime minister"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mohammed-bin-rashid-explanation",
+          "title": "How sheikh mohammed bin rashid works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Sheikh Mohammed bin Rashid Al Maktoum (b. 1949) is Vice President and Prime Minister of the UAE and Ruler of Dubai. He transformed Dubai into a global hub with the Burj Khalifa, Palm islands, Emirates airline and Expo 2020. He is also a poet and equestrian, and founded the Mohammed bin Rashid Space Centre and solar park."
+          ]
+        },
+        {
+          "id": "mohammed-bin-rashid-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Burj Khalifa",
+              "text": "Built under his leadership.",
+              "imageId": "aeroplane"
+            },
+            {
+              "title": "Emirates airline",
+              "text": "He founded it."
+            }
+          ]
+        },
+        {
+          "id": "mohammed-bin-rashid-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "vice president",
+              "definition": "The deputy head of state."
+            },
+            {
+              "term": "prime minister",
+              "definition": "Head of the UAE government."
+            }
+          ]
+        },
+        {
+          "id": "mohammed-bin-rashid-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gmohammed-bin-rashid-1"
+        }
+      ],
+      "imageIds": [
+        "aeroplane"
+      ],
+      "keywords": [
+        "Sheikh Mohammed",
+        "Dubai",
+        "leader"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "title": "Leonardo da Vinci",
+      "summary": "The ultimate Renaissance genius.",
+      "grade1": {
+        "body": "Leonardo da Vinci was a painter, inventor and scientist - he painted the Mona Lisa.",
+        "keyWords": [
+          "polymath",
+          "anatomy"
+        ]
+      },
+      "grade2": {
+        "body": "Leonardo da Vinci (1452-1519) was an Italian polymath: painter (Mona Lisa, The Last Supper), engineer (flying machines, tanks), anatomist and scientist. His notebooks contain thousands of sketches and mirror-writing. He epitomises curiosity - 'Renaissance man'.",
+        "keyWords": [
+          "polymath",
+          "anatomy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "leonardo-da-vinci-explanation",
+          "title": "How leonardo da vinci works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Leonardo da Vinci (1452-1519) was an Italian polymath: painter (Mona Lisa, The Last Supper), engineer (flying machines, tanks), anatomist and scientist. His notebooks contain thousands of sketches and mirror-writing. He epitomises curiosity - 'Renaissance man'."
+          ]
+        },
+        {
+          "id": "leonardo-da-vinci-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Mona Lisa",
+              "text": "His most famous painting.",
+              "imageId": "library"
+            },
+            {
+              "title": "Flying machine sketches",
+              "text": "He designed them 500 years ago."
+            }
+          ]
+        },
+        {
+          "id": "leonardo-da-vinci-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "polymath",
+              "definition": "A person expert in many fields."
+            },
+            {
+              "term": "anatomy",
+              "definition": "The study of the body's structure."
+            }
+          ]
+        },
+        {
+          "id": "leonardo-da-vinci-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gleonardo-da-vinci-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Leonardo",
+        "Mona Lisa",
+        "Renaissance"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "isaac-newton",
+      "title": "Isaac Newton",
+      "summary": "The scientist who explained gravity.",
+      "grade1": {
+        "body": "Isaac Newton discovered gravity when (legend says) an apple fell on his head.",
+        "keyWords": [
+          "gravitation",
+          "calculus",
+          "prism"
+        ]
+      },
+      "grade2": {
+        "body": "Isaac Newton (1643-1727), English mathematician and physicist, formulated the laws of motion and universal gravitation in 'Principia' (1687) - explaining why apples fall and planets orbit. He also invented calculus, studied light with prisms, and was Master of the Royal Mint.",
+        "keyWords": [
+          "prism"
+        ]
+      },
+      "sections": [
+        {
+          "id": "isaac-newton-explanation",
+          "title": "How isaac newton works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Isaac Newton (1643-1727), English mathematician and physicist, formulated the laws of motion and universal gravitation in 'Principia' (1687) - explaining why apples fall and planets orbit. He also invented calculus, studied light with prisms, and was Master of the Royal Mint."
+          ]
+        },
+        {
+          "id": "isaac-newton-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Principia 1687",
+              "text": "Laws of motion and gravity.",
+              "imageId": "math-manuscript"
+            },
+            {
+              "title": "Calculus",
+              "text": "He co-invented calculus."
+            }
+          ]
+        },
+        {
+          "id": "isaac-newton-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "gravitation",
+              "definition": "The force pulling masses together."
+            },
+            {
+              "term": "calculus",
+              "definition": "A branch of maths for change and motion."
+            },
+            {
+              "term": "prism",
+              "definition": "A glass shape splitting light."
+            }
+          ]
+        },
+        {
+          "id": "isaac-newton-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gisaac-newton-1"
+        }
+      ],
+      "imageIds": [
+        "math-manuscript"
+      ],
+      "keywords": [
+        "Isaac Newton",
+        "gravity",
+        "science"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "albert-einstein",
+      "title": "Albert Einstein",
+      "summary": "The genius behind E=mc².",
+      "grade1": {
+        "body": "Albert Einstein changed how we understand space, time and energy with E=mc².",
+        "keyWords": [
+          "relativity",
+          "E=mc²",
+          "photoelectric effect"
+        ]
+      },
+      "grade2": {
+        "body": "Albert Einstein (1879-1955) developed the theory of relativity - special (1905, E=mc²: energy equals mass times light-speed squared) and general (1915, gravity curves spacetime). He won the 1921 Nobel Prize in Physics for the photoelectric effect. His wild hair and curiosity made him the world's most famous scientist.",
+        "keyWords": [
+          "photoelectric effect"
+        ]
+      },
+      "sections": [
+        {
+          "id": "albert-einstein-explanation",
+          "title": "How albert einstein works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Albert Einstein (1879-1955) developed the theory of relativity - special (1905, E=mc²: energy equals mass times light-speed squared) and general (1915, gravity curves spacetime). He won the 1921 Nobel Prize in Physics for the photoelectric effect. His wild hair and curiosity made him the world's most famous scientist."
+          ]
+        },
+        {
+          "id": "albert-einstein-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "E=mc²",
+              "text": "Energy = mass × light speed².",
+              "imageId": "math-manuscript"
+            },
+            {
+              "title": "Nobel 1921",
+              "text": "Physics prize for the photoelectric effect."
+            }
+          ]
+        },
+        {
+          "id": "albert-einstein-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "relativity",
+              "definition": "Einstein's theory of space, time and gravity."
+            },
+            {
+              "term": "E=mc²",
+              "definition": "Mass can become energy."
+            },
+            {
+              "term": "photoelectric effect",
+              "definition": "Light knocking electrons loose - basis of solar panels."
+            }
+          ]
+        },
+        {
+          "id": "albert-einstein-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-galbert-einstein-1"
+        }
+      ],
+      "imageIds": [
+        "math-manuscript"
+      ],
+      "keywords": [
+        "Einstein",
+        "relativity",
+        "E=mc2"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "william-shakespeare",
+      "title": "William Shakespeare",
+      "summary": "England's greatest playwright.",
+      "grade1": {
+        "body": "Shakespeare wrote famous plays like Romeo and Juliet and Hamlet about 400 years ago.",
+        "keyWords": [
+          "playwright",
+          "sonnet",
+          "tragedy"
+        ]
+      },
+      "grade2": {
+        "body": "William Shakespeare (1564-1616) wrote about 37 plays and 154 sonnets in England - tragedies (Hamlet, Macbeth), comedies (A Midsummer Night's Dream) and histories (Henry V). His Globe Theatre in London staged them. His words (like 'break the ice') are still used today; he added hundreds of words to English.",
+        "keyWords": [
+          "tragedy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "william-shakespeare-explanation",
+          "title": "How william shakespeare works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "William Shakespeare (1564-1616) wrote about 37 plays and 154 sonnets in England - tragedies (Hamlet, Macbeth), comedies (A Midsummer Night's Dream) and histories (Henry V). His Globe Theatre in London staged them. His words (like 'break the ice') are still used today; he added hundreds of words to English."
+          ]
+        },
+        {
+          "id": "william-shakespeare-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "37 plays",
+              "text": "Romeo and Juliet, Hamlet, Macbeth...",
+              "imageId": "library"
+            },
+            {
+              "title": "Globe Theatre",
+              "text": "His London theatre."
+            }
+          ]
+        },
+        {
+          "id": "william-shakespeare-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "playwright",
+              "definition": "A writer of plays."
+            },
+            {
+              "term": "sonnet",
+              "definition": "A 14-line poem."
+            },
+            {
+              "term": "tragedy",
+              "definition": "A sad play ending badly."
+            }
+          ]
+        },
+        {
+          "id": "william-shakespeare-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gwilliam-shakespeare-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Shakespeare",
+        "plays",
+        "England"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "martin-luther-king",
+      "title": "Martin Luther King Jr.",
+      "summary": "Leader of the American civil rights movement.",
+      "grade1": {
+        "body": "Martin Luther King Jr. dreamed of a world where everyone is treated equally.",
+        "keyWords": [
+          "civil rights",
+          "peaceful protest"
+        ]
+      },
+      "grade2": {
+        "body": "Martin Luther King Jr. (1929-1968) led peaceful protests for Black Americans' civil rights in the 1950s-60s, including the 1963 March on Washington where he gave his 'I Have a Dream' speech. He won the 1964 Nobel Peace Prize and was assassinated in 1968. His birthday is a US holiday.",
+        "keyWords": [
+          "civil rights",
+          "peaceful protest"
+        ]
+      },
+      "sections": [
+        {
+          "id": "martin-luther-king-explanation",
+          "title": "How martin luther king jr. works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Martin Luther King Jr. (1929-1968) led peaceful protests for Black Americans' civil rights in the 1950s-60s, including the 1963 March on Washington where he gave his 'I Have a Dream' speech. He won the 1964 Nobel Peace Prize and was assassinated in 1968. His birthday is a US holiday."
+          ]
+        },
+        {
+          "id": "martin-luther-king-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "I Have a Dream 1963",
+              "text": "His famous speech.",
+              "imageId": "library"
+            },
+            {
+              "title": "Nobel Peace 1964",
+              "text": "Youngest winner then."
+            }
+          ]
+        },
+        {
+          "id": "martin-luther-king-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "civil rights",
+              "definition": "Equal rights for all citizens."
+            },
+            {
+              "term": "peaceful protest",
+              "definition": "Nonviolent demonstration."
+            }
+          ]
+        },
+        {
+          "id": "martin-luther-king-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gmartin-luther-king-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "MLK",
+        "civil rights",
+        "dream"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "rosa-parks",
+      "title": "Rosa Parks",
+      "summary": "The mother of the civil rights movement.",
+      "grade1": {
+        "body": "Rosa Parks refused to give up her bus seat to a white man - sparking the civil rights movement.",
+        "keyWords": [
+          "boycott",
+          "segregation"
+        ]
+      },
+      "grade2": {
+        "body": "Rosa Parks (1913-2005) was arrested in Montgomery, Alabama, in 1955 for refusing to give up her bus seat to a white passenger. Her quiet act sparked the Montgomery Bus Boycott led by Martin Luther King Jr. and helped end segregation on buses. She became known as 'the first lady of civil rights'.",
+        "keyWords": [
+          "boycott",
+          "segregation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "rosa-parks-explanation",
+          "title": "How rosa parks works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Rosa Parks (1913-2005) was arrested in Montgomery, Alabama, in 1955 for refusing to give up her bus seat to a white passenger. Her quiet act sparked the Montgomery Bus Boycott led by Martin Luther King Jr. and helped end segregation on buses. She became known as 'the first lady of civil rights'."
+          ]
+        },
+        {
+          "id": "rosa-parks-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "1955 bus seat",
+              "text": "She refused to move.",
+              "imageId": "library"
+            },
+            {
+              "title": "Bus boycott",
+              "text": "Her act started it."
+            }
+          ]
+        },
+        {
+          "id": "rosa-parks-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "boycott",
+              "definition": "Refusing to use something as protest."
+            },
+            {
+              "term": "segregation",
+              "definition": "Separating people by race."
+            }
+          ]
+        },
+        {
+          "id": "rosa-parks-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-grosa-parks-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Rosa Parks",
+        "civil rights",
+        "bus"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "winston-churchill",
+      "title": "Winston Churchill",
+      "summary": "Britain's wartime leader in WWII.",
+      "grade1": {
+        "body": "Winston Churchill led Britain through World War II with brave speeches.",
+        "keyWords": [
+          "rally",
+          "iron curtain"
+        ]
+      },
+      "grade2": {
+        "body": "Winston Churchill (1874-1965) was British Prime Minister during WWII (1940-45), rallying the nation with speeches like 'We shall never surrender'. A skilled painter and writer, he won the 1953 Nobel Prize in Literature. He warned about the Soviet 'iron curtain' after the war.",
+        "keyWords": [
+          "rally",
+          "iron curtain"
+        ]
+      },
+      "sections": [
+        {
+          "id": "winston-churchill-explanation",
+          "title": "How winston churchill works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Winston Churchill (1874-1965) was British Prime Minister during WWII (1940-45), rallying the nation with speeches like 'We shall never surrender'. A skilled painter and writer, he won the 1953 Nobel Prize in Literature. He warned about the Soviet 'iron curtain' after the war."
+          ]
+        },
+        {
+          "id": "winston-churchill-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "WWII leader",
+              "text": "PM 1940-45.",
+              "imageId": "library"
+            },
+            {
+              "title": "Nobel Literature 1953",
+              "text": "For his writing."
+            }
+          ]
+        },
+        {
+          "id": "winston-churchill-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "rally",
+              "definition": "To encourage and unite people."
+            },
+            {
+              "term": "iron curtain",
+              "definition": "The divide between communist East and democratic West Europe."
+            }
+          ]
+        },
+        {
+          "id": "winston-churchill-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gwinston-churchill-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Churchill",
+        "WWII",
+        "Britain"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mario-molina",
+      "title": "Mario Molina",
+      "summary": "The scientist who saved the ozone layer.",
+      "grade1": {
+        "body": "Mario Molina warned that spray cans were harming the ozone layer - and was right!",
+        "keyWords": [
+          "ozone layer",
+          "CFCs",
+          "Nobel Prize in Chemistry"
+        ]
+      },
+      "grade2": {
+        "body": "Mario Molina (1943-2020), a Mexican chemist, showed in 1974 with Sherwood Rowland that CFCs from aerosols and fridges destroy the ozone layer. Their work led to the 1987 Montreal Protocol banning CFCs - protecting life from UV rays. Molina won the 1995 Nobel Prize in Chemistry.",
+        "keyWords": [
+          "Nobel Prize in Chemistry"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mario-molina-explanation",
+          "title": "How mario molina works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Mario Molina (1943-2020), a Mexican chemist, showed in 1974 with Sherwood Rowland that CFCs from aerosols and fridges destroy the ozone layer. Their work led to the 1987 Montreal Protocol banning CFCs - protecting life from UV rays. Molina won the 1995 Nobel Prize in Chemistry."
+          ]
+        },
+        {
+          "id": "mario-molina-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "CFCs harm ozone",
+              "text": "He proved it in 1974.",
+              "imageId": "laboratory"
+            },
+            {
+              "title": "Montreal Protocol 1987",
+              "text": "CFCs were banned."
+            }
+          ]
+        },
+        {
+          "id": "mario-molina-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "ozone layer",
+              "definition": "The gas shield blocking harmful UV."
+            },
+            {
+              "term": "CFCs",
+              "definition": "Chlorofluorocarbons - chemicals once in sprays/fridges."
+            },
+            {
+              "term": "Nobel Prize in Chemistry",
+              "definition": "Top chemistry award."
+            }
+          ]
+        },
+        {
+          "id": "mario-molina-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gmario-molina-1"
+        }
+      ],
+      "imageIds": [
+        "laboratory"
+      ],
+      "keywords": [
+        "Mario Molina",
+        "ozone",
+        "Nobel"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "wangari-maathai",
+      "title": "Wangari Maathai",
+      "summary": "The Kenyan tree-planting Nobel laureate.",
+      "grade1": {
+        "body": "Wangari Maathai planted millions of trees in Kenya and won the Nobel Peace Prize.",
+        "keyWords": [
+          "Green Belt Movement",
+          "deforestation"
+        ]
+      },
+      "grade2": {
+        "body": "Wangari Maathai (1940-2011) founded Kenya's Green Belt Movement in 1977, organising women to plant over 50 million trees - restoring land, water and livelihoods. In 2004 she became the first African woman to win the Nobel Peace Prize, for democracy, environment and peace.",
+        "keyWords": [
+          "Green Belt Movement",
+          "deforestation"
+        ]
+      },
+      "sections": [
+        {
+          "id": "wangari-maathai-explanation",
+          "title": "How wangari maathai works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Wangari Maathai (1940-2011) founded Kenya's Green Belt Movement in 1977, organising women to plant over 50 million trees - restoring land, water and livelihoods. In 2004 she became the first African woman to win the Nobel Peace Prize, for democracy, environment and peace."
+          ]
+        },
+        {
+          "id": "wangari-maathai-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "50 million trees",
+              "text": "Her movement planted them.",
+              "imageId": "library"
+            },
+            {
+              "title": "Nobel Peace 2004",
+              "text": "First African woman to win it."
+            }
+          ]
+        },
+        {
+          "id": "wangari-maathai-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "Green Belt Movement",
+              "definition": "Her tree-planting organisation."
+            },
+            {
+              "term": "deforestation",
+              "definition": "Cutting down forests."
+            }
+          ]
+        },
+        {
+          "id": "wangari-maathai-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gwangari-maathai-1"
+        }
+      ],
+      "imageIds": [
+        "library"
+      ],
+      "keywords": [
+        "Wangari Maathai",
+        "trees",
+        "Nobel"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "al-biruni",
+      "title": "Al-Biruni",
+      "summary": "A Muslim scholar who measured the Earth.",
+      "grade1": {
+        "body": "Al-Biruni was a scholar who worked out how big the Earth is.",
+        "keyWords": [
+          "scholar",
+          "radius"
+        ]
+      },
+      "grade2": {
+        "body": "Al-Biruni was born in Central Asia around 973 and worked in the Islamic Golden Age. He calculated the radius of the Earth by measuring a mountain and watching how far its peak seemed to dip below the horizon, and he worked out the distance between the mountains of Afghanistan and the Indus river. He also studied India, writing a careful account of its history, science and customs.",
+        "keyWords": [
+          "scholar",
+          "radius"
+        ]
+      },
+      "sections": [
+        {
+          "id": "al-biruni-explanation",
+          "title": "How al-biruni works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Al-Biruni was born in Central Asia around 973 and worked in the Islamic Golden Age. He calculated the radius of the Earth by measuring a mountain and watching how far its peak seemed to dip below the horizon, and he worked out the distance between the mountains of Afghanistan and the Indus river. He also studied India, writing a careful account of its history, science and customs."
+          ]
+        },
+        {
+          "id": "al-biruni-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Measuring the Earth",
+              "text": "Al-Biruni worked out the Earth's radius using a mountain."
+            },
+            {
+              "title": "Studied India",
+              "text": "He wrote one of the earliest detailed accounts of Indian science."
+            }
+          ]
+        },
+        {
+          "id": "al-biruni-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "scholar",
+              "definition": "A person who studies and writes about a subject."
+            },
+            {
+              "term": "radius",
+              "definition": "The distance from the centre of a circle to its edge."
+            }
+          ]
+        },
+        {
+          "id": "al-biruni-diagram",
+          "title": "Al-Biruni diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "al-biruni-diagram",
+              "imageId": "al-biruni-parts",
+              "caption": "Diagram of Al-Biruni",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "al-biruni-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gal-biruni-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "al biruni",
+        "scholar",
+        "islamic golden age"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ibn-rushd",
+      "title": "Ibn Rushd",
+      "summary": "A philosopher who argued that reason and faith agree.",
+      "grade1": {
+        "body": "Ibn Rushd was a thinker from Spain who wrote about philosophy.",
+        "keyWords": [
+          "commentary",
+          "philosophy"
+        ]
+      },
+      "grade2": {
+        "body": "Ibn Rushd, known in Europe as Averroes, was born in Cordoba in 1126. He wrote long commentaries on the works of Aristotle, which were later studied in European universities, and he argued that careful reasoning does not clash with religious faith. He served as a judge and doctor, and his name is still taught in philosophy courses today.",
+        "keyWords": [
+          "commentary",
+          "philosophy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ibn-rushd-explanation",
+          "title": "How ibn rushd works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ibn Rushd, known in Europe as Averroes, was born in Cordoba in 1126. He wrote long commentaries on the works of Aristotle, which were later studied in European universities, and he argued that careful reasoning does not clash with religious faith. He served as a judge and doctor, and his name is still taught in philosophy courses today."
+          ]
+        },
+        {
+          "id": "ibn-rushd-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Aristotle's commentator",
+              "text": "His commentaries on Aristotle were studied in Europe."
+            },
+            {
+              "title": "Reason and faith",
+              "text": "He argued that reason and faith do not contradict each other."
+            }
+          ]
+        },
+        {
+          "id": "ibn-rushd-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "commentary",
+              "definition": "An explanation of someone else's book."
+            },
+            {
+              "term": "philosophy",
+              "definition": "The study of big questions about life and knowledge."
+            }
+          ]
+        },
+        {
+          "id": "ibn-rushd-diagram",
+          "title": "Ibn Rushd diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "ibn-rushd-diagram",
+              "imageId": "ibn-rushd-parts",
+              "caption": "Diagram of Ibn Rushd",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "ibn-rushd-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gibn-rushd-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "ibn rushd",
+        "averroes",
+        "philosophy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "hypatia",
+      "title": "Hypatia",
+      "summary": "A mathematician and teacher in ancient Alexandria.",
+      "grade1": {
+        "body": "Hypatia was a maths teacher who lived in ancient Alexandria.",
+        "keyWords": [
+          "mathematician",
+          "algebra"
+        ]
+      },
+      "grade2": {
+        "body": "Hypatia was an Alexandrian mathematician and astronomer who taught in the early 400s AD. She wrote about Diophantus' algebra, taught mathematics to rich and poor students alike, and worked on the orbits of planets. Tragically she was killed in a religious riot in 415 AD, and later writers made her a symbol of learning.",
+        "keyWords": [
+          "mathematician",
+          "algebra"
+        ]
+      },
+      "sections": [
+        {
+          "id": "hypatia-explanation",
+          "title": "How hypatia works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Hypatia was an Alexandrian mathematician and astronomer who taught in the early 400s AD. She wrote about Diophantus' algebra, taught mathematics to rich and poor students alike, and worked on the orbits of planets. Tragically she was killed in a religious riot in 415 AD, and later writers made her a symbol of learning."
+          ]
+        },
+        {
+          "id": "hypatia-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Taught many",
+              "text": "Students came to her from across the known world."
+            },
+            {
+              "title": "Ancient astronomy",
+              "text": "She studied the movements of the planets."
+            }
+          ]
+        },
+        {
+          "id": "hypatia-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mathematician",
+              "definition": "A person who studies numbers and shapes."
+            },
+            {
+              "term": "algebra",
+              "definition": "Using letters to stand for numbers in rules."
+            }
+          ]
+        },
+        {
+          "id": "hypatia-diagram",
+          "title": "Hypatia diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "hypatia-diagram",
+              "imageId": "hypatia-parts",
+              "caption": "Diagram of Hypatia",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "hypatia-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-ghypatia-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "hypatia",
+        "alexandria",
+        "mathematics"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "katherine-johnson",
+      "title": "Katherine Johnson",
+      "summary": "A mathematician who sent astronauts to the Moon.",
+      "grade1": {
+        "body": "Katherine Johnson did the maths that helped NASA land people on the Moon.",
+        "keyWords": [
+          "orbit",
+          "capsule"
+        ]
+      },
+      "grade2": {
+        "body": "Katherine Johnson worked at NASA in the 1960s, calculating the paths of space capsules by hand. Her work on the Freedom 7 flight and the Apollo 11 Moon landing was so trusted that a NASA manager famously refused to release the spacecraft without her checking the numbers. She later wrote a children's book about her life and worked to encourage more girls into science.",
+        "keyWords": [
+          "orbit",
+          "capsule"
+        ]
+      },
+      "sections": [
+        {
+          "id": "katherine-johnson-explanation",
+          "title": "How katherine johnson works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Katherine Johnson worked at NASA in the 1960s, calculating the paths of space capsules by hand. Her work on the Freedom 7 flight and the Apollo 11 Moon landing was so trusted that a NASA manager famously refused to release the spacecraft without her checking the numbers. She later wrote a children's book about her life and worked to encourage more girls into science."
+          ]
+        },
+        {
+          "id": "katherine-johnson-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Hand calculations",
+              "text": "She checked the computer's numbers by hand before launches."
+            },
+            {
+              "title": "Author",
+              "text": "She wrote a children's book about her own life."
+            }
+          ]
+        },
+        {
+          "id": "katherine-johnson-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "orbit",
+              "definition": "The curved path one object takes around another."
+            },
+            {
+              "term": "capsule",
+              "definition": "The small spacecraft that carries astronauts."
+            }
+          ]
+        },
+        {
+          "id": "katherine-johnson-diagram",
+          "title": "Katherine Johnson diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "katherine-johnson-diagram",
+              "imageId": "katherine-johnson-parts",
+              "caption": "Diagram of Katherine Johnson",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "katherine-johnson-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gkatherine-johnson-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "katherine johnson",
+        "nasa",
+        "mathematics"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "maryam-mirzakhani",
+      "title": "Maryam Mirzakhani",
+      "summary": "A mathematician and the first woman Fields Medal winner.",
+      "grade1": {
+        "body": "Maryam Mirzakhani's drawings of maths were beautiful and won a big prize.",
+        "keyWords": [
+          "geometry",
+          "Fields Medal"
+        ]
+      },
+      "grade2": {
+        "body": "Maryam Mirzakhani was an Iranian mathematician who studied the geometry of curved surfaces, called moduli spaces. She was the first woman and the first Iranian to win the Fields Medal in 2014, often called the Nobel Prize of mathematics. She always said that her curiosity about curves was like listening to music, and she encouraged girls to keep that same curiosity.",
+        "keyWords": [
+          "geometry",
+          "Fields Medal"
+        ]
+      },
+      "sections": [
+        {
+          "id": "maryam-mirzakhani-explanation",
+          "title": "How maryam mirzakhani works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Maryam Mirzakhani was an Iranian mathematician who studied the geometry of curved surfaces, called moduli spaces. She was the first woman and the first Iranian to win the Fields Medal in 2014, often called the Nobel Prize of mathematics. She always said that her curiosity about curves was like listening to music, and she encouraged girls to keep that same curiosity."
+          ]
+        },
+        {
+          "id": "maryam-mirzakhani-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Fields Medal",
+              "text": "She was the first woman to win it, in 2014."
+            },
+            {
+              "title": "Curves and surfaces",
+              "text": "She studied how curved shapes are measured."
+            }
+          ]
+        },
+        {
+          "id": "maryam-mirzakhani-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "geometry",
+              "definition": "The study of shapes and their sizes."
+            },
+            {
+              "term": "Fields Medal",
+              "definition": "The top prize in mathematics."
+            }
+          ]
+        },
+        {
+          "id": "maryam-mirzakhani-diagram",
+          "title": "Maryam Mirzakhani diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "maryam-mirzakhani-diagram",
+              "imageId": "maryam-mirzakhani-parts",
+              "caption": "Diagram of Maryam Mirzakhani",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "maryam-mirzakhani-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gmaryam-mirzakhani-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "maryam mirzakhani",
+        "mathematics",
+        "fields medal"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "frida-kahlo",
+      "title": "Frida Kahlo",
+      "summary": "A painter who turned her own life into art.",
+      "grade1": {
+        "body": "Frida Kahlo painted many pictures about herself and her pain.",
+        "keyWords": [
+          "self-portrait",
+          "style"
+        ]
+      },
+      "grade2": {
+        "body": "Frida Kahlo was a Mexican painter who started drawing after a bus accident left her badly hurt. She painted around 143 small works, mostly self-portraits, showing her family, her country and the pain she lived with. Her colours are bright and her style is very personal. Her home in Mexico City, the Casa Azul, is now a museum full of her paintings and belongings.",
+        "keyWords": [
+          "self-portrait",
+          "style"
+        ]
+      },
+      "sections": [
+        {
+          "id": "frida-kahlo-explanation",
+          "title": "How frida kahlo works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Frida Kahlo was a Mexican painter who started drawing after a bus accident left her badly hurt. She painted around 143 small works, mostly self-portraits, showing her family, her country and the pain she lived with. Her colours are bright and her style is very personal. Her home in Mexico City, the Casa Azul, is now a museum full of her paintings and belongings."
+          ]
+        },
+        {
+          "id": "frida-kahlo-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Self-portraits",
+              "text": "She painted around 143 works, mostly of herself."
+            },
+            {
+              "title": "Casa Azul",
+              "text": "Her home is now a museum."
+            }
+          ]
+        },
+        {
+          "id": "frida-kahlo-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "self-portrait",
+              "definition": "A picture of yourself by yourself."
+            },
+            {
+              "term": "style",
+              "definition": "The way an artist does their work."
+            }
+          ]
+        },
+        {
+          "id": "frida-kahlo-diagram",
+          "title": "Frida Kahlo diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "frida-kahlo-diagram",
+              "imageId": "frida-kahlo-parts",
+              "caption": "Diagram of Frida Kahlo",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "frida-kahlo-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gfrida-kahlo-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "frida kahlo",
+        "painting",
+        "mexico"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "pablo-picasso",
+      "title": "Pablo Picasso",
+      "summary": "The painter who helped invent Cubism.",
+      "grade1": {
+        "body": "Picasso painted in a style that showed things from many angles at once.",
+        "keyWords": [
+          "cubism",
+          "still life"
+        ]
+      },
+      "grade2": {
+        "body": "Pablo Picasso was a Spanish painter who spent most of his adult life in France. With his friend Georges Braque he invented Cubism, which showed a subject broken into flat shapes seen from several angles at the same time. His painting Guernica, made in 1937, shows the horror of war and is still one of the most powerful paintings in the world.",
+        "keyWords": [
+          "cubism",
+          "still life"
+        ]
+      },
+      "sections": [
+        {
+          "id": "pablo-picasso-explanation",
+          "title": "How pablo picasso works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Pablo Picasso was a Spanish painter who spent most of his adult life in France. With his friend Georges Braque he invented Cubism, which showed a subject broken into flat shapes seen from several angles at the same time. His painting Guernica, made in 1937, shows the horror of war and is still one of the most powerful paintings in the world."
+          ]
+        },
+        {
+          "id": "pablo-picasso-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Invented Cubism",
+              "text": "He and Braque created a new way of painting."
+            },
+            {
+              "title": "Guernica",
+              "text": "His 1937 painting about war is famous worldwide."
+            }
+          ]
+        },
+        {
+          "id": "pablo-picasso-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "cubism",
+              "definition": "A style that shows a subject from many angles at once."
+            },
+            {
+              "term": "still life",
+              "definition": "A painting of objects such as fruit or bowls."
+            }
+          ]
+        },
+        {
+          "id": "pablo-picasso-diagram",
+          "title": "Pablo Picasso diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "pablo-picasso-diagram",
+              "imageId": "pablo-picasso-parts",
+              "caption": "Diagram of Pablo Picasso",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "pablo-picasso-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gpablo-picasso-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "pablo picasso",
+        "cubism",
+        "painting"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "mozart",
+      "title": "Wolfgang Amadeus Mozart",
+      "summary": "A composer who wrote his best music as a child.",
+      "grade1": {
+        "body": "Mozart was a child composer who played the piano very well.",
+        "keyWords": [
+          "composer",
+          "prodigy"
+        ]
+      },
+      "grade2": {
+        "body": "Wolfgang Amadeus Mozart was born in Austria in 1756. As a child he toured Europe playing for kings and queens, and he could write music before he could read it properly. He composed more than 600 works, including The Magic Flute, and he died in Vienna in 1791 at only 35 years old. His music is playful, bright and surprisingly tender.",
+        "keyWords": [
+          "composer",
+          "prodigy"
+        ]
+      },
+      "sections": [
+        {
+          "id": "mozart-explanation",
+          "title": "How wolfgang amadeus mozart works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Wolfgang Amadeus Mozart was born in Austria in 1756. As a child he toured Europe playing for kings and queens, and he could write music before he could read it properly. He composed more than 600 works, including The Magic Flute, and he died in Vienna in 1791 at only 35 years old. His music is playful, bright and surprisingly tender."
+          ]
+        },
+        {
+          "id": "mozart-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "600 works",
+              "text": "Mozart wrote more than 600 pieces of music."
+            },
+            {
+              "title": "Child prodigy",
+              "text": "He played for European royalty as a young boy."
+            }
+          ]
+        },
+        {
+          "id": "mozart-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "composer",
+              "definition": "A person who writes music."
+            },
+            {
+              "term": "prodigy",
+              "definition": "Someone gifted in a very young."
+            }
+          ]
+        },
+        {
+          "id": "mozart-diagram",
+          "title": "Wolfgang Amadeus Mozart diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "mozart-diagram",
+              "imageId": "mozart-parts",
+              "caption": "Diagram of Wolfgang Amadeus Mozart",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "mozart-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gmozart-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "mozart",
+        "composer",
+        "music"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "beethoven",
+      "title": "Ludwig van Beethoven",
+      "summary": "A composer who kept making music while going deaf.",
+      "grade1": {
+        "body": "Beethoven went deaf but still wrote some of the best music ever.",
+        "keyWords": [
+          "deaf",
+          "chorus"
+        ]
+      },
+      "grade2": {
+        "body": "Ludwig van Beethoven was a German composer who began losing his hearing in his twenties. He wrote his famous Ninth Symphony, with its famous Ode to Joy chorus, when he could no longer hear the orchestra. He also wrote for the piano in a new, bold way, changing what music could do. He called music a higher revelation than all the sayings of wise men.",
+        "keyWords": [
+          "deaf",
+          "chorus"
+        ]
+      },
+      "sections": [
+        {
+          "id": "beethoven-explanation",
+          "title": "How ludwig van beethoven works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ludwig van Beethoven was a German composer who began losing his hearing in his twenties. He wrote his famous Ninth Symphony, with its famous Ode to Joy chorus, when he could no longer hear the orchestra. He also wrote for the piano in a new, bold way, changing what music could do. He called music a higher revelation than all the sayings of wise men."
+          ]
+        },
+        {
+          "id": "beethoven-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Deaf composer",
+              "text": "His Ninth Symphony was finished when he was almost totally deaf."
+            },
+            {
+              "title": "Ode to Joy",
+              "text": "The chorus is one of the best known pieces of music ever written."
+            }
+          ]
+        },
+        {
+          "id": "beethoven-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "deaf",
+              "definition": "Unable to hear sounds."
+            },
+            {
+              "term": "chorus",
+              "definition": "The part of a song where many voices sing together."
+            }
+          ]
+        },
+        {
+          "id": "beethoven-diagram",
+          "title": "Ludwig van Beethoven diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "beethoven-diagram",
+              "imageId": "beethoven-parts",
+              "caption": "Diagram of Ludwig van Beethoven",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "beethoven-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gbeethoven-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "beethoven",
+        "composer",
+        "symphony"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "charlie-chaplin",
+      "title": "Charlie Chaplin",
+      "summary": "The actor who made people laugh without words.",
+      "grade1": {
+        "body": "Chaplin was a silent film star with a funny little hat and stick.",
+        "keyWords": [
+          "mime",
+          "silent film"
+        ]
+      },
+      "grade2": {
+        "body": "Charlie Chaplin was a British actor who became the most famous face in the world in the 1920s. In his silent films he played the Little Tramp, a poor little man in a bowler hat with a walking stick, and he directed, wrote and starred in his own movies. He was also a great clown who used mime and rhythm to make people laugh, and he stayed friendly with the studio that made him famous.",
+        "keyWords": [
+          "mime",
+          "silent film"
+        ]
+      },
+      "sections": [
+        {
+          "id": "charlie-chaplin-explanation",
+          "title": "How charlie chaplin works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Charlie Chaplin was a British actor who became the most famous face in the world in the 1920s. In his silent films he played the Little Tramp, a poor little man in a bowler hat with a walking stick, and he directed, wrote and starred in his own movies. He was also a great clown who used mime and rhythm to make people laugh, and he stayed friendly with the studio that made him famous."
+          ]
+        },
+        {
+          "id": "charlie-chaplin-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Silent film star",
+              "text": "His comedy films had no spoken words at all."
+            },
+            {
+              "title": "The Little Tramp",
+              "text": "His famous character wore a bowler hat and carried a cane."
+            }
+          ]
+        },
+        {
+          "id": "charlie-chaplin-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "mime",
+              "definition": "Acting with gestures and no words."
+            },
+            {
+              "term": "silent film",
+              "definition": "A film with no sound recorded with it."
+            }
+          ]
+        },
+        {
+          "id": "charlie-chaplin-diagram",
+          "title": "Charlie Chaplin diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "charlie-chaplin-diagram",
+              "imageId": "charlie-chaplin-parts",
+              "caption": "Diagram of Charlie Chaplin",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "charlie-chaplin-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gcharlie-chaplin-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "charlie chaplin",
+        "film",
+        "comedy"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "jacques-cousteau",
+      "title": "Jacques Cousteau",
+      "summary": "The diver who showed the world the deep sea.",
+      "grade1": {
+        "body": "Jacques Cousteau explored the sea and filmed the animals that live there.",
+        "keyWords": [
+          "diver",
+          "coral reef"
+        ]
+      },
+      "grade2": {
+        "body": "Jacques Cousteau was a French diver who invented the aqualung with engineer Émile Gagnan, which let divers stay underwater much longer. He explored shipwrecks, coral reefs and the deep sea, and his films and television series showed the world an underwater world few had seen. He also cared deeply about protecting the ocean and wrote books about it.",
+        "keyWords": [
+          "diver",
+          "coral reef"
+        ]
+      },
+      "sections": [
+        {
+          "id": "jacques-cousteau-explanation",
+          "title": "How jacques cousteau works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Jacques Cousteau was a French diver who invented the aqualung with engineer Émile Gagnan, which let divers stay underwater much longer. He explored shipwrecks, coral reefs and the deep sea, and his films and television series showed the world an underwater world few had seen. He also cared deeply about protecting the ocean and wrote books about it."
+          ]
+        },
+        {
+          "id": "jacques-cousteau-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "Aqualung",
+              "text": "He and Gagnan built the first modern underwater breathing gear."
+            },
+            {
+              "title": "Ocean film",
+              "text": "His films opened the deep sea to millions of viewers."
+            }
+          ]
+        },
+        {
+          "id": "jacques-cousteau-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "diver",
+              "definition": "A person who goes underwater to explore."
+            },
+            {
+              "term": "coral reef",
+              "definition": "A rocky underwater home built by tiny sea animals."
+            }
+          ]
+        },
+        {
+          "id": "jacques-cousteau-diagram",
+          "title": "Jacques Cousteau diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "jacques-cousteau-diagram",
+              "imageId": "jacques-cousteau-parts",
+              "caption": "Diagram of Jacques Cousteau",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "jacques-cousteau-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gjacques-cousteau-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "jacques cousteau",
+        "ocean",
+        "diving"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
+    },
+    {
+      "id": "ada-lovelace",
+      "title": "Ada Lovelace",
+      "summary": "The first person to imagine a computer program.",
+      "grade1": {
+        "body": "Ada Lovelace wrote what is considered the first computer program.",
+        "keyWords": [
+          "algorithm",
+          "analytical engine"
+        ]
+      },
+      "grade2": {
+        "body": "Ada Lovelace was a British mathematician who worked with Charles Babbage on his Analytical Engine, a mechanical computer that was never built. In 1843 she published notes on the machine, including an algorithm for it to calculate numbers, which many people call the first computer program. She also saw that such a machine could work on more than numbers, imagining it could one day work with music and pictures.",
+        "keyWords": [
+          "algorithm",
+          "analytical engine"
+        ]
+      },
+      "sections": [
+        {
+          "id": "ada-lovelace-explanation",
+          "title": "How ada lovelace works",
+          "type": "explanation",
+          "grade": "both",
+          "paragraphs": [
+            "Ada Lovelace was a British mathematician who worked with Charles Babbage on his Analytical Engine, a mechanical computer that was never built. In 1843 she published notes on the machine, including an algorithm for it to calculate numbers, which many people call the first computer program. She also saw that such a machine could work on more than numbers, imagining it could one day work with music and pictures."
+          ]
+        },
+        {
+          "id": "ada-lovelace-facts",
+          "title": "Amazing facts",
+          "type": "facts",
+          "grade": "both",
+          "facts": [
+            {
+              "title": "First program",
+              "text": "She published an algorithm for Babbage's Analytical Engine in 1843."
+            },
+            {
+              "title": "Beyond numbers",
+              "text": "She imagined machines could handle music and art."
+            }
+          ]
+        },
+        {
+          "id": "ada-lovelace-vocab",
+          "title": "Words to know",
+          "type": "vocabulary",
+          "grade": "both",
+          "vocabulary": [
+            {
+              "term": "algorithm",
+              "definition": "A clear list of steps to solve a problem."
+            },
+            {
+              "term": "analytical engine",
+              "definition": "A planned mechanical computer from the 1800s."
+            }
+          ]
+        },
+        {
+          "id": "ada-lovelace-diagram",
+          "title": "Ada Lovelace diagram",
+          "type": "explanation",
+          "grade": "both",
+          "diagrams": [
+            {
+              "id": "ada-lovelace-diagram",
+              "imageId": "ada-lovelace-parts",
+              "caption": "Diagram of Ada Lovelace",
+              "labels": []
+            }
+          ]
+        },
+        {
+          "id": "ada-lovelace-quiz",
+          "title": "Quick quiz",
+          "type": "quiz",
+          "grade": "both",
+          "questionId": "famous-gada-lovelace-1"
+        }
+      ],
+      "imageIds": [],
+      "keywords": [
+        "ada lovelace",
+        "computer",
+        "mathematics"
+      ],
+      "readMinutes": 2,
+      "difficulty": 1,
+      "learningObjectives": [],
+      "relatedIds": []
     }
   ],
   "questions": [
@@ -263,38 +3573,2587 @@
       "imageId": "laboratory",
       "difficulty": 1,
       "tags": []
+    },
+    {
+      "id": "famous-legacy-marisa",
+      "type": "true-false",
+      "prompt": "True or false: she was the first woman to win a Nobel Prize.",
+      "answer": true,
+      "explanation": "She was the first woman to win a Nobel Prize.",
+      "difficulty": 1,
+      "tags": [
+        "marisa"
+      ]
+    },
+    {
+      "id": "famous-legacy-ibn-sina",
+      "type": "true-false",
+      "prompt": "True or false: his Canon of Medicine was taught in European universities.",
+      "answer": true,
+      "explanation": "His Canon of Medicine was taught in European universities.",
+      "difficulty": 1,
+      "tags": [
+        "ibn-sina"
+      ]
+    },
+    {
+      "id": "famous-legacy-wright-brothers",
+      "type": "true-false",
+      "prompt": "True or false: they were bicycle makers before they were pilots.",
+      "answer": true,
+      "explanation": "They were bicycle makers before they were pilots.",
+      "difficulty": 1,
+      "tags": [
+        "wright-brothers"
+      ]
+    },
+    {
+      "id": "famous-legacy-al-khwarizmi",
+      "type": "true-false",
+      "prompt": "True or false: his name is the origin of the word algorithm.",
+      "answer": true,
+      "explanation": "His name is the origin of the word algorithm.",
+      "difficulty": 1,
+      "tags": [
+        "al-khwarizmi"
+      ]
+    },
+    {
+      "id": "famous-legacy-malala",
+      "type": "true-false",
+      "prompt": "True or false: she won the Nobel Peace Prize when she was 17.",
+      "answer": true,
+      "explanation": "She won the Nobel Peace Prize when she was 17.",
+      "difficulty": 1,
+      "tags": [
+        "malala"
+      ]
+    },
+    {
+      "id": "famous-legacy-hippocrates",
+      "type": "true-false",
+      "prompt": "True or false: the Hippocratic oath is still used by doctors today.",
+      "answer": true,
+      "explanation": "The Hippocratic oath is still used by doctors today.",
+      "difficulty": 1,
+      "tags": [
+        "hippocrates"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Ibn al-Haytham prove about seeing?",
+      "acceptedAnswers": [
+        "Light enters our eyes"
+      ],
+      "explanation": "We see because light comes into the eye.",
+      "id": "famous-gibn-al-haytham-1",
+      "difficulty": 1,
+      "tags": [
+        "ibn-al-haytham"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What science did he pioneer?",
+      "acceptedAnswers": [
+        "Optics - the science of light"
+      ],
+      "explanation": "Optics.",
+      "id": "famous-gibn-al-haytham-2",
+      "difficulty": 1,
+      "tags": [
+        "ibn-al-haytham"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: light enters the eye - We see when light comes in.",
+      "answer": true,
+      "explanation": "We see when light comes in.",
+      "id": "famous-gibn-al-haytham-3",
+      "difficulty": 1,
+      "tags": [
+        "ibn-al-haytham"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ibn al-Haytham (965-1040, Basra/Baghdad) wrote the 'Book of _____', showing that we see because light enters the eye - not rays leaving it.",
+      "acceptedAnswers": [
+        "optics"
+      ],
+      "explanation": "optics: The science of light and vision.",
+      "id": "famous-gibn-al-haytham-4",
+      "difficulty": 1,
+      "tags": [
+        "ibn-al-haytham"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ibn al-haytham is true?",
+      "options": [
+        "Light enters the eye",
+        "Scientific method",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "We see when light comes in.",
+      "id": "famous-gibn-al-haytham-5",
+      "difficulty": 1,
+      "tags": [
+        "ibn-al-haytham"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was Ibn Battuta's famous book called?",
+      "acceptedAnswers": [
+        "The Rihla (Journey)"
+      ],
+      "explanation": "The Rihla.",
+      "id": "famous-gibn-battuta-1",
+      "difficulty": 1,
+      "tags": [
+        "ibn-battuta"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Roughly how far did he travel?",
+      "acceptedAnswers": [
+        "Over 120,000 km"
+      ],
+      "explanation": "More than 120,000 km.",
+      "id": "famous-gibn-battuta-2",
+      "difficulty": 1,
+      "tags": [
+        "ibn-battuta"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 120,000 km - He travelled over 120,000 km.",
+      "answer": true,
+      "explanation": "He travelled over 120,000 km.",
+      "id": "famous-gibn-battuta-3",
+      "difficulty": 1,
+      "tags": [
+        "ibn-battuta"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ibn Battuta is known for: A person on a religious journey. The missing word is _____.",
+      "acceptedAnswers": [
+        "pilgrim"
+      ],
+      "explanation": "pilgrim: A person on a religious journey.",
+      "id": "famous-gibn-battuta-4",
+      "difficulty": 1,
+      "tags": [
+        "ibn-battuta"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ibn battuta is true?",
+      "options": [
+        "120,000 km",
+        "The Rihla",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He travelled over 120,000 km.",
+      "id": "famous-gibn-battuta-5",
+      "difficulty": 1,
+      "tags": [
+        "ibn-battuta"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What car part did al-Jazari describe 800 years ago?",
+      "acceptedAnswers": [
+        "The crankshaft"
+      ],
+      "explanation": "The crankshaft.",
+      "id": "famous-gal-jazari-1",
+      "difficulty": 1,
+      "tags": [
+        "al-jazari"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What are self-operating machines called?",
+      "acceptedAnswers": [
+        "Automata (robots)"
+      ],
+      "explanation": "Automata.",
+      "id": "famous-gal-jazari-2",
+      "difficulty": 1,
+      "tags": [
+        "al-jazari"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: crankshaft - He described the crankshaft - used in cars today.",
+      "answer": true,
+      "explanation": "He described the crankshaft - used in cars today.",
+      "id": "famous-gal-jazari-3",
+      "difficulty": 1,
+      "tags": [
+        "al-jazari"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Al-Jazari is known for: A machine that operates by itself. The missing word is _____.",
+      "acceptedAnswers": [
+        "automaton"
+      ],
+      "explanation": "automaton: A machine that operates by itself.",
+      "id": "famous-gal-jazari-4",
+      "difficulty": 1,
+      "tags": [
+        "al-jazari"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about al-jazari is true?",
+      "options": [
+        "Crankshaft",
+        "Automaton",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He described the crankshaft - used in cars today.",
+      "id": "famous-gal-jazari-5",
+      "difficulty": 1,
+      "tags": [
+        "al-jazari"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which university did Fatima al-Fihri found?",
+      "acceptedAnswers": [
+        "Al Quaraouiyine in Fez, Morocco"
+      ],
+      "explanation": "The University of Al Quaraouiyine.",
+      "id": "famous-gfatima-al-fihri-1",
+      "difficulty": 1,
+      "tags": [
+        "fatima-al-fihri"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "In what year was it founded?",
+      "acceptedAnswers": [
+        "859 AD"
+      ],
+      "explanation": "859 AD.",
+      "id": "famous-gfatima-al-fihri-2",
+      "difficulty": 1,
+      "tags": [
+        "fatima-al-fihri"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 859 AD - Founded in 859 AD in Fez.",
+      "answer": true,
+      "explanation": "Founded in 859 AD in Fez.",
+      "id": "famous-gfatima-al-fihri-3",
+      "difficulty": 1,
+      "tags": [
+        "fatima-al-fihri"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Fatima al-Fihri, a wealthy merchant's daughter in Fez, Morocco, used her inheritance in 859 AD to found the Al Quaraouiyine mosque and _____ - recognised by Guinness World Records as the oldest existing university.",
+      "acceptedAnswers": [
+        "university"
+      ],
+      "explanation": "university: A high-level school of learning.",
+      "id": "famous-gfatima-al-fihri-4",
+      "difficulty": 1,
+      "tags": [
+        "fatima-al-fihri"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about fatima al-fihri is true?",
+      "options": [
+        "859 AD",
+        "Oldest university",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Founded in 859 AD in Fez.",
+      "id": "famous-gfatima-al-fihri-5",
+      "difficulty": 1,
+      "tags": [
+        "fatima-al-fihri"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who was the first woman to fly solo across the Atlantic?",
+      "acceptedAnswers": [
+        "Amelia Earhart"
+      ],
+      "explanation": "Amelia Earhart, 1932.",
+      "id": "famous-gamelia-earhart-1",
+      "difficulty": 1,
+      "tags": [
+        "amelia-earhart"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was she trying to do in 1937?",
+      "acceptedAnswers": [
+        "Fly around the world"
+      ],
+      "explanation": "Circumnavigate the globe.",
+      "id": "famous-gamelia-earhart-2",
+      "difficulty": 1,
+      "tags": [
+        "amelia-earhart"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1932 solo Atlantic - First woman solo across the Atlantic.",
+      "answer": true,
+      "explanation": "First woman solo across the Atlantic.",
+      "id": "famous-gamelia-earhart-3",
+      "difficulty": 1,
+      "tags": [
+        "amelia-earhart"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Amelia Earhart is known for: A person who flies aircraft. The missing word is _____.",
+      "acceptedAnswers": [
+        "aviator / pilot",
+        "aviator-/-pilot"
+      ],
+      "explanation": "aviator / pilot: A person who flies aircraft.",
+      "id": "famous-gamelia-earhart-4",
+      "difficulty": 1,
+      "tags": [
+        "amelia-earhart"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about amelia earhart is true?",
+      "options": [
+        "1932 solo Atlantic",
+        "Around the world",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "First woman solo across the Atlantic.",
+      "id": "famous-gamelia-earhart-5",
+      "difficulty": 1,
+      "tags": [
+        "amelia-earhart"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many years was Mandela in prison?",
+      "acceptedAnswers": [
+        "27 years"
+      ],
+      "explanation": "27 years.",
+      "id": "famous-gnelson-mandela-1",
+      "difficulty": 1,
+      "tags": [
+        "nelson-mandela"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did he win in 1993?",
+      "acceptedAnswers": [
+        "The Nobel Peace Prize"
+      ],
+      "explanation": "The Nobel Peace Prize.",
+      "id": "famous-gnelson-mandela-2",
+      "difficulty": 1,
+      "tags": [
+        "nelson-mandela"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 27 years in prison - He was imprisoned 27 years.",
+      "answer": true,
+      "explanation": "He was imprisoned 27 years.",
+      "id": "famous-gnelson-mandela-3",
+      "difficulty": 1,
+      "tags": [
+        "nelson-mandela"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Nelson Mandela (1918-2013) spent 27 years in prison for opposing _____ (racial segregation) in South Africa.",
+      "acceptedAnswers": [
+        "apartheid"
+      ],
+      "explanation": "apartheid: Racial segregation in South Africa.",
+      "id": "famous-gnelson-mandela-4",
+      "difficulty": 1,
+      "tags": [
+        "nelson-mandela"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about nelson mandela is true?",
+      "options": [
+        "27 years in prison",
+        "Nobel Peace Prize 1993",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He was imprisoned 27 years.",
+      "id": "famous-gnelson-mandela-5",
+      "difficulty": 1,
+      "tags": [
+        "nelson-mandela"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was Anne Frank's diary called?",
+      "acceptedAnswers": [
+        "Kitty"
+      ],
+      "explanation": "She named it 'Kitty'.",
+      "id": "famous-ganne-frank-1",
+      "difficulty": 1,
+      "tags": [
+        "anne-frank"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What tragic event was she hiding from?",
+      "acceptedAnswers": [
+        "The Nazi persecution (Holocaust) in WWII"
+      ],
+      "explanation": "WWII Nazi persecution.",
+      "id": "famous-ganne-frank-2",
+      "difficulty": 1,
+      "tags": [
+        "anne-frank"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: diary 'Kitty' - Her famous diary.",
+      "answer": true,
+      "explanation": "Her famous diary.",
+      "id": "famous-ganne-frank-3",
+      "difficulty": 1,
+      "tags": [
+        "anne-frank"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Anne Frank (1929-1945) was a Jewish girl in Amsterdam who hid with her family for two years during the Nazi occupation, writing in a _____ she called 'Kitty'.",
+      "acceptedAnswers": [
+        "diary"
+      ],
+      "explanation": "diary: A personal written record of days.",
+      "id": "famous-ganne-frank-4",
+      "difficulty": 1,
+      "tags": [
+        "anne-frank"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about anne frank is true?",
+      "options": [
+        "Diary 'Kitty'",
+        "Published after the war",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Her famous diary.",
+      "id": "famous-ganne-frank-5",
+      "difficulty": 1,
+      "tags": [
+        "anne-frank"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who founded modern nursing?",
+      "acceptedAnswers": [
+        "Florence Nightingale"
+      ],
+      "explanation": "Florence Nightingale.",
+      "id": "famous-gflorence-nightingale-1",
+      "difficulty": 1,
+      "tags": [
+        "florence-nightingale"
+      ],
+      "imageId": "medical-text"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did she use to prove cleanliness saves lives?",
+      "acceptedAnswers": [
+        "Statistics (numbers)"
+      ],
+      "explanation": "Statistics.",
+      "id": "famous-gflorence-nightingale-2",
+      "difficulty": 1,
+      "tags": [
+        "florence-nightingale"
+      ],
+      "imageId": "medical-text"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: crimean War - She nursed there.",
+      "answer": true,
+      "explanation": "She nursed there.",
+      "id": "famous-gflorence-nightingale-3",
+      "difficulty": 1,
+      "tags": [
+        "florence-nightingale"
+      ],
+      "imageId": "medical-text"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Florence Nightingale (1820-1910), 'the Lady with the Lamp', _____d soldiers in the Crimean War and used statistics to show that cleanliness saved lives.",
+      "acceptedAnswers": [
+        "nurse"
+      ],
+      "explanation": "nurse: A person who cares for the sick.",
+      "id": "famous-gflorence-nightingale-4",
+      "difficulty": 1,
+      "tags": [
+        "florence-nightingale"
+      ],
+      "imageId": "medical-text"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about florence nightingale is true?",
+      "options": [
+        "Crimean War",
+        "Nursing school 1860",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She nursed there.",
+      "id": "famous-gflorence-nightingale-5",
+      "difficulty": 1,
+      "tags": [
+        "florence-nightingale"
+      ],
+      "imageId": "medical-text"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which scientist discovered penicillin in 1928?",
+      "acceptedAnswers": [
+        "Alexander Fleming"
+      ],
+      "explanation": "Alexander Fleming discovered penicillin.",
+      "id": "famous-galexander-fleming-1",
+      "difficulty": 1,
+      "tags": [
+        "alexander-fleming"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What prize did he win in 1945?",
+      "acceptedAnswers": [
+        "The Nobel Prize in Medicine"
+      ],
+      "explanation": "Nobel Prize in Medicine.",
+      "id": "famous-galexander-fleming-2",
+      "difficulty": 1,
+      "tags": [
+        "alexander-fleming"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1928 - He discovered it in 1928.",
+      "answer": true,
+      "explanation": "He discovered it in 1928.",
+      "id": "famous-galexander-fleming-3",
+      "difficulty": 1,
+      "tags": [
+        "alexander-fleming"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "It became the first _____, saving millions of lives.",
+      "acceptedAnswers": [
+        "antibiotic"
+      ],
+      "explanation": "antibiotic: Medicine that kills bacteria.",
+      "id": "famous-galexander-fleming-4",
+      "difficulty": 1,
+      "tags": [
+        "alexander-fleming"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about alexander fleming is true?",
+      "options": [
+        "1928",
+        "Nobel 1945",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He discovered it in 1928.",
+      "id": "famous-galexander-fleming-5",
+      "difficulty": 1,
+      "tags": [
+        "alexander-fleming"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Stephen Hawking show about black holes?",
+      "acceptedAnswers": [
+        "They emit radiation (Hawking radiation)"
+      ],
+      "explanation": "Black holes give off radiation.",
+      "id": "famous-gstephen-hawking-1",
+      "difficulty": 1,
+      "tags": [
+        "stephen-hawking"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous book did he write in 1988?",
+      "acceptedAnswers": [
+        "A Brief History of Time"
+      ],
+      "explanation": "A Brief History of Time.",
+      "id": "famous-gstephen-hawking-2",
+      "difficulty": 1,
+      "tags": [
+        "stephen-hawking"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hawking radiation - Black holes slowly emit radiation.",
+      "answer": true,
+      "explanation": "Black holes slowly emit radiation.",
+      "id": "famous-gstephen-hawking-3",
+      "difficulty": 1,
+      "tags": [
+        "stephen-hawking"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "He showed that _____s emit radiation ('Hawking radiation') and wrote bestselling books explaining the universe to everyone, like 'A Brief History of Time' (1988).",
+      "acceptedAnswers": [
+        "black hole",
+        "black-hole"
+      ],
+      "explanation": "black hole: A region of space with gravity so strong nothing escapes.",
+      "id": "famous-gstephen-hawking-4",
+      "difficulty": 1,
+      "tags": [
+        "stephen-hawking"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about stephen hawking is true?",
+      "options": [
+        "Hawking radiation",
+        "A Brief History of Time",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Black holes slowly emit radiation.",
+      "id": "famous-gstephen-hawking-5",
+      "difficulty": 1,
+      "tags": [
+        "stephen-hawking"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who was India's first woman Prime Minister?",
+      "acceptedAnswers": [
+        "Indira Gandhi"
+      ],
+      "explanation": "Indira Gandhi.",
+      "id": "famous-gindira-gandhi-1",
+      "difficulty": 1,
+      "tags": [
+        "indira-gandhi"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What agricultural change did she support?",
+      "acceptedAnswers": [
+        "The Green Revolution"
+      ],
+      "explanation": "The Green Revolution.",
+      "id": "famous-gindira-gandhi-2",
+      "difficulty": 1,
+      "tags": [
+        "indira-gandhi"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: first woman PM of India - She was the first female PM.",
+      "answer": true,
+      "explanation": "She was the first female PM.",
+      "id": "famous-gindira-gandhi-3",
+      "difficulty": 1,
+      "tags": [
+        "indira-gandhi"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Indira Gandhi (1917-1984) was India's first and only female _____ (1966-77, 1980-84), daughter of Jawaharlal Nehru.",
+      "acceptedAnswers": [
+        "prime minister",
+        "prime-minister"
+      ],
+      "explanation": "prime minister: The head of government in India/UK.",
+      "id": "famous-gindira-gandhi-4",
+      "difficulty": 1,
+      "tags": [
+        "indira-gandhi"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about indira gandhi is true?",
+      "options": [
+        "First woman PM of India",
+        "Green Revolution",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She was the first female PM.",
+      "id": "famous-gindira-gandhi-5",
+      "difficulty": 1,
+      "tags": [
+        "indira-gandhi"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who united the seven emirates in 1971?",
+      "acceptedAnswers": [
+        "Sheikh Zayed bin Sultan Al Nahyan"
+      ],
+      "explanation": "Sheikh Zayed.",
+      "id": "famous-gsheikh-zayed-1",
+      "difficulty": 1,
+      "tags": [
+        "sheikh-zayed"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was he the first president of?",
+      "acceptedAnswers": [
+        "The United Arab Emirates"
+      ],
+      "explanation": "The UAE.",
+      "id": "famous-gsheikh-zayed-2",
+      "difficulty": 1,
+      "tags": [
+        "sheikh-zayed"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 2 December 1971 - He led the union.",
+      "answer": true,
+      "explanation": "He led the union.",
+      "id": "famous-gsheikh-zayed-3",
+      "difficulty": 1,
+      "tags": [
+        "sheikh-zayed"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Sheikh Zayed bin Sultan Al Nahyan is known for: The leader who creates a nation. The missing word is _____.",
+      "acceptedAnswers": [
+        "founding father",
+        "founding-father"
+      ],
+      "explanation": "founding father: The leader who creates a nation.",
+      "id": "famous-gsheikh-zayed-4",
+      "difficulty": 1,
+      "tags": [
+        "sheikh-zayed"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sheikh zayed bin sultan al nahyan is true?",
+      "options": [
+        "2 December 1971",
+        "First president",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He led the union.",
+      "id": "famous-gsheikh-zayed-5",
+      "difficulty": 1,
+      "tags": [
+        "sheikh-zayed"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who is the ruler of Dubai?",
+      "acceptedAnswers": [
+        "Sheikh Mohammed bin Rashid Al Maktoum"
+      ],
+      "explanation": "Sheikh Mohammed bin Rashid.",
+      "id": "famous-gmohammed-bin-rashid-1",
+      "difficulty": 1,
+      "tags": [
+        "mohammed-bin-rashid"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which airline did he found?",
+      "acceptedAnswers": [
+        "Emirates"
+      ],
+      "explanation": "Emirates airline.",
+      "id": "famous-gmohammed-bin-rashid-2",
+      "difficulty": 1,
+      "tags": [
+        "mohammed-bin-rashid"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: burj Khalifa - Built under his leadership.",
+      "answer": true,
+      "explanation": "Built under his leadership.",
+      "id": "famous-gmohammed-bin-rashid-3",
+      "difficulty": 1,
+      "tags": [
+        "mohammed-bin-rashid"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "1949) is _____ and Prime Minister of the UAE and Ruler of Dubai.",
+      "acceptedAnswers": [
+        "vice president",
+        "vice-president"
+      ],
+      "explanation": "vice president: The deputy head of state.",
+      "id": "famous-gmohammed-bin-rashid-4",
+      "difficulty": 1,
+      "tags": [
+        "mohammed-bin-rashid"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about sheikh mohammed bin rashid is true?",
+      "options": [
+        "Burj Khalifa",
+        "Emirates airline",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Built under his leadership.",
+      "id": "famous-gmohammed-bin-rashid-5",
+      "difficulty": 1,
+      "tags": [
+        "mohammed-bin-rashid"
+      ],
+      "imageId": "aeroplane"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Which artist painted the Mona Lisa?",
+      "acceptedAnswers": [
+        "Leonardo da Vinci"
+      ],
+      "explanation": "Leonardo da Vinci painted the Mona Lisa.",
+      "id": "famous-gleonardo-da-vinci-1",
+      "difficulty": 1,
+      "tags": [
+        "leonardo-da-vinci"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was he besides a painter?",
+      "acceptedAnswers": [
+        "An inventor/engineer/scientist (polymath)"
+      ],
+      "explanation": "A Renaissance polymath.",
+      "id": "famous-gleonardo-da-vinci-2",
+      "difficulty": 1,
+      "tags": [
+        "leonardo-da-vinci"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: mona Lisa - His most famous painting.",
+      "answer": true,
+      "explanation": "His most famous painting.",
+      "id": "famous-gleonardo-da-vinci-3",
+      "difficulty": 1,
+      "tags": [
+        "leonardo-da-vinci"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Leonardo da Vinci (1452-1519) was an Italian _____: painter (Mona Lisa, The Last Supper), engineer (flying machines, tanks), anatomist and scientist.",
+      "acceptedAnswers": [
+        "polymath"
+      ],
+      "explanation": "polymath: A person expert in many fields.",
+      "id": "famous-gleonardo-da-vinci-4",
+      "difficulty": 1,
+      "tags": [
+        "leonardo-da-vinci"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about leonardo da vinci is true?",
+      "options": [
+        "Mona Lisa",
+        "Flying machine sketches",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His most famous painting.",
+      "id": "famous-gleonardo-da-vinci-5",
+      "difficulty": 1,
+      "tags": [
+        "leonardo-da-vinci"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who explained gravity and the laws of motion?",
+      "acceptedAnswers": [
+        "Isaac Newton"
+      ],
+      "explanation": "Isaac Newton, 1687.",
+      "id": "famous-gisaac-newton-1",
+      "difficulty": 1,
+      "tags": [
+        "isaac-newton"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What maths did he co-invent?",
+      "acceptedAnswers": [
+        "Calculus"
+      ],
+      "explanation": "Calculus.",
+      "id": "famous-gisaac-newton-2",
+      "difficulty": 1,
+      "tags": [
+        "isaac-newton"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: principia 1687 - Laws of motion and gravity.",
+      "answer": true,
+      "explanation": "Laws of motion and gravity.",
+      "id": "famous-gisaac-newton-3",
+      "difficulty": 1,
+      "tags": [
+        "isaac-newton"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Isaac Newton (1643-1727), English mathematician and physicist, formulated the laws of motion and universal _____ in 'Principia' (1687) - explaining why apples fall and planets orbit.",
+      "acceptedAnswers": [
+        "gravitation"
+      ],
+      "explanation": "gravitation: The force pulling masses together.",
+      "id": "famous-gisaac-newton-4",
+      "difficulty": 1,
+      "tags": [
+        "isaac-newton"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about isaac newton is true?",
+      "options": [
+        "Principia 1687",
+        "Calculus",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laws of motion and gravity.",
+      "id": "famous-gisaac-newton-5",
+      "difficulty": 1,
+      "tags": [
+        "isaac-newton"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous equation did Einstein publish?",
+      "acceptedAnswers": [
+        "E=mc²"
+      ],
+      "explanation": "E=mc².",
+      "id": "famous-galbert-einstein-1",
+      "difficulty": 1,
+      "tags": [
+        "albert-einstein"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What theory did he develop about space and time?",
+      "acceptedAnswers": [
+        "Relativity"
+      ],
+      "explanation": "The theory of relativity.",
+      "id": "famous-galbert-einstein-2",
+      "difficulty": 1,
+      "tags": [
+        "albert-einstein"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: e=mc² - Energy = mass × light speed².",
+      "answer": true,
+      "explanation": "Energy = mass × light speed².",
+      "id": "famous-galbert-einstein-3",
+      "difficulty": 1,
+      "tags": [
+        "albert-einstein"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Albert Einstein (1879-1955) developed the theory of _____ - special (1905, E=mc²: energy equals mass times light-speed squared) and general (1915, gravity curves spacetime).",
+      "acceptedAnswers": [
+        "relativity"
+      ],
+      "explanation": "relativity: Einstein's theory of space, time and gravity.",
+      "id": "famous-galbert-einstein-4",
+      "difficulty": 1,
+      "tags": [
+        "albert-einstein"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about albert einstein is true?",
+      "options": [
+        "E=mc²",
+        "Nobel 1921",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Energy = mass × light speed².",
+      "id": "famous-galbert-einstein-5",
+      "difficulty": 1,
+      "tags": [
+        "albert-einstein"
+      ],
+      "imageId": "math-manuscript"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who wrote Romeo and Juliet and Hamlet?",
+      "acceptedAnswers": [
+        "William Shakespeare"
+      ],
+      "explanation": "Shakespeare.",
+      "id": "famous-gwilliam-shakespeare-1",
+      "difficulty": 1,
+      "tags": [
+        "william-shakespeare"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was his London theatre called?",
+      "acceptedAnswers": [
+        "The Globe Theatre"
+      ],
+      "explanation": "The Globe.",
+      "id": "famous-gwilliam-shakespeare-2",
+      "difficulty": 1,
+      "tags": [
+        "william-shakespeare"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 37 plays - Romeo and Juliet, Hamlet, Macbeth...",
+      "answer": true,
+      "explanation": "Romeo and Juliet, Hamlet, Macbeth...",
+      "id": "famous-gwilliam-shakespeare-3",
+      "difficulty": 1,
+      "tags": [
+        "william-shakespeare"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "William Shakespeare is known for: A writer of plays. The missing word is _____.",
+      "acceptedAnswers": [
+        "playwright"
+      ],
+      "explanation": "playwright: A writer of plays.",
+      "id": "famous-gwilliam-shakespeare-4",
+      "difficulty": 1,
+      "tags": [
+        "william-shakespeare"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about william shakespeare is true?",
+      "options": [
+        "37 plays",
+        "Globe Theatre",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Romeo and Juliet, Hamlet, Macbeth...",
+      "id": "famous-gwilliam-shakespeare-5",
+      "difficulty": 1,
+      "tags": [
+        "william-shakespeare"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was the name of his famous 1963 speech?",
+      "acceptedAnswers": [
+        "I Have a Dream"
+      ],
+      "explanation": "'I Have a Dream'.",
+      "id": "famous-gmartin-luther-king-1",
+      "difficulty": 1,
+      "tags": [
+        "martin-luther-king"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What prize did he win in 1964?",
+      "acceptedAnswers": [
+        "The Nobel Peace Prize"
+      ],
+      "explanation": "Nobel Peace Prize.",
+      "id": "famous-gmartin-luther-king-2",
+      "difficulty": 1,
+      "tags": [
+        "martin-luther-king"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: i Have a Dream 1963 - His famous speech.",
+      "answer": true,
+      "explanation": "His famous speech.",
+      "id": "famous-gmartin-luther-king-3",
+      "difficulty": 1,
+      "tags": [
+        "martin-luther-king"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "(1929-1968) led peaceful protests for Black Americans' _____ in the 1950s-60s, including the 1963 March on Washington where he gave his 'I Have a Dream' speech.",
+      "acceptedAnswers": [
+        "civil rights",
+        "civil-rights"
+      ],
+      "explanation": "civil rights: Equal rights for all citizens.",
+      "id": "famous-gmartin-luther-king-4",
+      "difficulty": 1,
+      "tags": [
+        "martin-luther-king"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about martin luther king jr. is true?",
+      "options": [
+        "I Have a Dream 1963",
+        "Nobel Peace 1964",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His famous speech.",
+      "id": "famous-gmartin-luther-king-5",
+      "difficulty": 1,
+      "tags": [
+        "martin-luther-king"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Rosa Parks refuse to do on the bus in 1955?",
+      "acceptedAnswers": [
+        "Give up her seat"
+      ],
+      "explanation": "She kept her seat.",
+      "id": "famous-grosa-parks-1",
+      "difficulty": 1,
+      "tags": [
+        "rosa-parks"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What protest did her arrest start?",
+      "acceptedAnswers": [
+        "The Montgomery Bus Boycott"
+      ],
+      "explanation": "The bus boycott.",
+      "id": "famous-grosa-parks-2",
+      "difficulty": 1,
+      "tags": [
+        "rosa-parks"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 1955 bus seat - She refused to move.",
+      "answer": true,
+      "explanation": "She refused to move.",
+      "id": "famous-grosa-parks-3",
+      "difficulty": 1,
+      "tags": [
+        "rosa-parks"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Her quiet act sparked the Montgomery Bus _____ led by Martin Luther King Jr.",
+      "acceptedAnswers": [
+        "boycott"
+      ],
+      "explanation": "boycott: Refusing to use something as protest.",
+      "id": "famous-grosa-parks-4",
+      "difficulty": 1,
+      "tags": [
+        "rosa-parks"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about rosa parks is true?",
+      "options": [
+        "1955 bus seat",
+        "Bus boycott",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She refused to move.",
+      "id": "famous-grosa-parks-5",
+      "difficulty": 1,
+      "tags": [
+        "rosa-parks"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who was British Prime Minister during most of WWII?",
+      "acceptedAnswers": [
+        "Winston Churchill"
+      ],
+      "explanation": "Churchill.",
+      "id": "famous-gwinston-churchill-1",
+      "difficulty": 1,
+      "tags": [
+        "winston-churchill"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous phrase did he say about never giving up?",
+      "acceptedAnswers": [
+        "We shall never surrender"
+      ],
+      "explanation": "'We shall never surrender'.",
+      "id": "famous-gwinston-churchill-2",
+      "difficulty": 1,
+      "tags": [
+        "winston-churchill"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: wWII leader - PM 1940-45.",
+      "answer": true,
+      "explanation": "PM 1940-45.",
+      "id": "famous-gwinston-churchill-3",
+      "difficulty": 1,
+      "tags": [
+        "winston-churchill"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Winston Churchill (1874-1965) was British Prime Minister during WWII (1940-45), _____ing the nation with speeches like 'We shall never surrender'.",
+      "acceptedAnswers": [
+        "rally"
+      ],
+      "explanation": "rally: To encourage and unite people.",
+      "id": "famous-gwinston-churchill-4",
+      "difficulty": 1,
+      "tags": [
+        "winston-churchill"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about winston churchill is true?",
+      "options": [
+        "WWII leader",
+        "Nobel Literature 1953",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "PM 1940-45.",
+      "id": "famous-gwinston-churchill-5",
+      "difficulty": 1,
+      "tags": [
+        "winston-churchill"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Mario Molina discover about spray cans and fridges?",
+      "acceptedAnswers": [
+        "Their CFCs destroy the ozone layer"
+      ],
+      "explanation": "CFCs harm the ozone layer.",
+      "id": "famous-gmario-molina-1",
+      "difficulty": 1,
+      "tags": [
+        "mario-molina"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What 1987 agreement banned CFCs?",
+      "acceptedAnswers": [
+        "The Montreal Protocol"
+      ],
+      "explanation": "The Montreal Protocol.",
+      "id": "famous-gmario-molina-2",
+      "difficulty": 1,
+      "tags": [
+        "mario-molina"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: cFCs harm ozone - He proved it in 1974.",
+      "answer": true,
+      "explanation": "He proved it in 1974.",
+      "id": "famous-gmario-molina-3",
+      "difficulty": 1,
+      "tags": [
+        "mario-molina"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Mario Molina (1943-2020), a Mexican chemist, showed in 1974 with Sherwood Rowland that CFCs from aerosols and fridges destroy the _____.",
+      "acceptedAnswers": [
+        "ozone layer",
+        "ozone-layer"
+      ],
+      "explanation": "ozone layer: The gas shield blocking harmful UV.",
+      "id": "famous-gmario-molina-4",
+      "difficulty": 1,
+      "tags": [
+        "mario-molina"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about mario molina is true?",
+      "options": [
+        "CFCs harm ozone",
+        "Montreal Protocol 1987",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He proved it in 1974.",
+      "id": "famous-gmario-molina-5",
+      "difficulty": 1,
+      "tags": [
+        "mario-molina"
+      ],
+      "imageId": "laboratory"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What movement did Wangari Maathai found?",
+      "acceptedAnswers": [
+        "The Green Belt Movement"
+      ],
+      "explanation": "The Green Belt Movement, 1977.",
+      "id": "famous-gwangari-maathai-1",
+      "difficulty": 1,
+      "tags": [
+        "wangari-maathai"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What prize did she win in 2004?",
+      "acceptedAnswers": [
+        "The Nobel Peace Prize"
+      ],
+      "explanation": "Nobel Peace Prize - first African woman.",
+      "id": "famous-gwangari-maathai-2",
+      "difficulty": 1,
+      "tags": [
+        "wangari-maathai"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 50 million trees - Her movement planted them.",
+      "answer": true,
+      "explanation": "Her movement planted them.",
+      "id": "famous-gwangari-maathai-3",
+      "difficulty": 1,
+      "tags": [
+        "wangari-maathai"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wangari Maathai (1940-2011) founded Kenya's _____ in 1977, organising women to plant over 50 million trees - restoring land, water and livelihoods.",
+      "acceptedAnswers": [
+        "green belt movement",
+        "green-belt-movement"
+      ],
+      "explanation": "Green Belt Movement: Her tree-planting organisation.",
+      "id": "famous-gwangari-maathai-4",
+      "difficulty": 1,
+      "tags": [
+        "wangari-maathai"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about wangari maathai is true?",
+      "options": [
+        "50 million trees",
+        "Nobel Peace 2004",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Her movement planted them.",
+      "id": "famous-gwangari-maathai-5",
+      "difficulty": 1,
+      "tags": [
+        "wangari-maathai"
+      ],
+      "imageId": "library"
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How did Al-Biruni measure the Earth?",
+      "acceptedAnswers": [
+        "By using a mountain and the dip of its peak"
+      ],
+      "explanation": "He measured the angle to a mountain peak to calculate the Earth's size.",
+      "id": "famous-gal-biruni-1",
+      "difficulty": 1,
+      "tags": [
+        "al-biruni"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: measuring the Earth - Al-Biruni worked out the Earth's radius using a mountain.",
+      "answer": true,
+      "explanation": "Al-Biruni worked out the Earth's radius using a mountain.",
+      "id": "famous-gal-biruni-2",
+      "difficulty": 1,
+      "tags": [
+        "al-biruni"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Al-Biruni is known for: A person who studies and writes about a subject. The missing word is _____.",
+      "acceptedAnswers": [
+        "scholar"
+      ],
+      "explanation": "scholar: A person who studies and writes about a subject.",
+      "id": "famous-gal-biruni-3",
+      "difficulty": 1,
+      "tags": [
+        "al-biruni"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about al-biruni is true?",
+      "options": [
+        "Measuring the Earth",
+        "Studied India",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Al-Biruni worked out the Earth's radius using a mountain.",
+      "id": "famous-gal-biruni-4",
+      "difficulty": 1,
+      "tags": [
+        "al-biruni"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about al-biruni is correct?",
+      "options": [
+        "Studied India",
+        "Measuring the Earth",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He wrote one of the earliest detailed accounts of Indian science.",
+      "id": "famous-gal-biruni-5",
+      "difficulty": 1,
+      "tags": [
+        "al-biruni"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What is Ibn Rushd famous for writing about?",
+      "acceptedAnswers": [
+        "The works of Aristotle"
+      ],
+      "explanation": "He wrote commentaries that explained Aristotle's philosophy.",
+      "id": "famous-gibn-rushd-1",
+      "difficulty": 1,
+      "tags": [
+        "ibn-rushd"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: aristotle's commentator - His commentaries on Aristotle were studied in Europe.",
+      "answer": true,
+      "explanation": "His commentaries on Aristotle were studied in Europe.",
+      "id": "famous-gibn-rushd-2",
+      "difficulty": 1,
+      "tags": [
+        "ibn-rushd"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ibn Rushd is known for: An explanation of someone else's book. The missing word is _____.",
+      "acceptedAnswers": [
+        "commentary"
+      ],
+      "explanation": "commentary: An explanation of someone else's book.",
+      "id": "famous-gibn-rushd-3",
+      "difficulty": 1,
+      "tags": [
+        "ibn-rushd"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ibn rushd is true?",
+      "options": [
+        "Aristotle's commentator",
+        "Reason and faith",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His commentaries on Aristotle were studied in Europe.",
+      "id": "famous-gibn-rushd-4",
+      "difficulty": 1,
+      "tags": [
+        "ibn-rushd"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about ibn rushd is correct?",
+      "options": [
+        "Reason and faith",
+        "Aristotle's commentator",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He argued that reason and faith do not contradict each other.",
+      "id": "famous-gibn-rushd-5",
+      "difficulty": 1,
+      "tags": [
+        "ibn-rushd"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Hypatia teach?",
+      "acceptedAnswers": [
+        "Mathematics and astronomy"
+      ],
+      "explanation": "Hypatia taught maths and astronomy in Alexandria.",
+      "id": "famous-ghypatia-1",
+      "difficulty": 1,
+      "tags": [
+        "hypatia"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: taught many - Students came to her from across the known world.",
+      "answer": true,
+      "explanation": "Students came to her from across the known world.",
+      "id": "famous-ghypatia-2",
+      "difficulty": 1,
+      "tags": [
+        "hypatia"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Hypatia was an Alexandrian _____ and astronomer who taught in the early 400s AD.",
+      "acceptedAnswers": [
+        "mathematician"
+      ],
+      "explanation": "mathematician: A person who studies numbers and shapes.",
+      "id": "famous-ghypatia-3",
+      "difficulty": 1,
+      "tags": [
+        "hypatia"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about hypatia is true?",
+      "options": [
+        "Taught many",
+        "Ancient astronomy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Students came to her from across the known world.",
+      "id": "famous-ghypatia-4",
+      "difficulty": 1,
+      "tags": [
+        "hypatia"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about hypatia is correct?",
+      "options": [
+        "Ancient astronomy",
+        "Taught many",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She studied the movements of the planets.",
+      "id": "famous-ghypatia-5",
+      "difficulty": 1,
+      "tags": [
+        "hypatia"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why was Katherine Johnson's checking important?",
+      "acceptedAnswers": [
+        "Her numbers had to be right before a launch"
+      ],
+      "explanation": "She verified the flight paths by hand for NASA.",
+      "id": "famous-gkatherine-johnson-1",
+      "difficulty": 1,
+      "tags": [
+        "katherine-johnson"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: hand calculations - She checked the computer's numbers by hand before launches.",
+      "answer": true,
+      "explanation": "She checked the computer's numbers by hand before launches.",
+      "id": "famous-gkatherine-johnson-2",
+      "difficulty": 1,
+      "tags": [
+        "katherine-johnson"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Katherine Johnson is known for: The curved path one object takes around another. The missing word is _____.",
+      "acceptedAnswers": [
+        "orbit"
+      ],
+      "explanation": "orbit: The curved path one object takes around another.",
+      "id": "famous-gkatherine-johnson-3",
+      "difficulty": 1,
+      "tags": [
+        "katherine-johnson"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about katherine johnson is true?",
+      "options": [
+        "Hand calculations",
+        "Author",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She checked the computer's numbers by hand before launches.",
+      "id": "famous-gkatherine-johnson-4",
+      "difficulty": 1,
+      "tags": [
+        "katherine-johnson"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about katherine johnson is correct?",
+      "options": [
+        "Author",
+        "Hand calculations",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She wrote a children's book about her own life.",
+      "id": "famous-gkatherine-johnson-5",
+      "difficulty": 1,
+      "tags": [
+        "katherine-johnson"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Maryam Mirzakhani study?",
+      "acceptedAnswers": [
+        "The geometry of curved surfaces"
+      ],
+      "explanation": "Her work on moduli spaces won her the Fields Medal.",
+      "id": "famous-gmaryam-mirzakhani-1",
+      "difficulty": 1,
+      "tags": [
+        "maryam-mirzakhani"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: fields Medal - She was the first woman to win it, in 2014.",
+      "answer": true,
+      "explanation": "She was the first woman to win it, in 2014.",
+      "id": "famous-gmaryam-mirzakhani-2",
+      "difficulty": 1,
+      "tags": [
+        "maryam-mirzakhani"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Maryam Mirzakhani was an Iranian mathematician who studied the _____ of curved surfaces, called moduli spaces.",
+      "acceptedAnswers": [
+        "geometry"
+      ],
+      "explanation": "geometry: The study of shapes and their sizes.",
+      "id": "famous-gmaryam-mirzakhani-3",
+      "difficulty": 1,
+      "tags": [
+        "maryam-mirzakhani"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about maryam mirzakhani is true?",
+      "options": [
+        "Fields Medal",
+        "Curves and surfaces",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She was the first woman to win it, in 2014.",
+      "id": "famous-gmaryam-mirzakhani-4",
+      "difficulty": 1,
+      "tags": [
+        "maryam-mirzakhani"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about maryam mirzakhani is correct?",
+      "options": [
+        "Curves and surfaces",
+        "Fields Medal",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She studied how curved shapes are measured.",
+      "id": "famous-gmaryam-mirzakhani-5",
+      "difficulty": 1,
+      "tags": [
+        "maryam-mirzakhani"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many works did Frida Kahlo paint?",
+      "acceptedAnswers": [
+        "About 143"
+      ],
+      "explanation": "She painted around 143 works in her life.",
+      "id": "famous-gfrida-kahlo-1",
+      "difficulty": 1,
+      "tags": [
+        "frida-kahlo"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: self-portraits - She painted around 143 works, mostly of herself.",
+      "answer": true,
+      "explanation": "She painted around 143 works, mostly of herself.",
+      "id": "famous-gfrida-kahlo-2",
+      "difficulty": 1,
+      "tags": [
+        "frida-kahlo"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "She painted around 143 small works, mostly _____s, showing her family, her country and the pain she lived with.",
+      "acceptedAnswers": [
+        "self portrait",
+        "self-portrait"
+      ],
+      "explanation": "self-portrait: A picture of yourself by yourself.",
+      "id": "famous-gfrida-kahlo-3",
+      "difficulty": 1,
+      "tags": [
+        "frida-kahlo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about frida kahlo is true?",
+      "options": [
+        "Self-portraits",
+        "Casa Azul",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She painted around 143 works, mostly of herself.",
+      "id": "famous-gfrida-kahlo-4",
+      "difficulty": 1,
+      "tags": [
+        "frida-kahlo"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about frida kahlo is correct?",
+      "options": [
+        "Casa Azul",
+        "Self-portraits",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Her home is now a museum.",
+      "id": "famous-gfrida-kahlo-5",
+      "difficulty": 1,
+      "tags": [
+        "frida-kahlo"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Who did Picasso invent Cubism with?",
+      "acceptedAnswers": [
+        "Georges Braque"
+      ],
+      "explanation": "Picasso and Braque worked together on the new style.",
+      "id": "famous-gpablo-picasso-1",
+      "difficulty": 1,
+      "tags": [
+        "pablo-picasso"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: invented Cubism - He and Braque created a new way of painting.",
+      "answer": true,
+      "explanation": "He and Braque created a new way of painting.",
+      "id": "famous-gpablo-picasso-2",
+      "difficulty": 1,
+      "tags": [
+        "pablo-picasso"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "With his friend Georges Braque he invented _____, which showed a subject broken into flat shapes seen from several angles at the same time.",
+      "acceptedAnswers": [
+        "cubism"
+      ],
+      "explanation": "cubism: A style that shows a subject from many angles at once.",
+      "id": "famous-gpablo-picasso-3",
+      "difficulty": 1,
+      "tags": [
+        "pablo-picasso"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about pablo picasso is true?",
+      "options": [
+        "Invented Cubism",
+        "Guernica",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He and Braque created a new way of painting.",
+      "id": "famous-gpablo-picasso-4",
+      "difficulty": 1,
+      "tags": [
+        "pablo-picasso"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about pablo picasso is correct?",
+      "options": [
+        "Guernica",
+        "Invented Cubism",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His 1937 painting about war is famous worldwide.",
+      "id": "famous-gpablo-picasso-5",
+      "difficulty": 1,
+      "tags": [
+        "pablo-picasso"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "How many works did Mozart write?",
+      "acceptedAnswers": [
+        "More than 600"
+      ],
+      "explanation": "Mozart composed over 600 works in his short life.",
+      "id": "famous-gmozart-1",
+      "difficulty": 1,
+      "tags": [
+        "mozart"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: 600 works - Mozart wrote more than 600 pieces of music.",
+      "answer": true,
+      "explanation": "Mozart wrote more than 600 pieces of music.",
+      "id": "famous-gmozart-2",
+      "difficulty": 1,
+      "tags": [
+        "mozart"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Wolfgang Amadeus Mozart is known for: A person who writes music. The missing word is _____.",
+      "acceptedAnswers": [
+        "composer"
+      ],
+      "explanation": "composer: A person who writes music.",
+      "id": "famous-gmozart-3",
+      "difficulty": 1,
+      "tags": [
+        "mozart"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about wolfgang amadeus mozart is true?",
+      "options": [
+        "600 works",
+        "Child prodigy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mozart wrote more than 600 pieces of music.",
+      "id": "famous-gmozart-4",
+      "difficulty": 1,
+      "tags": [
+        "mozart"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about wolfgang amadeus mozart is correct?",
+      "options": [
+        "Child prodigy",
+        "600 works",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He played for European royalty as a young boy.",
+      "id": "famous-gmozart-5",
+      "difficulty": 1,
+      "tags": [
+        "mozart"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What famous piece did Beethoven finish while deaf?",
+      "acceptedAnswers": [
+        "His Ninth Symphony"
+      ],
+      "explanation": "The Ninth Symphony includes the Ode to Joy chorus.",
+      "id": "famous-gbeethoven-1",
+      "difficulty": 1,
+      "tags": [
+        "beethoven"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: deaf composer - His Ninth Symphony was finished when he was almost totally deaf.",
+      "answer": true,
+      "explanation": "His Ninth Symphony was finished when he was almost totally deaf.",
+      "id": "famous-gbeethoven-2",
+      "difficulty": 1,
+      "tags": [
+        "beethoven"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Ludwig van Beethoven is known for: Unable to hear sounds. The missing word is _____.",
+      "acceptedAnswers": [
+        "deaf"
+      ],
+      "explanation": "deaf: Unable to hear sounds.",
+      "id": "famous-gbeethoven-3",
+      "difficulty": 1,
+      "tags": [
+        "beethoven"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ludwig van beethoven is true?",
+      "options": [
+        "Deaf composer",
+        "Ode to Joy",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His Ninth Symphony was finished when he was almost totally deaf.",
+      "id": "famous-gbeethoven-4",
+      "difficulty": 1,
+      "tags": [
+        "beethoven"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about ludwig van beethoven is correct?",
+      "options": [
+        "Ode to Joy",
+        "Deaf composer",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "The chorus is one of the best known pieces of music ever written.",
+      "id": "famous-gbeethoven-5",
+      "difficulty": 1,
+      "tags": [
+        "beethoven"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What was Charlie Chaplin's famous character called?",
+      "acceptedAnswers": [
+        "The Little Tramp"
+      ],
+      "explanation": "The Tramp was a homeless hero in a bowler hat.",
+      "id": "famous-gcharlie-chaplin-1",
+      "difficulty": 1,
+      "tags": [
+        "charlie-chaplin"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: silent film star - His comedy films had no spoken words at all.",
+      "answer": true,
+      "explanation": "His comedy films had no spoken words at all.",
+      "id": "famous-gcharlie-chaplin-2",
+      "difficulty": 1,
+      "tags": [
+        "charlie-chaplin"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "He was also a great clown who used _____ and rhythm to make people laugh, and he stayed friendly with the studio that made him famous.",
+      "acceptedAnswers": [
+        "mime"
+      ],
+      "explanation": "mime: Acting with gestures and no words.",
+      "id": "famous-gcharlie-chaplin-3",
+      "difficulty": 1,
+      "tags": [
+        "charlie-chaplin"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about charlie chaplin is true?",
+      "options": [
+        "Silent film star",
+        "The Little Tramp",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His comedy films had no spoken words at all.",
+      "id": "famous-gcharlie-chaplin-4",
+      "difficulty": 1,
+      "tags": [
+        "charlie-chaplin"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about charlie chaplin is correct?",
+      "options": [
+        "The Little Tramp",
+        "Silent film star",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His famous character wore a bowler hat and carried a cane.",
+      "id": "famous-gcharlie-chaplin-5",
+      "difficulty": 1,
+      "tags": [
+        "charlie-chaplin"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "What did Cousteau and Gagnan invent together?",
+      "acceptedAnswers": [
+        "The aqualung"
+      ],
+      "explanation": "Their invention let divers breathe underwater for much longer.",
+      "id": "famous-gjacques-cousteau-1",
+      "difficulty": 1,
+      "tags": [
+        "jacques-cousteau"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: aqualung - He and Gagnan built the first modern underwater breathing gear.",
+      "answer": true,
+      "explanation": "He and Gagnan built the first modern underwater breathing gear.",
+      "id": "famous-gjacques-cousteau-2",
+      "difficulty": 1,
+      "tags": [
+        "jacques-cousteau"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "Jacques Cousteau was a French _____ who invented the aqualung with engineer Émile Gagnan, which let divers stay underwater much longer.",
+      "acceptedAnswers": [
+        "diver"
+      ],
+      "explanation": "diver: A person who goes underwater to explore.",
+      "id": "famous-gjacques-cousteau-3",
+      "difficulty": 1,
+      "tags": [
+        "jacques-cousteau"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about jacques cousteau is true?",
+      "options": [
+        "Aqualung",
+        "Ocean film",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "He and Gagnan built the first modern underwater breathing gear.",
+      "id": "famous-gjacques-cousteau-4",
+      "difficulty": 1,
+      "tags": [
+        "jacques-cousteau"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about jacques cousteau is correct?",
+      "options": [
+        "Ocean film",
+        "Aqualung",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "His films opened the deep sea to millions of viewers.",
+      "id": "famous-gjacques-cousteau-5",
+      "difficulty": 1,
+      "tags": [
+        "jacques-cousteau"
+      ]
+    },
+    {
+      "type": "short-answer",
+      "prompt": "Why is Ada Lovelace remembered?",
+      "acceptedAnswers": [
+        "She wrote an early computer algorithm"
+      ],
+      "explanation": "Her notes on Babbage's machine contained the first computer program.",
+      "id": "famous-gada-lovelace-1",
+      "difficulty": 1,
+      "tags": [
+        "ada-lovelace"
+      ]
+    },
+    {
+      "type": "true-false",
+      "prompt": "True or false: first program - She published an algorithm for Babbage's Analytical Engine in 1843.",
+      "answer": true,
+      "explanation": "She published an algorithm for Babbage's Analytical Engine in 1843.",
+      "id": "famous-gada-lovelace-2",
+      "difficulty": 1,
+      "tags": [
+        "ada-lovelace"
+      ]
+    },
+    {
+      "type": "fill-blank",
+      "prompt": "In 1843 she published notes on the machine, including an _____ for it to calculate numbers, which many people call the first computer program.",
+      "acceptedAnswers": [
+        "algorithm"
+      ],
+      "explanation": "algorithm: A clear list of steps to solve a problem.",
+      "id": "famous-gada-lovelace-3",
+      "difficulty": 1,
+      "tags": [
+        "ada-lovelace"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which fact about ada lovelace is true?",
+      "options": [
+        "First program",
+        "Beyond numbers",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She published an algorithm for Babbage's Analytical Engine in 1843.",
+      "id": "famous-gada-lovelace-4",
+      "difficulty": 1,
+      "tags": [
+        "ada-lovelace"
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "prompt": "Which statement about ada lovelace is correct?",
+      "options": [
+        "Beyond numbers",
+        "First program",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "explanation": "She imagined machines could handle music and art.",
+      "id": "famous-gada-lovelace-5",
+      "difficulty": 1,
+      "tags": [
+        "ada-lovelace"
+      ]
     }
   ],
   "assets": [
     {
       "id": "laboratory",
-      "full": "images/laboratory.webp",
-      "thumb": "images/laboratory.thumb.webp"
+      "full": "images/standardized/laboratory.webp",
+      "thumb": "images/standardized/laboratory.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "library",
-      "full": "images/library.webp",
-      "thumb": "images/library.thumb.webp"
+      "full": "images/standardized/library.webp",
+      "thumb": "images/standardized/library.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "aeroplane",
-      "full": "images/aeroplane.webp",
-      "thumb": "images/aeroplane.thumb.webp"
+      "full": "images/standardized/aeroplane.webp",
+      "thumb": "images/standardized/aeroplane.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "math-manuscript",
-      "full": "images/math-manuscript.webp",
-      "thumb": "images/math-manuscript.thumb.webp"
+      "full": "images/standardized/math-manuscript.webp",
+      "thumb": "images/standardized/math-manuscript.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "school-girl",
-      "full": "images/school-girl.webp",
-      "thumb": "images/school-girl.thumb.webp"
+      "full": "images/standardized/school-girl.webp",
+      "thumb": "images/standardized/school-girl.thumb.webp",
+      "width": 1280,
+      "height": 960
     },
     {
       "id": "medical-text",
-      "full": "images/medical-text.webp",
-      "thumb": "images/medical-text.thumb.webp"
+      "full": "images/standardized/medical-text.webp",
+      "thumb": "images/standardized/medical-text.thumb.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "al-biruni-parts",
+      "full": "images/famous-people/al-biruni-parts.svg",
+      "thumb": "images/famous-people/al-biruni-parts.svg",
+      "alt": "Al-Biruni"
+    },
+    {
+      "id": "ibn-rushd-parts",
+      "full": "images/famous-people/ibn-rushd-parts.svg",
+      "thumb": "images/famous-people/ibn-rushd-parts.svg",
+      "alt": "Ibn Rushd"
+    },
+    {
+      "id": "hypatia-parts",
+      "full": "images/famous-people/hypatia-parts.svg",
+      "thumb": "images/famous-people/hypatia-parts.svg",
+      "alt": "Hypatia"
+    },
+    {
+      "id": "katherine-johnson-parts",
+      "full": "images/famous-people/katherine-johnson-parts.svg",
+      "thumb": "images/famous-people/katherine-johnson-parts.svg",
+      "alt": "Katherine Johnson"
+    },
+    {
+      "id": "maryam-mirzakhani-parts",
+      "full": "images/famous-people/maryam-mirzakhani-parts.svg",
+      "thumb": "images/famous-people/maryam-mirzakhani-parts.svg",
+      "alt": "Maryam Mirzakhani"
+    },
+    {
+      "id": "frida-kahlo-parts",
+      "full": "images/famous-people/frida-kahlo-parts.svg",
+      "thumb": "images/famous-people/frida-kahlo-parts.svg",
+      "alt": "Frida Kahlo"
+    },
+    {
+      "id": "pablo-picasso-parts",
+      "full": "images/famous-people/pablo-picasso-parts.svg",
+      "thumb": "images/famous-people/pablo-picasso-parts.svg",
+      "alt": "Picasso"
+    },
+    {
+      "id": "mozart-parts",
+      "full": "images/famous-people/mozart-parts.svg",
+      "thumb": "images/famous-people/mozart-parts.svg",
+      "alt": "Mozart"
+    },
+    {
+      "id": "beethoven-parts",
+      "full": "images/famous-people/beethoven-parts.svg",
+      "thumb": "images/famous-people/beethoven-parts.svg",
+      "alt": "Beethoven"
+    },
+    {
+      "id": "charlie-chaplin-parts",
+      "full": "images/famous-people/charlie-chaplin-parts.svg",
+      "thumb": "images/famous-people/charlie-chaplin-parts.svg",
+      "alt": "Charlie Chaplin"
+    },
+    {
+      "id": "jacques-cousteau-parts",
+      "full": "images/famous-people/jacques-cousteau-parts.svg",
+      "thumb": "images/famous-people/jacques-cousteau-parts.svg",
+      "alt": "Jacques Cousteau"
+    },
+    {
+      "id": "ada-lovelace-parts",
+      "full": "images/famous-people/ada-lovelace-parts.svg",
+      "thumb": "images/famous-people/ada-lovelace-parts.svg",
+      "alt": "Ada Lovelace"
     }
   ],
   "attributions": {
@@ -339,6 +6198,114 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Memoranda_concerning_the_collection_of_information...'_1927_Wellcome_L0075267.jpg",
       "attributionRequired": true
+    },
+    "al-biruni-parts": {
+      "title": "Al-Biruni (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "ibn-rushd-parts": {
+      "title": "Ibn Rushd (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "hypatia-parts": {
+      "title": "Hypatia (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "katherine-johnson-parts": {
+      "title": "Katherine Johnson (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "maryam-mirzakhani-parts": {
+      "title": "Maryam Mirzakhani (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "frida-kahlo-parts": {
+      "title": "Frida Kahlo (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "pablo-picasso-parts": {
+      "title": "Picasso (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "mozart-parts": {
+      "title": "Mozart (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "beethoven-parts": {
+      "title": "Beethoven (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "charlie-chaplin-parts": {
+      "title": "Charlie Chaplin (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "jacques-cousteau-parts": {
+      "title": "Jacques Cousteau (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
+    },
+    "ada-lovelace-parts": {
+      "title": "Ada Lovelace (diagram)",
+      "creator": "Kids Discovery World",
+      "license": "CC0 1.0 (created for this project)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://github.com/afyjaslamvp-create/kdw-content",
+      "attributionRequired": false,
+      "modifications": "Diagram drawn programmatically from the topic content."
     }
   }
 }
