@@ -1,6 +1,6 @@
 {
   "packId": "wow-science",
-  "packVersion": "1.2.2",
+  "packVersion": "1.2.3",
   "schemaVersion": 1,
   "title": "Wow Science",
   "description": "Everyday science facts that make you say wow.",
@@ -22958,7 +22958,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_traversing_loose_pack_ice_entering_the_Durville_Sea,_Dec._1913_(2869002271).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-ice-floats": {
       "title": ".00 1008 Iceberg in Antarctica",
@@ -22974,7 +22975,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air-Our_Atmosphere_-_NARA_-_17393925_(page_1).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-hot-air-rises": {
       "title": "Ballons on the rising sun",
@@ -23014,7 +23016,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorsey_sound_wave_printer.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-gravity-pulls": {
       "title": "Apple first logo",
@@ -23030,7 +23033,8 @@
       "license": "No restrictions",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friction_coefficients_of_brake_linings_(1912)_(14592544109).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-magnets-poles": {
       "title": "A-1 horseshoe-magnet-red-silver-iron-filings-AHD",
@@ -23158,7 +23162,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:13-04-27_Groezrock_Pulley_Jim_Blowers_02.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-wheels-axle": {
       "title": "2020s Peterbilt 567 tri-axle concrete mixer truck of Gotham Ready Mix",
@@ -23166,7 +23171,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020s_Peterbilt_567_tri-axle_concrete_mixer_truck_of_Gotham_Ready_Mix.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-ramp-incline": {
       "title": "Operation Christmas Drop 2016 161207-F-UH052-082",
@@ -23182,7 +23188,8 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joukowsky-Pressure-Shock-01.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-air-resistance": {
       "title": "2024 Milwaukee Air and Water Show 002 (RE-MAX Skydiving Team)",
@@ -23406,7 +23413,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Cosmic_Magnifying_Glass_-_Hubble_Space_Telescope_Center_Image_PR00-08.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-mixing-colours-light": {
       "title": "20251491630 GOES19-ABI-FD-Sandwich-21696x21696",
@@ -23438,7 +23446,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-06-23_13_39_11_A_rainbow-colored_oil_slick_in_storm_water_along_Edwards_Place_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-filtration-clean": {
       "title": "Avon Water Filtration Plant - geograph.org.uk - 1415223",
@@ -23446,7 +23455,8 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avon_Water_Filtration_Plant_-_geograph.org.uk_-_1415223.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-evaporation-puddles": {
       "title": "A puddle drying up along Rarone Road - geograph.org.uk - 8420617",
@@ -23462,7 +23472,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_close-up_artistic_shot_of_a_spray_bottle_featuring_condensation_droplets,_highlighting_its_texture_and_fine_details._01.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "sci-sublimation-dry-ice": {
       "title": "Concrete relics in dry ice fog (32408465375)",

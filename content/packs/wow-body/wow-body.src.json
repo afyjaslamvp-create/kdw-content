@@ -1,6 +1,6 @@
 {
   "packId": "wow-body",
-  "packVersion": "1.2.2",
+  "packVersion": "1.2.3",
   "schemaVersion": 1,
   "title": "Wow Human Body",
   "description": "Surprising facts about your own body.",
@@ -26585,7 +26585,8 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1109_Muscles_that_Move_the_Tongue_Extrinsic.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "muscle-pairs": {
       "title": "1105 Anterior and Posterior Views of Muscles",
@@ -26633,7 +26634,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomical_model_of_the_human_ear.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "super-taste-kids": {
       "title": "20111031-FNS-LSC-0097 (6677162241)",
@@ -26681,7 +26683,8 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Melanin'_by_the_Great_Britain_-_geograph.org.uk_-_7659555.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "lung-tennis": {
       "title": "3d model of lungs airways ribs",
@@ -26737,7 +26740,8 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Stomach.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "stomach-lining": {
       "title": "Anatomy and physiology of animals Stomach",
@@ -26745,7 +26749,8 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Stomach.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "guts-nine-metres": {
       "title": "Blausen 0316 DigestiveSystem-ar",
@@ -26785,7 +26790,8 @@
       "license": "CC0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdominal_pain.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "brain-cleaning": {
       "title": "\"In October\" - illustration for \"Baby's Lullaby Book ... by Charles Stuart Pratt\" showing parents looking in on a child asleep in a bed LCCN2017650219",
@@ -26841,7 +26847,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1783_balloonj.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "baby-growth-sprint": {
       "title": "\"Barbara crawling\" (3793000462)",
@@ -26921,7 +26928,8 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auditory_system_-_Inner_ear_-_Stirrup_--_Smart-Servier.png",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "body-smell-memory": {
       "title": "A catalogue raisonné of the works of the most eminent Dutch, Flemish, and French painters; in which is included a short biographical notice of the artists, with a copious description of their (14759664006)",
@@ -27081,7 +27089,8 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomytool_Dually_innervated_heart_and_lungs_English.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "body-muscles-count": {
       "title": "Braus 1921 375",
@@ -27137,7 +27146,8 @@
       "license": "No restrictions",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Anatomy,_physiology_and_laws_of_health%3B%22_(1885)_(14594987398).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "body-teeth-enamel": {
       "title": "Dental histology of Equus sp. (ROM 33036).",
@@ -27529,7 +27539,8 @@
       "license": "No restrictions",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Childs'_rare_flowers,_vegetables,_and_fruit_(1905)_(19983860664).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "gk-eyelashes-closeup": {
       "title": "Eyes of Animalia",

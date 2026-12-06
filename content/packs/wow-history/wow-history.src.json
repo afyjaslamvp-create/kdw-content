@@ -1,6 +1,6 @@
 {
   "packId": "wow-history",
-  "packVersion": "1.2.2",
+  "packVersion": "1.2.3",
   "schemaVersion": 1,
   "title": "Wow History",
   "description": "Wow facts from long ago and far away.",
@@ -24993,7 +24993,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adrien_Dauzats_-_The_Great_Pyramid,_Giza_-_2015.506.1_-_Metropolitan_Museum_of_Art.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "hist-great-wall-long": {
       "title": "A Watchtower On the Dazhuangke Section of the Great Wall Beijing",
@@ -25385,7 +25386,8 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_wing_Moisture_sucking_posture_of_Symbrenthia_hypselis_(Godart,_1824)_%E2%80%93_Spotted_Jester_MG_9682.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "hist-spice-pepper": {
       "title": "Aneka rempah dan bumbu dapur",
@@ -25441,7 +25443,8 @@
       "license": "No restrictions",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_Gardens_near_the_City_of_Mexico._(24799965000).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "hist-inuit-snow-house": {
       "title": "Abris de neige baie Wakeham 1910",

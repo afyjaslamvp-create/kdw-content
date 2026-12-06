@@ -1,6 +1,6 @@
 {
   "packId": "wow-world",
-  "packVersion": "1.2.2",
+  "packVersion": "1.2.3",
   "schemaVersion": 1,
   "title": "Wow Around the World",
   "description": "Amazing facts about countries, cultures and records.",
@@ -37775,7 +37775,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_practical_treatise_on_the_hive_and_honey-bee_-_DPLA_-_cf3f69c6ea65152d12d78b1542256c1c_(page_1).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "world-b-cinnamon-bark": {
       "title": "Canelle Cinnamomum burmanni Luc Viatour",
@@ -38623,7 +38624,8 @@
       "license": "CC BY 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_on_board_(1189915312).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "world-c-steel-drum": {
       "title": "A166 and Panman Lane - geograph.org.uk - 609065",
@@ -38703,7 +38705,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1730_Homann_Map_of_Scandinavia,_Norway,_Sweden,_Denmark,_Finland_and_the_Baltics_-_Geographicus_-_Scandinavia-homann-1730.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "world-australia-fence": {
       "title": "Charleville Police conduct border control on the border between Queensland and New South Wales at Hungerford during COVID-19, 2020 01",
@@ -39239,7 +39242,8 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1598_map_of_the_world_-_Orbis_Terrae_Compendiosa_Descriptio.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "gk-nile-river": {
       "title": "Cairo skyline, Panoramic view, Egypt",
