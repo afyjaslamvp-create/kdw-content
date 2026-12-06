@@ -597,7 +597,7 @@
   },
   {
     "id": "sloth-breath",
-    "search": "sloth hanging tree"
+    "search": "Sloth animal"
   },
   {
     "id": "kangaroo-backwards",
@@ -625,7 +625,7 @@
   },
   {
     "id": "tiger-striped-skin",
-    "search": "tiger striped skin"
+    "search": "Tiger"
   },
   {
     "id": "jaguar-loves-water",
@@ -637,7 +637,7 @@
   },
   {
     "id": "bear-nose-power",
-    "search": "bear nose power"
+    "search": "Brown bear"
   },
   {
     "id": "polar-bear-clear-hair",
@@ -645,11 +645,11 @@
   },
   {
     "id": "sun-bear-tongue",
-    "search": "sun bear tongue"
+    "search": "Sun bear"
   },
   {
     "id": "wolves-no-moon",
-    "search": "wolves no moon"
+    "search": "Wolf"
   },
   {
     "id": "fennec-fox-ears",
@@ -673,7 +673,7 @@
   },
   {
     "id": "spider-monkey-fifth-hand",
-    "search": "spider monkey fifth hand"
+    "search": "Spider monkey"
   },
   {
     "id": "tarsier-big-eyes",
@@ -693,11 +693,11 @@
   },
   {
     "id": "moose-deep-dive",
-    "search": "moose deep dive"
+    "search": "Moose"
   },
   {
     "id": "reindeer-blue-eyes",
-    "search": "reindeer blue eyes"
+    "search": "Reindeer"
   },
   {
     "id": "deer-new-antlers",
@@ -721,7 +721,7 @@
   },
   {
     "id": "hamster-cheek-stretch",
-    "search": "hamster cheek stretch"
+    "search": "Hamster"
   },
   {
     "id": "kangaroo-rat-no-drink",
@@ -733,7 +733,7 @@
   },
   {
     "id": "bat-1000-insects",
-    "search": "bat 1000 insects"
+    "search": "Bat animal"
   },
   {
     "id": "koala-fingerprints",
@@ -773,7 +773,7 @@
   },
   {
     "id": "chicken-dinosaur-cousin",
-    "search": "chicken dinosaur cousin"
+    "search": "Chicken"
   },
   {
     "id": "sheep-face-memory",
@@ -801,7 +801,7 @@
   },
   {
     "id": "camel-fat-hump",
-    "search": "camel fat hump"
+    "search": "Camel"
   },
   {
     "id": "giraffe-seven-neckbones",
@@ -873,11 +873,11 @@
   },
   {
     "id": "chimp-termite-tools",
-    "search": "Chimpanzee using stick"
+    "search": "Chimpanzee"
   },
   {
     "id": "orangutan-long-arms",
-    "search": "Orangutan arms branches"
+    "search": "Orangutan"
   },
   {
     "id": "baboon-yawn-hello",
@@ -901,7 +901,7 @@
   },
   {
     "id": "hippo-outrun-human",
-    "search": "Hippopotamus running water"
+    "search": "Hippopotamus"
   },
   {
     "id": "giraffe-purple-tongue",
@@ -1025,7 +1025,7 @@
   },
   {
     "id": "albatross-glide",
-    "search": "Wandering albatross flying"
+    "search": "Albatross bird"
   },
   {
     "id": "ostrich-big-eye",
@@ -1253,7 +1253,7 @@
   },
   {
     "id": "crab-walks-sideways",
-    "search": "Crab walking sand"
+    "search": "Crab animal"
   },
   {
     "id": "hermit-crab-swaps",
@@ -1689,7 +1689,7 @@
   },
   {
     "id": "tongue-eight",
-    "search": "Child sticking out tongue"
+    "search": "Human tongue anatomy"
   },
   {
     "id": "muscle-pairs",
@@ -1713,7 +1713,7 @@
   },
   {
     "id": "ear-balance",
-    "search": "Inner ear diagram"
+    "search": "Human ear anatomy"
   },
   {
     "id": "super-taste-kids",
@@ -1737,7 +1737,7 @@
   },
   {
     "id": "skin-melanin",
-    "search": "Children of different skin colours"
+    "search": "Melanin"
   },
   {
     "id": "lung-tennis",
@@ -1765,11 +1765,11 @@
   },
   {
     "id": "stomach-acid",
-    "search": "Human stomach model"
+    "search": "Stomach anatomy"
   },
   {
     "id": "stomach-lining",
-    "search": "Human stomach model"
+    "search": "Stomach anatomy"
   },
   {
     "id": "guts-nine-metres",
@@ -1789,7 +1789,7 @@
   },
   {
     "id": "stomach-growl",
-    "search": "Child holding stomach"
+    "search": "Stomach"
   },
   {
     "id": "brain-cleaning",
@@ -1817,7 +1817,7 @@
   },
   {
     "id": "morning-taller",
-    "search": "Child measuring height wall"
+    "search": "Human height measurement"
   },
   {
     "id": "baby-growth-sprint",
@@ -1857,7 +1857,7 @@
   },
   {
     "id": "body-smallest-bone",
-    "search": "Stapes bone ear anatomy"
+    "search": "Stapes bone ear"
   },
   {
     "id": "body-taste-buds",
@@ -1949,7 +1949,7 @@
   },
   {
     "id": "body-breaths-day",
-    "search": "Child breathing fresh air"
+    "search": "Human lungs"
   },
   {
     "id": "body-muscles-count",
@@ -1977,7 +1977,7 @@
   },
   {
     "id": "body-voice-box",
-    "search": "Vocal cords larynx"
+    "search": "Larynx anatomy"
   },
   {
     "id": "body-teeth-enamel",
@@ -2061,7 +2061,7 @@
   },
   {
     "id": "sahara-green-past",
-    "search": "sahara green past"
+    "search": "Sahara desert"
   },
   {
     "id": "singing-sand",
@@ -2085,7 +2085,7 @@
   },
   {
     "id": "krakatoa-boom",
-    "search": "krakatoa boom"
+    "search": "Krakatoa"
   },
   {
     "id": "underwater-volcanoes",
@@ -2421,7 +2421,7 @@
   },
   {
     "id": "sci-water-three-states",
-    "search": "Water ice steam phases"
+    "search": "Water ice steam"
   },
   {
     "id": "sci-ice-floats",
@@ -2429,7 +2429,7 @@
   },
   {
     "id": "sci-air-has-weight",
-    "search": "Air pressure balloon experiment"
+    "search": "Air atmosphere"
   },
   {
     "id": "sci-hot-air-rises",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "sci-sound-vibrations",
-    "search": "Tuning fork vibration"
+    "search": "Sound wave illustration"
   },
   {
     "id": "sci-sound-speed",
@@ -2465,7 +2465,7 @@
   },
   {
     "id": "sci-friction-slow",
-    "search": "Rubbing hands friction"
+    "search": "Friction illustration"
   },
   {
     "id": "sci-magnets-poles",
@@ -2533,11 +2533,11 @@
   },
   {
     "id": "sci-pulleys",
-    "search": "Pulley crane lifting"
+    "search": "Pulley"
   },
   {
     "id": "sci-wheels-axle",
-    "search": "Wheel and axle cart"
+    "search": "Wheel and axle"
   },
   {
     "id": "sci-ramp-incline",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "sci-water-pressure",
-    "search": "Submarine deep sea pressure"
+    "search": "Water pressure"
   },
   {
     "id": "sci-air-resistance",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "sci-lens-magnify",
-    "search": "Magnifying glass leaf"
+    "search": "Magnifying glass lens"
   },
   {
     "id": "sci-mixing-colours-light",
@@ -2681,11 +2681,11 @@
   },
   {
     "id": "sci-rainbow-oil",
-    "search": "Oil and water layers glass"
+    "search": "Oil on water rainbow"
   },
   {
     "id": "sci-filtration-clean",
-    "search": "Filter paper funnel"
+    "search": "Water filtration"
   },
   {
     "id": "sci-evaporation-puddles",
@@ -2693,7 +2693,7 @@
   },
   {
     "id": "sci-condensation-glass",
-    "search": "Water drops cold glass"
+    "search": "Condensation droplets"
   },
   {
     "id": "sci-sublimation-dry-ice",
@@ -2841,7 +2841,7 @@
   },
   {
     "id": "inv-compass-navigation",
-    "search": "Antique magnetic compass"
+    "search": "Compass"
   },
   {
     "id": "inv-telescope-sky",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "inv-telephone-first",
-    "search": "Antique telephone Bell"
+    "search": "Alexander Graham Bell telephone"
   },
   {
     "id": "inv-light-bulb",
@@ -2877,7 +2877,7 @@
   },
   {
     "id": "inv-aeroplane-flight",
-    "search": "Wright Flyer first flight"
+    "search": "Wright brothers airplane"
   },
   {
     "id": "inv-bicycle-balance",
@@ -2985,7 +2985,7 @@
   },
   {
     "id": "inv-safety-pin",
-    "search": "Safety pin closeup"
+    "search": "Safety pin"
   },
   {
     "id": "inv-umbrella-rain",
@@ -2997,7 +2997,7 @@
   },
   {
     "id": "inv-concrete-roman",
-    "search": "Roman concrete Pantheon"
+    "search": "Roman concrete structure"
   },
   {
     "id": "inv-clock-pendulum",
@@ -3009,7 +3009,7 @@
   },
   {
     "id": "inv-money-coins",
-    "search": "Ancient Lydian coins"
+    "search": "Ancient coins"
   },
   {
     "id": "inv-chocolate-drink",
@@ -3293,7 +3293,7 @@
   },
   {
     "id": "hist-pyramid-paid",
-    "search": "Giza pyramid workers village"
+    "search": "Great Pyramid Giza"
   },
   {
     "id": "hist-great-wall-long",
@@ -3493,7 +3493,7 @@
   },
   {
     "id": "hist-court-jester",
-    "search": "Medieval court jester"
+    "search": "Jester"
   },
   {
     "id": "hist-spice-pepper",
@@ -3521,7 +3521,7 @@
   },
   {
     "id": "hist-aztec-floating-gardens",
-    "search": "Chinampa Aztec gardens"
+    "search": "Chinampa floating gardens"
   },
   {
     "id": "hist-inuit-snow-house",
@@ -4237,7 +4237,7 @@
   },
   {
     "id": "world-b-honey-keeps",
-    "search": "Honey jar comb"
+    "search": "Beekeeping honey"
   },
   {
     "id": "world-b-cinnamon-bark",
@@ -4669,7 +4669,7 @@
   },
   {
     "id": "world-c-throat-singing",
-    "search": "Throat singing performer"
+    "search": "Throat singing"
   },
   {
     "id": "world-c-steel-drum",
@@ -4933,7 +4933,7 @@
   },
   {
     "id": "gk-apple-falling",
-    "search": "Apple falling"
+    "search": "Apple tree"
   },
   {
     "id": "gk-bar-magnet",
