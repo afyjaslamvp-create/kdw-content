@@ -1,6 +1,6 @@
 {
   "packId": "wow-animals",
-  "packVersion": "1.2.3",
+  "packVersion": "1.2.5",
   "schemaVersion": 1,
   "title": "Wow Animals",
   "description": "Wild and wonderful animal facts to make you say wow.",
@@ -37041,12 +37041,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "lion-roar-far": {
-      "title": "A hunter's wanderings in Africa, being a narrative of nine years spent amongst the game of the far interior of South Africa, containing accounts of explorations beyond the Zambesi, on the river Chobe, (14587268088)",
-      "creator": "Internet Archive Book Images",
-      "license": "No restrictions",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_hunter's_wanderings_in_Africa,_being_a_narrative_of_nine_years_spent_amongst_the_game_of_the_far_interior_of_South_Africa,_containing_accounts_of_explorations_beyond_the_Zambesi,_on_the_river_Chobe,_(14587268088).jpg",
+      "title": "002 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent",
+      "creator": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "tiger-striped-skin": {
       "title": "08-2011. Panthera tigris tigris - Texas Park - Lanzarote -TP00",
@@ -37054,8 +37055,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:08-2011._Panthera_tigris_tigris_-_Texas_Park_-_Lanzarote_-TP00.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "jaguar-loves-water": {
       "title": "159 Wounded male Jaguar in Encontro das Águas State Park Photo by Giles Laurent",
@@ -37079,8 +37079,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_14_months_2.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "polar-bear-clear-hair": {
       "title": "Plungefest 2011 -47- (10059499676)",
@@ -37096,8 +37095,7 @@
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helarctos_malayanus,_Sun_bear_-_Kaeng_Krachan_National_Park_(50770053781).jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "wolves-no-moon": {
       "title": "Eurasian wolf 2",
@@ -37105,8 +37103,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "fennec-fox-ears": {
       "title": "Fennec Fox Ears (4394678079)",
@@ -37138,8 +37135,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexa,_la_mona_ara%C3%B1a_(Ateles_hybridus)_del_Zool%C3%B3gico_de_Paraguan%C3%A1,_Venezuela.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "tarsier-big-eyes": {
       "title": "Bohol's Beating Heart",
@@ -37171,8 +37167,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alce_(Alces_alces),_Parque_nacional_y_reserva_Denali,_Alaska,_Estados_Unidos,_2017-08-30,_DD_52.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "reindeer-blue-eyes": {
       "title": "192 Herd of Reindeers running in Southern Iceland Photo by Giles Laurent",
@@ -37180,8 +37175,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:192_Herd_of_Reindeers_running_in_Southern_Iceland_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "capybara-giant": {
       "title": "Burn Scars in Iberá National Park, Argentina (MODIS)",
@@ -37197,8 +37191,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pet_hamster_named_Peach.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "kangaroo-rat-no-drink": {
       "title": "Desert kangaroo rat standing in sand - DPLA - 3ea22693957a5311e9ca0391d433e43f",
@@ -37222,8 +37215,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abendsegler-drawing.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "platypus-glow": {
       "title": "Stones in the lake",
@@ -37279,8 +37271,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "horse-sleep-standing": {
       "title": "A horse standing on a meadow overlooking a field with more h Wellcome V0021811",
@@ -37312,8 +37303,7 @@
       "license": "CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "pronghorn-second-fastest": {
       "title": "Antelope & Greater Sage-Grouse (8695010223)",
@@ -37393,8 +37383,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "orangutan-long-arms": {
       "title": "Anak Orangutan Menyusu Induknya",
@@ -37402,8 +37391,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anak_Orangutan_Menyusu_Induknya.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "baboon-yawn-hello": {
       "title": "BABA the baboon",
@@ -37443,8 +37431,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:024_Hippopotamus_with_mouth_open_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "giraffe-purple-tongue": {
       "title": "Feeding time Orana Park.Christchurch. NZ (14388586684)",
@@ -37527,12 +37514,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "rabbit-wide-view": {
-      "title": "A manual of modern geography Fleuron T119602-13",
-      "creator": "Gregory, J.",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_manual_of_modern_geography_Fleuron_T119602-13.png",
+      "title": "202408 塵兔近距離特寫 F7 HDR",
+      "creator": "Junyu-K",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:202408_%E5%A1%B5%E5%85%94%E8%BF%91%E8%B7%9D%E9%9B%A2%E7%89%B9%E5%AF%AB_F7_HDR.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
     },
     "hare-speed": {
       "title": "\"Running hare\" Watchtree Nature Reserve - geograph.org.uk - 572855",
@@ -37612,8 +37600,7 @@
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "kangaroo-backwards": {
       "title": "Osphranter rufus.002 - Zoo Aquarium de Madrid",
@@ -37741,8 +37728,7 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10_Amsterdam_Island_-_Dark-mantled_sooty_albatross_11.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "ostrich-big-eye": {
       "title": "Ostrich bokeh",
@@ -38158,8 +38144,7 @@
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaukrabbe_Callinectes_sapidus_1.jpg",
       "attributionRequired": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized proportionally and padded to a uniform 4:3 frame; original retained."
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "hermit-crab-swaps": {
       "title": "A hermit crab (Paguroidea) emerges from its shell",

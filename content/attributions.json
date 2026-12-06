@@ -1118,14 +1118,6 @@
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "lion-roar-far": {
-    "title": "A hunter's wanderings in Africa, being a narrative of nine years spent amongst the game of the far interior of South Africa, containing accounts of explorations beyond the Zambesi, on the river Chobe, (14587268088)",
-    "creator": "Internet Archive Book Images",
-    "license": "No restrictions",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_hunter's_wanderings_in_Africa,_being_a_narrative_of_nine_years_spent_amongst_the_game_of_the_far_interior_of_South_Africa,_containing_accounts_of_explorations_beyond_the_Zambesi,_on_the_river_Chobe,_(14587268088).jpg",
-    "attributionRequired": true,
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
   "jaguar-loves-water": {
     "title": "159 Wounded male Jaguar in Encontro das Águas State Park Photo by Giles Laurent",
     "creator": "Giles Laurent",
@@ -1499,14 +1491,6 @@
     "creator": "ceridwen",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badger-faced_sheep_-_geograph.org.uk_-_842705.jpg",
-    "attributionRequired": true,
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  "rabbit-wide-view": {
-    "title": "A manual of modern geography Fleuron T119602-13",
-    "creator": "Gregory, J.",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_manual_of_modern_geography_Fleuron_T119602-13.png",
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
@@ -3315,14 +3299,6 @@
     "creator": "PattayaPatrol",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_close_up_of_using_vacuum_sextoy.jpg",
-    "attributionRequired": true,
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  "belly-button": {
-    "title": "Baby red squirrel sitting in tree close up - DPLA - ba30010f812ac2b460fe0e1269a3e52a",
-    "creator": "Garst, Warren, 1922-2016, photographer",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_red_squirrel_sitting_in_tree_close_up_-_DPLA_-_ba30010f812ac2b460fe0e1269a3e52a.jpg",
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
@@ -13702,22 +13678,6 @@
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "body-breaths-day": {
-    "title": "Anatomytool Dually innervated heart and lungs English",
-    "creator": "Cenveo",
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomytool_Dually_innervated_heart_and_lungs_English.jpg",
-    "attributionRequired": true,
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  "body-voice-box": {
-    "title": "\"Anatomy, physiology and laws of health;\" (1885) (14594987398)",
-    "creator": "Internet Archive Book Images",
-    "license": "No restrictions",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Anatomy,_physiology_and_laws_of_health%3B%22_(1885)_(14594987398).jpg",
-    "attributionRequired": true,
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
   "sahara-green-past": {
     "title": "Caravan in the desert",
     "creator": "Sergey Pesterev",
@@ -13934,11 +13894,51 @@
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
+  "rabbit-wide-view": {
+    "title": "202408 塵兔近距離特寫 F7 HDR",
+    "creator": "Junyu-K",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:202408_%E5%A1%B5%E5%85%94%E8%BF%91%E8%B7%9D%E9%9B%A2%E7%89%B9%E5%AF%AB_F7_HDR.jpg",
+    "attributionRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "belly-button": {
+    "title": "Closeup of a human female navel",
+    "creator": "Courtney Morris",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_human_female_navel.jpg",
+    "attributionRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "body-breaths-day": {
+    "title": "3d model of lungs airways ribs",
+    "creator": "Eboelen (talk) (Uploads)",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3d_model_of_lungs_airways_ribs.jpg",
+    "attributionRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lion-roar-far": {
+    "title": "002 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent",
+    "creator": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+    "attributionRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "body-voice-box": {
+    "title": "Anatomija disajnih puteva novorodjence i dijete-bs",
+    "creator": "Minja Klarić",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomija_disajnih_puteva_novorodjence_i_dijete-bs.png",
+    "attributionRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "gk-child-measuring-height": {
-    "title": "Childs' rare flowers, vegetables, and fruit (1905) (19983860664)",
-    "creator": "Internet Archive Book Images",
-    "license": "No restrictions",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Childs'_rare_flowers,_vegetables,_and_fruit_(1905)_(19983860664).jpg",
+    "title": "Autor nieznany, Matka Boska i Apostołowie. Malowidło ścienne-03",
+    "creator": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autor_nieznany,_Matka_Boska_i_Aposto%C5%82owie._Malowid%C5%82o_%C5%9Bcienne-03.jpg",
     "attributionRequired": true,
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
